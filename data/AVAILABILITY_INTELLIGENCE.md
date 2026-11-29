@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-11-29T08:38:58.105306+00:00
-Sleeper snapshot: 2026-11-29T08:38:49.986389+00:00
-nflverse observations: 2026-11-29T08:38:53.810519+00:00; injury feed loaded: True
+Generated: 2026-11-29T16:23:44.011815+00:00
+Sleeper snapshot: 2026-11-29T16:23:28.359523+00:00
+nflverse observations: 2026-11-29T16:23:36.661650+00:00; injury feed loaded: True
 
-**New observed changes:** 1. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -32,7 +32,8 @@ nflverse observations: 2026-11-29T08:38:53.810519+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Jonathon Brooks** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Groin', 'report_status': 'Questionable', 'week': '12'}
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 
