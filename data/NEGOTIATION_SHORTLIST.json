@@ -1,6 +1,6 @@
 {
   "all_reviewed": 27,
-  "generated_at_utc": "2026-11-28T21:46:36.441848+00:00",
+  "generated_at_utc": "2026-11-29T21:47:53.263755+00:00",
   "limitations": [
     "Acceptance odds unavailable. Never convert score to a probability.",
     "Position depth heuristic is a rough proxy for roster needs, not manager preference.",
@@ -9,14 +9,14 @@
   ],
   "market_truth": "No independently verified ADP, expert trade chart or league negotiation behavior has been sourced. Position-relative projected PPG is NOT fair market value.",
   "screen_formula": "1.5*our line-up gain + 0.9*min(their gain,5) + 0.35*mean valid weeks 15-17 gain - 2*percentile imbalance - 2*redundant outgoing - 1 if playoff weeks incomplete",
-  "source_projections_as_of": "2026-11-28T10:14:41.395040+00:00",
-  "source_rosters_as_of": "2026-11-28T18:52:03.307101+00:00",
+  "source_projections_as_of": "2026-11-29T16:23:39.495859+00:00",
+  "source_rosters_as_of": "2026-11-29T17:42:11.791681+00:00",
   "top_five": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 137.067,
-      "dirty_birds_before": 133.882,
-      "dirty_birds_delta_ppg": 3.19,
+      "dirty_birds_after": 135.799,
+      "dirty_birds_before": 132.493,
+      "dirty_birds_delta_ppg": 3.31,
       "dirty_birds_drop_to_fit": "Brevyn Spann-Ford",
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)"
@@ -26,15 +26,15 @@
           "id": "9758",
           "name": "C.J. Stroud",
           "pos": "QB",
-          "projected_ppg": 18.59
+          "projected_ppg": 18.54
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 2.743,
+      "mutual_benefit_screen_score": 2.847,
       "negotiation_rationale": "Opponent projected starters improve +0.00 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 5.191,
-      "opponent_after": 124.177,
-      "opponent_before": 124.177,
+      "negotiation_screen_score": 5.371,
+      "opponent_after": 124.312,
+      "opponent_before": 124.312,
       "opponent_delta_ppg": 0.0,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 5,
@@ -45,8 +45,8 @@
       },
       "position_relative_percentile_sum_received": 1.489,
       "position_relative_percentile_sum_sent": 0.692,
-      "projected_ppg_received": 29.84,
-      "projected_ppg_sent": 18.59,
+      "projected_ppg_received": 29.88,
+      "projected_ppg_sent": 18.54,
       "receive": [
         {
           "id": "4046",
@@ -58,7 +58,7 @@
           "id": "7611",
           "name": "Rhamondre Stevenson",
           "pos": "RB",
-          "projected_ppg": 10.83
+          "projected_ppg": 10.87
         }
       ],
       "redundant_outgoing_package": false,
@@ -68,9 +68,9 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.762,
-      "dirty_birds_before": 133.882,
-      "dirty_birds_delta_ppg": 1.88,
+      "dirty_birds_after": 134.396,
+      "dirty_birds_before": 132.493,
+      "dirty_birds_delta_ppg": 1.9,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
         "Blake Corum: snap coverage absent"
@@ -80,16 +80,16 @@
           "id": "9228",
           "name": "Bryce Young",
           "pos": "QB",
-          "projected_ppg": 16.02
+          "projected_ppg": 16.11
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 3.234,
-      "negotiation_rationale": "Opponent projected starters improve +1.72 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 4.644,
-      "opponent_after": 105.211,
-      "opponent_before": 103.489,
-      "opponent_delta_ppg": 1.72,
+      "mutual_benefit_screen_score": 3.411,
+      "negotiation_rationale": "Opponent projected starters improve +1.89 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 4.827,
+      "opponent_after": 105.627,
+      "opponent_before": 103.732,
+      "opponent_delta_ppg": 1.89,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 3,
       "playoff_week_gains_ppg": {
@@ -100,7 +100,7 @@
       "position_relative_percentile_sum_received": 0.571,
       "position_relative_percentile_sum_sent": 0.538,
       "projected_ppg_received": 9.94,
-      "projected_ppg_sent": 16.02,
+      "projected_ppg_sent": 16.11,
       "receive": [
         {
           "id": "11586",
@@ -118,9 +118,9 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.762,
-      "dirty_birds_before": 133.882,
-      "dirty_birds_delta_ppg": 1.88,
+      "dirty_birds_after": 134.396,
+      "dirty_birds_before": 132.493,
+      "dirty_birds_delta_ppg": 1.9,
       "dirty_birds_drop_to_fit": "Brevyn Spann-Ford",
       "evidence_warnings": [
         "Blake Corum: snap coverage absent"
@@ -130,16 +130,16 @@
           "id": "9228",
           "name": "Bryce Young",
           "pos": "QB",
-          "projected_ppg": 16.02
+          "projected_ppg": 16.11
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 3.234,
-      "negotiation_rationale": "Opponent projected starters improve +1.72 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 4.487,
-      "opponent_after": 105.211,
-      "opponent_before": 103.489,
-      "opponent_delta_ppg": 1.72,
+      "mutual_benefit_screen_score": 3.411,
+      "negotiation_rationale": "Opponent projected starters improve +1.89 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 4.67,
+      "opponent_after": 105.627,
+      "opponent_before": 103.732,
+      "opponent_delta_ppg": 1.89,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 3,
       "playoff_week_gains_ppg": {
@@ -149,14 +149,14 @@
       },
       "position_relative_percentile_sum_received": 0.763,
       "position_relative_percentile_sum_sent": 0.538,
-      "projected_ppg_received": 23.33,
-      "projected_ppg_sent": 16.02,
+      "projected_ppg_received": 23.35,
+      "projected_ppg_sent": 16.11,
       "receive": [
         {
           "id": "1373",
           "name": "Geno Smith",
           "pos": "QB",
-          "projected_ppg": 13.39
+          "projected_ppg": 13.41
         },
         {
           "id": "11586",
@@ -174,9 +174,9 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.711,
-      "dirty_birds_before": 133.882,
-      "dirty_birds_delta_ppg": 0.83,
+      "dirty_birds_after": 133.332,
+      "dirty_birds_before": 132.493,
+      "dirty_birds_delta_ppg": 0.84,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)"
@@ -186,16 +186,16 @@
           "id": "9224",
           "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 11.15
+          "projected_ppg": 11.18
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 1.738,
-      "negotiation_rationale": "Opponent projected starters improve +1.20 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 2.535,
-      "opponent_after": 102.897,
-      "opponent_before": 101.693,
-      "opponent_delta_ppg": 1.2,
+      "mutual_benefit_screen_score": 1.796,
+      "negotiation_rationale": "Opponent projected starters improve +1.27 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 2.649,
+      "opponent_after": 102.963,
+      "opponent_before": 101.692,
+      "opponent_delta_ppg": 1.27,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 10,
       "playoff_week_gains_ppg": {
@@ -204,26 +204,26 @@
         "17": 5.72
       },
       "position_relative_percentile_sum_received": 1.0,
-      "position_relative_percentile_sum_sent": 0.661,
-      "projected_ppg_received": 22.99,
-      "projected_ppg_sent": 11.15,
+      "position_relative_percentile_sum_sent": 0.679,
+      "projected_ppg_received": 22.98,
+      "projected_ppg_sent": 11.18,
       "receive": [
         {
           "id": "4984",
           "name": "Josh Allen",
           "pos": "QB",
-          "projected_ppg": 22.99
+          "projected_ppg": 22.98
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.339,
+      "surrogate_balance_gap_fraction": 0.321,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.724,
-      "dirty_birds_before": 133.882,
+      "dirty_birds_after": 133.328,
+      "dirty_birds_before": 132.493,
       "dirty_birds_delta_ppg": 0.84,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [],
@@ -232,16 +232,16 @@
           "id": "9224",
           "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 11.15
+          "projected_ppg": 11.18
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 1.743,
-      "negotiation_rationale": "Opponent projected starters improve +1.19 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 2.226,
-      "opponent_after": 105.61,
-      "opponent_before": 104.423,
-      "opponent_delta_ppg": 1.19,
+      "mutual_benefit_screen_score": 1.776,
+      "negotiation_rationale": "Opponent projected starters improve +1.24 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 2.315,
+      "opponent_after": 105.665,
+      "opponent_before": 104.425,
+      "opponent_delta_ppg": 1.24,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 9,
       "playoff_week_gains_ppg": {
@@ -250,19 +250,19 @@
         "17": 1.13
       },
       "position_relative_percentile_sum_received": 0.814,
-      "position_relative_percentile_sum_sent": 0.661,
-      "projected_ppg_received": 11.99,
-      "projected_ppg_sent": 11.15,
+      "position_relative_percentile_sum_sent": 0.679,
+      "projected_ppg_received": 12.01,
+      "projected_ppg_sent": 11.18,
       "receive": [
         {
           "id": "12526",
           "name": "Tetairoa McMillan",
           "pos": "WR",
-          "projected_ppg": 11.99
+          "projected_ppg": 12.01
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.188,
+      "surrogate_balance_gap_fraction": 0.166,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     }
