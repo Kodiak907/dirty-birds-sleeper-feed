@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-11-29T00:29:51.836701+00:00
-Sleeper snapshot: 2026-11-29T00:29:46.723825+00:00
+Generated: 2026-11-29T08:38:54.173353+00:00
+Sleeper snapshot: 2026-11-29T08:38:49.986389+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- suck my dickerson: added Brian Thomas Jr.; dropped Adonai Mitchell
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
