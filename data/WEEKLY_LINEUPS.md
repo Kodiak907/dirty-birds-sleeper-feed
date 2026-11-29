@@ -1,51 +1,51 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-11-28T18:52:12.718488+00:00 | Forecast as of: 2026-11-28T10:14:41.395040+00:00
+Generated: 2026-11-29T00:29:55.961305+00:00 | Forecast as of: 2026-11-29T00:29:52.834567+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 12
 
-**Projected optimal score:** 138.74
+**Projected optimal score:** 138.41
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | BAL | 21.25 |
 | Jonah Coleman | RB | PIT | 16.33 |
-| Christian McCaffrey | RB | SEA | 15.66 |
-| Jaxon Smith-Njigba | WR | SF | 20.81 |
+| Christian McCaffrey | RB | SEA | 15.04 |
+| Jaxon Smith-Njigba | WR | SF | 21.10 |
 | Amon-Ra St. Brown | WR | CHI | 17.59 |
 | Isaiah Likely | TE | IND | 12.01 |
-| Will Reichard | K | ATL | 7.25 |
-| Minnesota Vikings | DEF | ATL | 7.68 |
-| Chase Brown | RB | NO | 12.12 |
-| Caleb Douglas | WR | NYJ | 8.04 |
+| Will Reichard | K | ATL | 7.24 |
+| Minnesota Vikings | DEF | ATL | 7.65 |
+| Chase Brown | RB | NO | 12.17 |
+| Caleb Douglas | WR | NYJ | 8.03 |
 
 ## Week 13
 
-**Projected optimal score:** 137.24
+**Projected optimal score:** 136.37
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | PIT | 18.55 |
-| Christian McCaffrey | RB | NYG | 19.51 |
-| Jonah Coleman | RB | MIA | 14.51 |
-| Jaxon Smith-Njigba | WR | DAL | 24.51 |
+| C.J. Stroud | QB | PIT | 18.54 |
+| Christian McCaffrey | RB | NYG | 17.52 |
+| Jonah Coleman | RB | MIA | 14.69 |
+| Jaxon Smith-Njigba | WR | DAL | 24.55 |
 | Amon-Ra St. Brown | WR | ATL | 16.15 |
-| Isaiah Likely | TE | SF | 10.23 |
+| Isaiah Likely | TE | SF | 11.18 |
 | Will Reichard | K | CAR | 7.22 |
 | Minnesota Vikings | DEF | CAR | 7.43 |
-| Chase Brown | RB | CLE | 10.88 |
+| Chase Brown | RB | CLE | 10.84 |
 | Antonio Williams | WR | TEN | 8.25 |
 
 ## Week 14
 
-**Projected optimal score:** 131.00
+**Projected optimal score:** 129.30
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | WAS | 20.38 |
-| Christian McCaffrey | RB | LA | 17.27 |
+| Christian McCaffrey | RB | LA | 15.57 |
 | Jonah Coleman | RB | NYJ | 13.04 |
 | Jaxon Smith-Njigba | WR | NYG | 20.93 |
 | Amon-Ra St. Brown | WR | TEN | 17.62 |
@@ -57,12 +57,12 @@ Generated: 2026-11-28T18:52:12.718488+00:00 | Forecast as of: 2026-11-28T10:14:4
 
 ## Week 15 (playoffs)
 
-**Projected optimal score:** 134.69
+**Projected optimal score:** 132.99
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | Bryce Young | QB | CIN | 18.25 |
-| Christian McCaffrey | RB | LAC | 20.24 |
+| Christian McCaffrey | RB | LAC | 18.54 |
 | Jonah Coleman | RB | LV | 14.99 |
 | Jaxon Smith-Njigba | WR | PHI | 20.74 |
 | Amon-Ra St. Brown | WR | MIN | 15.34 |
@@ -74,12 +74,12 @@ Generated: 2026-11-28T18:52:12.718488+00:00 | Forecast as of: 2026-11-28T10:14:4
 
 ## Week 16 (playoffs)
 
-**Projected optimal score:** 133.72
+**Projected optimal score:** 132.02
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | PHI | 18.02 |
-| Christian McCaffrey | RB | KC | 17.77 |
+| Christian McCaffrey | RB | KC | 16.07 |
 | Jonah Coleman | RB | BUF | 12.98 |
 | Jaxon Smith-Njigba | WR | LA | 19.90 |
 | Amon-Ra St. Brown | WR | NYG | 16.41 |
@@ -91,12 +91,12 @@ Generated: 2026-11-28T18:52:12.718488+00:00 | Forecast as of: 2026-11-28T10:14:4
 
 ## Week 17 (playoffs)
 
-**Projected optimal score:** 131.60
+**Projected optimal score:** 129.90
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | GB | 17.03 |
-| Christian McCaffrey | RB | PHI | 18.65 |
+| Christian McCaffrey | RB | PHI | 16.95 |
 | Jonah Coleman | RB | NE | 13.91 |
 | Jaxon Smith-Njigba | WR | CAR | 20.39 |
 | Amon-Ra St. Brown | WR | CHI | 17.58 |

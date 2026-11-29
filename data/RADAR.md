@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-11-28T18:52:08.326561+00:00
-Sleeper snapshot: 2026-11-28T18:52:03.307101+00:00
+Generated: 2026-11-29T00:29:51.813087+00:00
+Sleeper snapshot: 2026-11-29T00:29:46.723825+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1432560545147400192` · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Brian Thomas Jr. → suck my dickerson (#11) | Dropped: Adonai Mitchell → suck my dickerson (#11)
 
 ## Recently detected activity (up to 25)
 
+- 2026-11-29T00:29:51.813087+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Brian Thomas Jr. → suck my dickerson (#11) | Dropped: Adonai Mitchell → suck my dickerson (#11)
 - 2026-11-28T01:53:52.547927+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Braelon Allen → Cokerthestroker (#12) | Dropped: Michael Mayer → Cokerthestroker (#12) | FAAB bid: $0
 - 2026-11-28T01:53:52.547927+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Deshaun Watson → DANGER CLOSE  (#4) | Dropped: Wil Lutz → DANGER CLOSE  (#4)
 - 2026-11-27T18:51:53.952359+00:00 · new_transaction · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Added: Cincinnati Bengals →     Victorious Secret (#5)
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-11-18T09:04:00.476864+00:00 · new_transaction · WAIVER · FAILED · Cokerthestroker (#12) | Added: Michael Mayer → Cokerthestroker (#12) | FAAB bid: $0
 - 2026-11-18T09:04:00.476864+00:00 · new_transaction · WAIVER · COMPLETE · Dirty Birds (#1) | Added: James Conner → Dirty Birds (#1) | Dropped: A.J. Brown → Dirty Birds (#1) | FAAB bid: $0
 - 2026-11-18T09:04:00.476864+00:00 · new_transaction · WAIVER · COMPLETE · suck my dickerson (#11) | Added: Cam Ward → suck my dickerson (#11) | FAAB bid: $0
-- 2026-11-18T09:04:00.476864+00:00 · new_transaction · WAIVER · FAILED · JA’MARRTRIX (#7) | Added: Michael Mayer → JA’MARRTRIX (#7) | FAAB bid: $0
 
 ## Important limits
 

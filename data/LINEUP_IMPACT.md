@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-11-28T18:52:08.729233+00:00
+Generated: 2026-11-29T00:29:52.068343+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **133.88**. Weeks with partial projections and injury status require manual verification.
@@ -32,14 +32,14 @@ Baseline illustrative optimal PPG: **133.88**. Weeks with partial projections an
 | 1 | A.J. Brown | 7.46 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +6.14 | Partial projection coverage |
 | 2 | Keon Coleman | 6.31 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.99 | No flagged data gap; review still required |
 | 3 | Quentin Johnston | 6.27 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.96 | No flagged data gap; review still required |
-| 4 | Makai Lemon | 5.76 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.45 | No flagged data gap; review still required |
-| 5 | Kalif Raymond | 5.76 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.44 | No flagged data gap; review still required |
-| 6 | Malachi Fields | 5.00 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.69 | No flagged data gap; review still required |
-| 7 | Rashid Shaheed | 4.97 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.66 | No flagged data gap; review still required |
-| 8 | Ja'Kobi Lane | 4.46 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.14 | Partial projection coverage |
-| 9 | Tre' Harris | 4.32 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.00 | Availability status: out |
-| 10 | Rashod Bateman | 4.15 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +2.83 | Partial projection coverage |
-| 11 | Brian Thomas Jr. | 4.07 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +2.75 | Limited snap sample |
+| 4 | Adonai Mitchell | 5.83 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.51 | Partial projection coverage |
+| 5 | Makai Lemon | 5.76 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.45 | No flagged data gap; review still required |
+| 6 | Kalif Raymond | 5.76 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.44 | No flagged data gap; review still required |
+| 7 | Malachi Fields | 5.00 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.69 | No flagged data gap; review still required |
+| 8 | Rashid Shaheed | 4.97 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.66 | No flagged data gap; review still required |
+| 9 | Ja'Kobi Lane | 4.46 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.14 | Partial projection coverage |
+| 10 | Tre' Harris | 4.32 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.00 | Availability status: out |
+| 11 | Rashod Bateman | 4.15 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +2.83 | Partial projection coverage |
 | 12 | Chris Bell | 3.52 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +2.20 | No flagged data gap; review still required |
 
 ## TE

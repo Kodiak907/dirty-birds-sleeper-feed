@@ -32,14 +32,14 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 1 | A.J. Brown | 7.46 | +2.71 | 71.3% | Tgt 7.3 | injury_report_observation_review |
 | 2 | Keon Coleman | 6.31 | +1.55 | 61.0% | Tgt 2.7 | No modeled flags (not medically cleared) |
 | 3 | Quentin Johnston | 6.27 | +1.52 | 79.0% | Tgt 2.3 | No modeled flags (not medically cleared) |
-| 4 | Makai Lemon | 5.76 | +1.01 | 87.7% | Tgt 6.0 | No modeled flags (not medically cleared) |
-| 5 | Kalif Raymond | 5.76 | +1.00 | 65.0% | Tgt 5.3 | No modeled flags (not medically cleared) |
-| 6 | Malachi Fields | 5.00 | +0.25 | 86.7% | Tgt 4.7 | No modeled flags (not medically cleared) |
-| 7 | Rashid Shaheed | 4.97 | +0.22 | 40.7% | Tgt 4.3 | No modeled flags (not medically cleared) |
-| 8 | Ja'Kobi Lane | 4.46 | -0.29 | 57.3% | Tgt 4.0 | injury_report_observation_review |
-| 9 | Tre' Harris | 4.32 | -0.43 | 83.0% | Tgt 4.7 | sleeper_injury_out |
-| 10 | Rashod Bateman | 4.15 | -0.61 | 81.3% | Tgt 4.3 | No modeled flags (not medically cleared) |
-| 11 | Brian Thomas Jr. | 4.07 | -0.69 | — | Tgt 3.0 | snap_data_missing, usage_sample_missing |
+| 4 | Adonai Mitchell | 5.83 | +1.08 | 79.3% | Tgt 6.0 | injury_report_observation_review |
+| 5 | Makai Lemon | 5.76 | +1.01 | 87.7% | Tgt 6.0 | No modeled flags (not medically cleared) |
+| 6 | Kalif Raymond | 5.76 | +1.00 | 65.0% | Tgt 5.3 | No modeled flags (not medically cleared) |
+| 7 | Malachi Fields | 5.00 | +0.25 | 86.7% | Tgt 4.7 | No modeled flags (not medically cleared) |
+| 8 | Rashid Shaheed | 4.97 | +0.22 | 40.7% | Tgt 4.3 | No modeled flags (not medically cleared) |
+| 9 | Ja'Kobi Lane | 4.46 | -0.29 | 57.3% | Tgt 4.0 | injury_report_observation_review |
+| 10 | Tre' Harris | 4.32 | -0.43 | 83.0% | Tgt 4.7 | sleeper_injury_out |
+| 11 | Rashod Bateman | 4.15 | -0.61 | 81.3% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 12 | Chris Bell | 3.52 | -1.24 | 65.0% | Tgt 3.3 | No modeled flags (not medically cleared) |
 
 ## TE — reference: Brevyn Spann-Ford (1.31 PPG)

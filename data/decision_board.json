@@ -25,7 +25,7 @@
       "ppg": 4.753
     }
   },
-  "generated_at_utc": "2026-11-28T18:52:08.621683+00:00",
+  "generated_at_utc": "2026-11-29T00:29:52.003265+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -933,6 +933,35 @@
       {
         "audit": {
           "carries_per_game": 0.0,
+          "flags": [
+            "injury_report_observation_review"
+          ],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "report_primary_injury": "Knee",
+            "report_status": "Questionable",
+            "week": "10"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 0.833,
+          "recent_snap_pct": 79.3,
+          "snap_trend_3_appearances_pp": -27.0,
+          "targets_per_game": 6.0
+        },
+        "name": "Adonai Mitchell",
+        "ppg": 5.83,
+        "replacement_reference": {
+          "name": "Michael Pittman Jr.",
+          "ppg": 4.753
+        },
+        "same_position_uplift_ppg": 1.08,
+        "screen_only": true,
+        "sleeper_id": "11625",
+        "team": "NYJ"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": null,
           "not_an_injury_probability": true,
@@ -1101,34 +1130,6 @@
         "screen_only": true,
         "sleeper_id": "7571",
         "team": "BAL"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [
-            "snap_data_missing",
-            "usage_sample_missing"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
-            "week": "2"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": 3.0
-        },
-        "name": "Brian Thomas Jr.",
-        "ppg": 4.07,
-        "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.753
-        },
-        "same_position_uplift_ppg": -0.69,
-        "screen_only": true,
-        "sleeper_id": "11631",
-        "team": "JAX"
       },
       {
         "audit": {
@@ -1336,5 +1337,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-11-28T18:52:03.307101+00:00"
+  "snapshot_utc": "2026-11-29T00:29:46.723825+00:00"
 }

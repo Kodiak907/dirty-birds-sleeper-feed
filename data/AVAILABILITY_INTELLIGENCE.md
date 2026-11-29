@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-11-28T18:52:13.456304+00:00
-Sleeper snapshot: 2026-11-28T18:52:03.307101+00:00
-nflverse observations: 2026-11-28T18:52:07.804968+00:00; injury feed loaded: True
+Generated: 2026-11-29T00:29:56.809543+00:00
+Sleeper snapshot: 2026-11-29T00:29:46.723825+00:00
+nflverse observations: 2026-11-29T00:29:51.355358+00:00; injury feed loaded: True
 
-**New observed changes:** 7. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -32,13 +32,8 @@ nflverse observations: 2026-11-28T18:52:07.804968+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Jonah Coleman** (snap_share_change): Snap share fell 19.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Michael Pittman Jr.** (snap_share_change): Snap share fell 34.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **DK Metcalf** (snap_share_change): Snap share rose 17.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Darnell Washington** (snap_share_change): Snap share rose 19.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Germie Bernard** (snap_share_change): Snap share fell 17.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Pat Freiermuth** (snap_share_change): Snap share rose 17.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Roman Wilson** (snap_share_change): Snap share fell 59.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-11-28T18:52:08.479811+00:00
-Sleeper snapshot: 2026-11-28T18:52:03.307101+00:00
+Generated: 2026-11-29T00:29:51.914288+00:00
+Sleeper snapshot: 2026-11-29T00:29:46.723825+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -43,14 +43,14 @@ Sleeper snapshot: 2026-11-28T18:52:03.307101+00:00
 | 1 | A.J. Brown | NE | 7.46 | 83% | 71.3% | Not flagged |
 | 2 | Keon Coleman | BUF | 6.31 | 100% | 61.0% | Not flagged |
 | 3 | Quentin Johnston | LAC | 6.27 | 100% | 79.0% | Not flagged |
-| 4 | Makai Lemon | PHI | 5.76 | 100% | 87.7% | Not flagged |
-| 5 | Kalif Raymond | CHI | 5.76 | 100% | 65.0% | Not flagged |
-| 6 | Malachi Fields | NYG | 5.00 | 100% | 86.7% | Not flagged |
-| 7 | Rashid Shaheed | SEA | 4.97 | 100% | 40.7% | Not flagged |
-| 8 | Ja'Kobi Lane | BAL | 4.46 | 83% | 57.3% | Not flagged |
-| 9 | Tre' Harris | LAC | 4.32 | 100% | 83.0% | Out |
-| 10 | Rashod Bateman | BAL | 4.15 | 83% | 81.3% | Not flagged |
-| 11 | Brian Thomas Jr. | JAX | 4.07 | 100% | — | Not flagged |
+| 4 | Adonai Mitchell | NYJ | 5.83 | 83% | 79.3% | Not flagged |
+| 5 | Makai Lemon | PHI | 5.76 | 100% | 87.7% | Not flagged |
+| 6 | Kalif Raymond | CHI | 5.76 | 100% | 65.0% | Not flagged |
+| 7 | Malachi Fields | NYG | 5.00 | 100% | 86.7% | Not flagged |
+| 8 | Rashid Shaheed | SEA | 4.97 | 100% | 40.7% | Not flagged |
+| 9 | Ja'Kobi Lane | BAL | 4.46 | 83% | 57.3% | Not flagged |
+| 10 | Tre' Harris | LAC | 4.32 | 100% | 83.0% | Out |
+| 11 | Rashod Bateman | BAL | 4.15 | 83% | 81.3% | Not flagged |
 | 12 | Chris Bell | MIA | 3.52 | 100% | 65.0% | Not flagged |
 
 ### TE
@@ -106,6 +106,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Darren Waller | TE | CAR | 7.19 | 53.3% |
 | Keon Coleman | WR | BUF | 6.31 | 61.0% |
 | Quentin Johnston | WR | LAC | 6.27 | 79.0% |
+| Adonai Mitchell | WR | NYJ | 5.83 | 79.3% |
 | Makai Lemon | WR | PHI | 5.76 | 87.7% |
 | Kalif Raymond | WR | CHI | 5.76 | 65.0% |
 | Cade Otton | TE | TB | 5.13 | 97.3% |
@@ -119,7 +120,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Keaton Mitchell | RB | LAC | 3.94 | 17.0% |
 | Zonovan Knight | RB | ARI | 3.82 | 40.7% |
 | Noah Fant | TE | NO | 3.61 | 53.0% |
-| Chris Bell | WR | MIA | 3.52 | 65.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
