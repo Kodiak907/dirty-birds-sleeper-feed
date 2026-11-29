@@ -1,6 +1,6 @@
 # Dirty Birds — Gameday Availability Decision Board
 
-Week 12 | Snapshot: 2026-11-29T17:42:11.791681+00:00
+Week 12 | Snapshot: 2026-11-29T22:51:08.909998+00:00
 
 **PROVISIONAL: Sleeper injury tags plus explicit ESPN-reported inactives. NOT verified official NFL submissions.**
 ESPN event status: espn_no_explicit_inactive_names_available. Confirm any report with the NFL/team inactive release.
@@ -15,8 +15,6 @@ Conditional projected difference: -8.43.
 
 - Pat Bryant — fantasy reserve: False; Sleeper injury: IR
 - Jonah Coleman — fantasy reserve: False; Sleeper injury: IR
-- James Conner — fantasy reserve: True; Sleeper injury: IR
-- Michael Pittman Jr. — fantasy reserve: False; Sleeper injury: IR
 - Tank Dell — fantasy reserve: False; Sleeper injury: IR
 
 ## ESPN / Sleeper discrepancies

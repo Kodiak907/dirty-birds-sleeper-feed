@@ -21,11 +21,11 @@
       "ppg": 1.315
     },
     "WR": {
-      "name": "Michael Pittman Jr.",
-      "ppg": 4.767
+      "name": "Tank Dell",
+      "ppg": 5.22
     }
   },
-  "generated_at_utc": "2026-11-29T17:42:18.635737+00:00",
+  "generated_at_utc": "2026-11-29T22:51:15.991191+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -736,7 +736,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 53.0,
           "snap_trend_3_appearances_pp": 21.0,
-          "targets_per_game": 2.67
+          "targets_per_game": 3.33
         },
         "name": "Noah Fant",
         "ppg": 3.58,
@@ -850,10 +850,10 @@
         "name": "A.J. Brown",
         "ppg": 7.42,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": 2.66,
+        "same_position_uplift_ppg": 2.2,
         "screen_only": true,
         "sleeper_id": "5859",
         "team": "NE"
@@ -875,10 +875,10 @@
         "name": "Quentin Johnston",
         "ppg": 6.31,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": 1.55,
+        "same_position_uplift_ppg": 1.09,
         "screen_only": true,
         "sleeper_id": "9754",
         "team": "LAC"
@@ -900,10 +900,10 @@
         "name": "Keon Coleman",
         "ppg": 6.28,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": 1.51,
+        "same_position_uplift_ppg": 1.06,
         "screen_only": true,
         "sleeper_id": "11637",
         "team": "BUF"
@@ -924,40 +924,18 @@
           "projection_coverage": 0.833,
           "recent_snap_pct": 79.3,
           "snap_trend_3_appearances_pp": -27.0,
-          "targets_per_game": 6.0
+          "targets_per_game": 5.0
         },
         "name": "Adonai Mitchell",
         "ppg": 5.83,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": 1.07,
+        "same_position_uplift_ppg": 0.62,
         "screen_only": true,
         "sleeper_id": "11625",
         "team": "NYJ"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 87.7,
-          "snap_trend_3_appearances_pp": -6.0,
-          "targets_per_game": 6.0
-        },
-        "name": "Makai Lemon",
-        "ppg": 5.76,
-        "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
-        },
-        "same_position_uplift_ppg": 1.0,
-        "screen_only": true,
-        "sleeper_id": "13294",
-        "team": "PHI"
       },
       {
         "audit": {
@@ -973,10 +951,10 @@
         "name": "Kalif Raymond",
         "ppg": 5.76,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": 0.99,
+        "same_position_uplift_ppg": 0.54,
         "screen_only": true,
         "sleeper_id": "3634",
         "team": "CHI"
@@ -988,17 +966,39 @@
           "injury_report_observation": null,
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
+          "recent_snap_pct": 87.7,
+          "snap_trend_3_appearances_pp": -6.0,
+          "targets_per_game": 6.0
+        },
+        "name": "Makai Lemon",
+        "ppg": 5.76,
+        "replacement_reference": {
+          "name": "Tank Dell",
+          "ppg": 5.22
+        },
+        "same_position_uplift_ppg": 0.54,
+        "screen_only": true,
+        "sleeper_id": "13294",
+        "team": "PHI"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
           "recent_snap_pct": 86.7,
           "snap_trend_3_appearances_pp": 3.0,
-          "targets_per_game": 4.67
+          "targets_per_game": 5.67
         },
         "name": "Malachi Fields",
         "ppg": 5.08,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": 0.31,
+        "same_position_uplift_ppg": -0.14,
         "screen_only": true,
         "sleeper_id": "13285",
         "team": "NYG"
@@ -1020,13 +1020,38 @@
         "name": "Rashid Shaheed",
         "ppg": 4.97,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": 0.2,
+        "same_position_uplift_ppg": -0.25,
         "screen_only": true,
         "sleeper_id": "8676",
         "team": "SEA"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [
+            "sleeper_injury_ir",
+            "targets_missing"
+          ],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 61.0,
+          "snap_trend_3_appearances_pp": -35.0,
+          "targets_per_game": null
+        },
+        "name": "Michael Pittman Jr.",
+        "ppg": 4.77,
+        "replacement_reference": {
+          "name": "Tank Dell",
+          "ppg": 5.22
+        },
+        "same_position_uplift_ppg": -0.45,
+        "screen_only": true,
+        "sleeper_id": "6819",
+        "team": "PIT"
       },
       {
         "audit": {
@@ -1049,10 +1074,10 @@
         "name": "Ja'Kobi Lane",
         "ppg": 4.46,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -0.31,
+        "same_position_uplift_ppg": -0.76,
         "screen_only": true,
         "sleeper_id": "13293",
         "team": "BAL"
@@ -1076,10 +1101,10 @@
         "name": "Tre' Harris",
         "ppg": 4.34,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -0.42,
+        "same_position_uplift_ppg": -0.88,
         "screen_only": true,
         "sleeper_id": "12509",
         "team": "LAC"
@@ -1096,22 +1121,22 @@
           "projection_coverage": 0.833,
           "recent_snap_pct": 81.3,
           "snap_trend_3_appearances_pp": 29.0,
-          "targets_per_game": 4.33
+          "targets_per_game": 4.0
         },
         "name": "Rashod Bateman",
         "ppg": 4.14,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -0.62,
+        "same_position_uplift_ppg": -1.08,
         "screen_only": true,
         "sleeper_id": "7571",
         "team": "BAL"
       },
       {
         "audit": {
-          "carries_per_game": 0.33,
+          "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
@@ -1126,10 +1151,10 @@
         "name": "Chris Bell",
         "ppg": 3.51,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -1.26,
+        "same_position_uplift_ppg": -1.71,
         "screen_only": true,
         "sleeper_id": "13311",
         "team": "MIA"
@@ -1156,10 +1181,10 @@
         "name": "Mack Hollins",
         "ppg": 3.16,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -1.61,
+        "same_position_uplift_ppg": -2.06,
         "screen_only": true,
         "sleeper_id": "4177",
         "team": "NE"
@@ -1176,15 +1201,15 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 63.0,
           "snap_trend_3_appearances_pp": 22.0,
-          "targets_per_game": 3.67
+          "targets_per_game": 3.0
         },
         "name": "Jauan Jennings",
         "ppg": 3.05,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -1.72,
+        "same_position_uplift_ppg": -2.17,
         "screen_only": true,
         "sleeper_id": "7049",
         "team": "MIN"
@@ -1206,10 +1231,10 @@
         "name": "Marvin Harrison Jr.",
         "ppg": 3.04,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -1.73,
+        "same_position_uplift_ppg": -2.18,
         "screen_only": true,
         "sleeper_id": "11628",
         "team": "HOU"
@@ -1231,10 +1256,10 @@
         "name": "Cyrus Allen",
         "ppg": 2.21,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -2.55,
+        "same_position_uplift_ppg": -3.0,
         "screen_only": true,
         "sleeper_id": "13413",
         "team": "KC"
@@ -1260,32 +1285,32 @@
         "name": "Zachariah Branch",
         "ppg": 2.0,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -2.77,
+        "same_position_uplift_ppg": -3.22,
         "screen_only": true,
         "sleeper_id": "13320",
         "team": "ATL"
       },
       {
         "audit": {
-          "carries_per_game": 0.33,
+          "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": null,
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
           "recent_snap_pct": 40.0,
           "snap_trend_3_appearances_pp": -6.0,
-          "targets_per_game": 2.33
+          "targets_per_game": 1.67
         },
         "name": "Dohnte Meyers",
         "ppg": 1.87,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -2.89,
+        "same_position_uplift_ppg": -3.35,
         "screen_only": true,
         "sleeper_id": "13264",
         "team": "CIN"
@@ -1304,10 +1329,10 @@
         "name": "Efton Chism III",
         "ppg": 1.24,
         "replacement_reference": {
-          "name": "Michael Pittman Jr.",
-          "ppg": 4.767
+          "name": "Tank Dell",
+          "ppg": 5.22
         },
-        "same_position_uplift_ppg": -3.53,
+        "same_position_uplift_ppg": -3.98,
         "screen_only": true,
         "sleeper_id": "12542",
         "team": "NE"
@@ -1315,5 +1340,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-11-29T17:42:11.791681+00:00"
+  "snapshot_utc": "2026-11-29T22:51:08.909998+00:00"
 }

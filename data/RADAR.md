@@ -1,19 +1,20 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-11-29T17:42:18.341425+00:00
-Sleeper snapshot: 2026-11-29T17:42:11.791681+00:00
+Generated: 2026-11-29T22:51:15.575533+00:00
+Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
+**2 transaction changes:** 2 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1432815987022909440` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Nick Folk → BigOlBoyle (#3)
-- **NEW** · transaction `1432815791593512961` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Kimani Vidal → BigOlBoyle (#3)
-- **NEW** · transaction `1432815743551934464` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Josh Cameron → BigOlBoyle (#3)
+- **NEW** · transaction `1432875872032935936` · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: James Conner → Dirty Birds (#1)
+- **NEW** · transaction `1432875695616294912` · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Michael Pittman Jr. → Dirty Birds (#1)
 
 ## Recently detected activity (up to 25)
 
+- 2026-11-29T22:51:15.575533+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Michael Pittman Jr. → Dirty Birds (#1)
+- 2026-11-29T22:51:15.575533+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: James Conner → Dirty Birds (#1)
 - 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Josh Cameron → BigOlBoyle (#3)
 - 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Kimani Vidal → BigOlBoyle (#3)
 - 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Nick Folk → BigOlBoyle (#3)
@@ -37,8 +38,6 @@ League: 1399157532559192064
 - 2026-11-19T17:07:32.191291+00:00 · new_transaction · FREE_AGENT · COMPLETE · Cokerthestroker (#12) | Added: Brevyn Spann-Ford → Cokerthestroker (#12) | Dropped: Green Bay Packers → Cokerthestroker (#12)
 - 2026-11-18T19:59:20.907462+00:00 · new_transaction · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Dropped: Chase McLaughlin →     Victorious Secret (#5)
 - 2026-11-18T16:00:03.957294+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Added: Michael Pittman Jr. → Dirty Birds (#1)
-- 2026-11-18T14:56:16.502319+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Xavier Hutchinson → suck my dickerson (#11) | Dropped: Tampa Bay Buccaneers → suck my dickerson (#11)
-- 2026-11-18T14:56:16.502319+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Chig Okonkwo → JA’MARRTRIX (#7) | Dropped: Makai Lemon → JA’MARRTRIX (#7)
 
 ## Important limits
 

@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-11-29T17:42:18.713229+00:00
+Generated: 2026-11-29T22:51:16.065787+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **132.49**. Weeks with partial projections and injury status require manual verification.
@@ -36,10 +36,10 @@ Baseline illustrative optimal PPG: **132.49**. Weeks with partial projections an
 | 6 | Kalif Raymond | 5.76 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +4.44 | No flagged data gap; review still required |
 | 7 | Malachi Fields | 5.08 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.76 | No flagged data gap; review still required |
 | 8 | Rashid Shaheed | 4.97 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.65 | No flagged data gap; review still required |
-| 9 | Ja'Kobi Lane | 4.46 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.14 | Partial projection coverage |
-| 10 | Tre' Harris | 4.34 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.03 | Availability status: out |
-| 11 | Rashod Bateman | 4.14 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +2.83 | Partial projection coverage |
-| 12 | Chris Bell | 3.51 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +2.19 | No flagged data gap; review still required |
+| 9 | Michael Pittman Jr. | 4.77 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.45 | Availability status: ir |
+| 10 | Ja'Kobi Lane | 4.46 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.14 | Partial projection coverage |
+| 11 | Tre' Harris | 4.34 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +3.03 | Availability status: out |
+| 12 | Rashod Bateman | 4.14 | Bench-depth scenario: Brevyn Spann-Ford | +0.00 | +2.83 | Partial projection coverage |
 
 ## TE
 

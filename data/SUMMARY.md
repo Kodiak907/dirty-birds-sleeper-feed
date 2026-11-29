@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-11-29T17:42:11.791681+00:00
+Updated: 2026-11-29T22:51:08.909998+00:00
 League: 1399157532559192064
 NFL week: 12
 
@@ -19,11 +19,11 @@ NFL week: 12
 - Roster 12: Cokerthestroker | 7-4 | FAAB used: 148
 
 ## Changes detected in this run
-- Roster 3: added Kimani Vidal, Josh Cameron; dropped Nick Folk
-- lineup_change â roster/transaction 3
-- Transaction 1432815987022909440: free_agent / complete / rosters [3] / adds None / drops {'650': 3} / FAAB bid None
-- Transaction 1432815791593512961: free_agent / complete / rosters [3] / adds {'11647': 3} / drops None / FAAB bid None
-- Transaction 1432815743551934464: free_agent / complete / rosters [3] / adds {'13394': 3} / drops None / FAAB bid None
+- Roster 1: added none; dropped James Conner, Michael Pittman Jr.
+- reserve_change â roster/transaction 1
+- lineup_change â roster/transaction 7
+- Transaction 1432875872032935936: free_agent / complete / rosters [1] / adds None / drops {'4137': 1} / FAAB bid None
+- Transaction 1432875695616294912: free_agent / complete / rosters [1] / adds None / drops {'6819': 1} / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

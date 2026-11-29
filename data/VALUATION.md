@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-11-29T17:42:18.483427+00:00
-Sleeper snapshot: 2026-11-29T17:42:11.791681+00:00
+Generated: 2026-11-29T22:51:15.831581+00:00
+Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -27,10 +27,8 @@ The points below average actual fantasy scoring over completed Weeks 1–11, wit
 | Antonio Williams | WR | 39.80 | 3.62 | 4/11 |
 | Caleb Douglas | WR | 28.90 | 2.63 | 4/11 |
 | Tank Dell | WR | 12.80 | 1.16 | 3/11 |
-| Michael Pittman Jr. | WR | 12.40 | 1.13 | 3/11 |
 | Brevyn Spann-Ford | TE | 7.50 | 0.68 | 1/11 |
 | Pat Bryant | WR | 4.70 | 0.43 | 1/11 |
-| James Conner | RB | 0.00 | 0.00 | 0/11 |
 | Brandon Aiyuk | WR | 0.00 | 0.00 | 0/11 |
 
 ## Opponent historical lineup signal

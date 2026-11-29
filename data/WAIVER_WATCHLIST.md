@@ -1,15 +1,15 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-11-29T17:42:18.530198+00:00
-Sleeper snapshot: 2026-11-29T17:42:11.791681+00:00
+Generated: 2026-11-29T22:51:15.880266+00:00
+Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
 | QB | 326 |
-| RB | 625 |
-| WR | 1289 |
+| RB | 626 |
+| WR | 1290 |
 | TE | 614 |
 | K | 140 |
 | DEF | 14 |
@@ -47,10 +47,10 @@ Sleeper snapshot: 2026-11-29T17:42:11.791681+00:00
 | 6 | Kalif Raymond | CHI | 5.76 | 100% | 65.0% | Not flagged |
 | 7 | Malachi Fields | NYG | 5.08 | 100% | 86.7% | Not flagged |
 | 8 | Rashid Shaheed | SEA | 4.97 | 100% | 40.7% | Not flagged |
-| 9 | Ja'Kobi Lane | BAL | 4.46 | 83% | 57.3% | Not flagged |
-| 10 | Tre' Harris | LAC | 4.34 | 100% | 83.0% | Out |
-| 11 | Rashod Bateman | BAL | 4.14 | 83% | 81.3% | Not flagged |
-| 12 | Chris Bell | MIA | 3.51 | 100% | 65.0% | Not flagged |
+| 9 | Michael Pittman Jr. | PIT | 4.77 | 100% | 61.0% | IR |
+| 10 | Ja'Kobi Lane | BAL | 4.46 | 83% | 57.3% | Not flagged |
+| 11 | Tre' Harris | LAC | 4.34 | 100% | 83.0% | Out |
+| 12 | Rashod Bateman | BAL | 4.14 | 83% | 81.3% | Not flagged |
 
 ### TE
 
@@ -112,18 +112,18 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Malachi Fields | WR | NYG | 5.08 | 86.7% |
 | Rashid Shaheed | WR | SEA | 4.97 | 40.7% |
 | Michael Mayer | TE | LV | 4.89 | 75.3% |
+| Michael Pittman Jr. | WR | PIT | 4.77 | 61.0% |
 | Ja'Kobi Lane | WR | BAL | 4.46 | 57.3% |
 | Tre' Harris | WR | LAC | 4.34 | 83.0% |
 | Tyrone Tracy Jr. | RB | NYG | 4.17 | 24.0% |
 | Rashod Bateman | WR | BAL | 4.14 | 81.3% |
 | Keaton Mitchell | RB | LAC | 3.94 | 17.0% |
 | Zonovan Knight | RB | ARI | 3.84 | 40.7% |
-| Noah Fant | TE | NO | 3.58 | 53.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **38**
+Candidates with independently sourced projections AND usage data: **39**
 
 ## Coverage and rules
 

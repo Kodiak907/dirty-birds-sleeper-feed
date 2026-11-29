@@ -75,11 +75,9 @@
   "explicit_excluded_ids": [
     "12492",
     "13345",
-    "4137",
-    "6819",
     "9502"
   ],
-  "generated_at_utc": "2026-11-29T17:42:24.003429+00:00",
+  "generated_at_utc": "2026-11-29T22:51:25.701639+00:00",
   "hard_status_excluded": {
     "complete": true,
     "missing_projection": [
@@ -229,29 +227,11 @@
     },
     {
       "availability_verified": false,
-      "fantasy_reserve": true,
-      "id": "4137",
-      "model_handling": "exclude_explicit_unavailable_tag",
-      "name": "James Conner",
-      "sleeper_injury_status": "IR",
-      "status_source": "Sleeper metadata, not official gameday inactive list"
-    },
-    {
-      "availability_verified": false,
       "fantasy_reserve": false,
       "id": "6803",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Brandon Aiyuk",
       "sleeper_injury_status": "DNR",
-      "status_source": "Sleeper metadata, not official gameday inactive list"
-    },
-    {
-      "availability_verified": false,
-      "fantasy_reserve": false,
-      "id": "6819",
-      "model_handling": "exclude_explicit_unavailable_tag",
-      "name": "Michael Pittman Jr.",
-      "sleeper_injury_status": "IR",
       "status_source": "Sleeper metadata, not official gameday inactive list"
     },
     {
@@ -333,8 +313,8 @@
   ],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-11-29T17:42:11.791681+00:00",
-  "source_availability_generated_at_utc": "2026-11-29T17:42:22.321508+00:00",
+  "snapshot_utc": "2026-11-29T22:51:08.909998+00:00",
+  "source_availability_generated_at_utc": "2026-11-29T22:51:19.802500+00:00",
   "third_party_inactive_source_status": "espn_no_explicit_inactive_names_available",
   "third_party_reported_inactives_integrated": false,
   "warnings": [

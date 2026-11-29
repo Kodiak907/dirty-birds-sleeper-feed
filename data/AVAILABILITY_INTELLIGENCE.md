@@ -1,8 +1,8 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-11-29T17:42:22.321508+00:00
-Sleeper snapshot: 2026-11-29T17:42:11.791681+00:00
-nflverse observations: 2026-11-29T17:42:17.907361+00:00; injury feed loaded: True
+Generated: 2026-11-29T22:51:19.802500+00:00
+Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
+nflverse observations: 2026-11-29T22:51:15.153729+00:00; injury feed loaded: True
 
 **New observed changes:** 0. Initial baseline: False.
 
@@ -18,9 +18,7 @@ nflverse observations: 2026-11-29T17:42:17.907361+00:00; injury feed loaded: Tru
 | Jonah Coleman | IR | Week 7 observation: Questionable, Full Participation in Practice, Ankle | 76.0% | Verify official NFL roster and game status before lineup decisions |
 | Kaelon Black | No tag | Week 6 observation: Did Not Participate In Practice | 31.7% | Verify current status before kickoff |
 | Christian McCaffrey | No tag | Week 12 observation: Full Participation in Practice | 64.3% | Verify current status before kickoff |
-| James Conner | IR | No matched report (not clearance) | — | Verify official NFL roster and game status before lineup decisions |
 | Brandon Aiyuk | DNR | No matched report (not clearance) | — | Verify current status before kickoff |
-| Michael Pittman Jr. | IR | No matched report (not clearance) | 61.0% | Verify official NFL roster and game status before lineup decisions |
 | Amon-Ra St. Brown | No tag | Week 10 observation: Questionable, Limited Participation in Practice, Rib | 77.0% | Verify current status before kickoff |
 | Isaiah Likely | No tag | Week 12 observation: Full Participation in Practice | 79.7% | Verify current status before kickoff |
 | Chase Brown | No tag | No matched report (not clearance) | 65.0% | Verify current status before kickoff |

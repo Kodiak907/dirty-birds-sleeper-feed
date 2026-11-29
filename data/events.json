@@ -17720,5 +17720,109 @@
       "waiver_budget": []
     },
     "transaction_id": "1432815743551934464"
+  },
+  {
+    "added": [],
+    "detected_at_utc": "2026-11-29T22:51:08.909998+00:00",
+    "dropped": [
+      "4137",
+      "6819"
+    ],
+    "kind": "roster_change",
+    "roster_id": 1
+  },
+  {
+    "detected_at_utc": "2026-11-29T22:51:08.909998+00:00",
+    "kind": "reserve_change",
+    "new": null,
+    "old": [
+      "4137"
+    ],
+    "roster_id": 1
+  },
+  {
+    "detected_at_utc": "2026-11-29T22:51:08.909998+00:00",
+    "kind": "lineup_change",
+    "new": [
+      "11566",
+      "13337",
+      "12481",
+      "7564",
+      "8144",
+      "8210",
+      "12495",
+      "12718",
+      "11533",
+      "HOU"
+    ],
+    "old": [
+      "11566",
+      "13337",
+      "12481",
+      "7564",
+      "8144",
+      "11604",
+      "12495",
+      "12718",
+      "11533",
+      "HOU"
+    ],
+    "roster_id": 7
+  },
+  {
+    "detected_at_utc": "2026-11-29T22:51:08.909998+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": null,
+      "consenter_ids": [
+        1
+      ],
+      "created": 1795986738740,
+      "creator": "1399093464662073344",
+      "draft_picks": [],
+      "drops": {
+        "4137": 1
+      },
+      "leg": 12,
+      "metadata": null,
+      "roster_ids": [
+        1
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1795986738740,
+      "transaction_id": "1432875872032935936",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1432875872032935936"
+  },
+  {
+    "detected_at_utc": "2026-11-29T22:51:08.909998+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": null,
+      "consenter_ids": [
+        1
+      ],
+      "created": 1795986696679,
+      "creator": "1399093464662073344",
+      "draft_picks": [],
+      "drops": {
+        "6819": 1
+      },
+      "leg": 12,
+      "metadata": null,
+      "roster_ids": [
+        1
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1795986696679,
+      "transaction_id": "1432875695616294912",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1432875695616294912"
   }
 ]
