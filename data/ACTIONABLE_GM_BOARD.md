@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-11-29T16:23:37.716818+00:00
+Generated: 2026-11-29T17:42:18.775412+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,10 +8,10 @@ Generated: 2026-11-29T16:23:37.716818+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Darren Waller | TE | +0.00 | 5.88 | Brevyn Spann-Ford | depth candidate |
+| Darren Waller | TE | +0.00 | 5.89 | Brevyn Spann-Ford | depth candidate |
 | Cade Otton | TE | +0.00 | 3.82 | Brevyn Spann-Ford | depth candidate |
-| Michael Mayer | TE | +0.00 | 3.6 | Brevyn Spann-Ford | depth candidate |
-| Noah Fant | TE | +0.00 | 2.28 | Brevyn Spann-Ford | depth candidate |
+| Michael Mayer | TE | +0.00 | 3.57 | Brevyn Spann-Ford | depth candidate |
+| Noah Fant | TE | +0.00 | 2.27 | Brevyn Spann-Ford | depth candidate |
 | Colby Parkinson | TE | +0.00 | 2.16 | Brevyn Spann-Ford | depth candidate |
 
 ## Trade proposals

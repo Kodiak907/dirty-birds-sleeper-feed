@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-11-29T16:23:37.231842+00:00
-Sleeper snapshot: 2026-11-29T16:23:28.359523+00:00
+Generated: 2026-11-29T17:42:18.368692+00:00
+Sleeper snapshot: 2026-11-29T17:42:11.791681+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- BigOlBoyle: added Kimani Vidal, Josh Cameron; dropped Nick Folk
 
 ## Limits
 

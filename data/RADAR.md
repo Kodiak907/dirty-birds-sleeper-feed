@@ -1,15 +1,22 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-11-29T16:23:37.199540+00:00
-Sleeper snapshot: 2026-11-29T16:23:28.359523+00:00
+Generated: 2026-11-29T17:42:18.341425+00:00
+Sleeper snapshot: 2026-11-29T17:42:11.791681+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1432815987022909440` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Nick Folk → BigOlBoyle (#3)
+- **NEW** · transaction `1432815791593512961` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Kimani Vidal → BigOlBoyle (#3)
+- **NEW** · transaction `1432815743551934464` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Josh Cameron → BigOlBoyle (#3)
 
 ## Recently detected activity (up to 25)
 
+- 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Josh Cameron → BigOlBoyle (#3)
+- 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Kimani Vidal → BigOlBoyle (#3)
+- 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Nick Folk → BigOlBoyle (#3)
 - 2026-11-29T00:29:51.813087+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Brian Thomas Jr. → suck my dickerson (#11) | Dropped: Adonai Mitchell → suck my dickerson (#11)
 - 2026-11-28T01:53:52.547927+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Braelon Allen → Cokerthestroker (#12) | Dropped: Michael Mayer → Cokerthestroker (#12) | FAAB bid: $0
 - 2026-11-28T01:53:52.547927+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Deshaun Watson → DANGER CLOSE  (#4) | Dropped: Wil Lutz → DANGER CLOSE  (#4)
@@ -32,9 +39,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-11-18T16:00:03.957294+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Added: Michael Pittman Jr. → Dirty Birds (#1)
 - 2026-11-18T14:56:16.502319+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Xavier Hutchinson → suck my dickerson (#11) | Dropped: Tampa Bay Buccaneers → suck my dickerson (#11)
 - 2026-11-18T14:56:16.502319+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Chig Okonkwo → JA’MARRTRIX (#7) | Dropped: Makai Lemon → JA’MARRTRIX (#7)
-- 2026-11-18T09:04:00.476864+00:00 · new_transaction · WAIVER · FAILED · Cokerthestroker (#12) | Added: Michael Mayer → Cokerthestroker (#12) | FAAB bid: $0
-- 2026-11-18T09:04:00.476864+00:00 · new_transaction · WAIVER · COMPLETE · Dirty Birds (#1) | Added: James Conner → Dirty Birds (#1) | Dropped: A.J. Brown → Dirty Birds (#1) | FAAB bid: $0
-- 2026-11-18T09:04:00.476864+00:00 · new_transaction · WAIVER · COMPLETE · suck my dickerson (#11) | Added: Cam Ward → suck my dickerson (#11) | FAAB bid: $0
 
 ## Important limits
 
