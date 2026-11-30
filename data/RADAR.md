@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-11-29T23:59:54.578822+00:00
-Sleeper snapshot: 2026-11-29T23:59:49.843720+00:00
+Generated: 2026-11-30T01:59:05.112236+00:00
+Sleeper snapshot: 2026-11-30T01:58:59.514386+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1432917006717288448` · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Added: Michael Mayer → Dirty Birds (#1) | Dropped: Brevyn Spann-Ford → Dirty Birds (#1)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

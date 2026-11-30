@@ -1,11 +1,11 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-11-29T23:59:49.843720+00:00
+Updated: 2026-11-30T01:58:59.514386+00:00
 League: 1399157532559192064
 NFL week: 12
 
 ## All rosters / records
-- Roster 1: Dirty Birds | 7-4 | FAAB used: 207
+- Roster 1: Shameless Shoebills | 7-4 | FAAB used: 207
 - Roster 2: CREAM MACHINE  | 5-6 | FAAB used: 68
 - Roster 3: BigOlBoyle | 3-8 | FAAB used: 0
 - Roster 4: DANGER CLOSE  | 4-7 | FAAB used: 85
@@ -19,8 +19,7 @@ NFL week: 12
 - Roster 12: Cokerthestroker | 7-4 | FAAB used: 148
 
 ## Changes detected in this run
-- Roster 1: added Michael Mayer; dropped Brevyn Spann-Ford
-- Transaction 1432917006717288448: free_agent / complete / rosters [1] / adds {'9482': 1} / drops {'11593': 1} / FAAB bid None
+No changes versus previous captured snapshot.
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

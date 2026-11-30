@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-11-29T23:59:54.756319+00:00
-Sleeper snapshot: 2026-11-29T23:59:49.843720+00:00
+Generated: 2026-11-30T01:59:05.237895+00:00
+Sleeper snapshot: 2026-11-30T01:58:59.514386+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 

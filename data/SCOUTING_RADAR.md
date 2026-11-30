@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-11-29T23:59:54.615949+00:00
-Sleeper snapshot: 2026-11-29T23:59:49.843720+00:00
+Generated: 2026-11-30T01:59:05.141078+00:00
+Sleeper snapshot: 2026-11-30T01:58:59.514386+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- Dirty Birds: added Michael Mayer; dropped Brevyn Spann-Ford
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
