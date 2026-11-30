@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-11-30T04:29:25.304821+00:00
-Sleeper snapshot: 2026-11-30T04:29:17.902699+00:00
+Generated: 2026-11-30T07:58:48.193946+00:00
+Sleeper snapshot: 2026-11-30T07:58:43.605605+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -20,47 +20,46 @@ Sleeper snapshot: 2026-11-30T04:29:17.902699+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Baker Mayfield | TB | 14.72 | 100% | 100.0% | Questionable |
-| 2 | Jacoby Brissett | ARI | 10.09 | 83% | 86.0% | Not flagged |
+| 1 | Baker Mayfield | TB | 14.77 | 100% | 100.0% | Questionable |
+| 2 | Jacoby Brissett | ARI | 10.10 | 83% | 86.0% | Not flagged |
 
 ### RB
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Tyrone Tracy Jr. | NYG | 4.17 | 83% | 24.0% | Not flagged |
-| 2 | Keaton Mitchell | LAC | 3.94 | 83% | 17.0% | Not flagged |
-| 3 | Zonovan Knight | ARI | 3.84 | 83% | 40.7% | Not flagged |
-| 4 | MarShawn Lloyd | GB | 3.29 | 100% | 16.0% | Not flagged |
-| 5 | Tank Bigsby | PHI | 2.03 | 83% | 28.7% | IR |
-| 6 | Audric Estime | CLE | 1.86 | 83% | 30.0% | Not flagged |
-| 7 | Robert Henry Jr. | SEA | 0.75 | 100% | — | Not flagged |
+| 1 | Tyrone Tracy Jr. | NYG | 4.18 | 83% | 24.0% | Not flagged |
+| 2 | Keaton Mitchell | LAC | 3.96 | 83% | 17.0% | Not flagged |
+| 3 | MarShawn Lloyd | GB | 3.29 | 100% | 16.0% | Not flagged |
+| 4 | Audric Estime | CLE | 2.21 | 100% | 30.0% | Not flagged |
+| 5 | Tank Bigsby | PHI | 2.04 | 83% | 28.7% | IR |
+| 6 | Robert Henry Jr. | SEA | 0.70 | 83% | — | Not flagged |
 
 ### WR
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | A.J. Brown | NE | 7.42 | 83% | 71.3% | Not flagged |
-| 2 | Quentin Johnston | LAC | 6.31 | 100% | 79.0% | Not flagged |
-| 3 | Keon Coleman | BUF | 6.28 | 100% | 61.0% | Not flagged |
+| 1 | A.J. Brown | NE | 7.46 | 83% | 71.3% | Not flagged |
+| 2 | Quentin Johnston | LAC | 6.36 | 100% | 79.0% | Not flagged |
+| 3 | Keon Coleman | BUF | 6.27 | 100% | 61.0% | Not flagged |
 | 4 | Adonai Mitchell | NYJ | 5.83 | 83% | 79.3% | Not flagged |
-| 5 | Makai Lemon | PHI | 5.76 | 100% | 87.7% | Not flagged |
-| 6 | Kalif Raymond | CHI | 5.76 | 100% | 65.0% | Not flagged |
-| 7 | Malachi Fields | NYG | 5.08 | 100% | 86.7% | Not flagged |
-| 8 | Rashid Shaheed | SEA | 4.97 | 100% | 40.7% | Not flagged |
-| 9 | Michael Pittman Jr. | PIT | 4.77 | 100% | 61.0% | IR |
+| 5 | Makai Lemon | PHI | 5.78 | 100% | 87.7% | Not flagged |
+| 6 | Kalif Raymond | CHI | 5.75 | 100% | 65.0% | Not flagged |
+| 7 | Malachi Fields | NYG | 5.29 | 100% | 86.7% | Not flagged |
+| 8 | Rashid Shaheed | SEA | 4.96 | 100% | 40.7% | Not flagged |
+| 9 | Michael Pittman Jr. | PIT | 4.76 | 100% | 61.0% | IR |
 | 10 | Ja'Kobi Lane | BAL | 4.46 | 83% | 57.3% | Not flagged |
-| 11 | Tre' Harris | LAC | 4.34 | 100% | 83.0% | Out |
-| 12 | Rashod Bateman | BAL | 4.14 | 83% | 81.3% | Not flagged |
+| 11 | Tre' Harris | LAC | 4.39 | 100% | 83.0% | Out |
+| 12 | Rashod Bateman | BAL | 4.15 | 83% | 81.3% | Not flagged |
 
 ### TE
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Darren Waller | CAR | 7.20 | 100% | 53.3% | Not flagged |
+| 1 | Darren Waller | CAR | 7.19 | 100% | 53.3% | Not flagged |
 | 2 | Cade Otton | TB | 5.13 | 100% | 97.3% | Not flagged |
-| 3 | Noah Fant | NO | 3.58 | 100% | 53.0% | Not flagged |
+| 3 | Noah Fant | NO | 3.74 | 100% | 53.0% | Not flagged |
 | 4 | Colby Parkinson | LAR | 3.48 | 100% | — | Not flagged |
-| 5 | David Njoku | LAC | 3.37 | 100% | 30.3% | IR |
+| 5 | David Njoku | LAC | 3.40 | 100% | 30.3% | IR |
 | 6 | Zach Ertz | PHI | 2.00 | 100% | 23.3% | Not flagged |
 | 7 | Brevyn Spann-Ford | DAL | 1.31 | 83% | 69.3% | Not flagged |
 
@@ -68,28 +67,28 @@ Sleeper snapshot: 2026-11-30T04:29:17.902699+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Drew Stevens | WAS | 7.10 | 100% | — | Not flagged |
-| 2 | Chase McLaughlin | TB | 6.71 | 100% | — | Not flagged |
-| 3 | Trey Smack | GB | 6.58 | 100% | — | Not flagged |
-| 4 | Matt Gay | LV | 6.43 | 83% | — | Not flagged |
+| 1 | Drew Stevens | WAS | 7.12 | 100% | — | Not flagged |
+| 2 | Chase McLaughlin | TB | 6.72 | 100% | — | Not flagged |
+| 3 | Trey Smack | GB | 6.59 | 100% | — | Not flagged |
+| 4 | Matt Gay | LV | 6.41 | 83% | — | Not flagged |
 | 5 | Chris Boswell | PIT | 5.97 | 100% | — | Not flagged |
-| 6 | Wil Lutz | DEN | 5.95 | 100% | — | Not flagged |
+| 6 | Wil Lutz | DEN | 5.94 | 100% | — | Not flagged |
 
 ### DEF
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Tampa Bay Buccaneers | TB | 6.82 | 100% | — | Not flagged |
+| 1 | Tampa Bay Buccaneers | TB | 6.83 | 100% | — | Not flagged |
 | 2 | Green Bay Packers | GB | 6.51 | 100% | — | Not flagged |
-| 3 | New England Patriots | NE | 6.08 | 100% | — | Not flagged |
-| 4 | Washington Commanders | WAS | 6.04 | 100% | — | Not flagged |
-| 5 | New Orleans Saints | NO | 5.82 | 100% | — | Not flagged |
-| 6 | New York Giants | NYG | 5.75 | 100% | — | Not flagged |
-| 7 | Los Angeles Chargers | LAC | 5.38 | 100% | — | Not flagged |
+| 3 | New England Patriots | NE | 6.11 | 100% | — | Not flagged |
+| 4 | Washington Commanders | WAS | 6.06 | 100% | — | Not flagged |
+| 5 | New Orleans Saints | NO | 5.81 | 100% | — | Not flagged |
+| 6 | New York Giants | NYG | 5.74 | 100% | — | Not flagged |
+| 7 | Los Angeles Chargers | LAC | 5.37 | 100% | — | Not flagged |
 | 8 | Tennessee Titans | TEN | 5.34 | 100% | — | Not flagged |
 | 9 | New York Jets | NYJ | 5.18 | 83% | — | Not flagged |
-| 10 | Baltimore Ravens | BAL | 5.12 | 83% | — | Not flagged |
-| 11 | Indianapolis Colts | IND | 4.97 | 83% | — | Not flagged |
+| 10 | Baltimore Ravens | BAL | 5.13 | 83% | — | Not flagged |
+| 11 | Indianapolis Colts | IND | 4.98 | 83% | — | Not flagged |
 
 **Ranking method:** within each position, published Sleeper ROS PPG with >=70% week coverage. No claim of risk-adjusted or official waiver priority; injury, byes, role, roster fit and FAAB require review.
 
@@ -99,31 +98,31 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 
 | Player | Pos | Team | ROS PPG* | Recent 3-appearance snap share |
 |---|---|---|---:|---:|
-| Baker Mayfield | QB | TB | 14.72 | 100.0% |
-| Jacoby Brissett | QB | ARI | 10.09 | 86.0% |
-| A.J. Brown | WR | NE | 7.42 | 71.3% |
-| Darren Waller | TE | CAR | 7.20 | 53.3% |
-| Quentin Johnston | WR | LAC | 6.31 | 79.0% |
-| Keon Coleman | WR | BUF | 6.28 | 61.0% |
+| Baker Mayfield | QB | TB | 14.77 | 100.0% |
+| Jacoby Brissett | QB | ARI | 10.10 | 86.0% |
+| A.J. Brown | WR | NE | 7.46 | 71.3% |
+| Darren Waller | TE | CAR | 7.19 | 53.3% |
+| Quentin Johnston | WR | LAC | 6.36 | 79.0% |
+| Keon Coleman | WR | BUF | 6.27 | 61.0% |
 | Adonai Mitchell | WR | NYJ | 5.83 | 79.3% |
-| Makai Lemon | WR | PHI | 5.76 | 87.7% |
-| Kalif Raymond | WR | CHI | 5.76 | 65.0% |
+| Makai Lemon | WR | PHI | 5.78 | 87.7% |
+| Kalif Raymond | WR | CHI | 5.75 | 65.0% |
+| Malachi Fields | WR | NYG | 5.29 | 86.7% |
 | Cade Otton | TE | TB | 5.13 | 97.3% |
-| Malachi Fields | WR | NYG | 5.08 | 86.7% |
-| Rashid Shaheed | WR | SEA | 4.97 | 40.7% |
-| Michael Pittman Jr. | WR | PIT | 4.77 | 61.0% |
+| Rashid Shaheed | WR | SEA | 4.96 | 40.7% |
+| Michael Pittman Jr. | WR | PIT | 4.76 | 61.0% |
 | Ja'Kobi Lane | WR | BAL | 4.46 | 57.3% |
-| Tre' Harris | WR | LAC | 4.34 | 83.0% |
-| Tyrone Tracy Jr. | RB | NYG | 4.17 | 24.0% |
-| Rashod Bateman | WR | BAL | 4.14 | 81.3% |
-| Keaton Mitchell | RB | LAC | 3.94 | 17.0% |
-| Zonovan Knight | RB | ARI | 3.84 | 40.7% |
-| Noah Fant | TE | NO | 3.58 | 53.0% |
+| Tre' Harris | WR | LAC | 4.39 | 83.0% |
+| Tyrone Tracy Jr. | RB | NYG | 4.18 | 24.0% |
+| Rashod Bateman | WR | BAL | 4.15 | 81.3% |
+| Keaton Mitchell | RB | LAC | 3.96 | 17.0% |
+| Noah Fant | TE | NO | 3.74 | 53.0% |
+| Chris Bell | WR | MIA | 3.48 | 65.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **39**
+Candidates with independently sourced projections AND usage data: **38**
 
 ## Coverage and rules
 

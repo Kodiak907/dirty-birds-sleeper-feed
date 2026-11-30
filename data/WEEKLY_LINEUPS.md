@@ -1,6 +1,6 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-11-30T04:29:30.451995+00:00 | Forecast as of: 2026-11-30T04:29:26.349902+00:00
+Generated: 2026-11-30T07:58:51.550754+00:00 | Forecast as of: 2026-11-30T04:29:26.349902+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
