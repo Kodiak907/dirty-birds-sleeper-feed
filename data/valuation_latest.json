@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-11-29T22:51:15.831581+00:00",
+  "generated_at_utc": "2026-11-29T23:59:54.690777+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -91,29 +91,6 @@
         }
       ],
       "players": [
-        {
-          "actual_points_total": 7.5,
-          "actual_points_weekly_avg": 0.68,
-          "id": "11593",
-          "n_weeks": 11,
-          "name": "Brevyn Spann-Ford",
-          "nonzero_weeks": 1,
-          "on_fantasy_reserve": false,
-          "position": "TE",
-          "weekly_points": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            7.5
-          ]
-        },
         {
           "actual_points_total": 71.0,
           "actual_points_weekly_avg": 6.45,
@@ -388,6 +365,29 @@
             20.34,
             8.1,
             15.96
+          ]
+        },
+        {
+          "actual_points_total": 27.0,
+          "actual_points_weekly_avg": 2.45,
+          "id": "9482",
+          "n_weeks": 11,
+          "name": "Michael Mayer",
+          "nonzero_weeks": 6,
+          "on_fantasy_reserve": false,
+          "position": "TE",
+          "weekly_points": [
+            6.2,
+            3.8,
+            10.7,
+            0.0,
+            0.7,
+            0.0,
+            4.7,
+            0.0,
+            0.0,
+            0.0,
+            0.9
           ]
         },
         {
@@ -701,26 +701,26 @@
             ]
           },
           {
-            "actual_points_total": 7.5,
-            "actual_points_weekly_avg": 0.68,
-            "id": "11593",
+            "actual_points_total": 27.0,
+            "actual_points_weekly_avg": 2.45,
+            "id": "9482",
             "n_weeks": 11,
-            "name": "Brevyn Spann-Ford",
-            "nonzero_weeks": 1,
+            "name": "Michael Mayer",
+            "nonzero_weeks": 6,
             "on_fantasy_reserve": false,
             "position": "TE",
             "weekly_points": [
+              6.2,
+              3.8,
+              10.7,
+              0.0,
+              0.7,
+              0.0,
+              4.7,
               0.0,
               0.0,
               0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              7.5
+              0.9
             ]
           }
         ],
@@ -11205,6 +11205,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-11-29T22:51:08.909998+00:00",
+  "snapshot_utc": "2026-11-29T23:59:49.843720+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-11"
 }

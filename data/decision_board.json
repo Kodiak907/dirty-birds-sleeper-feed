@@ -17,15 +17,15 @@
       "ppg": 4.337
     },
     "TE": {
-      "name": "Brevyn Spann-Ford",
-      "ppg": 1.315
+      "name": "Michael Mayer",
+      "ppg": 4.888
     },
     "WR": {
       "name": "Tank Dell",
       "ppg": 5.22
     }
   },
-  "generated_at_utc": "2026-11-29T22:51:15.991191+00:00",
+  "generated_at_utc": "2026-11-29T23:59:54.912214+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -662,10 +662,10 @@
         "name": "Darren Waller",
         "ppg": 7.2,
         "replacement_reference": {
-          "name": "Brevyn Spann-Ford",
-          "ppg": 1.315
+          "name": "Michael Mayer",
+          "ppg": 4.888
         },
-        "same_position_uplift_ppg": 5.89,
+        "same_position_uplift_ppg": 2.32,
         "screen_only": true,
         "sleeper_id": "2505",
         "team": "CAR"
@@ -687,38 +687,13 @@
         "name": "Cade Otton",
         "ppg": 5.13,
         "replacement_reference": {
-          "name": "Brevyn Spann-Ford",
-          "ppg": 1.315
+          "name": "Michael Mayer",
+          "ppg": 4.888
         },
-        "same_position_uplift_ppg": 3.82,
+        "same_position_uplift_ppg": 0.25,
         "screen_only": true,
         "sleeper_id": "8111",
         "team": "TB"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.33,
-          "flags": [],
-          "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "12"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.833,
-          "recent_snap_pct": 75.3,
-          "snap_trend_3_appearances_pp": -9.0,
-          "targets_per_game": 3.33
-        },
-        "name": "Michael Mayer",
-        "ppg": 4.89,
-        "replacement_reference": {
-          "name": "Brevyn Spann-Ford",
-          "ppg": 1.315
-        },
-        "same_position_uplift_ppg": 3.57,
-        "screen_only": true,
-        "sleeper_id": "9482",
-        "team": "LV"
       },
       {
         "audit": {
@@ -741,10 +716,10 @@
         "name": "Noah Fant",
         "ppg": 3.58,
         "replacement_reference": {
-          "name": "Brevyn Spann-Ford",
-          "ppg": 1.315
+          "name": "Michael Mayer",
+          "ppg": 4.888
         },
-        "same_position_uplift_ppg": 2.27,
+        "same_position_uplift_ppg": -1.3,
         "screen_only": true,
         "sleeper_id": "5857",
         "team": "NO"
@@ -767,10 +742,10 @@
         "name": "Colby Parkinson",
         "ppg": 3.48,
         "replacement_reference": {
-          "name": "Brevyn Spann-Ford",
-          "ppg": 1.315
+          "name": "Michael Mayer",
+          "ppg": 4.888
         },
-        "same_position_uplift_ppg": 2.16,
+        "same_position_uplift_ppg": -1.41,
         "screen_only": true,
         "sleeper_id": "6865",
         "team": "LAR"
@@ -797,10 +772,10 @@
         "name": "David Njoku",
         "ppg": 3.37,
         "replacement_reference": {
-          "name": "Brevyn Spann-Ford",
-          "ppg": 1.315
+          "name": "Michael Mayer",
+          "ppg": 4.888
         },
-        "same_position_uplift_ppg": 2.05,
+        "same_position_uplift_ppg": -1.52,
         "screen_only": true,
         "sleeper_id": "4033",
         "team": "LAC"
@@ -819,13 +794,38 @@
         "name": "Zach Ertz",
         "ppg": 2.0,
         "replacement_reference": {
-          "name": "Brevyn Spann-Ford",
-          "ppg": 1.315
+          "name": "Michael Mayer",
+          "ppg": 4.888
         },
-        "same_position_uplift_ppg": 0.68,
+        "same_position_uplift_ppg": -2.89,
         "screen_only": true,
         "sleeper_id": "1339",
         "team": "PHI"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "week": "10"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 0.833,
+          "recent_snap_pct": 69.3,
+          "snap_trend_3_appearances_pp": 8.0,
+          "targets_per_game": 2.0
+        },
+        "name": "Brevyn Spann-Ford",
+        "ppg": 1.31,
+        "replacement_reference": {
+          "name": "Michael Mayer",
+          "ppg": 4.888
+        },
+        "same_position_uplift_ppg": -3.57,
+        "screen_only": true,
+        "sleeper_id": "11593",
+        "team": "DAL"
       }
     ],
     "WR": [
@@ -1340,5 +1340,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-11-29T22:51:08.909998+00:00"
+  "snapshot_utc": "2026-11-29T23:59:49.843720+00:00"
 }

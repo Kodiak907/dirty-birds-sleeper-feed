@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-11-29T22:51:15.831581+00:00
-Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
+Generated: 2026-11-29T23:59:54.690777+00:00
+Sleeper snapshot: 2026-11-29T23:59:49.843720+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -26,8 +26,8 @@ The points below average actual fantasy scoring over completed Weeks 1–11, wit
 | Kaelon Black | RB | 51.80 | 4.71 | 10/11 |
 | Antonio Williams | WR | 39.80 | 3.62 | 4/11 |
 | Caleb Douglas | WR | 28.90 | 2.63 | 4/11 |
+| Michael Mayer | TE | 27.00 | 2.45 | 6/11 |
 | Tank Dell | WR | 12.80 | 1.16 | 3/11 |
-| Brevyn Spann-Ford | TE | 7.50 | 0.68 | 1/11 |
 | Pat Bryant | WR | 4.70 | 0.43 | 1/11 |
 | Brandon Aiyuk | WR | 0.00 | 0.00 | 0/11 |
 

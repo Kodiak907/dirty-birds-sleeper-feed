@@ -1,12 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-11-29T22:51:15.603455+00:00
-Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
+Generated: 2026-11-29T23:59:54.615949+00:00
+Sleeper snapshot: 2026-11-29T23:59:49.843720+00:00
 
-Roster change entries: 2. New completed trade entries: 0.
+Roster change entries: 1. New completed trade entries: 0.
 
-- Dirty Birds: added none; dropped James Conner, Michael Pittman Jr.
-- Dirty Birds: reserve status changed
+- Dirty Birds: added Michael Mayer; dropped Brevyn Spann-Ford
 
 ## Limits
 

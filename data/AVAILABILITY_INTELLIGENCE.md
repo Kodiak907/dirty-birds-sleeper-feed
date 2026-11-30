@@ -1,8 +1,8 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-11-29T22:51:19.802500+00:00
-Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
-nflverse observations: 2026-11-29T22:51:15.153729+00:00; injury feed loaded: True
+Generated: 2026-11-29T23:59:59.024216+00:00
+Sleeper snapshot: 2026-11-29T23:59:49.843720+00:00
+nflverse observations: 2026-11-29T23:59:54.271489+00:00; injury feed loaded: True
 
 **New observed changes:** 0. Initial baseline: False.
 
@@ -10,7 +10,6 @@ nflverse observations: 2026-11-29T22:51:15.153729+00:00; injury feed loaded: Tru
 
 | Player | Sleeper injury tag | Official report observation | Snap % (last 3 appearances) | Notes |
 |---|---|---|---:|---|
-| Brevyn Spann-Ford | No tag | Week 10 observation: Full Participation in Practice | 69.3% | Verify current status before kickoff |
 | Will Reichard | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 | Pat Bryant | IR | Week 12 observation: Full Participation in Practice | 60.7% | Verify official NFL roster and game status before lineup decisions |
 | Caleb Douglas | No tag | Week 11 observation: Full Participation in Practice | 77.7% | Verify current status before kickoff |
@@ -23,6 +22,7 @@ nflverse observations: 2026-11-29T22:51:15.153729+00:00; injury feed loaded: Tru
 | Isaiah Likely | No tag | Week 12 observation: Full Participation in Practice | 79.7% | Verify current status before kickoff |
 | Chase Brown | No tag | No matched report (not clearance) | 65.0% | Verify current status before kickoff |
 | Bryce Young | No tag | Week 12 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
+| Michael Mayer | No tag | Week 12 observation: Full Participation in Practice | 75.3% | Verify current status before kickoff |
 | Jaxon Smith-Njigba | No tag | Week 12 observation: Full Participation in Practice | 82.7% | Verify current status before kickoff |
 | Tank Dell | IR | Week 11 observation: Full Participation in Practice | 46.7% | Verify official NFL roster and game status before lineup decisions |
 | C.J. Stroud | No tag | No matched report (not clearance) | 96.3% | Verify current status before kickoff |

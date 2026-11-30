@@ -1,19 +1,21 @@
 {
   "changes": [
     {
-      "id": "1432875872032935936",
+      "id": "1432917006717288448",
       "kind": "new_transaction",
       "status": "complete",
       "transaction": {
-        "adds": null,
+        "adds": {
+          "9482": 1
+        },
         "consenter_ids": [
           1
         ],
-        "created": 1795986738740,
+        "created": 1795996546013,
         "creator": "1399093464662073344",
         "draft_picks": [],
         "drops": {
-          "4137": 1
+          "11593": 1
         },
         "leg": 12,
         "metadata": null,
@@ -22,48 +24,20 @@
         ],
         "settings": null,
         "status": "complete",
-        "status_updated": 1795986738740,
-        "transaction_id": "1432875872032935936",
-        "type": "free_agent",
-        "waiver_budget": []
-      }
-    },
-    {
-      "id": "1432875695616294912",
-      "kind": "new_transaction",
-      "status": "complete",
-      "transaction": {
-        "adds": null,
-        "consenter_ids": [
-          1
-        ],
-        "created": 1795986696679,
-        "creator": "1399093464662073344",
-        "draft_picks": [],
-        "drops": {
-          "6819": 1
-        },
-        "leg": 12,
-        "metadata": null,
-        "roster_ids": [
-          1
-        ],
-        "settings": null,
-        "status": "complete",
-        "status_updated": 1795986696679,
-        "transaction_id": "1432875695616294912",
+        "status_updated": 1795996546013,
+        "transaction_id": "1432917006717288448",
         "type": "free_agent",
         "waiver_budget": []
       }
     }
   ],
-  "changes_count": 2,
-  "completed_count": 2,
+  "changes_count": 1,
+  "completed_count": 1,
   "failed_count": 0,
-  "generated_at_utc": "2026-11-29T22:51:15.575533+00:00",
+  "generated_at_utc": "2026-11-29T23:59:54.578822+00:00",
   "is_initial_baseline": false,
   "league_id": "1399157532559192064",
   "pending_count": 0,
-  "sleeper_snapshot_at_utc": "2026-11-29T22:51:08.909998+00:00",
-  "transactions_indexed": 377
+  "sleeper_snapshot_at_utc": "2026-11-29T23:59:49.843720+00:00",
+  "transactions_indexed": 378
 }

@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-11-29T22:51:15.880266+00:00
-Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
+Generated: 2026-11-29T23:59:54.756319+00:00
+Sleeper snapshot: 2026-11-29T23:59:49.843720+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -58,11 +58,11 @@ Sleeper snapshot: 2026-11-29T22:51:08.909998+00:00
 |---:|---|---|---:|---:|---:|---|
 | 1 | Darren Waller | CAR | 7.20 | 100% | 53.3% | Not flagged |
 | 2 | Cade Otton | TB | 5.13 | 100% | 97.3% | Not flagged |
-| 3 | Michael Mayer | LV | 4.89 | 83% | 75.3% | Not flagged |
-| 4 | Noah Fant | NO | 3.58 | 100% | 53.0% | Not flagged |
-| 5 | Colby Parkinson | LAR | 3.48 | 100% | — | Not flagged |
-| 6 | David Njoku | LAC | 3.37 | 100% | 30.3% | IR |
-| 7 | Zach Ertz | PHI | 2.00 | 100% | 23.3% | Not flagged |
+| 3 | Noah Fant | NO | 3.58 | 100% | 53.0% | Not flagged |
+| 4 | Colby Parkinson | LAR | 3.48 | 100% | — | Not flagged |
+| 5 | David Njoku | LAC | 3.37 | 100% | 30.3% | IR |
+| 6 | Zach Ertz | PHI | 2.00 | 100% | 23.3% | Not flagged |
+| 7 | Brevyn Spann-Ford | DAL | 1.31 | 83% | 69.3% | Not flagged |
 
 ### K
 
@@ -111,7 +111,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Cade Otton | TE | TB | 5.13 | 97.3% |
 | Malachi Fields | WR | NYG | 5.08 | 86.7% |
 | Rashid Shaheed | WR | SEA | 4.97 | 40.7% |
-| Michael Mayer | TE | LV | 4.89 | 75.3% |
 | Michael Pittman Jr. | WR | PIT | 4.77 | 61.0% |
 | Ja'Kobi Lane | WR | BAL | 4.46 | 57.3% |
 | Tre' Harris | WR | LAC | 4.34 | 83.0% |
@@ -119,6 +118,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Rashod Bateman | WR | BAL | 4.14 | 81.3% |
 | Keaton Mitchell | RB | LAC | 3.94 | 17.0% |
 | Zonovan Knight | RB | ARI | 3.84 | 40.7% |
+| Noah Fant | TE | NO | 3.58 | 53.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
