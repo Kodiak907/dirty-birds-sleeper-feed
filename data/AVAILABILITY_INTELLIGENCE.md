@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-11-30T12:12:41.594174+00:00
-Sleeper snapshot: 2026-11-30T12:12:31.739009+00:00
-nflverse observations: 2026-11-30T12:12:37.054948+00:00; injury feed loaded: True
+Generated: 2026-11-30T21:16:24.438592+00:00
+Sleeper snapshot: 2026-11-30T21:16:13.228881+00:00
+nflverse observations: 2026-11-30T21:16:18.582142+00:00; injury feed loaded: True
 
-**New observed changes:** 32. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -30,38 +30,8 @@ nflverse observations: 2026-11-30T12:12:37.054948+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Christian McCaffrey** (snap_share_change): Snap share rose 19.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Jaxon Smith-Njigba** (snap_share_change): Snap share rose 24.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **AJ Barner** (snap_share_change): Snap share rose 16.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Ashton Jeanty** (snap_share_change): Snap share fell 20.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Braelon Allen** (snap_share_change): Snap share rose 24.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Breece Hall** (snap_share_change): Snap share fell 28.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Brenton Strange** (snap_share_change): Snap share fell 24.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Cam Skattebo** (snap_share_change): Snap share fell 30.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Carnell Tate** (snap_share_change): Snap share fell 30.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Cooper Kupp** (snap_share_change): Snap share rose 20.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Corey Kiner** (snap_share_change): Snap share fell 17.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **David Montgomery** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Devin Singletary** (snap_share_change): Snap share rose 30.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Efton Chism III** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **George Kittle** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Ja'Kobi Lane** (snap_share_change): Snap share fell 19.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Ja'Marr Chase** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Jauan Jennings** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Jonathan Taylor** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Jordyn Tyson** (snap_share_change): Snap share rose 32.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Josh Cameron** (snap_share_change): Snap share rose 29.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Mack Hollins** (snap_share_change): Snap share fell 15.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Malik Washington** (snap_share_change): Snap share fell 81.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Marvin Harrison Jr.** (snap_share_change): Snap share rose 22.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Mike Evans** (snap_share_change): Snap share rose 24.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Mike Gesicki** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Noah Fant** (snap_share_change): Snap share rose 15.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Rashid Shaheed** (snap_share_change): Snap share rose 25.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Rashod Bateman** (snap_share_change): Snap share fell 22.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Rhamondre Stevenson** (snap_share_change): Snap share rose 30.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Tony Pollard** (snap_share_change): Snap share rose 16.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Tyler Allgeier** (snap_share_change): Snap share rose 22.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 
