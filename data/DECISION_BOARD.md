@@ -29,16 +29,16 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | A.J. Brown | 7.42 | +2.20 | 71.3% | Tgt 7.3 | injury_report_observation_review |
-| 2 | Quentin Johnston | 6.31 | +1.09 | 79.0% | Tgt 2.3 | No modeled flags (not medically cleared) |
+| 2 | Quentin Johnston | 6.31 | +1.09 | 79.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
 | 3 | Keon Coleman | 6.28 | +1.06 | 61.0% | Tgt 2.7 | No modeled flags (not medically cleared) |
 | 4 | Adonai Mitchell | 5.83 | +0.62 | 79.3% | Tgt 5.0 | injury_report_observation_review |
 | 5 | Kalif Raymond | 5.76 | +0.54 | 65.0% | Tgt 5.3 | No modeled flags (not medically cleared) |
 | 6 | Makai Lemon | 5.76 | +0.54 | 87.7% | Tgt 6.0 | No modeled flags (not medically cleared) |
 | 7 | Malachi Fields | 5.08 | -0.14 | 86.7% | Tgt 5.7 | No modeled flags (not medically cleared) |
-| 8 | Rashid Shaheed | 4.97 | -0.25 | 40.7% | Tgt 4.3 | No modeled flags (not medically cleared) |
+| 8 | Rashid Shaheed | 4.97 | -0.25 | 40.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
 | 9 | Michael Pittman Jr. | 4.77 | -0.45 | 61.0% | — | sleeper_injury_ir, targets_missing |
 | 10 | Ja'Kobi Lane | 4.46 | -0.76 | 57.3% | Tgt 4.0 | injury_report_observation_review |
-| 11 | Tre' Harris | 4.34 | -0.88 | 83.0% | Tgt 4.7 | sleeper_injury_out |
+| 11 | Tre' Harris | 4.34 | -0.88 | 83.0% | Tgt 5.0 | sleeper_injury_out |
 | 12 | Rashod Bateman | 4.14 | -1.08 | 81.3% | Tgt 4.0 | No modeled flags (not medically cleared) |
 
 ## TE — reference: Michael Mayer (4.89 PPG)
@@ -49,7 +49,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 2 | Cade Otton | 5.13 | +0.25 | 97.3% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 3 | Noah Fant | 3.58 | -1.30 | 53.0% | Tgt 3.3 | injury_report_observation_review |
 | 4 | Colby Parkinson | 3.48 | -1.41 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 5 | David Njoku | 3.37 | -1.52 | 30.3% | Tgt 4.0 | sleeper_injury_ir, injury_report_observation_review |
+| 5 | David Njoku | 3.37 | -1.52 | 30.3% | Tgt 3.0 | sleeper_injury_ir, injury_report_observation_review |
 | 6 | Zach Ertz | 2.00 | -2.89 | 23.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
 | 7 | Brevyn Spann-Ford | 1.31 | -3.57 | 69.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
 

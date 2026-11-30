@@ -25,7 +25,7 @@
       "ppg": 5.22
     }
   },
-  "generated_at_utc": "2026-11-30T01:59:05.356806+00:00",
+  "generated_at_utc": "2026-11-30T04:29:25.434953+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -767,7 +767,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 30.3,
           "snap_trend_3_appearances_pp": 26.0,
-          "targets_per_game": 4.0
+          "targets_per_game": 3.0
         },
         "name": "David Njoku",
         "ppg": 3.37,
@@ -860,7 +860,7 @@
       },
       {
         "audit": {
-          "carries_per_game": 0.67,
+          "carries_per_game": 0.33,
           "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
@@ -870,7 +870,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 79.0,
           "snap_trend_3_appearances_pp": -6.0,
-          "targets_per_game": 2.33
+          "targets_per_game": 2.0
         },
         "name": "Quentin Johnston",
         "ppg": 6.31,
@@ -1005,7 +1005,7 @@
       },
       {
         "audit": {
-          "carries_per_game": 0.33,
+          "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
@@ -1015,7 +1015,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 40.7,
           "snap_trend_3_appearances_pp": -2.0,
-          "targets_per_game": 4.33
+          "targets_per_game": 2.0
         },
         "name": "Rashid Shaheed",
         "ppg": 4.97,
@@ -1096,7 +1096,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 83.0,
           "snap_trend_3_appearances_pp": -15.0,
-          "targets_per_game": 4.67
+          "targets_per_game": 5.0
         },
         "name": "Tre' Harris",
         "ppg": 4.34,
@@ -1176,7 +1176,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 67.0,
           "snap_trend_3_appearances_pp": 51.0,
-          "targets_per_game": 5.33
+          "targets_per_game": 5.0
         },
         "name": "Mack Hollins",
         "ppg": 3.16,
@@ -1340,5 +1340,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-11-30T01:58:59.514386+00:00"
+  "snapshot_utc": "2026-11-30T04:29:17.902699+00:00"
 }
