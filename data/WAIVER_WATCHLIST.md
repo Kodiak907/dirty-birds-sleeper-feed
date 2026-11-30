@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-11-30T07:58:48.193946+00:00
-Sleeper snapshot: 2026-11-30T07:58:43.605605+00:00
+Generated: 2026-11-30T12:12:37.475501+00:00
+Sleeper snapshot: 2026-11-30T12:12:31.739009+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -39,17 +39,17 @@ Sleeper snapshot: 2026-11-30T07:58:43.605605+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | A.J. Brown | NE | 7.46 | 83% | 71.3% | Not flagged |
-| 2 | Quentin Johnston | LAC | 6.36 | 100% | 79.0% | Not flagged |
+| 2 | Quentin Johnston | LAC | 6.36 | 100% | 74.7% | Not flagged |
 | 3 | Keon Coleman | BUF | 6.27 | 100% | 61.0% | Not flagged |
-| 4 | Adonai Mitchell | NYJ | 5.83 | 83% | 79.3% | Not flagged |
+| 4 | Adonai Mitchell | NYJ | 5.83 | 83% | 71.3% | Not flagged |
 | 5 | Makai Lemon | PHI | 5.78 | 100% | 87.7% | Not flagged |
 | 6 | Kalif Raymond | CHI | 5.75 | 100% | 65.0% | Not flagged |
-| 7 | Malachi Fields | NYG | 5.29 | 100% | 86.7% | Not flagged |
-| 8 | Rashid Shaheed | SEA | 4.96 | 100% | 40.7% | Not flagged |
+| 7 | Malachi Fields | NYG | 5.29 | 100% | 88.0% | Not flagged |
+| 8 | Rashid Shaheed | SEA | 4.96 | 100% | 48.3% | Not flagged |
 | 9 | Michael Pittman Jr. | PIT | 4.76 | 100% | 61.0% | IR |
-| 10 | Ja'Kobi Lane | BAL | 4.46 | 83% | 57.3% | Not flagged |
-| 11 | Tre' Harris | LAC | 4.39 | 100% | 83.0% | Out |
-| 12 | Rashod Bateman | BAL | 4.15 | 83% | 81.3% | Not flagged |
+| 10 | Ja'Kobi Lane | BAL | 4.46 | 83% | 49.0% | Not flagged |
+| 11 | Tre' Harris | LAC | 4.39 | 100% | 77.3% | Out |
+| 12 | Rashod Bateman | BAL | 4.15 | 83% | 83.7% | Not flagged |
 
 ### TE
 
@@ -57,9 +57,9 @@ Sleeper snapshot: 2026-11-30T07:58:43.605605+00:00
 |---:|---|---|---:|---:|---:|---|
 | 1 | Darren Waller | CAR | 7.19 | 100% | 53.3% | Not flagged |
 | 2 | Cade Otton | TB | 5.13 | 100% | 97.3% | Not flagged |
-| 3 | Noah Fant | NO | 3.74 | 100% | 53.0% | Not flagged |
+| 3 | Noah Fant | NO | 3.74 | 100% | 65.0% | Not flagged |
 | 4 | Colby Parkinson | LAR | 3.48 | 100% | — | Not flagged |
-| 5 | David Njoku | LAC | 3.40 | 100% | 30.3% | IR |
+| 5 | David Njoku | LAC | 3.40 | 100% | 38.3% | IR |
 | 6 | Zach Ertz | PHI | 2.00 | 100% | 23.3% | Not flagged |
 | 7 | Brevyn Spann-Ford | DAL | 1.31 | 83% | 69.3% | Not flagged |
 
@@ -102,22 +102,22 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Jacoby Brissett | QB | ARI | 10.10 | 86.0% |
 | A.J. Brown | WR | NE | 7.46 | 71.3% |
 | Darren Waller | TE | CAR | 7.19 | 53.3% |
-| Quentin Johnston | WR | LAC | 6.36 | 79.0% |
+| Quentin Johnston | WR | LAC | 6.36 | 74.7% |
 | Keon Coleman | WR | BUF | 6.27 | 61.0% |
-| Adonai Mitchell | WR | NYJ | 5.83 | 79.3% |
+| Adonai Mitchell | WR | NYJ | 5.83 | 71.3% |
 | Makai Lemon | WR | PHI | 5.78 | 87.7% |
 | Kalif Raymond | WR | CHI | 5.75 | 65.0% |
-| Malachi Fields | WR | NYG | 5.29 | 86.7% |
+| Malachi Fields | WR | NYG | 5.29 | 88.0% |
 | Cade Otton | TE | TB | 5.13 | 97.3% |
-| Rashid Shaheed | WR | SEA | 4.96 | 40.7% |
+| Rashid Shaheed | WR | SEA | 4.96 | 48.3% |
 | Michael Pittman Jr. | WR | PIT | 4.76 | 61.0% |
-| Ja'Kobi Lane | WR | BAL | 4.46 | 57.3% |
-| Tre' Harris | WR | LAC | 4.39 | 83.0% |
+| Ja'Kobi Lane | WR | BAL | 4.46 | 49.0% |
+| Tre' Harris | WR | LAC | 4.39 | 77.3% |
 | Tyrone Tracy Jr. | RB | NYG | 4.18 | 24.0% |
-| Rashod Bateman | WR | BAL | 4.15 | 81.3% |
+| Rashod Bateman | WR | BAL | 4.15 | 83.7% |
 | Keaton Mitchell | RB | LAC | 3.96 | 17.0% |
-| Noah Fant | TE | NO | 3.74 | 53.0% |
-| Chris Bell | WR | MIA | 3.48 | 65.0% |
+| Noah Fant | TE | NO | 3.74 | 65.0% |
+| Chris Bell | WR | MIA | 3.48 | 65.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
