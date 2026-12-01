@@ -1,6 +1,6 @@
 # Dirty Birds — Phase VIII Full-Season Playoff Simulation
 
-Generated: 2026-11-29T22:14:55.883326+00:00
+Generated: 2026-12-01T06:02:15.969767+00:00
 
 Uses verified future Sleeper fixtures and current roster lineup projections. Historical score variation is descriptive, not calibrated pregame projection error.
 
@@ -8,15 +8,15 @@ Status: **complete_schedule_conditional_model**
 
 | Team | Current record | Playoffs | Bye | Final | Title |
 |---|---|---:|---:|---:|---:|
-| Dirty Birds (1) | 7-4 | 99.5% | 21.8% | 39.0% | 21.2% |
-| kfsn (6) | 7-4 | 96.0% | 4.9% | 34.7% | 20.1% |
-| JA’MARRTRIX (7) | 5-6 | 73.8% | 0.0% | 28.8% | 16.8% |
-| suck my dickerson (11) | 8-3 | 100.0% | 66.0% | 37.5% | 16.7% |
-| DeeboSix0 (8) | 9-2 | 100.0% | 94.5% | 30.6% | 11.8% |
-| Cokerthestroker (12) | 7-4 | 99.0% | 12.8% | 19.4% | 8.4% |
-|     Victorious Secret (5) | 5-6 | 26.3% | 0.0% | 9.7% | 5.0% |
-| CREAM MACHINE  (2) | 5-6 | 4.8% | 0.0% | 0.2% | 0.1% |
-| To Infinity and Bijan (9) | 4-7 | 0.5% | 0.0% | 0.1% | 0.0% |
+| Shameless Shoebills (1) | 7-4 | 99.6% | 23.8% | 44.6% | 26.3% |
+| kfsn (6) | 7-4 | 96.3% | 4.6% | 34.0% | 19.2% |
+| suck my dickerson (11) | 8-3 | 100.0% | 64.5% | 36.8% | 16.4% |
+| DeeboSix0 (8) | 9-2 | 100.0% | 95.0% | 31.8% | 12.2% |
+| JA’MARRTRIX (7) | 5-6 | 70.5% | 0.0% | 23.0% | 12.0% |
+| Cokerthestroker (12) | 7-4 | 98.9% | 12.0% | 18.3% | 7.7% |
+|     Victorious Secret (5) | 5-6 | 27.8% | 0.0% | 11.2% | 6.0% |
+| CREAM MACHINE  (2) | 5-6 | 6.0% | 0.0% | 0.3% | 0.1% |
+| To Infinity and Bijan (9) | 4-7 | 0.8% | 0.0% | 0.1% | 0.0% |
 | BigOlBoyle (3) | 3-8 | 0.0% | 0.0% | 0.0% | 0.0% |
 | DANGER CLOSE  (4) | 4-7 | 0.1% | 0.0% | 0.0% | 0.0% |
 | EmanAndYoMomma (10) | 2-9 | 0.0% | 0.0% | 0.0% | 0.0% |
