@@ -1,22 +1,17 @@
 {
-  "as_of": "2026-11-30T21:16:18.961147+00:00",
+  "as_of": "2026-12-01T10:44:42.719627+00:00",
   "description": "NFL future opponents only. No unsupported defense difficulty estimates.",
   "fantasy_playoff_weeks": [
     15,
     16,
     17
   ],
-  "from_week": 12,
+  "from_week": 13,
   "season": 2026,
   "source": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv",
   "teams": {
     "ARI": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_WAS_ARI",
-          "home": true,
-          "opponent": "WAS"
-        },
         "13": {
           "game_id": "2026_13_PHI_ARI",
           "home": true,
@@ -44,11 +39,6 @@
     },
     "ATL": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_ATL_MIN",
-          "home": false,
-          "opponent": "MIN"
-        },
         "13": {
           "game_id": "2026_13_DET_ATL",
           "home": true,
@@ -78,11 +68,6 @@
     },
     "BAL": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_BAL_HOU",
-          "home": false,
-          "opponent": "HOU"
-        },
         "13": {
           "bye": true
         },
@@ -110,11 +95,6 @@
     },
     "BUF": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_KC_BUF",
-          "home": true,
-          "opponent": "KC"
-        },
         "13": {
           "game_id": "2026_13_BUF_NE",
           "home": false,
@@ -144,11 +124,6 @@
     },
     "CAR": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_CAR_TB",
-          "home": false,
-          "opponent": "TB"
-        },
         "13": {
           "game_id": "2026_13_CAR_MIN",
           "home": false,
@@ -178,11 +153,6 @@
     },
     "CHI": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_CHI_DET",
-          "home": false,
-          "opponent": "DET"
-        },
         "13": {
           "game_id": "2026_13_JAX_CHI",
           "home": true,
@@ -212,11 +182,6 @@
     },
     "CIN": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NO_CIN",
-          "home": true,
-          "opponent": "NO"
-        },
         "13": {
           "game_id": "2026_13_CIN_CLE",
           "home": false,
@@ -246,11 +211,6 @@
     },
     "CLE": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_LV_CLE",
-          "home": true,
-          "opponent": "LV"
-        },
         "13": {
           "game_id": "2026_13_CIN_CLE",
           "home": true,
@@ -280,11 +240,6 @@
     },
     "DAL": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_PHI_DAL",
-          "home": true,
-          "opponent": "PHI"
-        },
         "13": {
           "game_id": "2026_13_DAL_SEA",
           "home": false,
@@ -312,11 +267,6 @@
     },
     "DEN": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_DEN_PIT",
-          "home": false,
-          "opponent": "PIT"
-        },
         "13": {
           "game_id": "2026_13_MIA_DEN",
           "home": true,
@@ -346,11 +296,6 @@
     },
     "DET": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_CHI_DET",
-          "home": true,
-          "opponent": "CHI"
-        },
         "13": {
           "game_id": "2026_13_DET_ATL",
           "home": false,
@@ -380,11 +325,6 @@
     },
     "GB": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_GB_LA",
-          "home": false,
-          "opponent": "LA"
-        },
         "13": {
           "game_id": "2026_13_GB_NO",
           "home": false,
@@ -414,11 +354,6 @@
     },
     "HOU": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_BAL_HOU",
-          "home": true,
-          "opponent": "BAL"
-        },
         "13": {
           "game_id": "2026_13_HOU_PIT",
           "home": false,
@@ -448,11 +383,6 @@
     },
     "IND": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NYG_IND",
-          "home": true,
-          "opponent": "NYG"
-        },
         "13": {
           "bye": true
         },
@@ -480,11 +410,6 @@
     },
     "JAX": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_TEN_JAX",
-          "home": true,
-          "opponent": "TEN"
-        },
         "13": {
           "game_id": "2026_13_JAX_CHI",
           "home": false,
@@ -514,11 +439,6 @@
     },
     "KC": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_KC_BUF",
-          "home": false,
-          "opponent": "BUF"
-        },
         "13": {
           "game_id": "2026_13_KC_LA",
           "home": false,
@@ -548,11 +468,6 @@
     },
     "LA": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_GB_LA",
-          "home": true,
-          "opponent": "GB"
-        },
         "13": {
           "game_id": "2026_13_KC_LA",
           "home": true,
@@ -582,11 +497,6 @@
     },
     "LAC": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NE_LAC",
-          "home": true,
-          "opponent": "NE"
-        },
         "13": {
           "game_id": "2026_13_LAC_TB",
           "home": false,
@@ -616,11 +526,6 @@
     },
     "LV": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_LV_CLE",
-          "home": false,
-          "opponent": "CLE"
-        },
         "13": {
           "bye": true
         },
@@ -648,11 +553,6 @@
     },
     "MIA": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NYJ_MIA",
-          "home": true,
-          "opponent": "NYJ"
-        },
         "13": {
           "game_id": "2026_13_MIA_DEN",
           "home": false,
@@ -682,11 +582,6 @@
     },
     "MIN": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_ATL_MIN",
-          "home": true,
-          "opponent": "ATL"
-        },
         "13": {
           "game_id": "2026_13_CAR_MIN",
           "home": true,
@@ -716,11 +611,6 @@
     },
     "NE": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NE_LAC",
-          "home": false,
-          "opponent": "LAC"
-        },
         "13": {
           "game_id": "2026_13_BUF_NE",
           "home": true,
@@ -750,11 +640,6 @@
     },
     "NO": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NO_CIN",
-          "home": false,
-          "opponent": "CIN"
-        },
         "13": {
           "game_id": "2026_13_GB_NO",
           "home": true,
@@ -784,11 +669,6 @@
     },
     "NYG": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NYG_IND",
-          "home": false,
-          "opponent": "IND"
-        },
         "13": {
           "game_id": "2026_13_SF_NYG",
           "home": true,
@@ -818,11 +698,6 @@
     },
     "NYJ": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_NYJ_MIA",
-          "home": false,
-          "opponent": "MIA"
-        },
         "13": {
           "bye": true
         },
@@ -850,11 +725,6 @@
     },
     "PHI": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_PHI_DAL",
-          "home": false,
-          "opponent": "DAL"
-        },
         "13": {
           "game_id": "2026_13_PHI_ARI",
           "home": false,
@@ -884,11 +754,6 @@
     },
     "PIT": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_DEN_PIT",
-          "home": true,
-          "opponent": "DEN"
-        },
         "13": {
           "game_id": "2026_13_HOU_PIT",
           "home": true,
@@ -918,11 +783,6 @@
     },
     "SEA": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_SEA_SF",
-          "home": false,
-          "opponent": "SF"
-        },
         "13": {
           "game_id": "2026_13_DAL_SEA",
           "home": true,
@@ -952,11 +812,6 @@
     },
     "SF": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_SEA_SF",
-          "home": true,
-          "opponent": "SEA"
-        },
         "13": {
           "game_id": "2026_13_SF_NYG",
           "home": false,
@@ -986,11 +841,6 @@
     },
     "TB": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_CAR_TB",
-          "home": true,
-          "opponent": "CAR"
-        },
         "13": {
           "game_id": "2026_13_LAC_TB",
           "home": true,
@@ -1020,11 +870,6 @@
     },
     "TEN": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_TEN_JAX",
-          "home": false,
-          "opponent": "JAX"
-        },
         "13": {
           "game_id": "2026_13_WAS_TEN",
           "home": true,
@@ -1054,11 +899,6 @@
     },
     "WAS": {
       "weeks": {
-        "12": {
-          "game_id": "2026_12_WAS_ARI",
-          "home": false,
-          "opponent": "ARI"
-        },
         "13": {
           "game_id": "2026_13_WAS_TEN",
           "home": false,

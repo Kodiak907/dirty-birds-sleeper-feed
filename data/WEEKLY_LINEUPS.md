@@ -1,42 +1,25 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-11-30T21:16:23.799120+00:00 | Forecast as of: 2026-11-30T21:16:20.408648+00:00
+Generated: 2026-12-01T10:44:46.669457+00:00 | Forecast as of: 2026-12-01T10:44:43.633468+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
-## Week 12
-
-**Projected optimal score:** 138.20
-
-| Starter | Position | Opponent | Projection |
-|---|---|---|---:|
-| C.J. Stroud | QB | BAL | 21.25 |
-| Jonah Coleman | RB | PIT | 16.33 |
-| Christian McCaffrey | RB | SEA | 15.67 |
-| Jaxon Smith-Njigba | WR | SF | 20.37 |
-| Amon-Ra St. Brown | WR | CHI | 17.59 |
-| Isaiah Likely | TE | IND | 11.94 |
-| Will Reichard | K | ATL | 7.24 |
-| Minnesota Vikings | DEF | ATL | 7.65 |
-| Chase Brown | RB | NO | 12.20 |
-| Caleb Douglas | WR | NYJ | 7.96 |
-
 ## Week 13
 
-**Projected optimal score:** 136.24
+**Projected optimal score:** 138.00
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | PIT | 18.27 |
+| C.J. Stroud | QB | PIT | 18.07 |
 | Christian McCaffrey | RB | NYG | 18.38 |
-| Jonah Coleman | RB | MIA | 13.83 |
-| Jaxon Smith-Njigba | WR | DAL | 25.20 |
-| Amon-Ra St. Brown | WR | ATL | 16.62 |
+| Jonah Coleman | RB | MIA | 14.96 |
+| Jaxon Smith-Njigba | WR | DAL | 25.21 |
+| Amon-Ra St. Brown | WR | ATL | 16.79 |
 | Isaiah Likely | TE | SF | 11.27 |
-| Will Reichard | K | CAR | 7.38 |
-| Minnesota Vikings | DEF | CAR | 7.56 |
+| Will Reichard | K | CAR | 7.41 |
+| Minnesota Vikings | DEF | CAR | 7.69 |
 | Chase Brown | RB | CLE | 10.70 |
-| Pat Bryant | WR | MIA | 7.03 |
+| Pat Bryant | WR | MIA | 7.52 |
 
 ## Week 14
 

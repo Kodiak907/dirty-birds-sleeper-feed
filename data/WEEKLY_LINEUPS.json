@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-11-30T21:16:23.799120+00:00",
+  "generated_at_utc": "2026-12-01T10:44:46.669457+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-11-30T21:16:20.408648+00:00",
+  "projection_as_of": "2026-12-01T10:44:43.633468+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-11-30T21:16:13.228881+00:00",
+  "snapshot_utc": "2026-12-01T10:44:37.875016+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -18,85 +18,6 @@
     "Pregame archives are only written if no existing file for the target week."
   ],
   "weeks": {
-    "12": {
-      "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
-      "ppg": 138.2,
-      "starters": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "opponent": "BAL",
-          "position": "QB",
-          "ppg": 21.25
-        },
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "opponent": "PIT",
-          "position": "RB",
-          "ppg": 16.33
-        },
-        {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "opponent": "SEA",
-          "position": "RB",
-          "ppg": 15.67
-        },
-        {
-          "id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "opponent": "SF",
-          "position": "WR",
-          "ppg": 20.37
-        },
-        {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "opponent": "CHI",
-          "position": "WR",
-          "ppg": 17.59
-        },
-        {
-          "id": "8131",
-          "name": "Isaiah Likely",
-          "opponent": "IND",
-          "position": "TE",
-          "ppg": 11.94
-        },
-        {
-          "id": "11792",
-          "name": "Will Reichard",
-          "opponent": "ATL",
-          "position": "K",
-          "ppg": 7.24
-        },
-        {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "opponent": "ATL",
-          "position": "DEF",
-          "ppg": 7.65
-        },
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "opponent": "NO",
-          "position": "RB",
-          "ppg": 12.2
-        },
-        {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "opponent": "NYJ",
-          "position": "WR",
-          "ppg": 7.96
-        }
-      ]
-    },
     "13": {
       "complete": true,
       "missing_projection": [
@@ -104,14 +25,14 @@
         "Brandon Aiyuk",
         "Michael Mayer"
       ],
-      "ppg": 136.24,
+      "ppg": 138.0,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "PIT",
           "position": "QB",
-          "ppg": 18.27
+          "ppg": 18.07
         },
         {
           "id": "4034",
@@ -125,21 +46,21 @@
           "name": "Jonah Coleman",
           "opponent": "MIA",
           "position": "RB",
-          "ppg": 13.83
+          "ppg": 14.96
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "DAL",
           "position": "WR",
-          "ppg": 25.2
+          "ppg": 25.21
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "ATL",
           "position": "WR",
-          "ppg": 16.62
+          "ppg": 16.79
         },
         {
           "id": "8131",
@@ -153,14 +74,14 @@
           "name": "Will Reichard",
           "opponent": "CAR",
           "position": "K",
-          "ppg": 7.38
+          "ppg": 7.41
         },
         {
           "id": "MIN",
           "name": "Minnesota Vikings",
           "opponent": "CAR",
           "position": "DEF",
-          "ppg": 7.56
+          "ppg": 7.69
         },
         {
           "id": "9224",
@@ -174,7 +95,7 @@
           "name": "Pat Bryant",
           "opponent": "MIA",
           "position": "WR",
-          "ppg": 7.03
+          "ppg": 7.52
         }
       ]
     },

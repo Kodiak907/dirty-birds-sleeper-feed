@@ -1,8 +1,8 @@
 # Dirty Birds — Lineup Decision Backtesting
 
-Updated: 2026-11-30T21:16:24.132515+00:00
-Newly frozen future weeks: none.
-Comparable completed-week evaluations: 2.
+Updated: 2026-12-01T10:44:47.040988+00:00
+Newly frozen future weeks: 13.
+Comparable completed-week evaluations: 3.
 
 The model snapshot is stored **before the first NFL game of the week**.
 Retrospective result does not prove the lineup was the right choice at decision time.
@@ -13,7 +13,8 @@ Retrospective result does not prove the lineup was the right choice at decision 
 | 9 | not_comparable_roster_changed | — | — | — |
 | 10 | comparable_retrospective | 185.74 | 185.74 | 0.00 |
 | 11 | not_comparable_roster_changed | — | — | — |
+| 12 | comparable_retrospective | 133.14 | 131.94 | 1.20 |
 
-Future weeks with archives pending outcome: 12
+Future weeks with archives pending outcome: 13
 
 No archived outcome is substituted with hindsight projections. No transactions performed.
