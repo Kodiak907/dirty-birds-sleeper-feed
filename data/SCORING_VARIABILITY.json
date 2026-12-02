@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-01T06:02:15.041960+00:00",
-  "completed_weeks": 11,
-  "leave_one_out_team_residual_sd": 24.18,
-  "mean_total_points": 111.42,
+  "as_of": "2026-12-02T13:14:20.844765+00:00",
+  "completed_weeks": 12,
+  "leave_one_out_team_residual_sd": 24.4,
+  "mean_total_points": 112.34,
   "method": "Leave-one-out residual from each team's other completed weekly scores; unadjusted for changing lineups and schedules.",
-  "model_sd_points": 24.18,
-  "observations": 132,
-  "observed_total_score_sd": 24.66,
+  "model_sd_points": 24.4,
+  "observations": 144,
+  "observed_total_score_sd": 25.46,
   "status": "descriptive_historical_sample",
   "warning": "Observed score variability is not forecast error calibration. Only genuine archived pregame forecasts can measure predictive accuracy."
 }
