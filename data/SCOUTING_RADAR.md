@@ -1,9 +1,14 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-01T10:44:42.778416+00:00
-Sleeper snapshot: 2026-12-01T10:44:37.875016+00:00
+Generated: 2026-12-02T08:50:59.243057+00:00
+Sleeper snapshot: 2026-12-02T08:50:52.418931+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 4. New completed trade entries: 0.
+
+- Shameless Shoebills: added Marvin Harrison Jr.; dropped none
+- BigOlBoyle: added Spencer Rattler, Justice Hill; dropped Justin Herbert
+- JA’MARRTRIX: added Malachi Fields; dropped J.J. McCarthy
+- Cokerthestroker: added Joe Milton; dropped Drake Maye
 
 ## Limits
 

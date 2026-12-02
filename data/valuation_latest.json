@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-01T10:44:42.821196+00:00",
+  "generated_at_utc": "2026-12-02T08:50:59.330528+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -91,6 +91,30 @@
         }
       ],
       "players": [
+        {
+          "actual_points_total": 32.0,
+          "actual_points_weekly_avg": 2.67,
+          "id": "11628",
+          "n_weeks": 12,
+          "name": "Marvin Harrison Jr.",
+          "nonzero_weeks": 6,
+          "on_fantasy_reserve": false,
+          "position": "WR",
+          "weekly_points": [
+            3.8,
+            0.0,
+            5.5,
+            7.7,
+            0.0,
+            4.9,
+            7.1,
+            0.0,
+            3.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
         {
           "actual_points_total": 75.0,
           "actual_points_weekly_avg": 6.25,
@@ -846,6 +870,30 @@
               8.6,
               4.0,
               6.4
+            ]
+          },
+          {
+            "actual_points_total": 32.0,
+            "actual_points_weekly_avg": 2.67,
+            "id": "11628",
+            "n_weeks": 12,
+            "name": "Marvin Harrison Jr.",
+            "nonzero_weeks": 6,
+            "on_fantasy_reserve": false,
+            "position": "WR",
+            "weekly_points": [
+              3.8,
+              0.0,
+              5.5,
+              7.7,
+              0.0,
+              4.9,
+              7.1,
+              0.0,
+              3.0,
+              0.0,
+              0.0,
+              0.0
             ]
           },
           {
@@ -2109,11 +2157,11 @@
     {
       "completed_trade_count": 1,
       "note": "Observed average lineup is a retrospective heuristic, NOT a projection or feasible past lineup.",
-      "observed_optimal_average": 98.08,
+      "observed_optimal_average": 95.44,
       "observed_optimal_lineup": [
         {
-          "avg": 10.2,
-          "name": "Justin Herbert",
+          "avg": 7.56,
+          "name": "Geno Smith",
           "position": "QB"
         },
         {
@@ -2163,6 +2211,30 @@
         }
       ],
       "players": [
+        {
+          "actual_points_total": 0.0,
+          "actual_points_weekly_avg": 0.0,
+          "id": "11562",
+          "n_weeks": 12,
+          "name": "Spencer Rattler",
+          "nonzero_weeks": 0,
+          "on_fantasy_reserve": false,
+          "position": "QB",
+          "weekly_points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
         {
           "actual_points_total": 136.5,
           "actual_points_weekly_avg": 11.38,
@@ -2476,26 +2548,26 @@
           ]
         },
         {
-          "actual_points_total": 122.34,
-          "actual_points_weekly_avg": 10.2,
-          "id": "6797",
+          "actual_points_total": 0.0,
+          "actual_points_weekly_avg": 0.0,
+          "id": "5995",
           "n_weeks": 12,
-          "name": "Justin Herbert",
-          "nonzero_weeks": 10,
+          "name": "Justice Hill",
+          "nonzero_weeks": 0,
           "on_fantasy_reserve": false,
-          "position": "QB",
+          "position": "RB",
           "weekly_points": [
-            13.26,
-            7.88,
-            12.74,
-            9.56,
-            10.24,
-            8.76,
             0.0,
-            7.78,
-            13.42,
-            16.26,
-            22.44,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
             0.0
           ]
         },
@@ -2675,30 +2747,6 @@
         ],
         "QB": [
           {
-            "actual_points_total": 122.34,
-            "actual_points_weekly_avg": 10.2,
-            "id": "6797",
-            "n_weeks": 12,
-            "name": "Justin Herbert",
-            "nonzero_weeks": 10,
-            "on_fantasy_reserve": false,
-            "position": "QB",
-            "weekly_points": [
-              13.26,
-              7.88,
-              12.74,
-              9.56,
-              10.24,
-              8.76,
-              0.0,
-              7.78,
-              13.42,
-              16.26,
-              22.44,
-              0.0
-            ]
-          },
-          {
             "actual_points_total": 90.76,
             "actual_points_weekly_avg": 7.56,
             "id": "1373",
@@ -2734,6 +2782,30 @@
             "weekly_points": [
               26.6,
               0.8,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "actual_points_total": 0.0,
+            "actual_points_weekly_avg": 0.0,
+            "id": "11562",
+            "n_weeks": 12,
+            "name": "Spencer Rattler",
+            "nonzero_weeks": 0,
+            "on_fantasy_reserve": false,
+            "position": "QB",
+            "weekly_points": [
+              0.0,
+              0.0,
               0.0,
               0.0,
               0.0,
@@ -2914,6 +2986,30 @@
               0.0,
               0.0,
               5.4
+            ]
+          },
+          {
+            "actual_points_total": 0.0,
+            "actual_points_weekly_avg": 0.0,
+            "id": "5995",
+            "n_weeks": 12,
+            "name": "Justice Hill",
+            "nonzero_weeks": 0,
+            "on_fantasy_reserve": false,
+            "position": "RB",
+            "weekly_points": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
@@ -6068,30 +6164,6 @@
           ]
         },
         {
-          "actual_points_total": 46.96,
-          "actual_points_weekly_avg": 3.91,
-          "id": "11565",
-          "n_weeks": 12,
-          "name": "J.J. McCarthy",
-          "nonzero_weeks": 3,
-          "on_fantasy_reserve": false,
-          "position": "QB",
-          "weekly_points": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            20.12,
-            14.22,
-            12.62
-          ]
-        },
-        {
           "actual_points_total": 160.12,
           "actual_points_weekly_avg": 13.34,
           "id": "11566",
@@ -6281,6 +6353,30 @@
             13.5,
             1.5,
             5.3
+          ]
+        },
+        {
+          "actual_points_total": 7.7,
+          "actual_points_weekly_avg": 0.64,
+          "id": "13285",
+          "n_weeks": 12,
+          "name": "Malachi Fields",
+          "nonzero_weeks": 1,
+          "on_fantasy_reserve": false,
+          "position": "WR",
+          "weekly_points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            7.7,
+            0.0,
+            0.0
           ]
         },
         {
@@ -6624,30 +6720,6 @@
               20.76,
               17.06,
               7.1
-            ]
-          },
-          {
-            "actual_points_total": 46.96,
-            "actual_points_weekly_avg": 3.91,
-            "id": "11565",
-            "n_weeks": 12,
-            "name": "J.J. McCarthy",
-            "nonzero_weeks": 3,
-            "on_fantasy_reserve": false,
-            "position": "QB",
-            "weekly_points": [
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              20.12,
-              14.22,
-              12.62
             ]
           }
         ],
@@ -7038,6 +7110,30 @@
               9.6,
               0.0,
               8.9
+            ]
+          },
+          {
+            "actual_points_total": 7.7,
+            "actual_points_weekly_avg": 0.64,
+            "id": "13285",
+            "n_weeks": 12,
+            "name": "Malachi Fields",
+            "nonzero_weeks": 1,
+            "on_fantasy_reserve": false,
+            "position": "WR",
+            "weekly_points": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              7.7,
+              0.0,
+              0.0
             ]
           }
         ]
@@ -10713,11 +10809,11 @@
     {
       "completed_trade_count": 5,
       "note": "Observed average lineup is a retrospective heuristic, NOT a projection or feasible past lineup.",
-      "observed_optimal_average": 110.32,
+      "observed_optimal_average": 108.58,
       "observed_optimal_lineup": [
         {
-          "avg": 15.52,
-          "name": "Drake Maye",
+          "avg": 13.78,
+          "name": "Kirk Cousins",
           "position": "QB"
         },
         {
@@ -10768,25 +10864,25 @@
       ],
       "players": [
         {
-          "actual_points_total": 186.2,
-          "actual_points_weekly_avg": 15.52,
-          "id": "11564",
+          "actual_points_total": 0.0,
+          "actual_points_weekly_avg": 0.0,
+          "id": "11557",
           "n_weeks": 12,
-          "name": "Drake Maye",
-          "nonzero_weeks": 10,
+          "name": "Joe Milton",
+          "nonzero_weeks": 0,
           "on_fantasy_reserve": false,
           "position": "QB",
           "weekly_points": [
-            9.82,
-            8.02,
-            3.76,
-            26.16,
-            39.46,
-            24.8,
-            28.44,
-            24.46,
-            18.26,
-            3.02,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
             0.0,
             0.0
           ]
@@ -11255,30 +11351,6 @@
         ],
         "QB": [
           {
-            "actual_points_total": 186.2,
-            "actual_points_weekly_avg": 15.52,
-            "id": "11564",
-            "n_weeks": 12,
-            "name": "Drake Maye",
-            "nonzero_weeks": 10,
-            "on_fantasy_reserve": false,
-            "position": "QB",
-            "weekly_points": [
-              9.82,
-              8.02,
-              3.76,
-              26.16,
-              39.46,
-              24.8,
-              28.44,
-              24.46,
-              18.26,
-              3.02,
-              0.0,
-              0.0
-            ]
-          },
-          {
             "actual_points_total": 165.3,
             "actual_points_weekly_avg": 13.78,
             "id": "1166",
@@ -11300,6 +11372,30 @@
               15.38,
               4.4,
               9.24
+            ]
+          },
+          {
+            "actual_points_total": 0.0,
+            "actual_points_weekly_avg": 0.0,
+            "id": "11557",
+            "n_weeks": 12,
+            "name": "Joe Milton",
+            "nonzero_weeks": 0,
+            "on_fantasy_reserve": false,
+            "position": "QB",
+            "weekly_points": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
@@ -11651,6 +11747,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-01T10:44:37.875016+00:00",
+  "snapshot_utc": "2026-12-02T08:50:52.418931+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-12"
 }

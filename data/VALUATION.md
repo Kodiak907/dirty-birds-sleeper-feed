@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-01T10:44:42.821196+00:00
-Sleeper snapshot: 2026-12-01T10:44:37.875016+00:00
+Generated: 2026-12-02T08:50:59.330528+00:00
+Sleeper snapshot: 2026-12-02T08:50:52.418931+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -27,6 +27,7 @@ The points below average actual fantasy scoring over completed Weeks 1–12, wit
 | Antonio Williams | WR | 45.00 | 3.75 | 5/12 |
 | Michael Mayer | TE | 42.80 | 3.57 | 7/12 |
 | Caleb Douglas | WR | 35.30 | 2.94 | 5/12 |
+| Marvin Harrison Jr. | WR | 32.00 | 2.67 | 6/12 |
 | Tank Dell | WR | 21.20 | 1.77 | 4/12 |
 | Pat Bryant | WR | 10.90 | 0.91 | 2/12 |
 | Brandon Aiyuk | WR | 0.00 | 0.00 | 0/12 |
@@ -39,12 +40,12 @@ Illustrative lineup using best season-to-date averages, not an achievable or rec
 | Shameless Shoebills | 7-5 | 119.96 | 15 |
 | Victorious Secret | 6-6 | 115.37 | 5 |
 | suck my dickerson | 9-3 | 111.98 | 1 |
-| Cokerthestroker | 8-4 | 110.32 | 5 |
 | kfsn | 8-4 | 108.98 | 2 |
+| Cokerthestroker | 8-4 | 108.58 | 5 |
 | JA’MARRTRIX | 5-7 | 106.90 | 5 |
 | DeeboSix0 | 9-3 | 101.27 | 1 |
 | To Infinity and Bijan | 5-7 | 101.16 | 6 |
-| BigOlBoyle | 4-8 | 98.08 | 1 |
+| BigOlBoyle | 4-8 | 95.44 | 1 |
 | DANGER CLOSE | 4-8 | 89.22 | 1 |
 | EmanAndYoMomma | 2-10 | 85.91 | 0 |
 | CREAM MACHINE | 5-7 | 74.35 | 0 |

@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-01T10:44:43.057581+00:00
+Generated: 2026-12-02T08:50:59.788547+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,16 @@ Generated: 2026-12-01T10:44:43.057581+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Darren Waller | TE | +0.00 | 2.71 | Michael Mayer | depth candidate |
+| A.J. Brown | WR | +0.00 | 4.32 | Marvin Harrison Jr. | depth candidate |
+| Quentin Johnston | WR | +0.00 | 3.72 | Marvin Harrison Jr. | depth candidate |
+| Keon Coleman | WR | +0.00 | 3.56 | Marvin Harrison Jr. | depth candidate |
+| Darren Waller | TE | +0.00 | 3.09 | Michael Mayer | depth candidate |
+| Kalif Raymond | WR | +0.00 | 3.09 | Marvin Harrison Jr. | depth candidate |
+| Makai Lemon | WR | +0.00 | 2.99 | Marvin Harrison Jr. | depth candidate |
+| Adonai Mitchell | WR | +0.00 | 2.87 | Marvin Harrison Jr. | depth candidate |
+| Rashid Shaheed | WR | +0.00 | 2.21 | Marvin Harrison Jr. | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 2.17 | Kaelon Black | depth candidate |
+| Chris Bell | WR | +0.00 | 2.05 | Marvin Harrison Jr. | depth candidate |
 
 ## Trade proposals
 

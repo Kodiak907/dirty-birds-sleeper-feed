@@ -1,15 +1,16 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-01T10:44:47.311284+00:00
-Sleeper snapshot: 2026-12-01T10:44:37.875016+00:00
-nflverse observations: 2026-12-01T10:44:42.389573+00:00; injury feed loaded: True
+Generated: 2026-12-02T08:51:04.343232+00:00
+Sleeper snapshot: 2026-12-02T08:50:52.418931+00:00
+nflverse observations: 2026-12-02T08:50:58.739818+00:00; injury feed loaded: True
 
-**New observed changes:** 0. Initial baseline: False.
+**New observed changes:** 5. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
 | Player | Sleeper injury tag | Official report observation | Snap % (last 3 appearances) | Notes |
 |---|---|---|---:|---|
+| Marvin Harrison Jr. | No tag | Week 12 observation: Full Participation in Practice | 45.0% | Verify current status before kickoff |
 | Will Reichard | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 | Pat Bryant | IR | Week 12 observation: Full Participation in Practice | 60.7% | Verify official NFL roster and game status before lineup decisions |
 | Caleb Douglas | No tag | Week 11 observation: Full Participation in Practice | 81.7% | Verify current status before kickoff |
@@ -30,8 +31,11 @@ nflverse observations: 2026-12-01T10:44:42.389573+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
-
+- **Emeka Egbuka** (snap_share_change): Snap share rose 22.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
+- **Kenneth Walker III** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
+- **Patrick Mahomes** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
+- **Rashee Rice** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
+- **Travis Kelce** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
 
 ## Guardrails
 
