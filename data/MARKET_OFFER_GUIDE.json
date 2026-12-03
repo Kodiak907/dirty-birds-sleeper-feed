@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T12:30:18.532813+00:00",
+  "generated_at_utc": "2026-12-03T16:38:37.833492+00:00",
   "limitations": [
     "Value ratios are not exchange rates or manager acceptance probabilities.",
     "Full-PPR market baseline differs from FFL half-PPR.",
@@ -11,45 +11,97 @@
   "market_baseline": "12-team 1QB FULL PPR redraft; FFL is HALF PPR",
   "no_automatic_trade_offers": true,
   "not_a_probability": true,
-  "priced_candidates": 4,
+  "priced_candidates": 6,
   "qualified_top_five": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.376,
-      "dirty_birds_before": 133.66,
-      "dirty_birds_delta_ppg": 1.72,
+      "dirty_birds_after": 135.33,
+      "dirty_birds_before": 133.648,
+      "dirty_birds_delta_ppg": 1.68,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB",
+          "projected_ppg": 16.21
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 10.33
+        }
+      ],
+      "market_quote": {
+        "paid": 5025,
+        "paid_to_received_ratio": 1.043,
+        "received": 4819,
+        "relative_value_difference_pct": 4.3
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 3.479,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 107.776,
+      "opponent_before": 105.406,
+      "opponent_delta_ppg": 2.37,
+      "opponent_drop_to_fit": "Tre Tucker",
+      "opponent_roster_id": 9,
+      "projected_ppg_received": 12.01,
+      "projected_ppg_sent": 26.55,
+      "receive": [
+        {
+          "id": "7525",
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "projected_ppg": 12.01
+        }
+      ],
+      "starter_benefit": {
+        "them": 2.37,
+        "us": 1.68
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 135.436,
+      "dirty_birds_before": 133.648,
+      "dirty_birds_delta_ppg": 1.79,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "pos": "QB",
-          "projected_ppg": 17.67
+          "projected_ppg": 17.63
         },
         {
           "id": "13296",
           "name": "Caleb Douglas",
           "pos": "WR",
-          "projected_ppg": 8.79
+          "projected_ppg": 8.75
         }
       ],
       "market_quote": {
-        "paid": 4283,
-        "paid_to_received_ratio": 1.054,
-        "received": 4065,
-        "relative_value_difference_pct": 5.4
+        "paid": 4346,
+        "paid_to_received_ratio": 1.002,
+        "received": 4338,
+        "relative_value_difference_pct": 0.2
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 2.983,
+      "mutual_benefit_screen_score": 2.978,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 107.11,
-      "opponent_before": 105.508,
-      "opponent_delta_ppg": 1.6,
+      "opponent_after": 106.94,
+      "opponent_before": 105.406,
+      "opponent_delta_ppg": 1.53,
       "opponent_drop_to_fit": "Tre Tucker",
       "opponent_roster_id": 9,
       "projected_ppg_received": 11.95,
-      "projected_ppg_sent": 26.46,
+      "projected_ppg_sent": 26.38,
       "receive": [
         {
           "id": "12526",
@@ -59,68 +111,68 @@
         }
       ],
       "starter_benefit": {
-        "them": 1.6,
-        "us": 1.72
+        "them": 1.53,
+        "us": 1.79
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.158,
-      "dirty_birds_before": 133.66,
-      "dirty_birds_delta_ppg": 1.5,
+      "dirty_birds_after": 135.154,
+      "dirty_birds_before": 133.648,
+      "dirty_birds_delta_ppg": 1.51,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "pos": "QB",
-          "projected_ppg": 17.67
+          "projected_ppg": 17.63
         },
         {
           "id": "12492",
           "name": "Pat Bryant",
           "pos": "WR",
-          "projected_ppg": 6.98
+          "projected_ppg": 6.97
         }
       ],
       "market_quote": {
-        "paid": 3106,
-        "paid_to_received_ratio": 0.981,
+        "paid": 3148,
+        "paid_to_received_ratio": 0.994,
         "received": 3166,
-        "relative_value_difference_pct": -1.9
+        "relative_value_difference_pct": -0.6
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 2.746,
+      "mutual_benefit_screen_score": 2.771,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 99.178,
-      "opponent_before": 97.61,
-      "opponent_delta_ppg": 1.57,
+      "opponent_after": 99.084,
+      "opponent_before": 97.496,
+      "opponent_delta_ppg": 1.59,
       "opponent_drop_to_fit": "Keenan Allen",
       "opponent_roster_id": 10,
-      "projected_ppg_received": 19.17,
-      "projected_ppg_sent": 24.65,
+      "projected_ppg_received": 19.14,
+      "projected_ppg_sent": 24.6,
       "receive": [
         {
           "id": "6804",
           "name": "Jordan Love",
           "pos": "QB",
-          "projected_ppg": 19.17
+          "projected_ppg": 19.14
         }
       ],
       "starter_benefit": {
-        "them": 1.57,
-        "us": 1.5
+        "them": 1.59,
+        "us": 1.51
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.732,
-      "dirty_birds_before": 133.66,
+      "dirty_birds_after": 134.722,
+      "dirty_birds_before": 133.648,
       "dirty_birds_delta_ppg": 1.07,
       "dirty_birds_drop_to_fit": null,
       "give": [
@@ -128,88 +180,96 @@
           "id": "9758",
           "name": "C.J. Stroud",
           "pos": "QB",
-          "projected_ppg": 17.67
+          "projected_ppg": 17.63
         },
         {
           "id": "13296",
           "name": "Caleb Douglas",
           "pos": "WR",
-          "projected_ppg": 8.79
+          "projected_ppg": 8.75
         }
       ],
       "market_quote": {
-        "paid": 4283,
-        "paid_to_received_ratio": 1.075,
+        "paid": 4346,
+        "paid_to_received_ratio": 1.091,
         "received": 3985,
-        "relative_value_difference_pct": 7.5
+        "relative_value_difference_pct": 9.1
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 1.776,
+      "mutual_benefit_screen_score": 1.879,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 96.154,
-      "opponent_before": 95.246,
-      "opponent_delta_ppg": 0.91,
+      "opponent_after": 96.016,
+      "opponent_before": 94.996,
+      "opponent_delta_ppg": 1.02,
       "opponent_drop_to_fit": "Jordan Watkins",
       "opponent_roster_id": 4,
-      "projected_ppg_received": 20.56,
-      "projected_ppg_sent": 26.46,
+      "projected_ppg_received": 20.48,
+      "projected_ppg_sent": 26.38,
       "receive": [
         {
           "id": "8183",
           "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 20.56
+          "projected_ppg": 20.48
         }
       ],
       "starter_benefit": {
-        "them": 0.91,
+        "them": 1.02,
         "us": 1.07
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.192,
+      "dirty_birds_before": 133.648,
+      "dirty_birds_delta_ppg": 0.54,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "pos": "WR",
+          "projected_ppg": 8.75
+        }
+      ],
+      "market_quote": {
+        "paid": 1818,
+        "paid_to_received_ratio": 0.99,
+        "received": 1836,
+        "relative_value_difference_pct": -1.0
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 0.464,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 107.672,
+      "opponent_before": 107.672,
+      "opponent_delta_ppg": 0.0,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 12,
+      "projected_ppg_received": 9.29,
+      "projected_ppg_sent": 8.75,
+      "receive": [
+        {
+          "id": "9484",
+          "name": "Tucker Kraft",
+          "pos": "TE",
+          "projected_ppg": 9.29
+        }
+      ],
+      "starter_benefit": {
+        "them": 0.0,
+        "us": 0.54
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     }
   ],
   "source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "source_as_of": "2026-12-02T12:30:18.417469+00:00",
-  "unpriced_cases": 4,
-  "unpriced_examples": [
-    {
-      "give": [
-        "Bryce Young"
-      ],
-      "reason": "One or more players has no matched market value",
-      "receive": [
-        "Harold Fannin Jr."
-      ]
-    },
-    {
-      "give": [
-        "Caleb Douglas"
-      ],
-      "reason": "One or more players has no matched market value",
-      "receive": [
-        "Harold Fannin Jr."
-      ]
-    },
-    {
-      "give": [
-        "Pat Bryant"
-      ],
-      "reason": "One or more players has no matched market value",
-      "receive": [
-        "Harold Fannin Jr."
-      ]
-    },
-    {
-      "give": [
-        "Bryce Young",
-        "Caleb Douglas"
-      ],
-      "reason": "One or more players has no matched market value",
-      "receive": [
-        "Harold Fannin Jr."
-      ]
-    }
-  ]
+  "source_as_of": "2026-12-03T16:38:37.508638+00:00",
+  "unpriced_cases": 0,
+  "unpriced_examples": []
 }
