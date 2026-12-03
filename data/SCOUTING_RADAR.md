@@ -1,14 +1,14 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-02T08:50:59.243057+00:00
-Sleeper snapshot: 2026-12-02T08:50:52.418931+00:00
+Generated: 2026-12-03T11:21:41.944695+00:00
+Sleeper snapshot: 2026-12-03T11:21:36.807107+00:00
 
 Roster change entries: 4. New completed trade entries: 0.
 
-- Shameless Shoebills: added Marvin Harrison Jr.; dropped none
-- BigOlBoyle: added Spencer Rattler, Justice Hill; dropped Justin Herbert
-- JA’MARRTRIX: added Malachi Fields; dropped J.J. McCarthy
-- Cokerthestroker: added Joe Milton; dropped Drake Maye
+- CREAM MACHINE: added none; dropped Devin Singletary
+- CREAM MACHINE: reserve status changed
+- Victorious Secret: added Keon Coleman, Green Bay Packers; dropped Jacksonville Jaguars
+- suck my dickerson: added Will Shipley; dropped Tutu Atwell
 
 ## Limits
 

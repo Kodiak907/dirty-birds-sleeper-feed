@@ -1,22 +1,24 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-02T08:50:59.198912+00:00
-Sleeper snapshot: 2026-12-02T08:50:52.418931+00:00
+Generated: 2026-12-03T11:21:41.901503+00:00
+Sleeper snapshot: 2026-12-03T11:21:36.807107+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**6 transaction changes:** 6 completed, 0 pending/processing, 0 failed.
+**4 transaction changes:** 4 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1433708114632249344` · WAIVER · COMPLETE · BigOlBoyle (#3) | Added: Justice Hill → BigOlBoyle (#3) | FAAB bid: $0
-- **NEW** · transaction `1433707774084141056` · WAIVER · COMPLETE · BigOlBoyle (#3) | Added: Spencer Rattler → BigOlBoyle (#3) | FAAB bid: $0
-- **NEW** · transaction `1433707336416886784` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Justin Herbert → BigOlBoyle (#3)
-- **NEW** · transaction `1432876104057651200` · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Marvin Harrison Jr. → Shameless Shoebills (#1) | FAAB bid: $13
-- **NEW** · transaction `1431818008279404544` · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Joe Milton → Cokerthestroker (#12) | Dropped: Drake Maye → Cokerthestroker (#12) | FAAB bid: $40
-- **NEW** · transaction `1433773393781473280` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Malachi Fields → JA’MARRTRIX (#7) | Dropped: J.J. McCarthy → JA’MARRTRIX (#7)
+- **NEW** · transaction `1434056498295607296` · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Added: Keon Coleman →     Victorious Secret (#5)
+- **NEW** · transaction `1434056366812565504` · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Added: Green Bay Packers →     Victorious Secret (#5) | Dropped: Jacksonville Jaguars →     Victorious Secret (#5)
+- **NEW** · transaction `1434016250152894464` · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Dropped: Devin Singletary → CREAM MACHINE  (#2)
+- **NEW** · transaction `1433881358115033088` · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Will Shipley → suck my dickerson (#11) | Dropped: Tutu Atwell → suck my dickerson (#11)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Will Shipley → suck my dickerson (#11) | Dropped: Tutu Atwell → suck my dickerson (#11)
+- 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Dropped: Devin Singletary → CREAM MACHINE  (#2)
+- 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Added: Green Bay Packers →     Victorious Secret (#5) | Dropped: Jacksonville Jaguars →     Victorious Secret (#5)
+- 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Added: Keon Coleman →     Victorious Secret (#5)
 - 2026-12-02T08:50:59.198912+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Malachi Fields → JA’MARRTRIX (#7) | Dropped: J.J. McCarthy → JA’MARRTRIX (#7)
 - 2026-12-02T08:50:59.198912+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Joe Milton → Cokerthestroker (#12) | Dropped: Drake Maye → Cokerthestroker (#12) | FAAB bid: $40
 - 2026-12-02T08:50:59.198912+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Marvin Harrison Jr. → Shameless Shoebills (#1) | FAAB bid: $13
@@ -38,10 +40,6 @@ League: 1399157532559192064
 - 2026-11-26T04:56:54.430016+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Matthew Stafford → CREAM MACHINE  (#2) | Dropped: Audric Estime → CREAM MACHINE  (#2)
 - 2026-11-26T04:56:54.430016+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Samaje Perine → CREAM MACHINE  (#2) | Dropped: Braelon Allen → CREAM MACHINE  (#2)
 - 2026-11-25T12:39:57.906008+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Added: Brandon Aiyuk → Dirty Birds (#1) | Dropped: Rashod Bateman → Dirty Birds (#1)
-- 2026-11-25T12:39:57.906008+00:00 · new_transaction · FREE_AGENT · COMPLETE · To Infinity and Bijan (#9) | Added: Tre Tucker → To Infinity and Bijan (#9) | Dropped: Brian Robinson Jr. → To Infinity and Bijan (#9)
-- 2026-11-25T12:39:57.906008+00:00 · new_transaction · WAIVER · FAILED · Dirty Birds (#1) | Added: Brandon Aiyuk → Dirty Birds (#1) | FAAB bid: $1
-- 2026-11-25T12:39:57.906008+00:00 · new_transaction · WAIVER · COMPLETE · Dirty Birds (#1) | Added: Rashod Bateman → Dirty Birds (#1) | FAAB bid: $2
-- 2026-11-22T09:49:28.797778+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Dropped: Matthew Stafford → DeeboSix0 (#8)
 
 ## Important limits
 

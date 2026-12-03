@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-02T08:50:59.788547+00:00
+Generated: 2026-12-03T11:21:42.389818+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,16 +8,8 @@ Generated: 2026-12-02T08:50:59.788547+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| A.J. Brown | WR | +0.00 | 4.32 | Marvin Harrison Jr. | depth candidate |
-| Quentin Johnston | WR | +0.00 | 3.72 | Marvin Harrison Jr. | depth candidate |
-| Keon Coleman | WR | +0.00 | 3.56 | Marvin Harrison Jr. | depth candidate |
-| Darren Waller | TE | +0.00 | 3.09 | Michael Mayer | depth candidate |
-| Kalif Raymond | WR | +0.00 | 3.09 | Marvin Harrison Jr. | depth candidate |
-| Makai Lemon | WR | +0.00 | 2.99 | Marvin Harrison Jr. | depth candidate |
-| Adonai Mitchell | WR | +0.00 | 2.87 | Marvin Harrison Jr. | depth candidate |
-| Rashid Shaheed | WR | +0.00 | 2.21 | Marvin Harrison Jr. | depth candidate |
-| Tyrone Tracy Jr. | RB | +0.00 | 2.17 | Kaelon Black | depth candidate |
-| Chris Bell | WR | +0.00 | 2.05 | Marvin Harrison Jr. | depth candidate |
+| Darren Waller | TE | +0.00 | 2.54 | Michael Mayer | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 2.33 | Kaelon Black | depth candidate |
 
 ## Trade proposals
 
@@ -27,8 +19,9 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- Bryce Young, Caleb Douglas for Blake Corum: Overpays in outgoing assets for a marginal gain
-- Chase Brown for Tetairoa McMillan: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit
+- C.J. Stroud, Caleb Douglas for Tetairoa McMillan: Overpays in outgoing assets for a marginal gain
+- C.J. Stroud, Pat Bryant for Jordan Love: Overpays in outgoing assets for a marginal gain
+- C.J. Stroud, Caleb Douglas for Brock Purdy: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
 
 ## Required checks
 

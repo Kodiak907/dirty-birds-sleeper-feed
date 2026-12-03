@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-02T08:50:59.330528+00:00
-Sleeper snapshot: 2026-12-02T08:50:52.418931+00:00
+Generated: 2026-12-03T11:21:42.006030+00:00
+Sleeper snapshot: 2026-12-03T11:21:36.807107+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -38,8 +38,8 @@ Illustrative lineup using best season-to-date averages, not an achievable or rec
 | Team | Record | Historical optimal average | Completed trades |
 |---|---|---:|---:|
 | Shameless Shoebills | 7-5 | 119.96 | 15 |
-| Victorious Secret | 6-6 | 115.37 | 5 |
 | suck my dickerson | 9-3 | 111.98 | 1 |
+| Victorious Secret | 6-6 | 110.37 | 5 |
 | kfsn | 8-4 | 108.98 | 2 |
 | Cokerthestroker | 8-4 | 108.58 | 5 |
 | JA’MARRTRIX | 5-7 | 106.90 | 5 |
