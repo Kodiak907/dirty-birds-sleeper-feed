@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-04T16:54:19.014592+00:00
+Generated: 2026-12-04T23:50:02.747249+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -18,10 +18,7 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- Bryce Young, Chase Brown for DeVonta Smith: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud, Caleb Douglas for Tetairoa McMillan: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud, Pat Bryant for Jordan Love: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud, Caleb Douglas for Brock Purdy: Too little projected starter benefit for roster disruption; Overpays in outgoing assets for a marginal gain
+- Bryce Young, Chase Brown for Tetairoa McMillan: Overpays in outgoing assets for a marginal gain
 - Caleb Douglas for Tucker Kraft: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit
 
 ## Required checks

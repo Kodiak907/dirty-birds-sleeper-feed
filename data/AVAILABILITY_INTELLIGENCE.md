@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-04T16:54:23.000733+00:00
-Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
-nflverse observations: 2026-12-04T16:54:18.156278+00:00; injury feed loaded: True
+Generated: 2026-12-04T23:50:07.345201+00:00
+Sleeper snapshot: 2026-12-04T23:49:57.277281+00:00
+nflverse observations: 2026-12-04T23:50:01.929490+00:00; injury feed loaded: True
 
-**New observed changes:** 2. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,8 +31,8 @@ nflverse observations: 2026-12-04T16:54:18.156278+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Emmett Johnson** (snap_share_change): Snap share fell 54.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Xavier Worthy** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

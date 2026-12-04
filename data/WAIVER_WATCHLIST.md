@@ -1,17 +1,17 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-04T16:54:18.791229+00:00
-Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
+Generated: 2026-12-04T23:50:02.464235+00:00
+Sleeper snapshot: 2026-12-04T23:49:57.277281+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
-| QB | 326 |
-| RB | 624 |
+| QB | 327 |
+| RB | 623 |
 | WR | 1289 |
 | TE | 614 |
-| K | 140 |
+| K | 139 |
 | DEF | 14 |
 
 ## Position-specific projection rankings (screening only)
@@ -31,11 +31,10 @@ Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
 |---:|---|---|---:|---:|---:|---|
 | 1 | Keaton Mitchell | LAC | 4.60 | 100% | 17.0% | Not flagged |
 | 2 | Audric Estime | CLE | 3.62 | 100% | 30.0% | Not flagged |
-| 3 | Devin Singletary | NYG | 3.00 | 100% | 23.3% | Not flagged |
-| 4 | Tank Bigsby | PHI | 2.41 | 100% | 28.7% | IR |
-| 5 | MarShawn Lloyd | GB | 1.53 | 100% | 16.0% | Not flagged |
-| 6 | Jaleel McLaughlin | CLE | 0.96 | 100% | 1.3% | Not flagged |
-| 7 | Robert Henry Jr. | SEA | 0.32 | 100% | — | Not flagged |
+| 3 | Tank Bigsby | PHI | 2.41 | 100% | 28.7% | IR |
+| 4 | MarShawn Lloyd | GB | 1.53 | 100% | 16.0% | Not flagged |
+| 5 | Jaleel McLaughlin | CLE | 0.96 | 100% | 1.3% | Not flagged |
+| 6 | Robert Henry Jr. | SEA | 0.32 | 100% | — | Not flagged |
 
 ### WR
 
@@ -70,12 +69,11 @@ Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Chase McLaughlin | TB | 6.70 | 100% | — | Not flagged |
-| 2 | Trey Smack | GB | 6.60 | 100% | — | Not flagged |
-| 3 | Matt Gay | LV | 6.42 | 80% | — | Not flagged |
-| 4 | Cameron Dicker | LAC | 6.06 | 100% | — | Not flagged |
-| 5 | Chris Boswell | PIT | 6.03 | 100% | — | Not flagged |
-| 6 | Wil Lutz | DEN | 5.97 | 100% | — | Not flagged |
+| 1 | Trey Smack | GB | 6.60 | 100% | — | Not flagged |
+| 2 | Matt Gay | LV | 6.42 | 80% | — | Not flagged |
+| 3 | Cameron Dicker | LAC | 6.06 | 100% | — | Not flagged |
+| 4 | Chris Boswell | PIT | 6.03 | 100% | — | Not flagged |
+| 5 | Wil Lutz | DEN | 5.97 | 100% | — | Not flagged |
 
 ### DEF
 
@@ -125,7 +123,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **37**
+Candidates with independently sourced projections AND usage data: **36**
 
 ## Coverage and rules
 

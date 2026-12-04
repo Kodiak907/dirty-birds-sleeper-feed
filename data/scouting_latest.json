@@ -1,7 +1,32 @@
 {
-  "generated_at_utc": "2026-12-04T16:54:18.689244+00:00",
+  "generated_at_utc": "2026-12-04T23:50:02.326313+00:00",
   "is_initial_baseline": false,
   "new_completed_trades": [],
-  "roster_changes": [],
-  "source_snapshot_utc": "2026-12-04T16:54:12.567301+00:00"
+  "roster_changes": [
+    {
+      "adds": [
+        "Kyle Juszczyk",
+        "Devin Singletary"
+      ],
+      "drops": [
+        "Deshaun Watson"
+      ],
+      "roster_id": 4,
+      "team": "DANGER CLOSE"
+    },
+    {
+      "kind": "reserve_change",
+      "roster_id": 4,
+      "team": "DANGER CLOSE"
+    },
+    {
+      "adds": [
+        "Chase McLaughlin"
+      ],
+      "drops": [],
+      "roster_id": 6,
+      "team": "kfsn"
+    }
+  ],
+  "source_snapshot_utc": "2026-12-04T23:49:57.277281+00:00"
 }

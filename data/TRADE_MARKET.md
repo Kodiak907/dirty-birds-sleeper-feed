@@ -1,7 +1,7 @@
 # Dirty Birds — Trade Market Intelligence
 
-Generated: 2026-12-04T16:54:18.689244+00:00
-Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
+Generated: 2026-12-04T23:50:02.326313+00:00
+Sleeper snapshot: 2026-12-04T23:49:57.277281+00:00
 
 **Research only. No active offers inferred; no transaction actions performed.**
 
@@ -10,7 +10,7 @@ Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
 | Shameless Shoebills | 7-5 | 2 / 4 / 8 / 2 | 15 | 220 |
 | CREAM MACHINE | 5-7 | 4 / 5 / 7 / 3 | 0 | 68 |
 | BigOlBoyle | 4-8 | 3 / 8 / 5 / 2 | 1 | 0 |
-| DANGER CLOSE | 4-8 | 3 / 3 / 9 / 3 | 1 | 85 |
+| DANGER CLOSE | 4-8 | 2 / 4 / 9 / 3 | 1 | 125 |
 | Victorious Secret | 6-6 | 2 / 5 / 6 / 3 | 5 | 45 |
 | kfsn | 8-4 | 2 / 5 / 5 / 3 | 2 | 25 |
 | JA’MARRTRIX | 5-7 | 1 / 7 / 8 / 3 | 5 | 205 |

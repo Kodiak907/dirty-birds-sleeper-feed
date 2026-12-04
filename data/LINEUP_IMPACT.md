@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-04T16:54:18.958357+00:00
+Generated: 2026-12-04T23:50:02.678116+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **133.44**. Weeks with partial projections and injury status require manual verification.
@@ -20,11 +20,10 @@ Baseline illustrative optimal PPG: **133.44**. Weeks with partial projections an
 |---:|---|---:|---|---:|---:|---|
 | 1 | Keaton Mitchell | 4.60 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -0.85 | No flagged data gap; review still required |
 | 2 | Audric Estime | 3.62 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -1.83 | Limited snap sample |
-| 3 | Devin Singletary | 3.00 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -2.45 | No flagged data gap; review still required |
-| 4 | Tank Bigsby | 2.41 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -3.04 | Availability status: ir |
-| 5 | MarShawn Lloyd | 1.53 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -3.92 | No flagged data gap; review still required |
-| 6 | Jaleel McLaughlin | 0.96 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -4.49 | No flagged data gap; review still required |
-| 7 | Robert Henry Jr. | 0.32 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -5.13 | No sourced usage; Limited snap sample |
+| 3 | Tank Bigsby | 2.41 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -3.04 | Availability status: ir |
+| 4 | MarShawn Lloyd | 1.53 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -3.92 | No flagged data gap; review still required |
+| 5 | Jaleel McLaughlin | 0.96 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -4.49 | No flagged data gap; review still required |
+| 6 | Robert Henry Jr. | 0.32 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | -5.13 | No sourced usage; Limited snap sample |
 
 ## WR
 
@@ -59,12 +58,11 @@ Baseline illustrative optimal PPG: **133.44**. Weeks with partial projections an
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Chase McLaughlin | 6.70 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +1.25 | No sourced usage |
-| 2 | Trey Smack | 6.60 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +1.15 | No sourced usage |
-| 3 | Matt Gay | 6.42 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.97 | No sourced usage; Partial projection coverage |
-| 4 | Cameron Dicker | 6.06 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.61 | No sourced usage |
-| 5 | Chris Boswell | 6.03 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.58 | No sourced usage |
-| 6 | Wil Lutz | 5.97 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.52 | No sourced usage |
+| 1 | Trey Smack | 6.60 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +1.15 | No sourced usage |
+| 2 | Matt Gay | 6.42 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.97 | No sourced usage; Partial projection coverage |
+| 3 | Cameron Dicker | 6.06 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.61 | No sourced usage |
+| 4 | Chris Boswell | 6.03 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.58 | No sourced usage |
+| 5 | Wil Lutz | 5.97 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.52 | No sourced usage |
 
 ## DEF
 

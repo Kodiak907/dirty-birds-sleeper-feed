@@ -20,11 +20,10 @@ Same-position uplift measures only potential replacement of the lowest-projected
 |---:|---|---:|---:|---:|---|---|
 | 1 | Keaton Mitchell | 4.60 | +0.15 | 17.0% | Carries 3.3 | No modeled flags (not medically cleared) |
 | 2 | Audric Estime | 3.62 | -0.83 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
-| 3 | Devin Singletary | 3.00 | -1.45 | 23.3% | Carries 3.3 | No modeled flags (not medically cleared) |
-| 4 | Tank Bigsby | 2.41 | -2.04 | 28.7% | Carries 9.0 | sleeper_injury_ir |
-| 5 | MarShawn Lloyd | 1.53 | -2.92 | 16.0% | Carries 2.7 | injury_report_observation_review |
-| 6 | Jaleel McLaughlin | 0.96 | -3.49 | 1.3% | Carries 3.0 | No modeled flags (not medically cleared) |
-| 7 | Robert Henry Jr. | 0.32 | -4.12 | — | — | snap_data_missing, usage_sample_missing, carries_missing |
+| 3 | Tank Bigsby | 2.41 | -2.04 | 28.7% | Carries 9.0 | sleeper_injury_ir |
+| 4 | MarShawn Lloyd | 1.53 | -2.92 | 16.0% | Carries 2.7 | injury_report_observation_review |
+| 5 | Jaleel McLaughlin | 0.96 | -3.49 | 1.3% | Carries 3.0 | No modeled flags (not medically cleared) |
+| 6 | Robert Henry Jr. | 0.32 | -4.12 | — | — | snap_data_missing, usage_sample_missing, carries_missing |
 
 ## WR — reference: Antonio Williams (2.90 PPG)
 
@@ -59,12 +58,11 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Chase McLaughlin | 6.70 | -0.50 | — | — | No modeled flags (not medically cleared) |
-| 2 | Trey Smack | 6.60 | -0.61 | — | — | No modeled flags (not medically cleared) |
-| 3 | Matt Gay | 6.42 | -0.78 | — | — | No modeled flags (not medically cleared) |
-| 4 | Cameron Dicker | 6.06 | -1.14 | — | — | No modeled flags (not medically cleared) |
-| 5 | Chris Boswell | 6.03 | -1.17 | — | — | No modeled flags (not medically cleared) |
-| 6 | Wil Lutz | 5.97 | -1.23 | — | — | No modeled flags (not medically cleared) |
+| 1 | Trey Smack | 6.60 | -0.61 | — | — | No modeled flags (not medically cleared) |
+| 2 | Matt Gay | 6.42 | -0.78 | — | — | No modeled flags (not medically cleared) |
+| 3 | Cameron Dicker | 6.06 | -1.14 | — | — | No modeled flags (not medically cleared) |
+| 4 | Chris Boswell | 6.03 | -1.17 | — | — | No modeled flags (not medically cleared) |
+| 5 | Wil Lutz | 5.97 | -1.23 | — | — | No modeled flags (not medically cleared) |
 
 ## DEF — reference: Minnesota Vikings (7.28 PPG)
 

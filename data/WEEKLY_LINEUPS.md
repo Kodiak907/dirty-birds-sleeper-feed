@@ -1,42 +1,42 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-04T16:54:22.303533+00:00 | Forecast as of: 2026-12-04T07:49:07.822238+00:00
+Generated: 2026-12-04T23:50:06.851276+00:00 | Forecast as of: 2026-12-04T23:50:03.421992+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 13
 
-**Projected optimal score:** 137.03
+**Projected optimal score:** 137.40
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | PIT | 17.62 |
-| Christian McCaffrey | RB | NYG | 18.40 |
-| Jonah Coleman | RB | MIA | 16.34 |
-| Jaxon Smith-Njigba | WR | DAL | 23.69 |
-| Amon-Ra St. Brown | WR | ATL | 17.35 |
-| Isaiah Likely | TE | SF | 11.14 |
+| C.J. Stroud | QB | PIT | 17.00 |
+| Christian McCaffrey | RB | NYG | 19.02 |
+| Jonah Coleman | RB | MIA | 16.40 |
+| Jaxon Smith-Njigba | WR | DAL | 23.45 |
+| Amon-Ra St. Brown | WR | ATL | 17.32 |
+| Isaiah Likely | TE | SF | 11.70 |
 | Will Reichard | K | CAR | 7.51 |
 | Minnesota Vikings | DEF | CAR | 7.78 |
-| Chase Brown | RB | CLE | 10.31 |
-| Pat Bryant | WR | MIA | 6.89 |
+| Chase Brown | RB | CLE | 10.14 |
+| Pat Bryant | WR | MIA | 7.08 |
 
 ## Week 14
 
-**Projected optimal score:** 128.87
+**Projected optimal score:** 128.50
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | WAS | 19.04 |
-| Christian McCaffrey | RB | LA | 16.71 |
-| Jonah Coleman | RB | NYJ | 12.66 |
-| Jaxon Smith-Njigba | WR | NYG | 20.96 |
+| C.J. Stroud | QB | WAS | 19.06 |
+| Christian McCaffrey | RB | LA | 16.62 |
+| Jonah Coleman | RB | NYJ | 12.62 |
+| Jaxon Smith-Njigba | WR | NYG | 20.84 |
 | Amon-Ra St. Brown | WR | TEN | 19.06 |
-| Isaiah Likely | TE | SEA | 9.63 |
-| Will Reichard | K | NE | 6.65 |
-| Minnesota Vikings | DEF | NE | 7.22 |
-| Chase Brown | RB | KC | 8.88 |
-| Caleb Douglas | WR | CHI | 8.06 |
+| Isaiah Likely | TE | SEA | 9.57 |
+| Will Reichard | K | NE | 6.66 |
+| Minnesota Vikings | DEF | NE | 7.24 |
+| Chase Brown | RB | KC | 8.80 |
+| Caleb Douglas | WR | CHI | 8.03 |
 
 ## Week 15 (playoffs)
 

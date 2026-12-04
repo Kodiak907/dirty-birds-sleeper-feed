@@ -1,51 +1,15 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-04T16:54:21.878650+00:00",
-  "candidates_evaluated": 51012,
-  "market_matched": 4653,
+  "generated_at_utc": "2026-12-04T23:50:06.263209+00:00",
+  "candidates_evaluated": 51792,
+  "market_matched": 4694,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-04T07:49:07.172633+00:00",
-  "projection_as_of": "2026-12-04T07:49:07.822238+00:00",
+  "market_as_of": "2026-12-04T22:01:49.957057+00:00",
+  "projection_as_of": "2026-12-04T23:50:03.421992+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
   "qualified": [
-    {
-      "opponent_roster_id": 9,
-      "opponent_name": "To Infinity and Bijan",
-      "give": [
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB"
-        },
-        {
-          "id": "9228",
-          "name": "Bryce Young",
-          "pos": "QB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "12474",
-          "name": "Woody Marks",
-          "pos": "RB"
-        },
-        {
-          "id": "7525",
-          "name": "DeVonta Smith",
-          "pos": "WR"
-        }
-      ],
-      "our_gain": 1.66,
-      "their_gain": 2.45,
-      "market_paid_received_ratio": 0.947,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.971,
-      "not_an_approved_offer": true
-    },
     {
       "opponent_roster_id": 9,
       "opponent_name": "To Infinity and Bijan",
@@ -73,13 +37,44 @@
           "pos": "TE"
         }
       ],
-      "our_gain": 1.59,
+      "our_gain": 1.64,
       "their_gain": 2.52,
       "market_paid_received_ratio": 1.056,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.934,
+      "score": 2.984,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 9,
+      "opponent_name": "To Infinity and Bijan",
+      "give": [
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB"
+        },
+        {
+          "id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "12526",
+          "name": "Tetairoa McMillan",
+          "pos": "WR"
+        }
+      ],
+      "our_gain": 1.64,
+      "their_gain": 2.52,
+      "market_paid_received_ratio": 1.08,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": "Tre Tucker",
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 2.912,
       "not_an_approved_offer": true
     },
     {
@@ -109,13 +104,49 @@
           "pos": "TE"
         }
       ],
-      "our_gain": 1.75,
-      "their_gain": 0.78,
-      "market_paid_received_ratio": 0.967,
+      "our_gain": 1.68,
+      "their_gain": 0.86,
+      "market_paid_received_ratio": 0.958,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.12,
+      "score": 2.069,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 5,
+      "opponent_name": "    Victorious Secret",
+      "give": [
+        {
+          "id": "7547",
+          "name": "Amon-Ra St. Brown",
+          "pos": "WR"
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "11584",
+          "name": "Bucky Irving",
+          "pos": "RB"
+        },
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "pos": "QB"
+        }
+      ],
+      "our_gain": 1.51,
+      "their_gain": 0.5,
+      "market_paid_received_ratio": 1.003,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 1.802,
       "not_an_approved_offer": true
     }
   ],

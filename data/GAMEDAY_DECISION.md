@@ -1,15 +1,15 @@
 # Dirty Birds — Gameday Availability Decision Board
 
-Week 13 | Snapshot: 2026-12-04T16:54:12.567301+00:00
+Week 13 | Snapshot: 2026-12-04T23:49:57.277281+00:00
 
 **PROVISIONAL: Sleeper injury tags plus explicit ESPN-reported inactives. NOT verified official NFL submissions.**
 ESPN event status: espn_no_explicit_inactive_names_available. Confirm any report with the NFL/team inactive release.
 Manually verified official-release submissions: 0; no_verified_official_submissions.
 This report is a read-only scenario showing the impact of explicit unavailable tags.
 
-Baseline projected lineup: 137.03.
-Hard-tag exclusion projected lineup: 125.64.
-Conditional projected difference: -11.39.
+Baseline projected lineup: 137.4.
+Hard-tag exclusion projected lineup: 125.55.
+Conditional projected difference: -11.85.
 
 ## Hard-tag excluded from provisional lineup
 

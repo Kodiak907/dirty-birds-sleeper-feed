@@ -1,15 +1,28 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-04T16:54:18.662837+00:00
-Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
+Generated: 2026-12-04T23:50:02.292694+00:00
+Sleeper snapshot: 2026-12-04T23:49:57.277281+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**6 transaction changes:** 4 completed, 0 pending/processing, 2 failed.
+
+- **NEW** · transaction `1434694292227489792` · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Dropped: Deshaun Watson → DANGER CLOSE  (#4)
+- **NEW** · transaction `1434694068968894464` · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Kyle Juszczyk → DANGER CLOSE  (#4)
+- **NEW** · transaction `1434693048075300864` · WAIVER · COMPLETE · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $40
+- **NEW** · transaction `1434692726040821760` · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Chase McLaughlin → kfsn (#6)
+- **NEW** · transaction `1434661134828322816` · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
+- **NEW** · transaction `1434660955601526784` · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
+- 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
+- 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Chase McLaughlin → kfsn (#6)
+- 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · COMPLETE · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $40
+- 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Kyle Juszczyk → DANGER CLOSE  (#4)
+- 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Dropped: Deshaun Watson → DANGER CLOSE  (#4)
 - 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Drew Stevens → DeeboSix0 (#8) | Dropped: Cameron Dicker → DeeboSix0 (#8)
 - 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Shedeur Sanders → DeeboSix0 (#8) | Dropped: Roman Wilson → DeeboSix0 (#8)
 - 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
@@ -29,12 +42,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Josh Cameron → BigOlBoyle (#3)
 - 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Kimani Vidal → BigOlBoyle (#3)
 - 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Nick Folk → BigOlBoyle (#3)
-- 2026-11-29T00:29:51.813087+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Brian Thomas Jr. → suck my dickerson (#11) | Dropped: Adonai Mitchell → suck my dickerson (#11)
-- 2026-11-28T01:53:52.547927+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Braelon Allen → Cokerthestroker (#12) | Dropped: Michael Mayer → Cokerthestroker (#12) | FAAB bid: $0
-- 2026-11-28T01:53:52.547927+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Deshaun Watson → DANGER CLOSE  (#4) | Dropped: Wil Lutz → DANGER CLOSE  (#4)
-- 2026-11-27T18:51:53.952359+00:00 · new_transaction · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Added: Cincinnati Bengals →     Victorious Secret (#5)
-- 2026-11-26T23:45:20.073255+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Seth McGowan → Dirty Birds (#1)
-- 2026-11-26T04:56:54.430016+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Cleveland Browns → CREAM MACHINE  (#2) | Dropped: Baltimore Ravens → CREAM MACHINE  (#2)
 
 ## Important limits
 
