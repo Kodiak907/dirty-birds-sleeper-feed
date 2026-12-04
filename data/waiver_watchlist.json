@@ -115,12 +115,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.42,
-        "remaining_projected_points": 32.1,
+        "ppg": 6.418,
+        "remaining_projected_points": 32.09,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 5.71,
+          "13": 5.7,
           "14": 7.22,
           "15": 6.44,
           "16": 6.0,
@@ -149,12 +149,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.242,
-        "remaining_projected_points": 26.21,
+        "ppg": 5.248,
+        "remaining_projected_points": 26.24,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 4.86,
+          "13": 4.89,
           "14": 5.73,
           "15": 4.7,
           "16": 6.08,
@@ -233,12 +233,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.01,
-        "remaining_projected_points": 30.05,
+        "ppg": 6.012,
+        "remaining_projected_points": 30.06,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 5.36,
+          "13": 5.37,
           "14": 5.55,
           "15": 5.87,
           "16": 7.09,
@@ -267,13 +267,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.45,
-        "remaining_projected_points": 27.25,
+        "ppg": 5.452,
+        "remaining_projected_points": 27.26,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 4.84,
-          "14": 5.3,
+          "14": 5.31,
           "15": 7.03,
           "16": 4.85,
           "17": 5.23
@@ -334,12 +334,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.828,
-        "remaining_projected_points": 34.14,
+        "ppg": 6.824,
+        "remaining_projected_points": 34.12,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 7.63,
+          "13": 7.61,
           "14": 6.35,
           "15": 7.19,
           "16": 6.7,
@@ -368,13 +368,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.71,
-        "remaining_projected_points": 28.55,
+        "ppg": 5.714,
+        "remaining_projected_points": 28.57,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 5.43,
-          "14": 4.14,
+          "14": 4.16,
           "15": 6.71,
           "16": 6.25,
           "17": 6.02
@@ -402,12 +402,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.73,
-        "remaining_projected_points": 28.65,
+        "ppg": 5.71,
+        "remaining_projected_points": 28.55,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 6.39,
+          "13": 6.29,
           "14": 5.63,
           "15": 6.5,
           "16": 5.78,
@@ -821,6 +821,40 @@
     },
     {
       "depth_chart_order": 1,
+      "fantasy_points_observed": 26.0,
+      "fantasy_week_observations": 5,
+      "has_sourced_projection": true,
+      "has_sourced_usage": false,
+      "id": "8259",
+      "name": "Cameron Dicker",
+      "nfl_team": "LAC",
+      "position": "K",
+      "projection": {
+        "coverage_fraction": 1.0,
+        "coverage_weeks": 5,
+        "games_remaining": 5,
+        "method": [
+          "league_stat_estimate"
+        ],
+        "ppg": 6.046,
+        "remaining_projected_points": 30.23,
+        "status": "projection_only_not_injury_verified",
+        "total_weeks_fetched": 5,
+        "weeks": {
+          "13": 6.03,
+          "14": 5.98,
+          "15": 5.9,
+          "16": 6.42,
+          "17": 5.9
+        }
+      },
+      "quality": "insufficient_independent_data",
+      "sleeper_injury_status": null,
+      "sleeper_status": "Active",
+      "usage": {}
+    },
+    {
+      "depth_chart_order": 1,
       "fantasy_points_observed": 0,
       "fantasy_week_observations": 0,
       "has_sourced_projection": false,
@@ -868,12 +902,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.702,
-        "remaining_projected_points": 33.51,
+        "ppg": 6.692,
+        "remaining_projected_points": 33.46,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 6.9,
+          "13": 6.85,
           "14": 6.19,
           "15": 6.79,
           "16": 7.01,
@@ -918,12 +952,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.042,
-        "remaining_projected_points": 30.21,
+        "ppg": 6.032,
+        "remaining_projected_points": 30.16,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 6.11,
+          "13": 6.06,
           "14": 5.27,
           "15": 6.21,
           "16": 6.31,
@@ -1154,40 +1188,6 @@
       "nfl_team": null,
       "position": "K",
       "projection": {},
-      "quality": "insufficient_independent_data",
-      "sleeper_injury_status": null,
-      "sleeper_status": "Active",
-      "usage": {}
-    },
-    {
-      "depth_chart_order": 1,
-      "fantasy_points_observed": 8.0,
-      "fantasy_week_observations": 1,
-      "has_sourced_projection": true,
-      "has_sourced_usage": false,
-      "id": "13968",
-      "name": "Drew Stevens",
-      "nfl_team": "WAS",
-      "position": "K",
-      "projection": {
-        "coverage_fraction": 1.0,
-        "coverage_weeks": 5,
-        "games_remaining": 5,
-        "method": [
-          "league_stat_estimate"
-        ],
-        "ppg": 7.01,
-        "remaining_projected_points": 35.05,
-        "status": "projection_only_not_injury_verified",
-        "total_weeks_fetched": 5,
-        "weeks": {
-          "13": 7.31,
-          "14": 7.01,
-          "15": 7.16,
-          "16": 6.99,
-          "17": 6.58
-        }
-      },
       "quality": "insufficient_independent_data",
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
@@ -2555,13 +2555,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.606,
-        "remaining_projected_points": 33.03,
+        "ppg": 6.602,
+        "remaining_projected_points": 33.01,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 7.03,
-          "14": 6.42,
+          "13": 7.02,
+          "14": 6.41,
           "15": 6.72,
           "16": 6.16,
           "17": 6.7
@@ -2845,7 +2845,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
         "injury_report_record": {
@@ -3019,7 +3019,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 4,
         "name": "Athan Kaliakmanis",
@@ -3135,13 +3135,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 14.836,
-        "remaining_projected_points": 74.18,
+        "ppg": 14.62,
+        "remaining_projected_points": 73.1,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 15.62,
-          "14": 16.0,
+          "13": 14.96,
+          "14": 15.58,
           "15": 15.81,
           "16": 14.81,
           "17": 11.94
@@ -3151,8 +3151,8 @@
       "sleeper_injury_status": "Questionable",
       "sleeper_status": "Active",
       "usage": {
-        "advanced_rushing_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "advanced_rushing_weeks_observed": 8,
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 9,
         "injury_report_observations": 9,
@@ -3211,7 +3211,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 12,
         "name": "Behren Morton",
@@ -3582,7 +3582,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 10,
         "name": "Cade Klubnik",
@@ -3665,7 +3665,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -3722,7 +3722,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -3797,7 +3797,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 5,
         "name": "Case Keenum",
@@ -4105,7 +4105,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 5,
         "name": "Cole Payton",
@@ -4264,7 +4264,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 12,
         "name": "DJ Uiagalelei",
@@ -4316,7 +4316,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 11,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -4439,7 +4439,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Davis Mills",
@@ -4585,7 +4585,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
         "injury_report_record": {
@@ -4631,7 +4631,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 9,
         "injury_report_observations": 9,
@@ -4738,7 +4738,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -5166,13 +5166,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 14.146,
-        "remaining_projected_points": 70.73,
+        "ppg": 14.184,
+        "remaining_projected_points": 70.92,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 13.79,
-          "14": 10.64,
+          "14": 10.83,
           "15": 12.98,
           "16": 16.26,
           "17": 17.06
@@ -5183,7 +5183,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -5290,7 +5290,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 2,
         "name": "Jack Strand",
@@ -5406,12 +5406,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 9.554,
-        "remaining_projected_points": 47.77,
+        "ppg": 9.568,
+        "remaining_projected_points": 47.84,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "14": 10.99,
+          "14": 11.06,
           "15": 12.27,
           "16": 11.42,
           "17": 13.09
@@ -5423,7 +5423,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -5626,7 +5626,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -5670,7 +5670,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
         "injury_report_record": {
@@ -5715,7 +5715,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 7,
         "name": "Jalon Daniels",
@@ -5752,7 +5752,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -6003,7 +6003,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -6044,7 +6044,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 10,
         "name": "Joe Flacco",
@@ -6317,7 +6317,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 10,
         "name": "Joshua Dobbs",
@@ -6353,7 +6353,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -6397,12 +6397,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 13.476,
-        "remaining_projected_points": 67.38,
+        "ppg": 13.502,
+        "remaining_projected_points": 67.51,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 11.38,
+          "13": 11.51,
           "14": 15.09,
           "15": 13.36,
           "16": 15.6,
@@ -6415,12 +6415,12 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
         "injury_report_record": {
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "week": "13"
         },
         "latest_snap_week": 11,
@@ -6554,7 +6554,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 7,
         "name": "Kenny Pickett",
@@ -6671,7 +6671,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 11,
         "name": "Kyle Allen",
@@ -6724,7 +6724,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 12,
         "name": "Kyle McCord",
@@ -6809,7 +6809,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -6868,7 +6868,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -7025,7 +7025,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -7084,7 +7084,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -7159,7 +7159,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "Mason Rudolph",
@@ -7291,7 +7291,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Max Brosmer",
@@ -7614,7 +7614,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 1,
         "name": "Nick Mullens",
@@ -7824,7 +7824,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 8,
         "name": "Quinn Ewers",
@@ -8217,43 +8217,6 @@
       "fantasy_points_observed": 0,
       "fantasy_week_observations": 0,
       "has_sourced_projection": false,
-      "has_sourced_usage": true,
-      "id": "12524",
-      "name": "Shedeur Sanders",
-      "nfl_team": "CLE",
-      "position": "QB",
-      "projection": {},
-      "quality": "insufficient_independent_data",
-      "sleeper_injury_status": null,
-      "sleeper_status": "Active",
-      "usage": {
-        "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
-        "games_with_offense_snap_record": 4,
-        "latest_snap_week": 12,
-        "name": "Shedeur Sanders",
-        "nfl_team": "CLE",
-        "player_stats_weeks_observed": 4,
-        "recent_three_snap_pct": [
-          6.0,
-          100.0,
-          1.0
-        ],
-        "receptions_per_game": 0.0,
-        "rush_attempts_per_game": 3.33,
-        "season_avg_snap_share_pct": 27.0,
-        "snap_count": 26.0,
-        "snap_share_pct": 35.7,
-        "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
-        "targets_per_game": 0.0,
-        "weeks_with_snap_data": 4
-      }
-    },
-    {
-      "depth_chart_order": 3,
-      "fantasy_points_observed": 0,
-      "fantasy_week_observations": 0,
-      "has_sourced_projection": false,
       "has_sourced_usage": false,
       "id": "8206",
       "name": "Skylar Thompson",
@@ -8361,7 +8324,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -8596,7 +8559,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 12,
         "name": "Tommy DeVito",
@@ -8696,7 +8659,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
         "injury_report_record": {
@@ -8725,7 +8688,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -8814,7 +8777,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -8859,7 +8822,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 10,
         "name": "Tyrod Taylor",
@@ -8896,7 +8859,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -9150,7 +9113,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 2,
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -9272,7 +9235,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
         "injury_report_record": {
@@ -9509,7 +9472,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "latest_snap_week": 12,
         "name": "Ameer Abdullah",
@@ -9562,7 +9525,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "latest_snap_week": 12,
         "name": "Andrew Beck",
@@ -9679,7 +9642,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 12,
         "name": "Anthony Tyus III",
@@ -9749,12 +9712,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 3.604,
-        "remaining_projected_points": 18.02,
+        "ppg": 3.616,
+        "remaining_projected_points": 18.08,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 3.46,
+          "13": 3.52,
           "14": 3.83,
           "15": 3.26,
           "16": 3.7,
@@ -9766,7 +9729,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 6,
         "name": "Audric Estime",
@@ -9896,7 +9859,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -10035,7 +9998,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -10158,7 +10121,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -10284,7 +10247,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "latest_snap_week": 6,
         "name": "Brian Robinson Jr.",
@@ -10316,7 +10279,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -10488,7 +10451,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -10756,7 +10719,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -10961,7 +10924,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 12,
         "name": "Cody Schrader",
@@ -11015,7 +10978,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "latest_snap_week": 12,
         "name": "Connor Heyward",
@@ -11148,7 +11111,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 4,
         "name": "Craig Reynolds",
@@ -11280,7 +11243,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -11325,7 +11288,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "DJ Herman",
@@ -11443,7 +11406,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 7,
         "name": "Dameon Pierce",
@@ -11561,7 +11524,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 2,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 10,
         "name": "Dare Ogunbowale",
@@ -11870,7 +11833,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 12,
         "name": "Davon Booth",
@@ -12066,7 +12029,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -12158,7 +12121,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 2,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -12348,13 +12311,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 2.998,
-        "remaining_projected_points": 14.99,
+        "ppg": 2.994,
+        "remaining_projected_points": 14.97,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 2.65,
-          "14": 2.48,
+          "14": 2.46,
           "15": 3.11,
           "16": 3.18,
           "17": 3.57
@@ -12366,7 +12329,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "latest_snap_week": 12,
         "name": "Devin Singletary",
@@ -12708,7 +12671,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 2,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "latest_snap_week": 12,
         "name": "Dylan Laube",
@@ -12776,7 +12739,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 2,
         "name": "Eli Heidenreich",
@@ -12877,7 +12840,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 9,
         "name": "Elijah Mitchell",
@@ -12995,7 +12958,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -13038,7 +13001,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 2,
         "name": "Emari Demercado",
@@ -13123,7 +13086,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 12,
         "name": "Evan Hull",
@@ -13192,7 +13155,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 2,
         "name": "Frank Gore Jr.",
@@ -13261,7 +13224,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -13529,7 +13492,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -13603,7 +13566,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
         "injury_report_record": {
@@ -13632,7 +13595,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 10,
         "name": "Israel Abanikanda",
@@ -13794,7 +13757,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Jabari Small",
@@ -13861,7 +13824,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -13985,12 +13948,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 0.954,
-        "remaining_projected_points": 4.77,
+        "ppg": 0.956,
+        "remaining_projected_points": 4.78,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 1.21,
+          "13": 1.22,
           "14": 0.96,
           "15": 0.87,
           "16": 0.86,
@@ -14003,7 +13966,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 10,
         "name": "Jaleel McLaughlin",
@@ -14120,7 +14083,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 12,
         "name": "Jam Miller",
@@ -14444,7 +14407,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 6,
         "name": "Jawhar Jordan",
@@ -14511,7 +14474,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -14554,7 +14517,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 12,
         "name": "Jaydon Blue",
@@ -14608,7 +14571,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 7,
         "injury_report_observations": 7,
@@ -14684,7 +14647,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -15001,7 +14964,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -15269,7 +15232,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 1,
         "name": "Josh Williams",
@@ -15335,7 +15298,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 12,
         "name": "Julius Chestnut",
@@ -15501,7 +15464,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 2,
         "advanced_rushing_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "latest_snap_week": 12,
         "name": "Kaleb Johnson",
@@ -15538,7 +15501,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 7,
         "name": "Kalel Mullings",
@@ -15671,7 +15634,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 2,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -15747,12 +15710,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 4.578,
-        "remaining_projected_points": 22.89,
+        "ppg": 4.582,
+        "remaining_projected_points": 22.91,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 4.2,
+          "13": 4.22,
           "14": 5.19,
           "15": 4.33,
           "16": 4.9,
@@ -15765,12 +15728,12 @@
       "usage": {
         "advanced_receiving_weeks_observed": 9,
         "advanced_rushing_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
         "injury_report_record": {
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Limited Participation in Practice",
           "week": "13"
         },
         "latest_snap_week": 11,
@@ -15873,7 +15836,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -15915,7 +15878,7 @@
       "sleeper_injury_status": "Questionable",
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -16217,7 +16180,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "Khalil Herbert",
@@ -16383,7 +16346,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "Lan Larison",
@@ -16515,7 +16478,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 7,
         "injury_report_observations": 7,
         "injury_report_record": {
@@ -16644,7 +16607,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "Lew Nichols",
@@ -16756,7 +16719,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
         "injury_report_record": {
@@ -16821,7 +16784,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 10,
         "advanced_rushing_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -17234,7 +17197,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Max Bredeson",
@@ -17320,7 +17283,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 2,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 11,
         "name": "Michael Carter",
@@ -17612,7 +17575,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "name": "Nate Carter",
         "nfl_team": "KC",
         "player_stats_weeks_observed": 3,
@@ -17718,7 +17681,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 12,
         "name": "Nicholas Singleton",
@@ -17994,7 +17957,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 11,
         "name": "Phil Mafah",
@@ -18171,7 +18134,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -18310,7 +18273,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -18354,7 +18317,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -18445,7 +18408,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -18536,7 +18499,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Riley Nowakowski",
@@ -18848,7 +18811,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -19020,7 +18983,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 12,
         "name": "Salvon Ahmed",
@@ -19120,8 +19083,9 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
+        "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -19143,7 +19107,7 @@
         "season_avg_snap_share_pct": 4.6,
         "snap_count": 2.7,
         "snap_share_pct": 3.7,
-        "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
+        "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
         "targets_per_game": 0.33,
         "weeks_with_snap_data": 9
       }
@@ -19197,7 +19161,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -19371,7 +19335,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 9,
         "advanced_rushing_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -19672,7 +19636,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 12,
         "name": "Tahj Brooks",
@@ -19760,7 +19724,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -20171,7 +20135,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 12,
         "name": "Travis Homer",
@@ -20305,7 +20269,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 7,
         "injury_report_observations": 7,
@@ -20414,8 +20378,8 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "advanced_rushing_weeks_observed": 7,
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -20603,7 +20567,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 9,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 7,
         "injury_report_observations": 7,
@@ -20679,7 +20643,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -20741,7 +20705,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -20850,68 +20814,6 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {}
-    },
-    {
-      "depth_chart_order": 2,
-      "fantasy_points_observed": -0.6,
-      "fantasy_week_observations": 2,
-      "has_sourced_projection": true,
-      "has_sourced_usage": true,
-      "id": "11655",
-      "name": "Tyrone Tracy Jr.",
-      "nfl_team": "NYG",
-      "position": "RB",
-      "projection": {
-        "coverage_fraction": 1.0,
-        "coverage_weeks": 5,
-        "games_remaining": 5,
-        "method": [
-          "league_stat_estimate"
-        ],
-        "ppg": 6.76,
-        "remaining_projected_points": 33.8,
-        "status": "projection_only_not_injury_verified",
-        "total_weeks_fetched": 5,
-        "weeks": {
-          "13": 6.31,
-          "14": 5.75,
-          "15": 6.86,
-          "16": 7.11,
-          "17": 7.77
-        }
-      },
-      "quality": "reviewable",
-      "sleeper_injury_status": null,
-      "sleeper_status": "Active",
-      "usage": {
-        "advanced_receiving_weeks_observed": 3,
-        "advanced_rushing_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
-        "games_with_offense_snap_record": 7,
-        "injuries_weeks_observed": 2,
-        "injury_report_observations": 2,
-        "injury_report_record": {
-          "practice_status": "Limited Participation in Practice",
-          "week": "13"
-        },
-        "latest_snap_week": 7,
-        "name": "Tyrone Tracy Jr.",
-        "nfl_team": "NYG",
-        "player_stats_weeks_observed": 7,
-        "recent_three_snap_pct": [
-          19.0,
-          38.0,
-          15.0
-        ],
-        "receptions_per_game": 1.67,
-        "rush_attempts_per_game": 5.0,
-        "season_avg_snap_share_pct": 13.9,
-        "snap_count": 18.7,
-        "snap_share_pct": 24.0,
-        "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv",
-        "targets_per_game": 2.33,
-        "weeks_with_snap_data": 7
-      }
     },
     {
       "depth_chart_order": null,
@@ -21201,7 +21103,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Zamir White",
@@ -21251,7 +21153,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -21311,7 +21213,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "latest_snap_week": 12,
         "name": "Zonovan Knight",
@@ -21376,7 +21278,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -21771,7 +21673,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Austin Hooper",
@@ -21855,8 +21757,8 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "advanced_receiving_weeks_observed": 3,
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Bauer Sharp",
@@ -22037,7 +21939,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -22080,7 +21982,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -22221,7 +22123,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -22343,7 +22245,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "latest_snap_week": 12,
         "name": "Brayden Willis",
@@ -22412,7 +22314,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -22472,7 +22374,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 11,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -22563,7 +22465,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Brock Wright",
@@ -22809,13 +22711,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.06,
-        "remaining_projected_points": 25.3,
+        "ppg": 5.036,
+        "remaining_projected_points": 25.18,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 5.1,
-          "14": 5.32,
+          "13": 5.02,
+          "14": 5.28,
           "15": 5.34,
           "16": 4.98,
           "17": 4.56
@@ -22825,8 +22727,8 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "advanced_receiving_weeks_observed": 10,
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -22870,7 +22772,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Cade Stover",
@@ -22938,7 +22840,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
         "injury_report_record": {
@@ -23077,7 +22979,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -23153,7 +23055,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -23243,7 +23145,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -23385,7 +23287,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 8,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -23447,7 +23349,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Charlie Woerner",
@@ -23596,7 +23498,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -23800,13 +23702,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 2.966,
-        "remaining_projected_points": 14.83,
+        "ppg": 2.958,
+        "remaining_projected_points": 14.79,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 3.66,
-          "14": 3.37,
+          "13": 3.72,
+          "14": 3.27,
           "15": 2.93,
           "16": 2.29,
           "17": 2.58
@@ -23881,7 +23783,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 7,
         "name": "Cole Kmet",
@@ -23982,7 +23884,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -24233,7 +24135,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 11,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -24389,12 +24291,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.708,
-        "remaining_projected_points": 33.54,
+        "ppg": 6.706,
+        "remaining_projected_points": 33.53,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 6.1,
+          "13": 6.09,
           "14": 6.94,
           "15": 7.19,
           "16": 7.05,
@@ -24405,13 +24307,13 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "advanced_receiving_weeks_observed": 11,
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 8,
         "injury_report_observations": 8,
         "injury_report_record": {
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Limited Participation in Practice",
           "week": "13"
         },
         "latest_snap_week": 12,
@@ -24448,7 +24350,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -24492,12 +24394,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 3.312,
-        "remaining_projected_points": 16.56,
+        "ppg": 3.31,
+        "remaining_projected_points": 16.55,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 3.11,
+          "13": 3.1,
           "14": 3.46,
           "15": 3.22,
           "16": 3.79,
@@ -24509,12 +24411,12 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
         "injury_report_record": {
-          "practice_status": "Did Not Participate In Practice",
+          "practice_status": "Limited Participation in Practice",
           "week": "13"
         },
         "latest_snap_week": 12,
@@ -24617,7 +24519,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 11,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Dawson Knox",
@@ -24925,7 +24827,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 10,
         "name": "Drake Dabney",
@@ -25021,7 +24923,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Drew Sample",
@@ -25058,7 +24960,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -25213,7 +25115,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -25258,7 +25160,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -25335,7 +25237,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "latest_snap_week": 6,
         "name": "Elijah Arroyo",
@@ -25372,7 +25274,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "latest_snap_week": 12,
         "name": "Elijah Higgins",
@@ -25473,7 +25375,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Eric Saubert",
@@ -25638,7 +25540,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 11,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Evan Engram",
@@ -25706,7 +25608,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -25749,7 +25651,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Foster Moreau",
@@ -25898,7 +25800,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -26037,7 +25939,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -26098,7 +26000,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -26157,7 +26059,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -26295,7 +26197,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
         "injury_report_record": {
@@ -26323,7 +26225,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "latest_snap_week": 9,
         "name": "Hayden Rucci",
@@ -26408,7 +26310,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -26485,7 +26387,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -26655,7 +26557,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 12,
         "name": "Ja'Tavion Sanders",
@@ -26719,7 +26621,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Jack Endries",
@@ -26755,7 +26657,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 5,
         "name": "Jack Stoll",
@@ -26834,7 +26736,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -26877,7 +26779,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 4,
         "name": "Jackson Meeks",
@@ -26994,24 +26896,24 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Jake Briningstool",
         "nfl_team": "KC",
-        "player_stats_weeks_observed": 8,
+        "player_stats_weeks_observed": 9,
         "recent_three_snap_pct": [
           26.0,
           38.0,
           13.0
         ],
-        "receptions_per_game": 0.33,
+        "receptions_per_game": 0.0,
         "rush_attempts_per_game": 0.0,
         "season_avg_snap_share_pct": 17.1,
         "snap_count": 17.0,
         "snap_share_pct": 25.7,
         "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
-        "targets_per_game": 0.67,
+        "targets_per_game": 0.0,
         "weeks_with_snap_data": 11
       }
     },
@@ -27126,7 +27028,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 1,
         "name": "Jake Tonges",
@@ -27221,7 +27123,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "James Mitchell",
@@ -27353,7 +27255,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 10,
         "name": "Jared Wiley",
@@ -27498,7 +27400,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "latest_snap_week": 9,
         "name": "Jelani Woods",
@@ -27583,7 +27485,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -27866,7 +27768,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -28021,7 +27923,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Johnny Mundt",
@@ -28074,8 +27976,14 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
+        "injuries_weeks_observed": 1,
+        "injury_report_observations": 1,
+        "injury_report_record": {
+          "practice_status": "Limited Participation in Practice",
+          "week": "13"
+        },
         "latest_snap_week": 12,
         "name": "Jonnu Smith",
         "nfl_team": "GB",
@@ -28090,7 +27998,7 @@
         "season_avg_snap_share_pct": 26.8,
         "snap_count": 14.0,
         "snap_share_pct": 24.3,
-        "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
+        "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
         "targets_per_game": 1.67,
         "weeks_with_snap_data": 10
       }
@@ -28271,7 +28179,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "latest_snap_week": 12,
         "name": "Josh Cuevas",
@@ -28340,7 +28248,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 3,
         "name": "Josh Oliver",
@@ -28392,7 +28300,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -28544,7 +28452,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -28743,7 +28651,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Keleki Latu",
@@ -28811,7 +28719,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 8,
         "name": "Kenny Yeboah",
@@ -28925,7 +28833,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -29032,7 +28940,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -29395,7 +29303,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Luke Farrell",
@@ -29464,7 +29372,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -29621,7 +29529,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Mark Redman",
@@ -29674,7 +29582,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Marlin Klein",
@@ -29775,7 +29683,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -30201,9 +30109,9 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "advanced_receiving_weeks_observed": 10,
+        "advanced_receiving_weeks_observed": 11,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -30262,7 +30170,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -30404,7 +30312,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -30463,7 +30371,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -30633,7 +30541,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -30688,7 +30596,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -30762,7 +30670,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -30818,12 +30726,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 2.998,
-        "remaining_projected_points": 14.99,
+        "ppg": 3.012,
+        "remaining_projected_points": 15.06,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 2.85,
+          "13": 2.92,
           "14": 2.78,
           "15": 3.0,
           "16": 3.37,
@@ -30835,7 +30743,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -30894,7 +30802,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 11,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -30905,13 +30813,13 @@
         "latest_snap_week": 12,
         "name": "Noah Gray",
         "nfl_team": "KC",
-        "player_stats_weeks_observed": 11,
+        "player_stats_weeks_observed": 12,
         "recent_three_snap_pct": [
           85.0,
           65.0,
           58.0
         ],
-        "receptions_per_game": 2.33,
+        "receptions_per_game": 2.67,
         "rush_attempts_per_game": 0.0,
         "season_avg_snap_share_pct": 61.5,
         "snap_count": 44.3,
@@ -31017,7 +30925,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -31123,7 +31031,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 4,
         "name": "Patrick Herbert",
@@ -31191,7 +31099,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Payne Durham",
@@ -31244,7 +31152,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "Pharaoh Brown",
@@ -31345,7 +31253,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -31532,7 +31440,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "latest_snap_week": 12,
         "name": "Robert Tonyan",
@@ -31857,7 +31765,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Sam Roush",
@@ -32022,7 +31930,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -32096,7 +32004,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 9,
         "name": "Shawn Bowman",
@@ -32160,7 +32068,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 12,
         "name": "Stephen Carlson",
@@ -32324,7 +32232,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 9,
         "name": "Tanner Arkin",
@@ -32377,7 +32285,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 5,
         "name": "Tanner Hudson",
@@ -32414,7 +32322,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "latest_snap_week": 12,
         "name": "Tanner Koziol",
@@ -32531,7 +32439,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Teagan Quitoriano",
@@ -32600,13 +32508,13 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
-        "injuries_weeks_observed": 5,
-        "injury_report_observations": 5,
+        "injuries_weeks_observed": 6,
+        "injury_report_observations": 6,
         "injury_report_record": {
           "practice_status": "Full Participation in Practice",
-          "week": "10"
+          "week": "13"
         },
         "latest_snap_week": 11,
         "name": "Theo Johnson",
@@ -32642,7 +32550,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
         "injury_report_record": {
@@ -32833,13 +32741,13 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "advanced_receiving_weeks_observed": 11,
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
         "injury_report_record": {
-          "practice_status": "Full Participation in Practice",
+          "practice_status": "Limited Participation in Practice",
           "week": "13"
         },
         "latest_snap_week": 12,
@@ -33069,7 +32977,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -33176,7 +33084,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "latest_snap_week": 12,
         "name": "Tyler Conklin",
@@ -33437,7 +33345,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -33480,7 +33388,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -33591,7 +33499,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "Zach Ertz",
@@ -33709,13 +33617,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 7.088,
-        "remaining_projected_points": 35.44,
+        "ppg": 3.73,
+        "remaining_projected_points": 18.65,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "14": 8.31,
-          "15": 8.5,
+          "14": 0.01,
+          "15": 0.01,
           "16": 9.91,
           "17": 8.72
         }
@@ -33725,7 +33633,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -33931,12 +33839,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.66,
-        "remaining_projected_points": 28.3,
+        "ppg": 5.656,
+        "remaining_projected_points": 28.28,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "14": 6.49,
+          "14": 6.47,
           "15": 7.93,
           "16": 7.51,
           "17": 6.37
@@ -33947,7 +33855,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -34136,7 +34044,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -34516,7 +34424,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -34561,24 +34469,24 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Andrew Armstrong",
         "nfl_team": "KC",
-        "player_stats_weeks_observed": 7,
+        "player_stats_weeks_observed": 8,
         "recent_three_snap_pct": [
           26.0,
           28.0,
           9.0
         ],
-        "receptions_per_game": 0.33,
+        "receptions_per_game": 0.0,
         "rush_attempts_per_game": 0.0,
         "season_avg_snap_share_pct": 36.4,
         "snap_count": 14.0,
         "snap_share_pct": 21.0,
         "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
-        "targets_per_game": 0.67,
+        "targets_per_game": 0.33,
         "weeks_with_snap_data": 7
       }
     },
@@ -34646,7 +34554,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -34947,7 +34855,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 2,
         "name": "Arian Smith",
@@ -35032,7 +34940,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -35154,7 +35062,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 12,
         "name": "Austin Trammell",
@@ -35286,7 +35194,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -35347,7 +35255,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -35424,7 +35332,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -35550,7 +35458,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -35659,7 +35567,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 9,
         "name": "Brandin Cooks",
@@ -35712,7 +35620,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 8,
         "name": "Brandon Johnson",
@@ -35813,7 +35721,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 10,
         "name": "Brandon Smith",
@@ -35866,7 +35774,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 4,
         "name": "Braxton Berrios",
@@ -35999,7 +35907,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 11,
         "injury_report_observations": 11,
@@ -36184,7 +36092,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -36323,7 +36231,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Bryce Lance",
@@ -36376,7 +36284,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Brycen Tremayne",
@@ -36605,7 +36513,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 12,
         "name": "CJ Williams",
@@ -36737,7 +36645,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -36846,7 +36754,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 12,
         "name": "Camden Brown",
@@ -37026,7 +36934,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 7,
         "name": "Cedric Tillman",
@@ -37187,7 +37095,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -37311,7 +37219,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 8,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -37371,13 +37279,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 4.604,
-        "remaining_projected_points": 23.02,
+        "ppg": 4.578,
+        "remaining_projected_points": 22.89,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 3.41,
-          "14": 4.46,
+          "14": 4.33,
           "15": 4.94,
           "16": 5.71,
           "17": 4.5
@@ -37389,7 +37297,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 10,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -37432,7 +37340,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Chris Blair",
@@ -37613,7 +37521,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -37703,7 +37611,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -37838,7 +37746,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -37881,7 +37789,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -37989,7 +37897,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Coleman Owen",
@@ -38299,13 +38207,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 2.378,
-        "remaining_projected_points": 11.89,
+        "ppg": 2.364,
+        "remaining_projected_points": 11.82,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 2.19,
-          "14": 2.42,
+          "13": 2.13,
+          "14": 2.41,
           "15": 2.5,
           "16": 2.26,
           "17": 2.52
@@ -38316,7 +38224,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -38327,7 +38235,7 @@
         "latest_snap_week": 12,
         "name": "Cyrus Allen",
         "nfl_team": "KC",
-        "player_stats_weeks_observed": 9,
+        "player_stats_weeks_observed": 10,
         "recent_three_snap_pct": [
           35.0,
           22.0,
@@ -38614,7 +38522,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 5,
         "name": "Dalen Cambre",
@@ -39113,7 +39021,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -39237,7 +39145,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 11,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -39408,7 +39316,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 9,
         "name": "David Moore",
@@ -39460,7 +39368,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 9,
         "name": "David Sills V",
@@ -39685,7 +39593,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 12,
         "name": "DeAndre Carter",
@@ -39963,7 +39871,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 9,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -40183,7 +40091,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 4,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -40338,7 +40246,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 5,
         "name": "Deven Thompkins",
@@ -40389,7 +40297,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -40624,7 +40532,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -40762,7 +40670,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 2,
         "name": "Dillon Bell",
@@ -40892,7 +40800,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 11,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Dohnte Meyers",
@@ -41008,7 +40916,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
         "injury_report_record": {
@@ -41086,7 +40994,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -41404,7 +41312,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -41560,12 +41468,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 1.27,
-        "remaining_projected_points": 6.35,
+        "ppg": 1.264,
+        "remaining_projected_points": 6.32,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 4.51,
+          "13": 4.48,
           "14": 0.46,
           "15": 0.42,
           "16": 0.49,
@@ -41578,7 +41486,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "latest_snap_week": 12,
         "name": "Efton Chism III",
@@ -41695,7 +41603,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -41738,7 +41646,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 4,
         "name": "Elijah Sarratt",
@@ -42172,7 +42080,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 12,
         "name": "Gage Larvadain",
@@ -42463,7 +42371,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "latest_snap_week": 12,
         "name": "Greg Dortch",
@@ -42579,11 +42487,11 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
         "injury_report_record": {
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Full Participation in Practice",
           "week": "13"
         },
         "name": "Harrison Wallace III",
@@ -42738,7 +42646,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -42781,7 +42689,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Isaac TeSlaa",
@@ -42834,7 +42742,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "latest_snap_week": 12,
         "name": "Isaiah Bond",
@@ -43000,7 +42908,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 8,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -43155,7 +43063,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "latest_snap_week": 12,
         "name": "J. Michael Sturdivant",
@@ -43305,12 +43213,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 4.186,
-        "remaining_projected_points": 20.93,
+        "ppg": 4.188,
+        "remaining_projected_points": 20.94,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "14": 5.17,
+          "14": 5.18,
           "15": 5.32,
           "16": 4.88,
           "17": 5.56
@@ -43321,7 +43229,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -43414,7 +43322,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 4,
         "name": "Ja'seem Reed",
@@ -43497,7 +43405,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -43575,7 +43483,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -43698,7 +43606,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Jaden Bradley",
@@ -43829,7 +43737,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Jahdae Walker",
@@ -44010,7 +43918,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 7,
         "name": "Jalen Brooks",
@@ -44062,7 +43970,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "name": "Jalen Cropper",
         "nfl_team": "NO",
         "player_stats_weeks_observed": 1,
@@ -44152,7 +44060,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -44210,7 +44118,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -44253,7 +44161,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 10,
         "name": "Jalen Reagor",
@@ -44288,7 +44196,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -44349,7 +44257,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Jalen Tolbert",
@@ -44450,7 +44358,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 12,
         "name": "Jalin Hyatt",
@@ -44518,7 +44426,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 3,
         "name": "Jamaal Pritchett",
@@ -44856,7 +44764,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -44994,7 +44902,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 8,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -45149,7 +45057,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -45241,7 +45149,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -45285,7 +45193,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 7,
         "name": "Jaylin Noel",
@@ -45722,7 +45630,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -46180,7 +46088,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "name": "John Metchie III",
         "nfl_team": "CAR",
         "player_stats_weeks_observed": 10,
@@ -46430,15 +46338,13 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
-        "injuries_weeks_observed": 4,
-        "injury_report_observations": 4,
+        "injuries_weeks_observed": 5,
+        "injury_report_observations": 5,
         "injury_report_record": {
           "practice_status": "Did Not Participate In Practice",
-          "report_primary_injury": "Ankle",
-          "report_status": "Out",
-          "week": "12"
+          "week": "13"
         },
         "latest_snap_week": 9,
         "name": "Jonathan Mingo",
@@ -46539,7 +46445,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Jordan Hudson",
@@ -47310,7 +47216,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 7,
         "name": "Justin Watson",
@@ -47425,7 +47331,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 7,
         "name": "K.J. Osborn",
@@ -47505,13 +47411,13 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
-        "injuries_weeks_observed": 4,
-        "injury_report_observations": 4,
+        "injuries_weeks_observed": 5,
+        "injury_report_observations": 5,
         "injury_report_record": {
-          "practice_status": "Full Participation in Practice",
-          "week": "10"
+          "practice_status": "Did Not Participate In Practice",
+          "week": "13"
         },
         "latest_snap_week": 12,
         "name": "KaVontae Turpin",
@@ -47579,7 +47485,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 1,
         "name": "Kaden Davis",
@@ -47629,7 +47535,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 10,
         "name": "Kaden Wetjen",
@@ -47699,13 +47605,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.872,
-        "remaining_projected_points": 29.36,
+        "ppg": 5.842,
+        "remaining_projected_points": 29.21,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 5.78,
-          "14": 6.38,
+          "13": 5.69,
+          "14": 6.32,
           "15": 5.35,
           "16": 5.63,
           "17": 6.22
@@ -47717,7 +47623,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 11,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Kalif Raymond",
@@ -47802,7 +47708,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Kameron Johnson",
@@ -47935,7 +47841,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -47993,7 +47899,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 3,
         "name": "Ke'Shawn Williams",
@@ -48028,7 +47934,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -48361,7 +48267,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "latest_snap_week": 8,
         "name": "Kendrick Bourne",
@@ -48637,7 +48543,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "name": "Kevin Coleman Jr.",
         "nfl_team": "MIA",
         "player_stats_weeks_observed": 10,
@@ -48902,7 +48808,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 0,
         "latest_snap_week": 3,
         "name": "Kolbe Katsis",
@@ -49097,7 +49003,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Kyle Williams",
@@ -49198,7 +49104,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "latest_snap_week": 11,
         "name": "LaJohntay Wester",
@@ -49363,7 +49269,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 12,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -49550,7 +49456,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 3,
         "name": "Lewis Bond",
@@ -49602,7 +49508,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "latest_snap_week": 8,
         "name": "Lil'Jordan Humphrey",
@@ -49719,7 +49625,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -49827,12 +49733,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 2.006,
-        "remaining_projected_points": 10.03,
+        "ppg": 2.014,
+        "remaining_projected_points": 10.07,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "14": 2.37,
+          "14": 2.41,
           "15": 2.43,
           "16": 2.75,
           "17": 2.48
@@ -49843,7 +49749,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 7,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -49887,13 +49793,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.724,
-        "remaining_projected_points": 28.62,
+        "ppg": 5.722,
+        "remaining_projected_points": 28.61,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 6.3,
-          "14": 6.07,
+          "14": 6.06,
           "15": 4.95,
           "16": 5.7,
           "17": 5.6
@@ -49905,7 +49811,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 11,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "latest_snap_week": 12,
         "name": "Makai Lemon",
@@ -49974,7 +49880,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -50082,7 +49988,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -50220,7 +50126,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 7,
         "latest_snap_week": 12,
         "name": "Malik McClain",
@@ -50288,7 +50194,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 6,
         "name": "Malik Turner",
@@ -50769,7 +50675,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 3,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "injuries_weeks_observed": 6,
         "injury_report_observations": 6,
@@ -50907,7 +50813,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
         "injury_report_record": {
@@ -51308,13 +51214,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 5.37,
-        "remaining_projected_points": 26.85,
+        "ppg": 5.348,
+        "remaining_projected_points": 26.74,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 5.04,
-          "14": 5.54,
+          "14": 5.43,
           "15": 5.5,
           "16": 4.99,
           "17": 5.78
@@ -51325,7 +51231,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 12,
         "name": "Michael Pittman Jr.",
@@ -51677,7 +51583,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "name": "Montorie Foster Jr.",
         "nfl_team": "SEA",
         "player_stats_weeks_observed": 1,
@@ -51768,12 +51674,12 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
         "injury_report_record": {
-          "practice_status": "Limited Participation in Practice",
+          "practice_status": "Did Not Participate In Practice",
           "week": "13"
         },
         "latest_snap_week": 12,
@@ -51939,7 +51845,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "latest_snap_week": 12,
         "name": "Nick Westbrook-Ikhine",
@@ -52023,7 +51929,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -52211,7 +52117,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 9,
         "name": "Odell Beckham Jr.",
@@ -52242,7 +52148,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -52656,12 +52562,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 4.176,
-        "remaining_projected_points": 20.88,
+        "ppg": 4.174,
+        "remaining_projected_points": 20.87,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 5.07,
+          "13": 5.06,
           "14": 4.08,
           "15": 3.74,
           "16": 4.38,
@@ -52674,7 +52580,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 10,
         "advanced_rushing_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -52749,7 +52655,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 12,
         "name": "Quez Watkins",
@@ -53074,13 +52980,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 4.944,
-        "remaining_projected_points": 24.72,
+        "ppg": 4.956,
+        "remaining_projected_points": 24.78,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 5.82,
-          "14": 4.81,
+          "13": 5.8,
+          "14": 4.89,
           "15": 4.85,
           "16": 4.47,
           "17": 4.77
@@ -53092,7 +52998,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 9,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -53136,12 +53042,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 4.128,
-        "remaining_projected_points": 20.64,
+        "ppg": 4.132,
+        "remaining_projected_points": 20.66,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "14": 5.13,
+          "14": 5.15,
           "15": 5.23,
           "16": 4.91,
           "17": 5.37
@@ -53152,7 +53058,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 12,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 12,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
@@ -53339,7 +53245,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -53703,6 +53609,69 @@
       "usage": {}
     },
     {
+      "depth_chart_order": 10,
+      "fantasy_points_observed": 10.0,
+      "fantasy_week_observations": 8,
+      "has_sourced_projection": true,
+      "has_sourced_usage": true,
+      "id": "11630",
+      "name": "Roman Wilson",
+      "nfl_team": "PIT",
+      "position": "WR",
+      "projection": {
+        "coverage_fraction": 1.0,
+        "coverage_weeks": 5,
+        "games_remaining": 5,
+        "method": [
+          "league_stat_estimate"
+        ],
+        "ppg": 1.288,
+        "remaining_projected_points": 6.44,
+        "status": "projection_only_not_injury_verified",
+        "total_weeks_fetched": 5,
+        "weeks": {
+          "13": 1.2,
+          "14": 1.35,
+          "15": 1.3,
+          "16": 1.21,
+          "17": 1.38
+        }
+      },
+      "quality": "reviewable",
+      "sleeper_injury_status": "IR",
+      "sleeper_status": "Inactive",
+      "usage": {
+        "advanced_receiving_weeks_observed": 7,
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
+        "games_with_offense_snap_record": 7,
+        "injuries_weeks_observed": 2,
+        "injury_report_observations": 2,
+        "injury_report_record": {
+          "practice_status": "Full Participation in Practice",
+          "report_primary_injury": "Hand",
+          "report_status": "Questionable",
+          "week": "11"
+        },
+        "latest_snap_week": 12,
+        "name": "Roman Wilson",
+        "nfl_team": "PIT",
+        "player_stats_weeks_observed": 7,
+        "recent_three_snap_pct": [
+          33.0,
+          69.0,
+          10.0
+        ],
+        "receptions_per_game": 1.33,
+        "rush_attempts_per_game": 0.0,
+        "season_avg_snap_share_pct": 45.1,
+        "snap_count": 24.7,
+        "snap_share_pct": 37.3,
+        "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv",
+        "targets_per_game": 2.67,
+        "weeks_with_snap_data": 7
+      }
+    },
+    {
       "depth_chart_order": null,
       "fantasy_points_observed": 0,
       "fantasy_week_observations": 0,
@@ -53877,7 +53846,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:40.925170+00:00",
+        "as_of": "2026-12-04T07:49:04.885942+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 8,
         "name": "Ryan Miller",
@@ -54069,7 +54038,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -54561,7 +54530,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 5,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "latest_snap_week": 12,
         "name": "Simi Fehoko",
@@ -54614,7 +54583,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 10,
         "name": "Skyler Bell",
@@ -54651,7 +54620,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -54856,7 +54825,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 11,
         "name": "Sterling Shepard",
@@ -55070,7 +55039,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 7,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -55257,7 +55226,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "latest_snap_week": 12,
         "name": "Tay Martin",
@@ -55421,7 +55390,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "name": "Ted Hurst III",
         "nfl_team": "TB",
         "player_stats_weeks_observed": 10,
@@ -55606,9 +55575,9 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "advanced_receiving_weeks_observed": 9,
+        "advanced_receiving_weeks_observed": 10,
         "advanced_rushing_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -55666,7 +55635,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "name": "Theo Wease Jr.",
         "nfl_team": "LAC",
         "player_stats_weeks_observed": 3,
@@ -55772,7 +55741,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 5,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -55848,7 +55817,7 @@
       "sleeper_injury_status": "IR",
       "sleeper_status": "Inactive",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 1,
         "latest_snap_week": 5,
         "name": "Tom Kennedy",
@@ -55981,7 +55950,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 6,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -56217,12 +56186,12 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 6.218,
-        "remaining_projected_points": 31.09,
+        "ppg": 6.216,
+        "remaining_projected_points": 31.08,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 5.84,
+          "13": 5.83,
           "14": 6.53,
           "15": 6.02,
           "16": 7.08,
@@ -56234,7 +56203,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 10,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -56324,7 +56293,7 @@
       "sleeper_injury_status": null,
       "sleeper_status": "Active",
       "usage": {
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "latest_snap_week": 9,
         "name": "Trent Sherfield",
@@ -56584,7 +56553,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 9,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 8,
         "injury_report_observations": 8,
@@ -56676,7 +56645,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 10,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 11,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -56752,13 +56721,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 2.066,
-        "remaining_projected_points": 10.33,
+        "ppg": 2.058,
+        "remaining_projected_points": 10.29,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
           "13": 4.17,
-          "14": 3.46,
+          "14": 3.42,
           "15": 1.01,
           "16": 0.78,
           "17": 0.91
@@ -56849,7 +56818,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 5,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 9,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -57084,7 +57053,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 4,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 4,
         "latest_snap_week": 4,
         "name": "Tyquan Thornton",
@@ -57153,7 +57122,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 2,
         "injuries_weeks_observed": 4,
         "injury_report_observations": 4,
@@ -57323,7 +57292,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 6,
         "latest_snap_week": 12,
         "name": "Van Jefferson",
@@ -57361,7 +57330,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 1,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 2,
         "injury_report_observations": 2,
@@ -57708,7 +57677,7 @@
       "sleeper_status": "Inactive",
       "usage": {
         "advanced_receiving_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "injuries_weeks_observed": 3,
         "injury_report_observations": 3,
@@ -57769,7 +57738,7 @@
       "sleeper_status": "Active",
       "usage": {
         "advanced_receiving_weeks_observed": 3,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 3,
         "latest_snap_week": 12,
         "name": "Xavier Restrepo",
@@ -57951,13 +57920,13 @@
         "method": [
           "league_stat_estimate"
         ],
-        "ppg": 2.378,
-        "remaining_projected_points": 11.89,
+        "ppg": 2.388,
+        "remaining_projected_points": 11.94,
         "status": "projection_only_not_injury_verified",
         "total_weeks_fetched": 5,
         "weeks": {
-          "13": 2.56,
-          "14": 2.12,
+          "13": 2.58,
+          "14": 2.15,
           "15": 2.52,
           "16": 2.26,
           "17": 2.43
@@ -57969,12 +57938,12 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 1,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 8,
         "injuries_weeks_observed": 5,
         "injury_report_observations": 5,
         "injury_report_record": {
-          "practice_status": "Full Participation in Practice",
+          "practice_status": "Limited Participation in Practice",
           "week": "13"
         },
         "latest_snap_week": 8,
@@ -58029,7 +57998,7 @@
       "usage": {
         "advanced_receiving_weeks_observed": 6,
         "advanced_rushing_weeks_observed": 2,
-        "as_of": "2026-12-03T11:21:41.598872+00:00",
+        "as_of": "2026-12-04T07:49:05.915718+00:00",
         "games_with_offense_snap_record": 10,
         "injuries_weeks_observed": 1,
         "injury_report_observations": 1,
@@ -58123,7 +58092,7 @@
       "usage": {}
     }
   ],
-  "generated_at_utc": "2026-12-03T11:21:42.067496+00:00",
+  "generated_at_utc": "2026-12-04T07:49:06.435503+00:00",
   "ownership_definition": "Not on any of 12 Sleeper roster players arrays at the saved snapshot.",
   "position_rankings": {
     "DEF": [
@@ -58131,7 +58100,7 @@
         "id": "TB",
         "injury_status": null,
         "name": "Tampa Bay Buccaneers",
-        "ppg": 6.828,
+        "ppg": 6.824,
         "projection_coverage": 1.0,
         "rank": 1,
         "snap_share_pct": null,
@@ -58142,7 +58111,7 @@
         "id": "JAX",
         "injury_status": null,
         "name": "Jacksonville Jaguars",
-        "ppg": 6.42,
+        "ppg": 6.418,
         "projection_coverage": 1.0,
         "rank": 2,
         "snap_share_pct": null,
@@ -58153,7 +58122,7 @@
         "id": "NO",
         "injury_status": null,
         "name": "New Orleans Saints",
-        "ppg": 6.01,
+        "ppg": 6.012,
         "projection_coverage": 1.0,
         "rank": 3,
         "snap_share_pct": null,
@@ -58161,14 +58130,14 @@
         "usage_verified": false
       },
       {
-        "id": "WAS",
+        "id": "TEN",
         "injury_status": null,
-        "name": "Washington Commanders",
-        "ppg": 5.73,
+        "name": "Tennessee Titans",
+        "ppg": 5.714,
         "projection_coverage": 1.0,
         "rank": 4,
         "snap_share_pct": null,
-        "team": "WAS",
+        "team": "TEN",
         "usage_verified": false
       },
       {
@@ -58183,21 +58152,21 @@
         "usage_verified": false
       },
       {
-        "id": "TEN",
+        "id": "WAS",
         "injury_status": null,
-        "name": "Tennessee Titans",
+        "name": "Washington Commanders",
         "ppg": 5.71,
         "projection_coverage": 1.0,
         "rank": 6,
         "snap_share_pct": null,
-        "team": "TEN",
+        "team": "WAS",
         "usage_verified": false
       },
       {
         "id": "NYG",
         "injury_status": null,
         "name": "New York Giants",
-        "ppg": 5.45,
+        "ppg": 5.452,
         "projection_coverage": 1.0,
         "rank": 7,
         "snap_share_pct": null,
@@ -58208,7 +58177,7 @@
         "id": "LAC",
         "injury_status": null,
         "name": "Los Angeles Chargers",
-        "ppg": 5.242,
+        "ppg": 5.248,
         "projection_coverage": 1.0,
         "rank": 8,
         "snap_share_pct": null,
@@ -58251,23 +58220,12 @@
     ],
     "K": [
       {
-        "id": "13968",
-        "injury_status": null,
-        "name": "Drew Stevens",
-        "ppg": 7.01,
-        "projection_coverage": 1.0,
-        "rank": 1,
-        "snap_share_pct": null,
-        "team": "WAS",
-        "usage_verified": false
-      },
-      {
         "id": "6650",
         "injury_status": null,
         "name": "Chase McLaughlin",
-        "ppg": 6.702,
+        "ppg": 6.692,
         "projection_coverage": 1.0,
-        "rank": 2,
+        "rank": 1,
         "snap_share_pct": null,
         "team": "TB",
         "usage_verified": false
@@ -58276,9 +58234,9 @@
         "id": "13545",
         "injury_status": null,
         "name": "Trey Smack",
-        "ppg": 6.606,
+        "ppg": 6.602,
         "projection_coverage": 1.0,
-        "rank": 3,
+        "rank": 2,
         "snap_share_pct": null,
         "team": "GB",
         "usage_verified": false
@@ -58289,16 +58247,27 @@
         "name": "Matt Gay",
         "ppg": 6.424,
         "projection_coverage": 0.8,
-        "rank": 4,
+        "rank": 3,
         "snap_share_pct": null,
         "team": "LV",
+        "usage_verified": false
+      },
+      {
+        "id": "8259",
+        "injury_status": null,
+        "name": "Cameron Dicker",
+        "ppg": 6.046,
+        "projection_coverage": 1.0,
+        "rank": 4,
+        "snap_share_pct": null,
+        "team": "LAC",
         "usage_verified": false
       },
       {
         "id": "1945",
         "injury_status": null,
         "name": "Chris Boswell",
-        "ppg": 6.042,
+        "ppg": 6.032,
         "projection_coverage": 1.0,
         "rank": 5,
         "snap_share_pct": null,
@@ -58322,7 +58291,7 @@
         "id": "4892",
         "injury_status": "Questionable",
         "name": "Baker Mayfield",
-        "ppg": 14.836,
+        "ppg": 14.62,
         "projection_coverage": 1.0,
         "rank": 1,
         "snap_share_pct": 100.0,
@@ -58333,7 +58302,7 @@
         "id": "11565",
         "injury_status": null,
         "name": "J.J. McCarthy",
-        "ppg": 14.146,
+        "ppg": 14.184,
         "projection_coverage": 1.0,
         "rank": 2,
         "snap_share_pct": 94.3,
@@ -58344,7 +58313,7 @@
         "id": "6797",
         "injury_status": null,
         "name": "Justin Herbert",
-        "ppg": 13.476,
+        "ppg": 13.502,
         "projection_coverage": 1.0,
         "rank": 3,
         "snap_share_pct": 93.0,
@@ -58355,7 +58324,7 @@
         "id": "3257",
         "injury_status": null,
         "name": "Jacoby Brissett",
-        "ppg": 9.554,
+        "ppg": 9.568,
         "projection_coverage": 0.8,
         "rank": 4,
         "snap_share_pct": 86.0,
@@ -58365,23 +58334,12 @@
     ],
     "RB": [
       {
-        "id": "11655",
-        "injury_status": null,
-        "name": "Tyrone Tracy Jr.",
-        "ppg": 6.76,
-        "projection_coverage": 1.0,
-        "rank": 1,
-        "snap_share_pct": 24.0,
-        "team": "NYG",
-        "usage_verified": true
-      },
-      {
         "id": "9511",
         "injury_status": null,
         "name": "Keaton Mitchell",
-        "ppg": 4.578,
+        "ppg": 4.582,
         "projection_coverage": 1.0,
-        "rank": 2,
+        "rank": 1,
         "snap_share_pct": 17.0,
         "team": "LAC",
         "usage_verified": true
@@ -58390,9 +58348,9 @@
         "id": "11579",
         "injury_status": null,
         "name": "Audric Estime",
-        "ppg": 3.604,
+        "ppg": 3.616,
         "projection_coverage": 1.0,
-        "rank": 3,
+        "rank": 2,
         "snap_share_pct": 30.0,
         "team": "CLE",
         "usage_verified": true
@@ -58401,9 +58359,9 @@
         "id": "6130",
         "injury_status": null,
         "name": "Devin Singletary",
-        "ppg": 2.998,
+        "ppg": 2.994,
         "projection_coverage": 1.0,
-        "rank": 4,
+        "rank": 3,
         "snap_share_pct": 23.3,
         "team": "NYG",
         "usage_verified": true
@@ -58414,7 +58372,7 @@
         "name": "Tank Bigsby",
         "ppg": 2.41,
         "projection_coverage": 1.0,
-        "rank": 5,
+        "rank": 4,
         "snap_share_pct": 28.7,
         "team": "PHI",
         "usage_verified": true
@@ -58425,7 +58383,7 @@
         "name": "MarShawn Lloyd",
         "ppg": 1.528,
         "projection_coverage": 1.0,
-        "rank": 6,
+        "rank": 5,
         "snap_share_pct": 16.0,
         "team": "GB",
         "usage_verified": true
@@ -58434,9 +58392,9 @@
         "id": "11439",
         "injury_status": null,
         "name": "Jaleel McLaughlin",
-        "ppg": 0.954,
+        "ppg": 0.956,
         "projection_coverage": 1.0,
-        "rank": 7,
+        "rank": 6,
         "snap_share_pct": 1.3,
         "team": "CLE",
         "usage_verified": true
@@ -58447,7 +58405,7 @@
         "name": "Robert Henry Jr.",
         "ppg": 0.324,
         "projection_coverage": 1.0,
-        "rank": 8,
+        "rank": 7,
         "snap_share_pct": null,
         "team": "SEA",
         "usage_verified": false
@@ -58458,7 +58416,7 @@
         "id": "2505",
         "injury_status": null,
         "name": "Darren Waller",
-        "ppg": 6.708,
+        "ppg": 6.706,
         "projection_coverage": 1.0,
         "rank": 1,
         "snap_share_pct": 52.7,
@@ -58469,7 +58427,7 @@
         "id": "8111",
         "injury_status": null,
         "name": "Cade Otton",
-        "ppg": 5.06,
+        "ppg": 5.036,
         "projection_coverage": 1.0,
         "rank": 2,
         "snap_share_pct": 93.3,
@@ -58480,7 +58438,7 @@
         "id": "4033",
         "injury_status": "IR",
         "name": "David Njoku",
-        "ppg": 3.312,
+        "ppg": 3.31,
         "projection_coverage": 1.0,
         "rank": 3,
         "snap_share_pct": 38.3,
@@ -58491,7 +58449,7 @@
         "id": "5857",
         "injury_status": null,
         "name": "Noah Fant",
-        "ppg": 2.998,
+        "ppg": 3.012,
         "projection_coverage": 1.0,
         "rank": 4,
         "snap_share_pct": 65.0,
@@ -58502,7 +58460,7 @@
         "id": "6865",
         "injury_status": null,
         "name": "Colby Parkinson",
-        "ppg": 2.966,
+        "ppg": 2.958,
         "projection_coverage": 1.0,
         "rank": 5,
         "snap_share_pct": null,
@@ -58534,23 +58492,12 @@
     ],
     "WR": [
       {
-        "id": "5859",
-        "injury_status": null,
-        "name": "A.J. Brown",
-        "ppg": 7.088,
-        "projection_coverage": 0.8,
-        "rank": 1,
-        "snap_share_pct": 71.3,
-        "team": "NE",
-        "usage_verified": true
-      },
-      {
         "id": "12509",
         "injury_status": "Out",
         "name": "Tre' Harris",
-        "ppg": 6.218,
+        "ppg": 6.216,
         "projection_coverage": 1.0,
-        "rank": 2,
+        "rank": 1,
         "snap_share_pct": 77.3,
         "team": "LAC",
         "usage_verified": true
@@ -58559,9 +58506,9 @@
         "id": "3634",
         "injury_status": null,
         "name": "Kalif Raymond",
-        "ppg": 5.872,
+        "ppg": 5.842,
         "projection_coverage": 1.0,
-        "rank": 3,
+        "rank": 2,
         "snap_share_pct": 65.0,
         "team": "CHI",
         "usage_verified": true
@@ -58570,9 +58517,9 @@
         "id": "13294",
         "injury_status": null,
         "name": "Makai Lemon",
-        "ppg": 5.724,
+        "ppg": 5.722,
         "projection_coverage": 1.0,
-        "rank": 4,
+        "rank": 3,
         "snap_share_pct": 87.7,
         "team": "PHI",
         "usage_verified": true
@@ -58581,9 +58528,9 @@
         "id": "11625",
         "injury_status": null,
         "name": "Adonai Mitchell",
-        "ppg": 5.66,
+        "ppg": 5.656,
         "projection_coverage": 0.8,
-        "rank": 5,
+        "rank": 4,
         "snap_share_pct": 71.3,
         "team": "NYJ",
         "usage_verified": true
@@ -58592,9 +58539,9 @@
         "id": "6819",
         "injury_status": "IR",
         "name": "Michael Pittman Jr.",
-        "ppg": 5.37,
+        "ppg": 5.348,
         "projection_coverage": 1.0,
-        "rank": 6,
+        "rank": 5,
         "snap_share_pct": 61.0,
         "team": "PIT",
         "usage_verified": true
@@ -58603,9 +58550,9 @@
         "id": "8676",
         "injury_status": null,
         "name": "Rashid Shaheed",
-        "ppg": 4.944,
+        "ppg": 4.956,
         "projection_coverage": 1.0,
-        "rank": 7,
+        "rank": 6,
         "snap_share_pct": 48.3,
         "team": "SEA",
         "usage_verified": true
@@ -58614,9 +58561,9 @@
         "id": "13311",
         "injury_status": null,
         "name": "Chris Bell",
-        "ppg": 4.604,
+        "ppg": 4.578,
         "projection_coverage": 1.0,
-        "rank": 8,
+        "rank": 7,
         "snap_share_pct": 65.7,
         "team": "MIA",
         "usage_verified": true
@@ -58625,9 +58572,9 @@
         "id": "13293",
         "injury_status": null,
         "name": "Ja'Kobi Lane",
-        "ppg": 4.186,
+        "ppg": 4.188,
         "projection_coverage": 0.8,
-        "rank": 9,
+        "rank": 8,
         "snap_share_pct": 49.0,
         "team": "BAL",
         "usage_verified": true
@@ -58636,9 +58583,9 @@
         "id": "9754",
         "injury_status": null,
         "name": "Quentin Johnston",
-        "ppg": 4.176,
+        "ppg": 4.174,
         "projection_coverage": 1.0,
-        "rank": 10,
+        "rank": 9,
         "snap_share_pct": 74.7,
         "team": "LAC",
         "usage_verified": true
@@ -58647,40 +58594,51 @@
         "id": "7571",
         "injury_status": null,
         "name": "Rashod Bateman",
-        "ppg": 4.128,
+        "ppg": 4.132,
         "projection_coverage": 0.8,
-        "rank": 11,
+        "rank": 10,
         "snap_share_pct": 83.7,
         "team": "BAL",
         "usage_verified": true
       },
       {
-        "id": "13413",
+        "id": "5859",
         "injury_status": null,
-        "name": "Cyrus Allen",
-        "ppg": 2.378,
-        "projection_coverage": 1.0,
-        "rank": 12,
-        "snap_share_pct": 33.3,
-        "team": "KC",
+        "name": "A.J. Brown",
+        "ppg": 3.73,
+        "projection_coverage": 0.8,
+        "rank": 11,
+        "snap_share_pct": 71.3,
+        "team": "NE",
         "usage_verified": true
       },
       {
         "id": "13320",
         "injury_status": null,
         "name": "Zachariah Branch",
-        "ppg": 2.378,
+        "ppg": 2.388,
         "projection_coverage": 1.0,
-        "rank": 13,
+        "rank": 12,
         "snap_share_pct": 26.0,
         "team": "ATL",
+        "usage_verified": true
+      },
+      {
+        "id": "13413",
+        "injury_status": null,
+        "name": "Cyrus Allen",
+        "ppg": 2.364,
+        "projection_coverage": 1.0,
+        "rank": 13,
+        "snap_share_pct": 33.3,
+        "team": "KC",
         "usage_verified": true
       },
       {
         "id": "7562",
         "injury_status": null,
         "name": "Tutu Atwell",
-        "ppg": 2.066,
+        "ppg": 2.058,
         "projection_coverage": 1.0,
         "rank": 14,
         "snap_share_pct": null,
@@ -58691,7 +58649,7 @@
         "id": "4177",
         "injury_status": "IR",
         "name": "Mack Hollins",
-        "ppg": 2.006,
+        "ppg": 2.014,
         "projection_coverage": 0.8,
         "rank": 15,
         "snap_share_pct": 79.0,
@@ -58710,12 +58668,23 @@
         "usage_verified": true
       },
       {
+        "id": "11630",
+        "injury_status": "IR",
+        "name": "Roman Wilson",
+        "ppg": 1.288,
+        "projection_coverage": 1.0,
+        "rank": 17,
+        "snap_share_pct": 37.3,
+        "team": "PIT",
+        "usage_verified": true
+      },
+      {
         "id": "12542",
         "injury_status": null,
         "name": "Efton Chism III",
-        "ppg": 1.27,
+        "ppg": 1.264,
         "projection_coverage": 1.0,
-        "rank": 17,
+        "rank": 18,
         "snap_share_pct": 33.3,
         "team": "NE",
         "usage_verified": true
@@ -58723,14 +58692,14 @@
     ]
   },
   "position_rankings_method": "Within-position screening by Sleeper published half-PPR PPG (>=70% published week coverage); unadjusted for availability, medical risk or player-specific waiver value.",
-  "projection_as_of": "2026-12-02T08:51:00.597036+00:00",
+  "projection_as_of": "2026-12-03T11:21:43.265075+00:00",
   "projection_opportunity_screen": [
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": "Questionable",
       "name": "Baker Mayfield",
       "position": "QB",
-      "projected_ppg": 14.836,
+      "projected_ppg": 14.62,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 100.0,
       "sleeper_id": "4892",
@@ -58746,7 +58715,7 @@
       "injury_status_from_sleeper": null,
       "name": "J.J. McCarthy",
       "position": "QB",
-      "projected_ppg": 14.146,
+      "projected_ppg": 14.184,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 94.3,
       "sleeper_id": "11565",
@@ -58762,7 +58731,7 @@
       "injury_status_from_sleeper": null,
       "name": "Justin Herbert",
       "position": "QB",
-      "projected_ppg": 13.476,
+      "projected_ppg": 13.502,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 93.0,
       "sleeper_id": "6797",
@@ -58778,7 +58747,7 @@
       "injury_status_from_sleeper": null,
       "name": "Jacoby Brissett",
       "position": "QB",
-      "projected_ppg": 9.554,
+      "projected_ppg": 9.568,
       "projection_week_coverage": 0.8,
       "recent_snap_share_pct": 86.0,
       "sleeper_id": "3257",
@@ -58792,41 +58761,9 @@
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": null,
-      "name": "A.J. Brown",
-      "position": "WR",
-      "projected_ppg": 7.088,
-      "projection_week_coverage": 0.8,
-      "recent_snap_share_pct": 71.3,
-      "sleeper_id": "5859",
-      "snap_trend_last_three_appearances": [
-        76.0,
-        91.0,
-        47.0
-      ],
-      "team": "NE"
-    },
-    {
-      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
-      "injury_status_from_sleeper": null,
-      "name": "Tyrone Tracy Jr.",
-      "position": "RB",
-      "projected_ppg": 6.76,
-      "projection_week_coverage": 1.0,
-      "recent_snap_share_pct": 24.0,
-      "sleeper_id": "11655",
-      "snap_trend_last_three_appearances": [
-        19.0,
-        38.0,
-        15.0
-      ],
-      "team": "NYG"
-    },
-    {
-      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
-      "injury_status_from_sleeper": null,
       "name": "Darren Waller",
       "position": "TE",
-      "projected_ppg": 6.708,
+      "projected_ppg": 6.706,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 52.7,
       "sleeper_id": "2505",
@@ -58842,7 +58779,7 @@
       "injury_status_from_sleeper": "Out",
       "name": "Tre' Harris",
       "position": "WR",
-      "projected_ppg": 6.218,
+      "projected_ppg": 6.216,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 77.3,
       "sleeper_id": "12509",
@@ -58858,7 +58795,7 @@
       "injury_status_from_sleeper": null,
       "name": "Kalif Raymond",
       "position": "WR",
-      "projected_ppg": 5.872,
+      "projected_ppg": 5.842,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 65.0,
       "sleeper_id": "3634",
@@ -58874,7 +58811,7 @@
       "injury_status_from_sleeper": null,
       "name": "Makai Lemon",
       "position": "WR",
-      "projected_ppg": 5.724,
+      "projected_ppg": 5.722,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 87.7,
       "sleeper_id": "13294",
@@ -58890,7 +58827,7 @@
       "injury_status_from_sleeper": null,
       "name": "Adonai Mitchell",
       "position": "WR",
-      "projected_ppg": 5.66,
+      "projected_ppg": 5.656,
       "projection_week_coverage": 0.8,
       "recent_snap_share_pct": 71.3,
       "sleeper_id": "11625",
@@ -58906,7 +58843,7 @@
       "injury_status_from_sleeper": "IR",
       "name": "Michael Pittman Jr.",
       "position": "WR",
-      "projected_ppg": 5.37,
+      "projected_ppg": 5.348,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 61.0,
       "sleeper_id": "6819",
@@ -58922,7 +58859,7 @@
       "injury_status_from_sleeper": null,
       "name": "Cade Otton",
       "position": "TE",
-      "projected_ppg": 5.06,
+      "projected_ppg": 5.036,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 93.3,
       "sleeper_id": "8111",
@@ -58938,7 +58875,7 @@
       "injury_status_from_sleeper": null,
       "name": "Rashid Shaheed",
       "position": "WR",
-      "projected_ppg": 4.944,
+      "projected_ppg": 4.956,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 48.3,
       "sleeper_id": "8676",
@@ -58952,25 +58889,9 @@
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": null,
-      "name": "Chris Bell",
-      "position": "WR",
-      "projected_ppg": 4.604,
-      "projection_week_coverage": 1.0,
-      "recent_snap_share_pct": 65.7,
-      "sleeper_id": "13311",
-      "snap_trend_last_three_appearances": [
-        63.0,
-        63.0,
-        71.0
-      ],
-      "team": "MIA"
-    },
-    {
-      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
-      "injury_status_from_sleeper": null,
       "name": "Keaton Mitchell",
       "position": "RB",
-      "projected_ppg": 4.578,
+      "projected_ppg": 4.582,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 17.0,
       "sleeper_id": "9511",
@@ -58984,9 +58905,25 @@
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": null,
+      "name": "Chris Bell",
+      "position": "WR",
+      "projected_ppg": 4.578,
+      "projection_week_coverage": 1.0,
+      "recent_snap_share_pct": 65.7,
+      "sleeper_id": "13311",
+      "snap_trend_last_three_appearances": [
+        63.0,
+        63.0,
+        71.0
+      ],
+      "team": "MIA"
+    },
+    {
+      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
+      "injury_status_from_sleeper": null,
       "name": "Ja'Kobi Lane",
       "position": "WR",
-      "projected_ppg": 4.186,
+      "projected_ppg": 4.188,
       "projection_week_coverage": 0.8,
       "recent_snap_share_pct": 49.0,
       "sleeper_id": "13293",
@@ -59002,7 +58939,7 @@
       "injury_status_from_sleeper": null,
       "name": "Quentin Johnston",
       "position": "WR",
-      "projected_ppg": 4.176,
+      "projected_ppg": 4.174,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 74.7,
       "sleeper_id": "9754",
@@ -59018,7 +58955,7 @@
       "injury_status_from_sleeper": null,
       "name": "Rashod Bateman",
       "position": "WR",
-      "projected_ppg": 4.128,
+      "projected_ppg": 4.132,
       "projection_week_coverage": 0.8,
       "recent_snap_share_pct": 83.7,
       "sleeper_id": "7571",
@@ -59031,10 +58968,26 @@
     },
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
+      "injury_status_from_sleeper": null,
+      "name": "A.J. Brown",
+      "position": "WR",
+      "projected_ppg": 3.73,
+      "projection_week_coverage": 0.8,
+      "recent_snap_share_pct": 71.3,
+      "sleeper_id": "5859",
+      "snap_trend_last_three_appearances": [
+        76.0,
+        91.0,
+        47.0
+      ],
+      "team": "NE"
+    },
+    {
+      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": "IR",
       "name": "David Njoku",
       "position": "TE",
-      "projected_ppg": 3.312,
+      "projected_ppg": 3.31,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 38.3,
       "sleeper_id": "4033",
@@ -59050,7 +59003,7 @@
       "injury_status_from_sleeper": null,
       "name": "Noah Fant",
       "position": "TE",
-      "projected_ppg": 2.998,
+      "projected_ppg": 3.012,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 65.0,
       "sleeper_id": "5857",
@@ -59066,7 +59019,7 @@
       "injury_status_from_sleeper": null,
       "name": "Devin Singletary",
       "position": "RB",
-      "projected_ppg": 2.998,
+      "projected_ppg": 2.994,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 23.3,
       "sleeper_id": "6130",
@@ -59096,25 +59049,9 @@
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": null,
-      "name": "Cyrus Allen",
-      "position": "WR",
-      "projected_ppg": 2.378,
-      "projection_week_coverage": 1.0,
-      "recent_snap_share_pct": 33.3,
-      "sleeper_id": "13413",
-      "snap_trend_last_three_appearances": [
-        35.0,
-        22.0,
-        43.0
-      ],
-      "team": "KC"
-    },
-    {
-      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
-      "injury_status_from_sleeper": null,
       "name": "Zachariah Branch",
       "position": "WR",
-      "projected_ppg": 2.378,
+      "projected_ppg": 2.388,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 26.0,
       "sleeper_id": "13320",
@@ -59127,10 +59064,26 @@
     },
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
+      "injury_status_from_sleeper": null,
+      "name": "Cyrus Allen",
+      "position": "WR",
+      "projected_ppg": 2.364,
+      "projection_week_coverage": 1.0,
+      "recent_snap_share_pct": 33.3,
+      "sleeper_id": "13413",
+      "snap_trend_last_three_appearances": [
+        35.0,
+        22.0,
+        43.0
+      ],
+      "team": "KC"
+    },
+    {
+      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": "IR",
       "name": "Mack Hollins",
       "position": "WR",
-      "projected_ppg": 2.006,
+      "projected_ppg": 2.014,
       "projection_week_coverage": 0.8,
       "recent_snap_share_pct": 79.0,
       "sleeper_id": "4177",
@@ -59191,10 +59144,26 @@
     },
     {
       "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
+      "injury_status_from_sleeper": "IR",
+      "name": "Roman Wilson",
+      "position": "WR",
+      "projected_ppg": 1.288,
+      "projection_week_coverage": 1.0,
+      "recent_snap_share_pct": 37.3,
+      "sleeper_id": "11630",
+      "snap_trend_last_three_appearances": [
+        33.0,
+        69.0,
+        10.0
+      ],
+      "team": "PIT"
+    },
+    {
+      "caveat": "Watchlist only; position, lineup need, routes, injuries and cost not fully assessed",
       "injury_status_from_sleeper": null,
       "name": "Efton Chism III",
       "position": "WR",
-      "projected_ppg": 1.27,
+      "projected_ppg": 1.264,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 33.3,
       "sleeper_id": "12542",
@@ -59210,7 +59179,7 @@
       "injury_status_from_sleeper": null,
       "name": "Jaleel McLaughlin",
       "position": "RB",
-      "projected_ppg": 0.954,
+      "projected_ppg": 0.956,
       "projection_week_coverage": 1.0,
       "recent_snap_share_pct": 1.3,
       "sleeper_id": "11439",
@@ -59240,8 +59209,8 @@
   ],
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "ranked": false,
-  "sleeper_snapshot_utc": "2026-12-03T11:21:36.807107+00:00",
-  "usage_as_of": "2026-12-03T11:21:41.598872+00:00",
+  "sleeper_snapshot_utc": "2026-12-04T07:48:59.608917+00:00",
+  "usage_as_of": "2026-12-04T07:49:05.915718+00:00",
   "usage_source": "nflverse public 2026 feeds; CC-BY 4.0; https://github.com/nflverse/nflverse-data",
   "warning": "Eligibility, pending claims, games already played and league waivers must be checked in Sleeper before pickup."
 }

@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-03T11:21:36.807107+00:00
+Updated: 2026-12-04T07:48:59.608917+00:00
 League: 1399157532559192064
 NFL week: 13
 
@@ -19,18 +19,16 @@ NFL week: 13
 - Roster 12: Cokerthestroker | 8-4 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 1
-- Roster 2: added none; dropped Devin Singletary
-- lineup_change â roster/transaction 2
-- reserve_change â roster/transaction 2
-- Roster 5: added Keon Coleman, Green Bay Packers; dropped Jacksonville Jaguars
-- lineup_change â roster/transaction 5
-- Roster 11: added Will Shipley; dropped Tutu Atwell
-- lineup_change â roster/transaction 11
-- Transaction 1434056498295607296: free_agent / complete / rosters [5] / adds {'11637': 5} / drops None / FAAB bid None
-- Transaction 1434056366812565504: free_agent / complete / rosters [5] / adds {'GB': 5} / drops {'JAX': 5} / FAAB bid None
-- Transaction 1434016250152894464: free_agent / complete / rosters [2] / adds None / drops {'6130': 2} / FAAB bid None
-- Transaction 1433881358115033088: free_agent / complete / rosters [11] / adds {'11577': 11} / drops {'7562': 11} / FAAB bid None
+- Roster 7: added Tyrone Tracy Jr.; dropped none
+- lineup_change â roster/transaction 7
+- reserve_change â roster/transaction 7
+- Roster 8: added Shedeur Sanders, Drew Stevens; dropped Roman Wilson, Cameron Dicker
+- lineup_change â roster/transaction 8
+- lineup_change â roster/transaction 9
+- lineup_change â roster/transaction 12
+- Transaction 1434351232419397632: free_agent / complete / rosters [7] / adds {'11655': 7} / drops None / FAAB bid None
+- Transaction 1434262531882389504: free_agent / complete / rosters [8] / adds {'12524': 8} / drops {'11630': 8} / FAAB bid None
+- Transaction 1434261741860048896: free_agent / complete / rosters [8] / adds {'13968': 8} / drops {'8259': 8} / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

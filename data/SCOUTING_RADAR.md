@@ -1,14 +1,13 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-03T11:21:41.944695+00:00
-Sleeper snapshot: 2026-12-03T11:21:36.807107+00:00
+Generated: 2026-12-04T07:49:06.326070+00:00
+Sleeper snapshot: 2026-12-04T07:48:59.608917+00:00
 
-Roster change entries: 4. New completed trade entries: 0.
+Roster change entries: 3. New completed trade entries: 0.
 
-- CREAM MACHINE: added none; dropped Devin Singletary
-- CREAM MACHINE: reserve status changed
-- Victorious Secret: added Keon Coleman, Green Bay Packers; dropped Jacksonville Jaguars
-- suck my dickerson: added Will Shipley; dropped Tutu Atwell
+- JA’MARRTRIX: added Tyrone Tracy Jr.; dropped none
+- JA’MARRTRIX: reserve status changed
+- DeeboSix0: added Shedeur Sanders, Drew Stevens; dropped Roman Wilson, Cameron Dicker
 
 ## Limits
 

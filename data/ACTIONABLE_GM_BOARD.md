@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-03T11:21:42.389818+00:00
+Generated: 2026-12-04T07:49:06.722895+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -9,7 +9,6 @@ Generated: 2026-12-03T11:21:42.389818+00:00
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
 | Darren Waller | TE | +0.00 | 2.54 | Michael Mayer | depth candidate |
-| Tyrone Tracy Jr. | RB | +0.00 | 2.33 | Kaelon Black | depth candidate |
 
 ## Trade proposals
 
@@ -19,9 +18,11 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
+- Bryce Young, Chase Brown for DeVonta Smith: Overpays in outgoing assets for a marginal gain
 - C.J. Stroud, Caleb Douglas for Tetairoa McMillan: Overpays in outgoing assets for a marginal gain
 - C.J. Stroud, Pat Bryant for Jordan Love: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud, Caleb Douglas for Brock Purdy: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- C.J. Stroud, Caleb Douglas for Brock Purdy: Too little projected starter benefit for roster disruption; Overpays in outgoing assets for a marginal gain
+- Caleb Douglas for Tucker Kraft: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit
 
 ## Required checks
 
