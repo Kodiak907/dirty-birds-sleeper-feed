@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-04T07:49:06.722895+00:00
+Generated: 2026-12-04T16:54:19.014592+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,7 @@ Generated: 2026-12-04T07:49:06.722895+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Darren Waller | TE | +0.00 | 2.54 | Michael Mayer | depth candidate |
+| Darren Waller | TE | +0.00 | 2.56 | Michael Mayer | depth candidate |
 
 ## Trade proposals
 

@@ -1,13 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-04T07:49:06.326070+00:00
-Sleeper snapshot: 2026-12-04T07:48:59.608917+00:00
+Generated: 2026-12-04T16:54:18.689244+00:00
+Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
 
-Roster change entries: 3. New completed trade entries: 0.
-
-- JA’MARRTRIX: added Tyrone Tracy Jr.; dropped none
-- JA’MARRTRIX: reserve status changed
-- DeeboSix0: added Shedeur Sanders, Drew Stevens; dropped Roman Wilson, Cameron Dicker
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 

@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-04T07:49:11.277166+00:00
-Sleeper snapshot: 2026-12-04T07:48:59.608917+00:00
-nflverse observations: 2026-12-04T07:49:05.915718+00:00; injury feed loaded: True
+Generated: 2026-12-04T16:54:23.000733+00:00
+Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
+nflverse observations: 2026-12-04T16:54:18.156278+00:00; injury feed loaded: True
 
-**New observed changes:** 23. Initial baseline: False.
+**New observed changes:** 2. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,29 +31,8 @@ nflverse observations: 2026-12-04T07:49:05.915718+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Christian McCaffrey** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '13'}
-- **Marvin Harrison Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '13'}
-- **Austin Ekeler** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '13'}
-- **Bijan Robinson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Chuba Hubbard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Courtland Sutton** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **DK Metcalf** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **Darnell Washington** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Darren Waller** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **David Njoku** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **DeVonta Smith** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **Harold Fannin Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **Jake Ferguson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '13'}
-- **Jaylen Warren** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '13'}
-- **Jeremiyah Love** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **Joe Burrow** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Justin Herbert** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Keaton Mitchell** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **Ollie Gordon II** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Pat Freiermuth** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '13'}
-- **Tee Higgins** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **Tony Pollard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '13'}
-- **Zachariah Branch** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
+- **Emmett Johnson** (snap_share_change): Snap share fell 54.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+- **Xavier Worthy** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
 
 ## Guardrails
 

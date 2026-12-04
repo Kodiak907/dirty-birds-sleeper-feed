@@ -1,16 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-04T07:49:06.294501+00:00
-Sleeper snapshot: 2026-12-04T07:48:59.608917+00:00
+Generated: 2026-12-04T16:54:18.662837+00:00
+Sleeper snapshot: 2026-12-04T16:54:12.567301+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1434351232419397632` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
-- **NEW** · transaction `1434262531882389504` · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Shedeur Sanders → DeeboSix0 (#8) | Dropped: Roman Wilson → DeeboSix0 (#8)
-- **NEW** · transaction `1434261741860048896` · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Drew Stevens → DeeboSix0 (#8) | Dropped: Cameron Dicker → DeeboSix0 (#8)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 
