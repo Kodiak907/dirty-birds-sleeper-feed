@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-05T07:30:00.333038+00:00
+Updated: 2026-12-05T17:05:19.273087+00:00
 League: 1399157532559192064
 NFL week: 13
 
@@ -19,8 +19,8 @@ NFL week: 13
 - Roster 12: Cokerthestroker | 8-4 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 1
-- lineup_change â roster/transaction 4
+- Roster 7: added Matt Gay; dropped none
+- Transaction 1434856556297482240: free_agent / complete / rosters [7] / adds {'6083': 7} / drops None / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

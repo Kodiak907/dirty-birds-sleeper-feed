@@ -59,10 +59,9 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Trey Smack | 6.60 | -0.61 | — | — | No modeled flags (not medically cleared) |
-| 2 | Matt Gay | 6.42 | -0.78 | — | — | No modeled flags (not medically cleared) |
-| 3 | Cameron Dicker | 6.06 | -1.14 | — | — | No modeled flags (not medically cleared) |
-| 4 | Chris Boswell | 6.03 | -1.18 | — | — | No modeled flags (not medically cleared) |
-| 5 | Wil Lutz | 5.98 | -1.23 | — | — | No modeled flags (not medically cleared) |
+| 2 | Cameron Dicker | 6.06 | -1.14 | — | — | No modeled flags (not medically cleared) |
+| 3 | Chris Boswell | 6.03 | -1.18 | — | — | No modeled flags (not medically cleared) |
+| 4 | Wil Lutz | 5.98 | -1.23 | — | — | No modeled flags (not medically cleared) |
 
 ## DEF — reference: Minnesota Vikings (7.28 PPG)
 

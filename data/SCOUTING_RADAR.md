@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-05T07:30:05.067031+00:00
-Sleeper snapshot: 2026-12-05T07:30:00.333038+00:00
+Generated: 2026-12-05T17:05:23.109199+00:00
+Sleeper snapshot: 2026-12-05T17:05:19.273087+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- JA’MARRTRIX: added Matt Gay; dropped none
 
 ## Limits
 

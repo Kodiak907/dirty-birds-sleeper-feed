@@ -19075,5 +19075,42 @@
       "SF"
     ],
     "roster_id": 4
+  },
+  {
+    "added": [
+      "6083"
+    ],
+    "detected_at_utc": "2026-12-05T17:05:19.273087+00:00",
+    "dropped": [],
+    "kind": "roster_change",
+    "roster_id": 7
+  },
+  {
+    "detected_at_utc": "2026-12-05T17:05:19.273087+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": {
+        "6083": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "created": 1796458970668,
+      "creator": "1399626237600624640",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 13,
+      "metadata": null,
+      "roster_ids": [
+        7
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796458970668,
+      "transaction_id": "1434856556297482240",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1434856556297482240"
   }
 ]

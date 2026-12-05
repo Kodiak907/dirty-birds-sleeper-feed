@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-05T07:30:05.215673+00:00
-Sleeper snapshot: 2026-12-05T07:30:00.333038+00:00
+Generated: 2026-12-05T17:05:23.251894+00:00
+Sleeper snapshot: 2026-12-05T17:05:19.273087+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -11,7 +11,7 @@ Sleeper snapshot: 2026-12-05T07:30:00.333038+00:00
 | RB | 623 |
 | WR | 1289 |
 | TE | 614 |
-| K | 139 |
+| K | 138 |
 | DEF | 14 |
 
 ## Position-specific projection rankings (screening only)
@@ -70,10 +70,9 @@ Sleeper snapshot: 2026-12-05T07:30:00.333038+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Trey Smack | GB | 6.60 | 100% | — | Not flagged |
-| 2 | Matt Gay | LV | 6.42 | 80% | — | Not flagged |
-| 3 | Cameron Dicker | LAC | 6.06 | 100% | — | Not flagged |
-| 4 | Chris Boswell | PIT | 6.03 | 100% | — | Not flagged |
-| 5 | Wil Lutz | DEN | 5.98 | 100% | — | Not flagged |
+| 2 | Cameron Dicker | LAC | 6.06 | 100% | — | Not flagged |
+| 3 | Chris Boswell | PIT | 6.03 | 100% | — | Not flagged |
+| 4 | Wil Lutz | DEN | 5.98 | 100% | — | Not flagged |
 
 ### DEF
 

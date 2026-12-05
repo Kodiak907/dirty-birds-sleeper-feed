@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-05T07:30:05.368742+00:00
+Generated: 2026-12-05T17:05:23.540338+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **133.40**. Weeks with partial projections and injury status require manual verification.
@@ -59,10 +59,9 @@ Baseline illustrative optimal PPG: **133.40**. Weeks with partial projections an
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
 | 1 | Trey Smack | 6.60 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +1.18 | No sourced usage |
-| 2 | Matt Gay | 6.42 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +1.01 | No sourced usage; Partial projection coverage |
-| 3 | Cameron Dicker | 6.06 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.65 | No sourced usage |
-| 4 | Chris Boswell | 6.03 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.61 | No sourced usage |
-| 5 | Wil Lutz | 5.98 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.56 | No sourced usage |
+| 2 | Cameron Dicker | 6.06 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.65 | No sourced usage |
+| 3 | Chris Boswell | 6.03 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.61 | No sourced usage |
+| 4 | Wil Lutz | 5.98 | Bench-depth scenario: Marvin Harrison Jr. | +0.00 | +0.56 | No sourced usage |
 
 ## DEF
 

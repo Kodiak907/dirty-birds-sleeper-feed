@@ -25,7 +25,7 @@
       "ppg": 2.904
     }
   },
-  "generated_at_utc": "2026-12-05T07:30:05.305980+00:00",
+  "generated_at_utc": "2026-12-05T17:05:23.419427+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -294,28 +294,6 @@
         "screen_only": true,
         "sleeper_id": "13545",
         "team": "GB"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.8,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "Matt Gay",
-        "ppg": 6.42,
-        "replacement_reference": {
-          "name": "Will Reichard",
-          "ppg": 7.204
-        },
-        "same_position_uplift_ppg": -0.78,
-        "screen_only": true,
-        "sleeper_id": "6083",
-        "team": "LV"
       },
       {
         "audit": {
@@ -1299,5 +1277,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-05T07:30:00.333038+00:00"
+  "snapshot_utc": "2026-12-05T17:05:19.273087+00:00"
 }
