@@ -1,13 +1,13 @@
 # Dirty Birds — Phase VIII Conditional Championship Simulator
 
-Generated: 2026-12-04T22:42:01.833061+00:00 | Live league week: 13
+Generated: 2026-12-05T22:27:14.056448+00:00 | Live league week: 13
 
 **Not actual playoff qualification odds.** This assumes the league's current top six teams become the playoff seeds.
 It also assumes a 6-team Week 15–17 bracket, two byes, and weekly score volatility of 22% (minimum 8 points).
 
 | Seed | Team | Current record | Week 15 forecast | Week 16 | Week 17 | Conditional title chance |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | suck my dickerson (roster 11) | 9-3 | 123.2 | 125.6 | 121.5 | 20.4% |
+| 1 | suck my dickerson (roster 11) | 9-3 | 123.3 | 125.7 | 121.5 | 20.4% |
 | 2 | DeeboSix0 (roster 8) | 9-3 | 119.3 | 114.8 | 116.7 | 14.2% |
 | 3 | Cokerthestroker (roster 12) | 8-4 | 113.5 | 116.7 | 118.8 | 5.6% |
 | 4 | kfsn (roster 6) | 8-4 | 125.6 | 133.2 | 131.6 | 14.8% |
