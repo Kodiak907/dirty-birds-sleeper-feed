@@ -1,11 +1,11 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-05T17:05:28.416046+00:00",
-  "candidates_evaluated": 51792,
-  "market_matched": 4699,
+  "generated_at_utc": "2026-12-05T23:11:10.111367+00:00",
+  "candidates_evaluated": 50856,
+  "market_matched": 4666,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-05T17:05:24.105652+00:00",
+  "market_as_of": "2026-12-05T21:55:36.420911+00:00",
   "projection_as_of": "2026-12-05T17:05:24.697170+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
@@ -94,9 +94,9 @@
       ],
       "receive": [
         {
-          "id": "5012",
-          "name": "Mark Andrews",
-          "pos": "TE"
+          "id": "4663",
+          "name": "Austin Ekeler",
+          "pos": "RB"
         },
         {
           "id": "6804",
@@ -106,47 +106,11 @@
       ],
       "our_gain": 1.64,
       "their_gain": 1.33,
-      "market_paid_received_ratio": 0.991,
+      "market_paid_received_ratio": 1.082,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.41,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 10,
-      "opponent_name": "EmanAndYoMomma",
-      "give": [
-        {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "pos": "WR"
-        },
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "1479",
-          "name": "Keenan Allen",
-          "pos": "WR"
-        },
-        {
-          "id": "6804",
-          "name": "Jordan Love",
-          "pos": "QB"
-        }
-      ],
-      "our_gain": 1.64,
-      "their_gain": 1.33,
-      "market_paid_received_ratio": 0.985,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.394,
+      "score": 2.192,
       "not_an_approved_offer": true
     },
     {

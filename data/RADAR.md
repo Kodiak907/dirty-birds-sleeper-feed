@@ -1,17 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-05T17:05:23.067737+00:00
-Sleeper snapshot: 2026-12-05T17:05:19.273087+00:00
+Generated: 2026-12-05T23:11:06.657112+00:00
+Sleeper snapshot: 2026-12-05T23:10:59.434197+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
 **1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1434856556297482240` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7)
+- **NEW** · transaction `1435069618166173696` · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Dropped: Darnell Washington → DeeboSix0 (#8)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-05T23:11:06.657112+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Dropped: Darnell Washington → DeeboSix0 (#8)
 - 2026-12-05T17:05:23.067737+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7)
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
@@ -36,7 +37,6 @@ League: 1399157532559192064
 - 2026-11-29T22:51:15.575533+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Michael Pittman Jr. → Dirty Birds (#1)
 - 2026-11-29T22:51:15.575533+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: James Conner → Dirty Birds (#1)
 - 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Josh Cameron → BigOlBoyle (#3)
-- 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Kimani Vidal → BigOlBoyle (#3)
 
 ## Important limits
 

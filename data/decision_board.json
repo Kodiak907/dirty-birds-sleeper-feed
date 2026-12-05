@@ -10,11 +10,11 @@
     },
     "QB": {
       "name": "Bryce Young",
-      "ppg": 16.226
+      "ppg": 16.22
     },
     "RB": {
       "name": "Kaelon Black",
-      "ppg": 4.514
+      "ppg": 4.512
     },
     "TE": {
       "name": "Michael Mayer",
@@ -25,7 +25,7 @@
       "ppg": 2.904
     }
   },
-  "generated_at_utc": "2026-12-05T17:05:23.419427+00:00",
+  "generated_at_utc": "2026-12-05T23:11:07.012845+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -63,12 +63,12 @@
           "targets_per_game": null
         },
         "name": "Jacksonville Jaguars",
-        "ppg": 6.4,
+        "ppg": 6.39,
         "replacement_reference": {
           "name": "Minnesota Vikings",
           "ppg": 7.284
         },
-        "same_position_uplift_ppg": -0.88,
+        "same_position_uplift_ppg": -0.89,
         "screen_only": true,
         "sleeper_id": "JAX",
         "team": "JAX"
@@ -329,12 +329,12 @@
           "targets_per_game": null
         },
         "name": "Chris Boswell",
-        "ppg": 6.03,
+        "ppg": 6.01,
         "replacement_reference": {
           "name": "Will Reichard",
           "ppg": 7.204
         },
-        "same_position_uplift_ppg": -1.18,
+        "same_position_uplift_ppg": -1.19,
         "screen_only": true,
         "sleeper_id": "1945",
         "team": "PIT"
@@ -380,12 +380,12 @@
           "targets_per_game": 0.0
         },
         "name": "Baker Mayfield",
-        "ppg": 14.66,
+        "ppg": 14.64,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 16.226
+          "ppg": 16.22
         },
-        "same_position_uplift_ppg": -1.56,
+        "same_position_uplift_ppg": -1.58,
         "screen_only": true,
         "sleeper_id": "4892",
         "team": "TB"
@@ -405,12 +405,12 @@
           "targets_per_game": 0.0
         },
         "name": "J.J. McCarthy",
-        "ppg": 14.38,
+        "ppg": 14.39,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 16.226
+          "ppg": 16.22
         },
-        "same_position_uplift_ppg": -1.85,
+        "same_position_uplift_ppg": -1.83,
         "screen_only": true,
         "sleeper_id": "11565",
         "team": "NYG"
@@ -437,9 +437,9 @@
         "ppg": 13.6,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 16.226
+          "ppg": 16.22
         },
-        "same_position_uplift_ppg": -2.63,
+        "same_position_uplift_ppg": -2.62,
         "screen_only": true,
         "sleeper_id": "6797",
         "team": "LAC"
@@ -459,12 +459,12 @@
           "targets_per_game": 0.0
         },
         "name": "Jacoby Brissett",
-        "ppg": 9.57,
+        "ppg": 9.55,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 16.226
+          "ppg": 16.22
         },
-        "same_position_uplift_ppg": -6.66,
+        "same_position_uplift_ppg": -6.67,
         "screen_only": true,
         "sleeper_id": "3257",
         "team": "ARI"
@@ -489,7 +489,7 @@
         "ppg": 4.6,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.514
+          "ppg": 4.512
         },
         "same_position_uplift_ppg": 0.09,
         "screen_only": true,
@@ -511,7 +511,7 @@
         "ppg": 3.62,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.514
+          "ppg": 4.512
         },
         "same_position_uplift_ppg": -0.9,
         "screen_only": true,
@@ -541,7 +541,7 @@
         "ppg": 2.38,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.514
+          "ppg": 4.512
         },
         "same_position_uplift_ppg": -2.13,
         "screen_only": true,
@@ -570,9 +570,9 @@
         "ppg": 1.53,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.514
+          "ppg": 4.512
         },
-        "same_position_uplift_ppg": -2.99,
+        "same_position_uplift_ppg": -2.98,
         "screen_only": true,
         "sleeper_id": "11581",
         "team": "GB"
@@ -592,7 +592,7 @@
         "ppg": 0.96,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.514
+          "ppg": 4.512
         },
         "same_position_uplift_ppg": -3.56,
         "screen_only": true,
@@ -618,7 +618,7 @@
         "ppg": 0.32,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.514
+          "ppg": 4.512
         },
         "same_position_uplift_ppg": -4.19,
         "screen_only": true,
@@ -642,12 +642,12 @@
           "targets_per_game": 3.33
         },
         "name": "Darren Waller",
-        "ppg": 6.72,
+        "ppg": 6.7,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 4.164
         },
-        "same_position_uplift_ppg": 2.56,
+        "same_position_uplift_ppg": 2.54,
         "screen_only": true,
         "sleeper_id": "2505",
         "team": "CAR"
@@ -667,15 +667,40 @@
           "targets_per_game": 6.33
         },
         "name": "Cade Otton",
-        "ppg": 5.06,
+        "ppg": 5.05,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 4.164
         },
-        "same_position_uplift_ppg": 0.9,
+        "same_position_uplift_ppg": 0.89,
         "screen_only": true,
         "sleeper_id": "8111",
         "team": "TB"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "week": "13"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 61.3,
+          "snap_trend_3_appearances_pp": 28.0,
+          "targets_per_game": 3.67
+        },
+        "name": "Darnell Washington",
+        "ppg": 4.2,
+        "replacement_reference": {
+          "name": "Michael Mayer",
+          "ppg": 4.164
+        },
+        "same_position_uplift_ppg": 0.04,
+        "screen_only": true,
+        "sleeper_id": "9479",
+        "team": "PIT"
       },
       {
         "audit": {
@@ -748,7 +773,7 @@
           "targets_per_game": null
         },
         "name": "Colby Parkinson",
-        "ppg": 2.96,
+        "ppg": 2.97,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 4.164
@@ -770,12 +795,12 @@
           "targets_per_game": 2.0
         },
         "name": "Zach Ertz",
-        "ppg": 1.98,
+        "ppg": 2.34,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 4.164
         },
-        "same_position_uplift_ppg": -2.19,
+        "same_position_uplift_ppg": -1.82,
         "screen_only": true,
         "sleeper_id": "1339",
         "team": "PHI"
@@ -800,7 +825,7 @@
           "name": "Michael Mayer",
           "ppg": 4.164
         },
-        "same_position_uplift_ppg": -3.48,
+        "same_position_uplift_ppg": -3.49,
         "screen_only": true,
         "sleeper_id": "11593",
         "team": "DAL"
@@ -849,12 +874,12 @@
           "targets_per_game": 5.33
         },
         "name": "Kalif Raymond",
-        "ppg": 5.83,
+        "ppg": 5.81,
         "replacement_reference": {
           "name": "Antonio Williams",
           "ppg": 2.904
         },
-        "same_position_uplift_ppg": 2.93,
+        "same_position_uplift_ppg": 2.91,
         "screen_only": true,
         "sleeper_id": "3634",
         "team": "CHI"
@@ -871,12 +896,12 @@
           "targets_per_game": 6.0
         },
         "name": "Makai Lemon",
-        "ppg": 5.73,
+        "ppg": 5.71,
         "replacement_reference": {
           "name": "Antonio Williams",
           "ppg": 2.904
         },
-        "same_position_uplift_ppg": 2.83,
+        "same_position_uplift_ppg": 2.81,
         "screen_only": true,
         "sleeper_id": "13294",
         "team": "PHI"
@@ -900,12 +925,12 @@
           "targets_per_game": 5.0
         },
         "name": "Adonai Mitchell",
-        "ppg": 5.67,
+        "ppg": 5.66,
         "replacement_reference": {
           "name": "Antonio Williams",
           "ppg": 2.904
         },
-        "same_position_uplift_ppg": 2.76,
+        "same_position_uplift_ppg": 2.75,
         "screen_only": true,
         "sleeper_id": "11625",
         "team": "NYJ"
@@ -925,7 +950,7 @@
           "targets_per_game": null
         },
         "name": "Michael Pittman Jr.",
-        "ppg": 5.34,
+        "ppg": 5.33,
         "replacement_reference": {
           "name": "Antonio Williams",
           "ppg": 2.904
@@ -950,7 +975,7 @@
           "targets_per_game": 2.0
         },
         "name": "Rashid Shaheed",
-        "ppg": 4.91,
+        "ppg": 4.9,
         "replacement_reference": {
           "name": "Antonio Williams",
           "ppg": 2.904
@@ -980,7 +1005,7 @@
           "name": "Antonio Williams",
           "ppg": 2.904
         },
-        "same_position_uplift_ppg": 1.67,
+        "same_position_uplift_ppg": 1.66,
         "screen_only": true,
         "sleeper_id": "13311",
         "team": "MIA"
@@ -1029,7 +1054,7 @@
           "targets_per_game": 4.0
         },
         "name": "Ja'Kobi Lane",
-        "ppg": 4.19,
+        "ppg": 4.18,
         "replacement_reference": {
           "name": "Antonio Williams",
           "ppg": 2.904
@@ -1059,7 +1084,7 @@
           "name": "Antonio Williams",
           "ppg": 2.904
         },
-        "same_position_uplift_ppg": 1.23,
+        "same_position_uplift_ppg": 1.22,
         "screen_only": true,
         "sleeper_id": "7571",
         "team": "BAL"
@@ -1142,7 +1167,7 @@
           "name": "Antonio Williams",
           "ppg": 2.904
         },
-        "same_position_uplift_ppg": -0.54,
+        "same_position_uplift_ppg": -0.53,
         "screen_only": true,
         "sleeper_id": "13413",
         "team": "KC"
@@ -1217,7 +1242,7 @@
           "name": "Antonio Williams",
           "ppg": 2.904
         },
-        "same_position_uplift_ppg": -1.03,
+        "same_position_uplift_ppg": -1.02,
         "screen_only": true,
         "sleeper_id": "13264",
         "team": "CIN"
@@ -1277,5 +1302,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-05T17:05:19.273087+00:00"
+  "snapshot_utc": "2026-12-05T23:10:59.434197+00:00"
 }
