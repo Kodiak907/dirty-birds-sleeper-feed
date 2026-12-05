@@ -1,19 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-04T23:50:02.292694+00:00
-Sleeper snapshot: 2026-12-04T23:49:57.277281+00:00
+Generated: 2026-12-05T07:30:05.043197+00:00
+Sleeper snapshot: 2026-12-05T07:30:00.333038+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**6 transaction changes:** 4 completed, 0 pending/processing, 2 failed.
-
-- **NEW** · transaction `1434694292227489792` · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Dropped: Deshaun Watson → DANGER CLOSE  (#4)
-- **NEW** · transaction `1434694068968894464` · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Kyle Juszczyk → DANGER CLOSE  (#4)
-- **NEW** · transaction `1434693048075300864` · WAIVER · COMPLETE · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $40
-- **NEW** · transaction `1434692726040821760` · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Chase McLaughlin → kfsn (#6)
-- **NEW** · transaction `1434661134828322816` · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
-- **NEW** · transaction `1434660955601526784` · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

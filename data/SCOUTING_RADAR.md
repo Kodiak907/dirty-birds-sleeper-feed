@@ -1,13 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-04T23:50:02.326313+00:00
-Sleeper snapshot: 2026-12-04T23:49:57.277281+00:00
+Generated: 2026-12-05T07:30:05.067031+00:00
+Sleeper snapshot: 2026-12-05T07:30:00.333038+00:00
 
-Roster change entries: 3. New completed trade entries: 0.
-
-- DANGER CLOSE: added Kyle Juszczyk, Devin Singletary; dropped Deshaun Watson
-- DANGER CLOSE: reserve status changed
-- kfsn: added Chase McLaughlin; dropped none
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
