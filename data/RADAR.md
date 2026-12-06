@@ -1,15 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-06T22:28:04.360873+00:00
-Sleeper snapshot: 2026-12-06T22:27:54.376230+00:00
+Generated: 2026-12-06T23:15:30.089743+00:00
+Sleeper snapshot: 2026-12-06T23:15:25.742714+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**2 transaction changes:** 2 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1435407551251361792` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Emanuel Wilson → Shameless Shoebills (#1)
-- **NEW** · transaction `1435407478627000320` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Antonio Williams → Shameless Shoebills (#1)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 
