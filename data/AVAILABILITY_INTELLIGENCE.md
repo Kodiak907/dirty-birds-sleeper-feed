@@ -1,8 +1,8 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-06T16:59:53.809112+00:00
-Sleeper snapshot: 2026-12-06T16:59:45.231276+00:00
-nflverse observations: 2026-12-06T16:59:48.997623+00:00; injury feed loaded: True
+Generated: 2026-12-06T22:28:10.532527+00:00
+Sleeper snapshot: 2026-12-06T22:27:54.376230+00:00
+nflverse observations: 2026-12-06T22:28:03.831593+00:00; injury feed loaded: True
 
 **New observed changes:** 0. Initial baseline: False.
 
@@ -10,11 +10,11 @@ nflverse observations: 2026-12-06T16:59:48.997623+00:00; injury feed loaded: Tru
 
 | Player | Sleeper injury tag | Official report observation | Snap % (last 3 appearances) | Notes |
 |---|---|---|---:|---|
+| Emanuel Wilson | No tag | Week 1 observation: Full Participation in Practice | 26.7% | Verify current status before kickoff |
 | Marvin Harrison Jr. | No tag | Week 13 observation: Questionable, Full Participation in Practice, Hamstring | 45.0% | Verify current status before kickoff |
 | Will Reichard | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 | Pat Bryant | IR | Week 12 observation: Full Participation in Practice | 60.7% | Verify official NFL roster and game status before lineup decisions |
 | Caleb Douglas | No tag | Week 11 observation: Full Participation in Practice | 81.7% | Verify current status before kickoff |
-| Antonio Williams | No tag | Week 13 observation: Out, Did Not Participate In Practice, Knee | 80.0% | Verify current status before kickoff |
 | Jonah Coleman | IR | Week 7 observation: Questionable, Full Participation in Practice, Ankle | 76.0% | Verify official NFL roster and game status before lineup decisions |
 | Kaelon Black | No tag | Week 6 observation: Did Not Participate In Practice | 28.7% | Verify current status before kickoff |
 | Christian McCaffrey | No tag | Week 13 observation: Full Participation in Practice | 69.7% | Verify current status before kickoff |

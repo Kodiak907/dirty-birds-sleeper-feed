@@ -1,42 +1,42 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-06T16:59:53.370140+00:00 | Forecast as of: 2026-12-06T07:18:09.947126+00:00
+Generated: 2026-12-06T22:28:09.588188+00:00 | Forecast as of: 2026-12-06T22:28:05.997422+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 13
 
-**Projected optimal score:** 136.77
+**Projected optimal score:** 137.64
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | PIT | 16.82 |
-| Christian McCaffrey | RB | NYG | 19.19 |
-| Jonah Coleman | RB | MIA | 16.42 |
-| Jaxon Smith-Njigba | WR | DAL | 23.01 |
-| Amon-Ra St. Brown | WR | ATL | 17.32 |
-| Isaiah Likely | TE | SF | 11.51 |
-| Will Reichard | K | CAR | 7.51 |
-| Minnesota Vikings | DEF | CAR | 7.78 |
-| Chase Brown | RB | CLE | 10.14 |
-| Pat Bryant | WR | MIA | 7.07 |
+| C.J. Stroud | QB | PIT | 16.76 |
+| Christian McCaffrey | RB | NYG | 19.06 |
+| Jonah Coleman | RB | MIA | 16.60 |
+| Jaxon Smith-Njigba | WR | DAL | 23.06 |
+| Amon-Ra St. Brown | WR | ATL | 17.64 |
+| Isaiah Likely | TE | SF | 11.57 |
+| Will Reichard | K | CAR | 7.50 |
+| Minnesota Vikings | DEF | CAR | 7.76 |
+| Chase Brown | RB | CLE | 10.46 |
+| Pat Bryant | WR | MIA | 7.23 |
 
 ## Week 14
 
-**Projected optimal score:** 127.57
+**Projected optimal score:** 127.09
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | WAS | 19.13 |
+| C.J. Stroud | QB | WAS | 19.15 |
 | Christian McCaffrey | RB | LA | 16.56 |
-| Jonah Coleman | RB | NYJ | 12.50 |
-| Jaxon Smith-Njigba | WR | NYG | 20.08 |
-| Amon-Ra St. Brown | WR | TEN | 19.04 |
-| Isaiah Likely | TE | SEA | 9.44 |
-| Will Reichard | K | NE | 6.70 |
-| Minnesota Vikings | DEF | NE | 7.25 |
-| Chase Brown | RB | KC | 8.80 |
-| Caleb Douglas | WR | CHI | 8.07 |
+| Jonah Coleman | RB | NYJ | 12.55 |
+| Jaxon Smith-Njigba | WR | NYG | 20.21 |
+| Amon-Ra St. Brown | WR | TEN | 17.32 |
+| Isaiah Likely | TE | SEA | 9.48 |
+| Will Reichard | K | NE | 7.09 |
+| Minnesota Vikings | DEF | NE | 7.70 |
+| Chase Brown | RB | KC | 8.74 |
+| Caleb Douglas | WR | CHI | 8.29 |
 
 ## Week 15 (playoffs)
 

@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-06T16:59:45.231276+00:00
+Updated: 2026-12-06T22:27:54.376230+00:00
 League: 1399157532559192064
 NFL week: 13
 
@@ -19,7 +19,9 @@ NFL week: 13
 - Roster 12: Cokerthestroker | 8-4 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 5
+- Roster 1: added Emanuel Wilson; dropped Antonio Williams
+- Transaction 1435407551251361792: free_agent / complete / rosters [1] / adds {'11435': 1} / drops None / FAAB bid None
+- Transaction 1435407478627000320: free_agent / complete / rosters [1] / adds None / drops {'13301': 1} / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

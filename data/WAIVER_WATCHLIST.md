@@ -1,15 +1,15 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-06T16:59:49.528842+00:00
-Sleeper snapshot: 2026-12-06T16:59:45.231276+00:00
+Generated: 2026-12-06T22:28:04.540073+00:00
+Sleeper snapshot: 2026-12-06T22:27:54.376230+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
 | QB | 327 |
-| RB | 623 |
-| WR | 1289 |
+| RB | 622 |
+| WR | 1290 |
 | TE | 615 |
 | K | 138 |
 | DEF | 14 |
@@ -30,12 +30,11 @@ Sleeper snapshot: 2026-12-06T16:59:45.231276+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Keaton Mitchell | LAC | 4.61 | 100% | 17.0% | Not flagged |
-| 2 | Emanuel Wilson | SEA | 3.75 | 100% | 26.7% | Not flagged |
-| 3 | Audric Estime | CLE | 3.62 | 100% | 30.0% | Not flagged |
-| 4 | Tank Bigsby | PHI | 2.90 | 100% | 28.7% | IR |
-| 5 | MarShawn Lloyd | GB | 1.53 | 100% | 16.0% | Not flagged |
-| 6 | Jaleel McLaughlin | CLE | 0.96 | 100% | 1.3% | Not flagged |
-| 7 | Robert Henry Jr. | SEA | 0.17 | 100% | — | Not flagged |
+| 2 | Audric Estime | CLE | 3.62 | 100% | 30.0% | Not flagged |
+| 3 | Tank Bigsby | PHI | 2.90 | 100% | 28.7% | IR |
+| 4 | MarShawn Lloyd | GB | 1.53 | 100% | 16.0% | Not flagged |
+| 5 | Jaleel McLaughlin | CLE | 0.96 | 100% | 1.3% | Not flagged |
+| 6 | Robert Henry Jr. | SEA | 0.17 | 100% | — | Not flagged |
 
 ### WR
 
@@ -119,7 +118,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Darnell Washington | TE | PIT | 4.20 | 61.3% |
 | Ja'Kobi Lane | WR | BAL | 4.18 | 49.0% |
 | Rashod Bateman | WR | BAL | 4.13 | 83.7% |
-| Emanuel Wilson | RB | SEA | 3.75 | 26.7% |
+| A.J. Brown | WR | NE | 3.73 | 71.3% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 

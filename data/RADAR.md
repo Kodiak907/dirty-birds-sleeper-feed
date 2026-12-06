@@ -1,15 +1,20 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-06T16:59:49.381328+00:00
-Sleeper snapshot: 2026-12-06T16:59:45.231276+00:00
+Generated: 2026-12-06T22:28:04.360873+00:00
+Sleeper snapshot: 2026-12-06T22:27:54.376230+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**2 transaction changes:** 2 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1435407551251361792` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Emanuel Wilson → Shameless Shoebills (#1)
+- **NEW** · transaction `1435407478627000320` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Antonio Williams → Shameless Shoebills (#1)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-06T22:28:04.360873+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Antonio Williams → Shameless Shoebills (#1)
+- 2026-12-06T22:28:04.360873+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Emanuel Wilson → Shameless Shoebills (#1)
 - 2026-12-05T23:11:06.657112+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Dropped: Darnell Washington → DeeboSix0 (#8)
 - 2026-12-05T17:05:23.067737+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7)
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
@@ -33,8 +38,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-02T08:50:59.198912+00:00 · new_transaction · WAIVER · COMPLETE · BigOlBoyle (#3) | Added: Justice Hill → BigOlBoyle (#3) | FAAB bid: $0
 - 2026-11-29T23:59:54.578822+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Added: Michael Mayer → Dirty Birds (#1) | Dropped: Brevyn Spann-Ford → Dirty Birds (#1)
 - 2026-11-29T22:51:15.575533+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Michael Pittman Jr. → Dirty Birds (#1)
-- 2026-11-29T22:51:15.575533+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: James Conner → Dirty Birds (#1)
-- 2026-11-29T17:42:18.341425+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Josh Cameron → BigOlBoyle (#3)
 
 ## Important limits
 

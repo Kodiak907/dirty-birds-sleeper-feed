@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-06T16:59:49.419642+00:00
-Sleeper snapshot: 2026-12-06T16:59:45.231276+00:00
+Generated: 2026-12-06T22:28:04.400561+00:00
+Sleeper snapshot: 2026-12-06T22:27:54.376230+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- Shameless Shoebills: added Emanuel Wilson; dropped Antonio Williams
 
 ## Limits
 

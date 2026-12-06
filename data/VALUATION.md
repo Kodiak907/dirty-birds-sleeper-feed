@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-06T16:59:49.472198+00:00
-Sleeper snapshot: 2026-12-06T16:59:45.231276+00:00
+Generated: 2026-12-06T22:28:04.467967+00:00
+Sleeper snapshot: 2026-12-06T22:27:54.376230+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -23,8 +23,8 @@ The points below average actual fantasy scoring over completed Weeks 1–12, wit
 | Jonah Coleman | RB | 100.50 | 8.38 | 6/12 |
 | Minnesota Vikings | DEF | 100.00 | 8.33 | 8/12 |
 | Will Reichard | K | 75.00 | 6.25 | 7/12 |
+| Emanuel Wilson | RB | 62.30 | 5.19 | 5/12 |
 | Kaelon Black | RB | 52.40 | 4.37 | 11/12 |
-| Antonio Williams | WR | 45.00 | 3.75 | 5/12 |
 | Michael Mayer | TE | 42.80 | 3.57 | 7/12 |
 | Caleb Douglas | WR | 35.30 | 2.94 | 5/12 |
 | Marvin Harrison Jr. | WR | 32.00 | 2.67 | 6/12 |
@@ -37,7 +37,7 @@ Illustrative lineup using best season-to-date averages, not an achievable or rec
 
 | Team | Record | Historical optimal average | Completed trades |
 |---|---|---:|---:|
-| Shameless Shoebills | 7-5 | 119.96 | 15 |
+| Shameless Shoebills | 7-5 | 120.78 | 15 |
 | suck my dickerson | 9-3 | 111.98 | 1 |
 | Victorious Secret | 6-6 | 110.37 | 5 |
 | kfsn | 8-4 | 108.98 | 2 |

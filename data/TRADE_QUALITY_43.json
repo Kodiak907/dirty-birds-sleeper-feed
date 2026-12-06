@@ -1,12 +1,12 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-06T16:59:52.774468+00:00",
+  "generated_at_utc": "2026-12-06T22:28:08.814671+00:00",
   "candidates_evaluated": 49998,
-  "market_matched": 4581,
+  "market_matched": 4563,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-06T16:59:50.017320+00:00",
-  "projection_as_of": "2026-12-06T07:18:09.947126+00:00",
+  "market_as_of": "2026-12-06T21:55:07.492567+00:00",
+  "projection_as_of": "2026-12-06T22:28:05.997422+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
   "qualified": [
@@ -32,13 +32,13 @@
           "pos": "WR"
         }
       ],
-      "our_gain": 1.67,
-      "their_gain": 2.41,
+      "our_gain": 1.68,
+      "their_gain": 2.46,
       "market_paid_received_ratio": 0.977,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": "Tre Tucker",
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.048,
+      "score": 3.088,
       "not_an_approved_offer": true
     },
     {
@@ -68,13 +68,13 @@
           "pos": "TE"
         }
       ],
-      "our_gain": 1.67,
-      "their_gain": 2.41,
-      "market_paid_received_ratio": 0.958,
+      "our_gain": 1.68,
+      "their_gain": 2.46,
+      "market_paid_received_ratio": 0.959,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.989,
+      "score": 3.033,
       "not_an_approved_offer": true
     },
     {
@@ -104,13 +104,13 @@
           "pos": "QB"
         }
       ],
-      "our_gain": 1.63,
-      "their_gain": 1.33,
+      "our_gain": 1.82,
+      "their_gain": 1.36,
       "market_paid_received_ratio": 1.025,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.352,
+      "score": 2.56,
       "not_an_approved_offer": true
     },
     {
@@ -140,13 +140,13 @@
           "pos": "QB"
         }
       ],
-      "our_gain": 1.63,
-      "their_gain": 1.33,
+      "our_gain": 1.82,
+      "their_gain": 1.36,
       "market_paid_received_ratio": 1.028,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.344,
+      "score": 2.552,
       "not_an_approved_offer": true
     },
     {
@@ -176,49 +176,13 @@
           "pos": "TE"
         }
       ],
-      "our_gain": 1.74,
-      "their_gain": 0.78,
+      "our_gain": 1.71,
+      "their_gain": 0.73,
       "market_paid_received_ratio": 0.967,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.11,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 5,
-      "opponent_name": "    Victorious Secret",
-      "give": [
-        {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "pos": "WR"
-        },
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "11584",
-          "name": "Bucky Irving",
-          "pos": "RB"
-        },
-        {
-          "id": "4046",
-          "name": "Patrick Mahomes",
-          "pos": "QB"
-        }
-      ],
-      "our_gain": 1.53,
-      "their_gain": 0.5,
-      "market_paid_received_ratio": 0.94,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 1.651,
+      "score": 2.05,
       "not_an_approved_offer": true
     }
   ],
