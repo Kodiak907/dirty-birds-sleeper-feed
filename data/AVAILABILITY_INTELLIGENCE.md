@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-05T23:11:11.738975+00:00
-Sleeper snapshot: 2026-12-05T23:10:59.434197+00:00
-nflverse observations: 2026-12-05T23:11:06.186926+00:00; injury feed loaded: True
+Generated: 2026-12-06T07:18:13.845989+00:00
+Sleeper snapshot: 2026-12-06T07:18:04.023935+00:00
+nflverse observations: 2026-12-06T07:18:08.575071+00:00; injury feed loaded: True
 
-**New observed changes:** 0. Initial baseline: False.
+**New observed changes:** 4. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,8 +31,10 @@ nflverse observations: 2026-12-05T23:11:06.186926+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
-
+- **Cooper Kupp** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
+- **Harold Fannin Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
+- **Jadarian Price** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Knee', 'report_status': 'Out', 'week': '13'}
+- **Jake Ferguson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Knee', 'report_secondary_injury': 'Ankle', 'report_status': 'Out', 'week': '13'}
 
 ## Guardrails
 

@@ -1,12 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-05T23:11:06.695959+00:00
-Sleeper snapshot: 2026-12-05T23:10:59.434197+00:00
+Generated: 2026-12-06T07:18:08.994370+00:00
+Sleeper snapshot: 2026-12-06T07:18:04.023935+00:00
 
-Roster change entries: 2. New completed trade entries: 0.
-
-- DeeboSix0: added none; dropped Darnell Washington
-- DeeboSix0: reserve status changed
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 

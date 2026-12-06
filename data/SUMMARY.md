@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-05T23:10:59.434197+00:00
+Updated: 2026-12-06T07:18:04.023935+00:00
 League: 1399157532559192064
 NFL week: 13
 
@@ -19,10 +19,7 @@ NFL week: 13
 - Roster 12: Cokerthestroker | 8-4 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 1
-- Roster 8: added none; dropped Darnell Washington
-- reserve_change â roster/transaction 8
-- Transaction 1435069618166173696: free_agent / complete / rosters [8] / adds None / drops {'9479': 8} / FAAB bid None
+No changes versus previous captured snapshot.
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.
