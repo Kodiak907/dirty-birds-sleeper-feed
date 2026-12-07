@@ -117,6 +117,35 @@ test('early season upper-bound guarantee does not claim an unproven minimum',()=
  assert.equal(r.proofType,'individual_maximum_wins_conservative_bound');
  assert.equal(r.probabilityUsed,false);
 });
+test('a tied rival matchup can keep TWO competitors above a half-win cutoff; no false clinch',()=>{
+ const rows=[
+  {roster_id:1,settings:{wins:2,losses:0,ties:1,fpts:200,fpts_decimal:0,fpts_against:200,fpts_against_decimal:0}},
+  {roster_id:2,settings:{wins:2,losses:1,ties:0,fpts:300,fpts_decimal:0,fpts_against:220,fpts_against_decimal:0}},
+  {roster_id:3,settings:{wins:2,losses:1,ties:0,fpts:280,fpts_decimal:0,fpts_against:240,fpts_against_decimal:0}},
+  {roster_id:4,settings:{wins:1,losses:2,ties:0,fpts:170,fpts_decimal:0,fpts_against:260,fpts_against_decimal:0}}
+ ];
+ const league={settings:{num_teams:4,playoff_teams:2,playoff_week_start:5,
+  last_scored_leg:3,league_average_match:0,playoff_seed_type:0,playoff_type:0}};
+ const scheduled=[{roster_id:1,matchup_id:1},{roster_id:4,matchup_id:1},
+  {roster_id:2,matchup_id:2},{roster_id:3,matchup_id:2}];
+ const result=evaluateSleeperClinch643({
+  league,rosters:rows,matchupsByWeek:{4:scheduled},teamId:1,
+  asOfUtc:'2026-12-06T19:00:00Z'
+ });
+ assert.equal(result.status,'win_and_in',
+  'without a target victory, B/C can tie and BOTH pass target in adverse PF');
+ assert.equal(result.requiredAdditionalWins,1);
+ assert.equal(result.nextWinGuarantees,true);
+ assert.equal(result.currentTies,1);
+ assert.equal(result.remainingGames,1);
+});
+test('actual tied record is allowed and not erroneously treated as malformed',()=>{
+ const d=leagueScenario();
+ d.rosters[0].settings={...d.rosters[0].settings,wins:7,losses:4,ties:1};
+ const r=evaluateSleeperClinch643(d);
+ assert.notEqual(r.status,'unverified');
+ assert.equal(r.currentTies,1);
+});
 test('unverified regular season tiebreak data blocks final record certainty',()=>{
  const d=leagueScenario({wins:[9,9,9,9,9,9,8,7,7,7,6,5],
   completed:14,games:{}});
