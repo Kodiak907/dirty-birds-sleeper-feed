@@ -25,7 +25,7 @@
       "ppg": 5.392
     }
   },
-  "generated_at_utc": "2026-12-06T23:15:30.438788+00:00",
+  "generated_at_utc": "2026-12-07T03:46:31.927026+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -639,7 +639,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 52.7,
           "snap_trend_3_appearances_pp": -10.0,
-          "targets_per_game": 3.33
+          "targets_per_game": 3.0
         },
         "name": "Darren Waller",
         "ppg": 6.72,
@@ -893,7 +893,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 87.7,
           "snap_trend_3_appearances_pp": -6.0,
-          "targets_per_game": 6.0
+          "targets_per_game": 4.33
         },
         "name": "Makai Lemon",
         "ppg": 5.73,
@@ -949,7 +949,7 @@
           "projection_coverage": 0.8,
           "recent_snap_pct": 79.0,
           "snap_trend_3_appearances_pp": 9.0,
-          "targets_per_game": 5.0
+          "targets_per_game": 4.67
         },
         "name": "Mack Hollins",
         "ppg": 5.37,
@@ -1014,7 +1014,7 @@
       },
       {
         "audit": {
-          "carries_per_game": 0.0,
+          "carries_per_game": 0.67,
           "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
@@ -1024,7 +1024,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 65.7,
           "snap_trend_3_appearances_pp": 8.0,
-          "targets_per_game": 3.33
+          "targets_per_game": 4.0
         },
         "name": "Chris Bell",
         "ppg": 4.62,
@@ -1302,5 +1302,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-06T23:15:25.742714+00:00"
+  "snapshot_utc": "2026-12-07T03:46:23.461701+00:00"
 }

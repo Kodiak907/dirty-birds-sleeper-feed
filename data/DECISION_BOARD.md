@@ -31,12 +31,12 @@ Same-position uplift measures only potential replacement of the lowest-projected
 |---:|---|---:|---:|---:|---|---|
 | 1 | Tre' Harris | 6.24 | +0.85 | 77.3% | Tgt 4.3 | sleeper_injury_out, injury_report_observation_review |
 | 2 | Kalif Raymond | 5.82 | +0.43 | 65.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
-| 3 | Makai Lemon | 5.73 | +0.34 | 87.7% | Tgt 6.0 | No modeled flags (not medically cleared) |
+| 3 | Makai Lemon | 5.73 | +0.34 | 87.7% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 4 | Adonai Mitchell | 5.67 | +0.28 | 71.3% | Tgt 5.0 | injury_report_observation_review |
-| 5 | Mack Hollins | 5.37 | -0.02 | 79.0% | Tgt 5.0 | sleeper_injury_ir |
+| 5 | Mack Hollins | 5.37 | -0.02 | 79.0% | Tgt 4.7 | sleeper_injury_ir |
 | 6 | Michael Pittman Jr. | 5.33 | -0.06 | 61.0% | — | sleeper_injury_ir, targets_missing |
 | 7 | Rashid Shaheed | 4.89 | -0.50 | 48.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 8 | Chris Bell | 4.62 | -0.78 | 65.7% | Tgt 3.3 | No modeled flags (not medically cleared) |
+| 8 | Chris Bell | 4.62 | -0.78 | 65.7% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 9 | Quentin Johnston | 4.21 | -1.18 | 74.7% | Tgt 3.0 | No modeled flags (not medically cleared) |
 | 10 | Ja'Kobi Lane | 4.18 | -1.21 | 49.0% | Tgt 4.0 | injury_report_observation_review |
 | 11 | Rashod Bateman | 4.12 | -1.27 | 83.7% | Tgt 4.0 | No modeled flags (not medically cleared) |
@@ -46,7 +46,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Darren Waller | 6.72 | +2.56 | 52.7% | Tgt 3.3 | No modeled flags (not medically cleared) |
+| 1 | Darren Waller | 6.72 | +2.56 | 52.7% | Tgt 3.0 | No modeled flags (not medically cleared) |
 | 2 | Cade Otton | 5.05 | +0.88 | 93.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
 | 3 | Colby Parkinson | 4.89 | +0.73 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 4 | Darnell Washington | 4.20 | +0.04 | 61.3% | Tgt 3.7 | No modeled flags (not medically cleared) |
