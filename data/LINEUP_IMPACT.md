@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-07T08:51:32.711063+00:00
+Generated: 2026-12-07T21:45:45.634476+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **133.05**. Weeks with partial projections and injury status require manual verification.

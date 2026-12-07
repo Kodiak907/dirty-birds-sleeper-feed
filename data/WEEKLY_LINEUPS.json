@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-07T08:51:36.262197+00:00",
+  "generated_at_utc": "2026-12-07T21:45:51.846828+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-06T22:28:05.997422+00:00",
+  "projection_as_of": "2026-12-07T21:45:47.322197+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-07T08:51:26.032889+00:00",
+  "snapshot_utc": "2026-12-07T21:45:35.507628+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -24,7 +24,7 @@
         "Brandon Aiyuk",
         "Michael Mayer"
       ],
-      "ppg": 137.64,
+      "ppg": 137.5,
       "starters": [
         {
           "id": "9758",
@@ -52,7 +52,7 @@
           "name": "Jaxon Smith-Njigba",
           "opponent": "DAL",
           "position": "WR",
-          "ppg": 23.06
+          "ppg": 22.92
         },
         {
           "id": "7547",
@@ -100,88 +100,84 @@
     },
     "14": {
       "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
-      "ppg": 127.09,
+      "missing_projection": [],
+      "ppg": 126.63,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "WAS",
           "position": "QB",
-          "ppg": 19.15
+          "ppg": 19.13
         },
         {
           "id": "4034",
           "name": "Christian McCaffrey",
           "opponent": "LA",
           "position": "RB",
-          "ppg": 16.56
+          "ppg": 16.96
         },
         {
           "id": "13345",
           "name": "Jonah Coleman",
           "opponent": "NYJ",
           "position": "RB",
-          "ppg": 12.55
+          "ppg": 12.44
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "NYG",
           "position": "WR",
-          "ppg": 20.21
+          "ppg": 19.97
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "TEN",
           "position": "WR",
-          "ppg": 17.32
+          "ppg": 17.97
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "SEA",
           "position": "TE",
-          "ppg": 9.48
+          "ppg": 9.36
         },
         {
           "id": "11792",
           "name": "Will Reichard",
           "opponent": "NE",
           "position": "K",
-          "ppg": 7.09
+          "ppg": 6.78
         },
         {
           "id": "MIN",
           "name": "Minnesota Vikings",
           "opponent": "NE",
           "position": "DEF",
-          "ppg": 7.7
+          "ppg": 7.31
         },
         {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "KC",
           "position": "RB",
-          "ppg": 8.74
+          "ppg": 8.73
         },
         {
           "id": "13296",
           "name": "Caleb Douglas",
           "opponent": "CHI",
           "position": "WR",
-          "ppg": 8.29
+          "ppg": 7.98
         }
       ]
     },
     "15": {
       "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
+      "missing_projection": [],
       "ppg": 135.71,
       "starters": [
         {
@@ -258,9 +254,7 @@
     },
     "16": {
       "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
+      "missing_projection": [],
       "ppg": 134.95,
       "starters": [
         {
@@ -337,9 +331,7 @@
     },
     "17": {
       "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
+      "missing_projection": [],
       "ppg": 132.2,
       "starters": [
         {

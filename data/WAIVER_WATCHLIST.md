@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-07T08:51:32.439753+00:00
-Sleeper snapshot: 2026-12-07T08:51:26.032889+00:00
+Generated: 2026-12-07T21:45:45.383327+00:00
+Sleeper snapshot: 2026-12-07T21:45:35.507628+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -22,14 +22,14 @@ Sleeper snapshot: 2026-12-07T08:51:26.032889+00:00
 |---:|---|---|---:|---:|---:|---|
 | 1 | Baker Mayfield | TB | 14.62 | 100% | 100.0% | Questionable |
 | 2 | J.J. McCarthy | NYG | 14.45 | 100% | 94.3% | Not flagged |
-| 3 | Justin Herbert | LAC | 13.56 | 100% | 93.0% | Not flagged |
+| 3 | Justin Herbert | LAC | 13.56 | 100% | 100.0% | Not flagged |
 | 4 | Jacoby Brissett | ARI | 9.53 | 80% | 86.0% | Not flagged |
 
 ### RB
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Keaton Mitchell | LAC | 4.76 | 100% | 17.0% | Not flagged |
+| 1 | Keaton Mitchell | LAC | 4.76 | 100% | 21.7% | Not flagged |
 | 2 | Audric Estime | CLE | 3.68 | 100% | 30.0% | Not flagged |
 | 3 | Tank Bigsby | PHI | 2.44 | 80% | 28.7% | IR |
 | 4 | MarShawn Lloyd | GB | 1.15 | 80% | 16.0% | Not flagged |
@@ -40,15 +40,15 @@ Sleeper snapshot: 2026-12-07T08:51:26.032889+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Tre' Harris | LAC | 6.24 | 100% | 77.3% | Out |
-| 2 | Kalif Raymond | CHI | 5.82 | 100% | 65.0% | Not flagged |
-| 3 | Makai Lemon | PHI | 5.73 | 100% | 87.7% | Not flagged |
+| 1 | Tre' Harris | LAC | 6.24 | 100% | 64.3% | Out |
+| 2 | Kalif Raymond | CHI | 5.82 | 100% | 56.7% | Not flagged |
+| 3 | Makai Lemon | PHI | 5.73 | 100% | 88.0% | Not flagged |
 | 4 | Adonai Mitchell | NYJ | 5.67 | 80% | 71.3% | Not flagged |
-| 5 | Mack Hollins | NE | 5.37 | 80% | 79.0% | IR |
-| 6 | Michael Pittman Jr. | PIT | 5.33 | 100% | 61.0% | IR |
+| 5 | Mack Hollins | NE | 5.37 | 80% | 79.3% | IR |
+| 6 | Michael Pittman Jr. | PIT | 5.33 | 100% | 45.3% | IR |
 | 7 | Rashid Shaheed | SEA | 4.89 | 100% | 48.3% | Not flagged |
-| 8 | Chris Bell | MIA | 4.62 | 100% | 65.7% | Not flagged |
-| 9 | Quentin Johnston | LAC | 4.21 | 100% | 74.7% | Not flagged |
+| 8 | Chris Bell | MIA | 4.62 | 100% | 69.3% | Not flagged |
+| 9 | Quentin Johnston | LAC | 4.21 | 100% | 75.0% | Not flagged |
 | 10 | Ja'Kobi Lane | BAL | 4.18 | 80% | 49.0% | Not flagged |
 | 11 | Rashod Bateman | BAL | 4.12 | 80% | 83.7% | Not flagged |
 | 12 | A.J. Brown | NE | 3.73 | 80% | 71.3% | Not flagged |
@@ -57,13 +57,13 @@ Sleeper snapshot: 2026-12-07T08:51:26.032889+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Darren Waller | CAR | 6.72 | 100% | 52.7% | Not flagged |
-| 2 | Cade Otton | TB | 5.05 | 100% | 93.3% | Not flagged |
+| 1 | Darren Waller | CAR | 6.72 | 100% | 52.3% | Not flagged |
+| 2 | Cade Otton | TB | 5.05 | 100% | 90.3% | Not flagged |
 | 3 | Colby Parkinson | LAR | 4.89 | 100% | — | Not flagged |
-| 4 | Darnell Washington | PIT | 4.20 | 100% | 61.3% | Not flagged |
-| 5 | David Njoku | LAC | 3.32 | 100% | 38.3% | IR |
+| 4 | Darnell Washington | PIT | 4.20 | 100% | 67.0% | Not flagged |
+| 5 | David Njoku | LAC | 3.32 | 100% | 44.0% | IR |
 | 6 | Noah Fant | NO | 3.13 | 100% | 65.0% | Not flagged |
-| 7 | Zach Ertz | PHI | 2.36 | 100% | 23.3% | Not flagged |
+| 7 | Zach Ertz | PHI | 2.36 | 100% | 25.3% | Not flagged |
 | 8 | Brevyn Spann-Ford | DAL | 1.21 | 80% | 69.3% | Not flagged |
 
 ### K
@@ -101,21 +101,21 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 |---|---|---|---:|---:|
 | Baker Mayfield | QB | TB | 14.62 | 100.0% |
 | J.J. McCarthy | QB | NYG | 14.45 | 94.3% |
-| Justin Herbert | QB | LAC | 13.56 | 93.0% |
+| Justin Herbert | QB | LAC | 13.56 | 100.0% |
 | Jacoby Brissett | QB | ARI | 9.53 | 86.0% |
-| Darren Waller | TE | CAR | 6.72 | 52.7% |
-| Tre' Harris | WR | LAC | 6.24 | 77.3% |
-| Kalif Raymond | WR | CHI | 5.82 | 65.0% |
-| Makai Lemon | WR | PHI | 5.73 | 87.7% |
+| Darren Waller | TE | CAR | 6.72 | 52.3% |
+| Tre' Harris | WR | LAC | 6.24 | 64.3% |
+| Kalif Raymond | WR | CHI | 5.82 | 56.7% |
+| Makai Lemon | WR | PHI | 5.73 | 88.0% |
 | Adonai Mitchell | WR | NYJ | 5.67 | 71.3% |
-| Mack Hollins | WR | NE | 5.37 | 79.0% |
-| Michael Pittman Jr. | WR | PIT | 5.33 | 61.0% |
-| Cade Otton | TE | TB | 5.05 | 93.3% |
+| Mack Hollins | WR | NE | 5.37 | 79.3% |
+| Michael Pittman Jr. | WR | PIT | 5.33 | 45.3% |
+| Cade Otton | TE | TB | 5.05 | 90.3% |
 | Rashid Shaheed | WR | SEA | 4.89 | 48.3% |
-| Keaton Mitchell | RB | LAC | 4.76 | 17.0% |
-| Chris Bell | WR | MIA | 4.62 | 65.7% |
-| Quentin Johnston | WR | LAC | 4.21 | 74.7% |
-| Darnell Washington | TE | PIT | 4.20 | 61.3% |
+| Keaton Mitchell | RB | LAC | 4.76 | 21.7% |
+| Chris Bell | WR | MIA | 4.62 | 69.3% |
+| Quentin Johnston | WR | LAC | 4.21 | 75.0% |
+| Darnell Washington | TE | PIT | 4.20 | 67.0% |
 | Ja'Kobi Lane | WR | BAL | 4.18 | 49.0% |
 | Rashod Bateman | WR | BAL | 4.12 | 83.7% |
 | A.J. Brown | WR | NE | 3.73 | 71.3% |

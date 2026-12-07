@@ -1,6 +1,6 @@
 # Dirty Birds — Lineup Decision Backtesting
 
-Updated: 2026-12-07T08:51:36.569771+00:00
+Updated: 2026-12-07T21:45:52.417363+00:00
 Newly frozen future weeks: none.
 Comparable completed-week evaluations: 3.
 
