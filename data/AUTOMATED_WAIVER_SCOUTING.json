@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T07:52:14.286770+00:00",
-  "source_snapshot_utc": "2026-12-07T07:52:06.008709+00:00",
+  "generated_at_utc": "2026-12-07T08:51:32.923794+00:00",
+  "source_snapshot_utc": "2026-12-07T08:51:26.032889+00:00",
   "candidate_count": 35,
   "news_queries_attempted": 30,
-  "news_query_failures": 1,
-  "news_status": "degraded",
+  "news_query_failures": 0,
+  "news_status": "connected",
   "limitations": [
     "Public news index displays dated headlines only; link and verify individual reporting.",
     "Sleeper injury and depth ranks are provider reports, not official NFL activations.",
@@ -19,7 +19,7 @@
       "team": "CAR",
       "position": "TE",
       "snap_share_pct": 52.7,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -28,6 +28,13 @@
         }
       ],
       "news": [
+        {
+          "title": "Darren Waller expected to play in Week 13 - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWNnZEpXb0dCR19fQkpXZWxnQUdrNGJYVDJHY05Nd3FBOFNRbEJRclRVRVJ2WVBmYjV5WEdfRmoybmtOX1Vyc0VKMTJpVVVjb3Y5RzFyNzMzcnh5TDczdVROcXpZeUE5QlNFekRiSTRQWkxWN2d4bnYxRzZwYkFabU1tcTJ4WnNuS1lQVjlB?oc=5",
+          "published": "2026-12-04",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
         {
           "title": "Darren Waller cleared off injury report - NBC Sports",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR2VtSUJma2t2YlQ3NG9tN1lWSE1ENnNqWkJvdkF6cWQ2TGg2WGZaRVVBeklISXFFLUpLa2tDWU9tWlhlX2UzWng4UzFFMkkzUFdEcW5XZnRwSFJKU2xJOEplam92c2tlVDZZSkZCQ2xMd0RFM3hScTNUU3Nrd3lxV1NjQ1BJY0xFX2NaREltcWlzMWJIc2hLdmZMQXp5TkpHeTROQXlQNHY?oc=5",
@@ -48,13 +55,6 @@
           "published": "2026-12-03",
           "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Darren Waller expected to play in Week 13 - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRWNnZEpXb0dCR19fQkpXZWxnQUdrNGJYVDJHY05Nd3FBOFNRbEJRclRVRVJ2WVBmYjV5WEdfRmoybmtOX1Vyc0VKMTJpVVVjb3Y5RzFyNzMzcnh5TDczdVROcXpZeUE5QlNFekRiSTRQWkxWN2d4bnYxRzZwYkFabU1tcTJ4WnNuS1lQVjlB?oc=5",
-          "published": "2026-12-04",
-          "publisher": "Yahoo Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
     },
@@ -64,7 +64,7 @@
       "team": "TB",
       "position": "QB",
       "snap_share_pct": 100.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -119,7 +119,7 @@
       "team": "NYG",
       "position": "QB",
       "snap_share_pct": 94.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -169,7 +169,7 @@
       "team": "LAC",
       "position": "QB",
       "snap_share_pct": 93.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -219,7 +219,7 @@
       "team": "ARI",
       "position": "QB",
       "snap_share_pct": 86.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -255,7 +255,7 @@
       "team": "LAC",
       "position": "WR",
       "snap_share_pct": 77.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -315,7 +315,7 @@
       "team": "CHI",
       "position": "WR",
       "snap_share_pct": 65.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [],
       "news": []
     },
@@ -325,7 +325,7 @@
       "team": "PHI",
       "position": "WR",
       "snap_share_pct": 87.7,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -361,10 +361,10 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Week 13 Fantasy Waiver Wire: Cam Ward, Josh Cameron, Malachi Fields, Chris Rodriguez Jr., Justice Hill, Makai Lemon and MORE - The Sporting Tribune",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWQxRWtsVkM1ZERVVzAwUm11R3Zuc1QtZmNibUxQMFpCNk5LcXM0TW5mSlpBMFJ1V1Y4VlNnWGgwcGg4UGJ6cUtFOEJkUmptSVZtX0lpaWh2SVFQNXVSZVpuVDdRVFFVVWk0Nl9oUWlsbEhuaW5sNkxaa01xQ2s2RUJsTQ?oc=5",
-          "published": "2026-12-01",
-          "publisher": "The Sporting Tribune",
+          "title": "Best NFL Anytime TD Scorer Predictions for Week 13 – Makai Lemon, More - PrizePicks",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa3hRWHdYSGxQU05ZOGI3ZDVsSDA0Y251azlhQURRNlp0U2dET29XVXVaVGxWWmtZOUZ5b3JoU2VWRzRYV1I3S3lVa2F6RHZXR2RhdFdtVVFoQlJwbEN5Rnd1UFdYbEYwWjBpNlZVazZaU09hMzBLOEpweXFiT0ZxdkgzLW1MSUtQd0VJTGhnU1VjSDVWVmhpSUVHNGVMdEpuY3hGZ1FhUTVIT0E?oc=5",
+          "published": "2026-12-06",
+          "publisher": "PrizePicks",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -375,7 +375,7 @@
       "team": "NYJ",
       "position": "WR",
       "snap_share_pct": 71.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -391,7 +391,7 @@
       "team": "NE",
       "position": "WR",
       "snap_share_pct": 79.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -451,7 +451,7 @@
       "team": "PIT",
       "position": "WR",
       "snap_share_pct": 61.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -459,7 +459,36 @@
           "source_url": "https://www.nfl.com/injuries/"
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "Sunday Night Football: Michael Pittman, Marvin Harrison Jr. both active for Steelers-Texans - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjVHYm52aV9QNFNnaUNLZ0tKQ2hGUHdjOExrUWk4U05IaktJMnMySTFrN3VhS3VRQnBON0FOdlg4SlJjUC1VOW9sakx0MFBQaVBFVlJYalgtUVgzTVFOcEllbHZkb19rVW5heUU0U1ZoUmw5WTBpLUxhQXNEM1NMSjU3Yng4SjNoOXg3NXh0VXRBRjk2?oc=5",
+          "published": "2026-12-07",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Michael Pittman Jr. Two catches in victory - Fantasy Footballers Podcast",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeTBFUVFHR1UzdzRGZ3cwZlk0eEJsY2ctRVVBT1FwX0dMdldVNkdicGsyakw0OUdmN25fNXpsaTA2Z0lHTkJsR3Q4N1BJWVNabU1GV3dnaEpoTFlqaW5fYjJmY2xWS3NsWWxlS2JGV3VBU0RocGVuSnRBOVV2THVMandoQU5DTE5DbEk0TUJybmtibEJ3SXdv?oc=5",
+          "published": "2026-12-07",
+          "publisher": "Fantasy Footballers Podcast",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Michael Pittman Jr. (foot) active for Week 13 - FantasyPros",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjc1Ukw4eGdVQy1CYldVS0Y0WTAxekgwUHFRT2ZCdTFVSzhQdkVqQ0wtellBUjl5Tjc0dl8xZTlYOTY5Tjc4MjY2V1NUaHAydDBuQ0xaYlhmOUVSY2h4Z29SNWpnUXkxWU0xcHpjR0tkX1BCVnkxMXRTTkszSm8zNHhIdkZlTWF3ZkZqSnpxRdIBlAFBVV95cUxNNlkzMW94UkszN2dpUDZTSDVMaElFSzhLRzJDYXE5TFhCa2NCaC1TSC1FQUxoVmYtTEplbHJ1OVJrdVB5WEhNcWVvdERfeUFISWRCUFRfdk5iQWNRVHZmX3JwOVJJZkpUWHh5OHQ2eVdqeXRvaUpkNm9WcERQb1FFZ2dVS0NEM29BN0dxbkc2VVhEUEFT?oc=5",
+          "published": "2026-12-07",
+          "publisher": "FantasyPros",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Michael Pittman Jr. Limited in Thursday's Practice - NFL News | Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblFiMmRlb0Z6ckFoRkVhREhvRUhDMVdQTEUtTVlrMWMzRjFXSE1sVU1lMXlfc01XalE2VlFDWEdCR0tGdEQyMDVXejRmd2Npd1FieW8yNGVLWlpwWldoU0hhSWNsU05nMHh0UXNFM1hRNTNpY1hXODJ1TVZPek5IcVMxdVE4R2I4R3p5dU9vS3ozNlRsYXIwOU1Ucw?oc=5",
+          "published": "2026-12-03",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
     },
     {
       "id": "8111",
@@ -467,7 +496,7 @@
       "team": "TB",
       "position": "TE",
       "snap_share_pct": 93.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -517,7 +546,7 @@
       "team": "SEA",
       "position": "WR",
       "snap_share_pct": 48.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -541,7 +570,7 @@
       "team": "LAC",
       "position": "RB",
       "snap_share_pct": 17.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -586,7 +615,7 @@
       "team": "MIA",
       "position": "WR",
       "snap_share_pct": 65.7,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -617,7 +646,7 @@
       "team": "LAC",
       "position": "WR",
       "snap_share_pct": 74.7,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -653,7 +682,7 @@
       "team": "PIT",
       "position": "TE",
       "snap_share_pct": 61.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -677,7 +706,7 @@
       "team": "BAL",
       "position": "WR",
       "snap_share_pct": 49.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -701,7 +730,7 @@
       "team": "BAL",
       "position": "WR",
       "snap_share_pct": 83.7,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -722,7 +751,7 @@
       "team": "NE",
       "position": "WR",
       "snap_share_pct": 71.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Recent target volume",
@@ -765,7 +794,7 @@
       "team": "LAC",
       "position": "TE",
       "snap_share_pct": 38.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -815,7 +844,7 @@
       "team": "NO",
       "position": "TE",
       "snap_share_pct": 65.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -860,7 +889,7 @@
       "team": "ATL",
       "position": "WR",
       "snap_share_pct": 26.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -910,7 +939,7 @@
       "team": "PHI",
       "position": "RB",
       "snap_share_pct": 28.7,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -965,7 +994,7 @@
       "team": "KC",
       "position": "WR",
       "snap_share_pct": 32.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -981,7 +1010,7 @@
       "team": "PHI",
       "position": "TE",
       "snap_share_pct": 23.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [],
       "news": [
         {
@@ -999,7 +1028,7 @@
       "team": "CIN",
       "position": "WR",
       "snap_share_pct": 35.7,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [],
       "news": [
         {
@@ -1017,7 +1046,7 @@
       "team": "NE",
       "position": "WR",
       "snap_share_pct": 33.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [],
       "news": []
     },
@@ -1027,7 +1056,7 @@
       "team": "PIT",
       "position": "WR",
       "snap_share_pct": 37.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -1061,7 +1090,7 @@
       "team": "DAL",
       "position": "TE",
       "snap_share_pct": 69.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1077,7 +1106,7 @@
       "team": "GB",
       "position": "RB",
       "snap_share_pct": 16.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1093,7 +1122,7 @@
       "team": "CLE",
       "position": "RB",
       "snap_share_pct": 1.3,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [],
       "news": []
     },
@@ -1103,7 +1132,7 @@
       "team": "CLE",
       "position": "RB",
       "snap_share_pct": 30.0,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [],
       "news": []
     },
@@ -1113,7 +1142,7 @@
       "team": "SEA",
       "position": "RB",
       "snap_share_pct": null,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -1129,7 +1158,7 @@
       "team": "LAR",
       "position": "TE",
       "snap_share_pct": null,
-      "checked_at": "2026-12-07T07:52:14.286770+00:00",
+      "checked_at": "2026-12-07T08:51:32.923794+00:00",
       "signals": [],
       "news": []
     }
