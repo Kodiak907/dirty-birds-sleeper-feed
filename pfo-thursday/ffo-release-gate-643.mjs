@@ -47,7 +47,9 @@ const mandatory=[
   e.tools?.modelConsistencyAcrossAllTools===true&&
   e.tools?.startSitTradeWaiverRadarAskFunctional===true&&
   e.tools?.gamecastAndWeeklyRolloverVerified===true&&
-  e.tools?.overviewAndLineupVisualizationsVerified===true],
+  e.tools?.overviewAndLineupVisualizationsVerified===true&&
+  e.tools?.championshipClinchAllManagersVerified===true&&
+  e.tools?.playoffScheduleTiesAndTiebreaksVerified===true],
  ['reliability','Provider freshness and recovery',e=>
   e.operations?.freshnessAndNoFalseLiveVerified===true&&
   e.operations?.retryRateLimitOutageVerified===true&&
