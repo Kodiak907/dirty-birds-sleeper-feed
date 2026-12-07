@@ -21,7 +21,8 @@ const full=()=>({
   realPairsOnly:true,truthfulEmptyStateTested:true,reportingOfExclusionsAndRuleVersions:true},
  tools:{tenActualSlotsReconciled:true,benchAndIRSeparationVerified:true,
   modelConsistencyAcrossAllTools:true,startSitTradeWaiverRadarAskFunctional:true,
-  gamecastAndWeeklyRolloverVerified:true,overviewAndLineupVisualizationsVerified:true},
+  gamecastAndWeeklyRolloverVerified:true,overviewAndLineupVisualizationsVerified:true,
+  championshipClinchAllManagersVerified:true,playoffScheduleTiesAndTiebreaksVerified:true},
  operations:{freshnessAndNoFalseLiveVerified:true,retryRateLimitOutageVerified:true,
   safeDegradedModeVerified:true},
  mobile:{automatedBrowserRegressionPassed:true,realIphoneSafariVerified:true,
@@ -88,4 +89,13 @@ test('research promotion stays a separate explicit all-criteria decision',()=>{
  assert.equal(report.calibration.candidatePromotionAllowed,true);
  assert.equal(report.accuracy.statisticalSuperiorityClaimAllowed,false,
   'never auto-claim model superiority just because heldout gate passed');
+});
+
+test('new Championship clinch proof is mandatory and independent from a 100k-scenario prediction',()=>{
+ for(const key of ['championshipClinchAllManagersVerified','playoffScheduleTiesAndTiebreaksVerified']){
+  const fixture=full();fixture.tools[key]=false;
+  const report=evaluatePFO643UnifiedRelease(fixture);
+  assert.equal(report.releaseEligible,false,key);
+  assert.ok(report.blockers.includes('crossTool'));
+ }
 });
