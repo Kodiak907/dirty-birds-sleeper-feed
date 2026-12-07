@@ -6,8 +6,9 @@
  *
  * Guarantee = our playoff spot is safe even if ALL equal-record standings
  * tiebreakers go against us, over EVERY feasible future matchup outcome.
- * Exact search (up to five unscored weeks) uses bipartite matching for
- * competitor-win feasibility; earlier seasons use a weaker safe-only bound.
+ * Exact search (up to five unscored weeks) uses half-win units and
+ * bipartite game allocation to include future tied matchups. Earlier
+ * seasons use a weaker safe-only bound.
  */
 export const CLINCH_SCHEMA_643='PFO_FFL_PLAYOFF_CLINCH_V1';
 const int=x=>Number.isInteger(x)&&x>=0;
@@ -31,9 +32,10 @@ const choose=(items,k,visit)=>{
 const popcount=x=>{let n=0;for(;x;x&=x-1)n++;return n;};
 const correctNum=x=>typeof x==='number'&&Number.isFinite(x)?x:null;
 /** Can P competitors ALL finish with >= the target wins if each remaining
- * non-target matchup has one winner? All games selected-vs-outsider can be
- * awarded to the selected team; internal matchups must share a single win.
- * Lower-demand slots -> possible games is standard integral matching.
+ * non-target matchup distributes two half-win units (win or tie)?
+ * Selected-vs-outsider can give the selected team both units;
+ * selected-vs-selected can split 2-0, 1-1 or 0-2. This integral
+ * bipartite matching over TWO slots per game includes tied outcomes.
  */
 function feasibleThreatSubset(ids,fixedWins,freeGames,threshold){
  const selected=new Set(ids),requirements=[],internal=[];
@@ -41,22 +43,24 @@ function feasibleThreatSubset(ids,fixedWins,freeGames,threshold){
  for(const g of freeGames){
   const a=selected.has(g.a),b=selected.has(g.b);
   if(a&&b)internal.push(g);
-  else if(a)available.set(g.a,available.get(g.a)+1);
-  else if(b)available.set(g.b,available.get(g.b)+1);
+  else if(a)available.set(g.a,available.get(g.a)+2);
+  else if(b)available.set(g.b,available.get(g.b)+2);
  }
  for(const id of ids){
   const need=Math.max(0,threshold-available.get(id));
   if(need>internal.filter(g=>g.a===id||g.b===id).length)return false;
   for(let i=0;i<need;i++)requirements.push(id);
  }
- if(requirements.length>internal.length)return false;
- // Match each necessary win to a UNIQUE internal game. Remaining games may
- // be distributed arbitrarily without reducing these qualifying records.
- const assigned=new Int32Array(internal.length).fill(-1);
+ const slots=internal.flatMap(g=>[g,g]);
+ if(requirements.length>slots.length)return false;
+ // Each remaining game contributes TWO half-win units: a 1-1 split
+ // is a tie, and a 2-0 split is a win. This permits simultaneous
+ // threats that a binary-only winner solver would miss.
+ const assigned=new Int32Array(slots.length).fill(-1);
  function augment(slot,seen){
   const id=requirements[slot];
-  for(let j=0;j<internal.length;j++){
-   if(seen[j]||(internal[j].a!==id&&internal[j].b!==id))continue;
+  for(let j=0;j<slots.length;j++){
+   if(seen[j]||(slots[j].a!==id&&slots[j].b!==id))continue;
    seen[j]=1;
    if(assigned[j]===-1||augment(assigned[j],seen)){
     assigned[j]=slot;return true;
@@ -64,12 +68,12 @@ function feasibleThreatSubset(ids,fixedWins,freeGames,threshold){
   }return false;
  }
  for(let slot=0;slot<requirements.length;slot++){
-  if(!augment(slot,new Uint8Array(internal.length)))return false;
+  if(!augment(slot,new Uint8Array(slots.length)))return false;
  }
  return true;
 }
 function potentialMiss(rows,games,playoffTeams,targetId,winMask,targetGames){
- const current=new Map(rows.map(x=>[x.id,x.wins]));
+ const current=new Map(rows.map(x=>[x.id,x.wins*2+x.ties]));
  const targetSet=new Map(targetGames.map((g,i)=>[g.week,(winMask>>i)&1]));
  const other=[];
  for(const g of games){
@@ -77,7 +81,7 @@ function potentialMiss(rows,games,playoffTeams,targetId,winMask,targetGames){
   if(targetGame){
    const won=targetSet.get(g.week)===1;
    const enemy=g.a===targetId?g.b:g.a;
-   current.set(won?targetId:enemy,current.get(won?targetId:enemy)+1);
+   current.set(won?targetId:enemy,current.get(won?targetId:enemy)+2);
   }else other.push(g);
  }
  const mark=current.get(targetId);
@@ -85,7 +89,7 @@ function potentialMiss(rows,games,playoffTeams,targetId,winMask,targetGames){
  // Equal record is deliberately considered an adverse PF/PA result.
  const candidates=rivals.filter(id=>{
   const count=other.filter(g=>g.a===id||g.b===id).length;
-  return current.get(id)+count>=mark;
+  return current.get(id)+count*2>=mark;
  });
  if(candidates.length<playoffTeams)return null;
  let witness=null;
@@ -96,16 +100,17 @@ function potentialMiss(rows,games,playoffTeams,targetId,winMask,targetGames){
  return witness;
 }
 function pessimisticBound(rows,games,playoffTeams,target,k){
- const mark=target.wins+k;
+ const mark=target.wins*2+target.ties+k*2;
  return rows.filter(x=>x.id!==target.id)
-  .filter(x=>x.wins+games.filter(g=>g.a===x.id||g.b===x.id).length>=mark).length<playoffTeams;
+  .filter(x=>x.wins*2+x.ties+2*games.filter(g=>g.a===x.id||g.b===x.id).length>=mark).length<playoffTeams;
 }
 function finishedRank(rows,target,slots){
  if(rows.some(r=>correctNum(r.pf)===null||correctNum(r.pa)===null))
   return {status:'unverified',reason:'final_record_tiebreak_totals_unverified'};
- const sorted=[...rows].sort((a,b)=>b.wins-a.wins||b.pf-a.pf||b.pa-a.pa);
+ const sorted=[...rows].sort((a,b)=>(2*b.wins+b.ties)-(2*a.wins+a.ties)||b.pf-a.pf||b.pa-a.pa);
  const cutoff=sorted[slots-1],neighbor=sorted[slots];
- if(neighbor&&cutoff.wins===neighbor.wins&&cutoff.pf===neighbor.pf&&cutoff.pa===neighbor.pa)
+ if(neighbor&&2*cutoff.wins+cutoff.ties===2*neighbor.wins+neighbor.ties&&
+  cutoff.pf===neighbor.pf&&cutoff.pa===neighbor.pa)
   return {status:'unverified',reason:'unresolved_final_coin_toss_or_manual_seeding'};
  return {status:sorted.slice(0,slots).some(t=>t.id===target.id)?'clinched':'eliminated',
   reason:'regular_season_complete_official_default_record_pf_pa'};
@@ -137,10 +142,10 @@ export function evaluateSleeperClinch643({league,rosters,matchupsByWeek,
  for(const r of rosters){
   const id=ident(r?.roster_id),s=r?.settings||{};
   if(!id||ids.has(id)||!int(s.wins)||!int(s.losses)||!int(s.ties)||
-   s.wins+s.losses+s.ties!==completed||s.ties!==0||
+   s.wins+s.losses+s.ties!==completed||
    (r?.division!==undefined&&r.division!==null&&r.division!==0))
    return failure('official_wins_losses_ties_or_division_not_consistent_with_scored_week');
-  ids.add(id);rows.push({id,wins:s.wins,losses:s.losses,pf:
+  ids.add(id);rows.push({id,wins:s.wins,losses:s.losses,ties:s.ties,pf:
    correctNum(s.fpts)!==null?Number(s.fpts)+(Number(s.fpts_decimal)||0)/100:null,
    pa:correctNum(s.fpts_against)!==null?
     Number(s.fpts_against)+(Number(s.fpts_against_decimal)||0)/100:null});
@@ -173,7 +178,7 @@ export function evaluateSleeperClinch643({league,rosters,matchupsByWeek,
  if(targetGames.length!==remaining)
   return failure('target_remaining_matchup_count_not_reconciled');
  const common={schema:CLINCH_SCHEMA_643,asOfUtc,teamId:targetId,
-  currentWins:team.wins,currentLosses:team.losses,
+  currentWins:team.wins,currentLosses:team.losses,currentTies:team.ties,
   playoffTeams:slots,leagueTeams:count,regularSeasonEndWeek:end-1,
   lastScoredWeek:completed,remainingGames:remaining,
   source:'Sleeper_read_only_standings_and_fixtures',probabilityUsed:false,
@@ -185,8 +190,8 @@ export function evaluateSleeperClinch643({league,rosters,matchupsByWeek,
  // A team is eliminated without any tiebreak ambiguity if six or more
  // OTHER managers have ALREADY won more games than we could possibly win out.
  // Their past wins cannot be undone by any remaining schedule outcome.
- const absoluteMax=team.wins+remaining;
- const lockedAbove=rows.filter(x=>x.id!==targetId&&x.wins>absoluteMax);
+ const absoluteMax=team.wins*2+team.ties+2*remaining;
+ const lockedAbove=rows.filter(x=>x.id!==targetId&&2*x.wins+x.ties>absoluteMax);
  if(remaining&&lockedAbove.length>=slots)return {...common,
   status:'eliminated',certified:true,
   proofType:'opponent_current_wins_exceed_target_win_out_ceiling',
