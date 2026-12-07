@@ -204,11 +204,20 @@ async function load(force=false){
 }
 function init(){
  mount();
+ const championshipVisible=()=>document.visibilityState!=='hidden'&&
+  !!document.querySelector('nav button[data-page="championship"].active');
  document.querySelector('nav button[data-page="championship"]')?.addEventListener('click',()=>{
   void load();
  });
- if(document.querySelector('nav button[data-page="championship"].active'))
-  void load();
+ // Five-minute source verification only while Championship is open and
+ // visible. No perpetual background Sleeper polling or paid sessions.
+ window.setInterval(()=>{
+  if(championshipVisible()&&!inflight)void load(true);
+ },5*60_000);
+ document.addEventListener('visibilitychange',()=>{
+  if(championshipVisible()&&Date.now()-loadedAt>=90_000)void load(true);
+ });
+ if(championshipVisible())void load();
 }
 if(document.readyState==='loading'){
  document.addEventListener('DOMContentLoaded',init,{once:true});
