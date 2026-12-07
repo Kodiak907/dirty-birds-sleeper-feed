@@ -125,3 +125,24 @@ The tested 6.43 certificate now rejects highest-tier-only passing TD values and 
 The latest full no-deploy browser regression after GameCast dependency and Overview ten-slot fixes passed [Action #42455199757](https://github.com/Kodiak907/dirty-birds-sleeper-feed/actions/runs/42455199757). This establishes isolated Chromium fixture behavior, NOT live Cloudflare or real iPhone success.
 
 **Release still BLOCKED** by real licensed MSF server evidence, same-asof displayed PFO parity, actual timed captures, corrected final game certificates, fully authenticated private UI, cross-tool QA and protected preview/iPhone/isolation gates.
+
+## PFO 6.43 new Championship Playoff Clinch Tracker — December 6, 2026 PT
+
+**Requested by Coach:** the Championship tab must say *exactly what FFL manager needs to clinch a playoff berth*, with distinctions between already qualified, "win and you're in", multiple guaranteed wins, conditional/needs help, eliminated, and unverified. This feature has been added **on the isolated 6.43 branch only**, not deployed.
+
+### Code / integration
+
+- `ffo-playoff-clinch-643.mjs`: pure playoff qualification proof from live read-only Sleeper league settings, official current wins/losses/ties, and paired matchups for **every** remaining regular-season week. Conservative against adverse standings tiebreakers; evaluates exact possible head-to-head outcomes for up to five weeks. Includes future game ties as two half-win units, so correlated opponents cannot both be granted contradictory wins. Longer remaining schedules use a safe sufficient upper bound and label it conservative (not the exact minimum). Validates 12-team FFL and six qualifiers from **live settings**, rather than assuming the stale October championship report. Block if divisions, incompatible league format, incomplete records, unpaired fixtures, missing current league settings or unresolved final-tiebreak tie.
+- `ffo-championship-clinch-643.mjs` and `ffo-championship-clinch-643.css`: responsive Championship-first **Playoff Clinch Tracker** with manager selector, fresh Sleeper GET-only standings/schedules, next opponent, week-by-week win-only clinch indicators, adversarial cutoff-threat disclosure, honest data timestamp and fail-closed inability-to-verify state. Does not change the existing 100,000-trial Championship probability desk, archived odds or fantasy scoring. Includes live team name lookup and refresh; does not accept user-supplied provider URLs or execute transactions.
+- `index.html`: stage import of the two independent new Championship assets and place the tracker above archived/probability panels.
+- `qa-pfo-643-playoff-clinch.test.mjs`: one-win guarantee, already clinched, two wins required, eliminated, paired opponent correlations, recorded/future ties, incomplete schedule, invalid settings, finalized record rankings and safe early season guard tests.
+- `qa-pfo-643-championship-browser.test.mjs`: local mobile Chromium smoke including "win and you're in," all-manager switch, responsive widths, full-season schedule fetches, stale/unavailable provider safeguards and preservation of original Championship odds.
+- Both existing no-deploy isolated CI and Chromium browser QA include these tests. Source QA: [#47750549204](https://github.com/Kodiak907/dirty-birds-sleeper-feed/actions/runs/47750549204) PASSED. Browser QA: [#47750549281](https://github.com/Kodiak907/dirty-birds-sleeper-feed/actions/runs/47750549281) PASSED.
+
+### Accuracy and operational limitations
+
+Playoff clinching is a **standings / league schedule mathematical guarantee**, not an FFL player-score prediction or a statement of current simulator probability. Sleeper is used only for its authorized roster, matchup, league identity and record state; the independent FFO MSF scoring engine and its accuracy gates remain unchanged.
+
+A "guarantee" means a playoff berth is secure even under every feasible rest-of-season schedule outcome, **with ties and equal-record tiebreakers treated adversarially**, provided the currently loaded standard league format matches verified Sleeper fields and no later commissioner playoff override occurs. A win count may be a conservative sufficient threshold and is **not always the minimum** if the solver labels its earlier-season fallback. This feature does **not** alter the current real Sleeper standings, freeze tiebreaker rules, clinch officially on behalf of league management or claim any particular user is already qualified based on stale snapshots.
+
+**PFO 6.43 remains NOT READY overall.** The tracker is locally staged with tests; no protected preview, production, demo, Commissioner D1, accuracy migration or FFOI integration was changed. Full integrated protected-preview version match and real iPhone QA remain required before final release.
