@@ -49,7 +49,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 1 | Darren Waller | 6.72 | +2.56 | 52.7% | Tgt 3.0 | No modeled flags (not medically cleared) |
 | 2 | Cade Otton | 5.05 | +0.88 | 93.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
 | 3 | Colby Parkinson | 4.89 | +0.73 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 4 | Darnell Washington | 4.20 | +0.04 | 61.3% | Tgt 3.7 | No modeled flags (not medically cleared) |
+| 4 | Darnell Washington | 4.20 | +0.04 | 61.3% | Tgt 2.7 | No modeled flags (not medically cleared) |
 | 5 | David Njoku | 3.32 | -0.85 | 38.3% | Tgt 3.7 | sleeper_injury_ir, injury_report_observation_review |
 | 6 | Noah Fant | 3.13 | -1.03 | 65.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 7 | Zach Ertz | 2.36 | -1.80 | 23.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
