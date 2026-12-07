@@ -1,0 +1,44 @@
+/* PFO 6.43 — Playoff Clinch Tracker. Scoped to Championship only.
+ * Preserve the existing 100,000-path probability desk and archive.
+ */
+#championship>#pfo643-clinch.card{display:block!important;order:-25;width:100%;min-width:0}
+#pfo643-clinch{padding:17px;border-color:#365467}
+#pfo643-clinch *{box-sizing:border-box}
+.pfo643-clinch-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px}
+.pfo643-clinch-heading h2{font-size:22px;margin:7px 0 4px}
+.pfo643-clinch-heading p{font-size:12px;color:#adc3d1;margin:0;max-width:720px;line-height:1.55}
+#pfo643-clinch-refresh{white-space:nowrap;flex-shrink:0}
+.pfo643-clinch-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 11px}
+.pfo643-clinch-tools label{font-size:12px;font-weight:720;color:#c5d9e5}
+#pfo643-clinch-team{background:#12283b;color:#eff8ff;border:1px solid #46627b;border-radius:8px;padding:9px 10px;max-width:100%;min-width:160px;font-size:13px}
+.pfo643-clinch-verdict{display:flex;flex-direction:column;gap:8px;border:1px solid #3b5971;border-radius:10px;padding:15px;background:#182e41}
+.pfo643-clinch-eyebrow{color:#bfd4e4;font-size:12px;font-weight:750}
+.pfo643-clinch-verdict strong{color:#f5fbff;font-size:23px;line-height:1.2;letter-spacing:-.025em}
+.pfo643-clinch-verdict p{font-size:12px;color:#c3d6e2;line-height:1.55;margin:0}
+.pfo643-clinch-verdict.clinched,.pfo643-clinch-verdict.win-in{border-color:#4e837d;background:#193b3b}
+.pfo643-clinch-verdict.eliminated{border-color:#81535b;background:#382b37}
+.pfo643-clinch-verdict.unverified{border-color:#7c6a51;background:#312d2b}
+.pfo643-clinch-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:11px}
+.pfo643-clinch-grid>div{display:flex;flex-direction:column;gap:5px;border:1px solid #324d60;border-radius:8px;padding:10px 11px;background:#162b3a;min-width:0}
+.pfo643-clinch-grid span{font-size:10px;color:#acc4d5}
+.pfo643-clinch-grid b{font-size:17px;color:#f5fcff;font-variant-numeric:tabular-nums}
+.pfo643-clinch-next{margin:12px 0 0;padding:13px;border:1px solid #365369;border-radius:9px}
+.pfo643-clinch-next>b{font-size:13px}
+.pfo643-clinch-next p{font-size:12px;line-height:1.6;margin:7px 0 0;color:#d3e2ee}
+.pfo643-clinch-scenarios{border:1px solid #385163;border-radius:9px;padding:10px 12px;margin-top:9px;font-size:12px;color:#c3d9e8}
+.pfo643-clinch-scenarios>summary{cursor:pointer;font-weight:750}
+.pfo643-clinch-scenarios p{font-size:12px;line-height:1.6;padding:0 0 7px;margin:10px 0 0}
+.pfo643-clinch-source{margin:12px 0 0;color:#a7bece;line-height:1.6;font-size:11px}
+.pfo643-clinch-warning{color:#f5cfa5;font-size:12px;line-height:1.55}
+@media(max-width:650px){
+ #pfo643-clinch{padding:13px}
+ .pfo643-clinch-heading h2{font-size:20px}
+ .pfo643-clinch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pfo643-clinch-verdict strong{font-size:21px}
+ #pfo643-clinch-refresh{max-width:100%;white-space:normal}
+}
+@media(max-width:360px){
+ .pfo643-clinch-verdict{padding:11px}
+ .pfo643-clinch-grid>div{padding:8px}
+ #pfo643-clinch-team{width:100%}
+}
