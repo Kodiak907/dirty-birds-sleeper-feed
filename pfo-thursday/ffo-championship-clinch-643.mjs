@@ -20,10 +20,13 @@ const formatTime=stamp=>{
    timeZoneName:'short'}):'not verified';
 };
 const scopedLeagueId=()=>{
+ // This source-verified 6.43 clinch implementation belongs to FFL 2026.
+ // Never silently display a prior season after an automatic league rollover.
+ const season=Number(window.dbNflSeason||2026);
+ if(season!==2026)return null;
  const current=String(window.dbLeagueId??'').trim();
  if(validLeague(current))return current;
- const season=Number(window.dbNflSeason||2026);
- return season===2026?VERIFIED_2026_FFL_ID:null;
+ return VERIFIED_2026_FFL_ID;
 };
 const freshError=x=>String(x?.message||x||'unavailable').replace(/[^a-zA-Z0-9 ._-]/g,' ').slice(0,130);
 let inflight=null,source=null,loadedAt=0,selectedId=null;
@@ -154,7 +157,7 @@ function draw(){
   safe(formatTime(source.refreshedAtUtc))+
   ' · Official scoring through Week '+safe(r.lastScoredWeek??'unverified')+
   ' · FFL regular season through Week '+safe(r.regularSeasonEndWeek??'unverified')+
-  '. Mathematically guaranteed means safe against every unresolved record tiebreak. No player projections or 100,000-trial simulations are used.</p>';
+  '. Default tiebreakers: record, Points For, then higher Points Against. Commissioner custom seeding may change placement. Guaranteed results conservatively treat equal records as adverse; archived simulations and player projections are not used.</p>';
  out.innerHTML=main+meta+path+(r.status==='unverified'?
   '<p class="pfo643-clinch-warning">Unable to certify: '+safe(r.reason)+
   '. No playoff guarantee is being asserted.</p>':'')+sourceLabel;
