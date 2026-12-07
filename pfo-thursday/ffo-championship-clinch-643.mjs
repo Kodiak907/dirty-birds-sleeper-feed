@@ -129,9 +129,10 @@ function draw(){
  if(verified&&r.remainingGames>0){
   const next=name.get(String(r.nextOpponent||''))||'Unconfirmed opponent';
   path='<div class="pfo643-clinch-next"><b>Next matchup · Week '+safe(r.nextWeek)+
-   '</b><p>Against '+safe(next)+': '+(r.nextWinGuarantees?
-    '<strong>Winning guarantees a playoff berth.</strong>':
-    r.status==='clinched'?'Berth already secured.':
+   '</b><p>Against '+safe(next)+': '+(r.status==='clinched'?
+    'Berth already secured regardless of this matchup.':
+    r.status==='eliminated'?'A playoff berth is no longer mathematically reachable.':
+    r.nextWinGuarantees?'<strong>Winning guarantees a playoff berth.</strong>':
     'Winning improves our record, but alone is not verified to guarantee a berth.')+
    '</p></div>';
   if(r.individualWins?.length){
