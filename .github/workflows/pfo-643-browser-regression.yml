@@ -1,5 +1,6 @@
 name: PFO 6.43 full existing-browser regression suite (NO DEPLOY)
 # Existing 6.16 QA now tests the actual 6.36 script asset reference rather than stale v=627.
+# 6.43 Championship clinch browser tests rerun on latest tie-aware and refreshed UI.
 on:
   push:
     branches: [pfo-643-unified-production-upgrade-20261106]
@@ -40,7 +41,7 @@ jobs:
             pfo-thursday/qa-pfo-643-overview-coverage.test.mjs \
             pfo-thursday/qa-pfo-643-playoff-clinch.test.mjs \
             pfo-thursday/qa-pfo-643-championship-browser.test.mjs \
-            pfo-thursday/qa-pfo-643-playoff-clinch.test.mjs \
+            pfo-thursday/qa-pfo-643-championship-integration.test.mjs \
             pfo-thursday/qa-ffo-66-browser.test.mjs \
             pfo-thursday/qa-ffo-trade-mobile.test.mjs \
             pfo-thursday/qa-ffo-layout-64-browser.test.mjs \
