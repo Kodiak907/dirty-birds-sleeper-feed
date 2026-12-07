@@ -182,6 +182,17 @@ export function evaluateSleeperClinch643({league,rosters,matchupsByWeek,
   nextOpponent:targetGames[0]?(targetGames[0].a===targetId?
    targetGames[0].b:targetGames[0].a):null,
   nextWeek:targetGames[0]?.week??null};
+ // A team is eliminated without any tiebreak ambiguity if six or more
+ // OTHER managers have ALREADY won more games than we could possibly win out.
+ // Their past wins cannot be undone by any remaining schedule outcome.
+ const absoluteMax=team.wins+remaining;
+ const lockedAbove=rows.filter(x=>x.id!==targetId&&x.wins>absoluteMax);
+ if(remaining&&lockedAbove.length>=slots)return {...common,
+  status:'eliminated',certified:true,
+  proofType:'opponent_current_wins_exceed_target_win_out_ceiling',
+  requiredAdditionalWins:null,nextWinGuarantees:false,
+  reason:'more_than_playoff_slots_have_unreachable_existing_records',
+  mathematicallyAhead:lockedAbove.map(x=>x.id)};
  if(!remaining){
   const outcome=finishedRank(rows,team,slots);
   return {...common,...outcome,certified:outcome.status!=='unverified',
@@ -194,8 +205,10 @@ export function evaluateSleeperClinch643({league,rosters,matchupsByWeek,
   for(let k=0;k<=remaining;k++)if(pessimisticBound(rows,games,slots,team,k)){
    sufficient=k;break;
   }
-  return {...common,status:sufficient===0?'clinched':'conditional',
-   certified:sufficient===0,proofType:'individual_maximum_wins_conservative_bound',
+  return {...common,status:sufficient===0?'clinched':
+    sufficient===1?'win_and_in':'conditional',
+   certified:sufficient===0||sufficient===1,
+   proofType:'individual_maximum_wins_conservative_bound',
    requiredAdditionalWins:sufficient,
    nextWinGuarantees:sufficient===1,
    reason:sufficient===null?'early_season_scenarios_unresolved':
