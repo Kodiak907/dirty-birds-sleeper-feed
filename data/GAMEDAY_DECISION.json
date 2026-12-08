@@ -1,152 +1,145 @@
 {
   "added_starters": [
-    "Caleb Douglas",
-    "Emanuel Wilson"
+    "Marvin Harrison Jr."
   ],
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
-    "missing_projection": [
-      "Brandon Aiyuk",
-      "Michael Mayer"
-    ],
-    "ppg": 137.5,
+    "missing_projection": [],
+    "ppg": 126.63,
     "starters": [
       {
         "id": "9758",
         "name": "C.J. Stroud",
         "position": "QB",
-        "ppg": 16.76
+        "ppg": 19.13
       },
       {
         "id": "4034",
         "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 19.06
+        "ppg": 16.96
       },
       {
         "id": "13345",
         "name": "Jonah Coleman",
         "position": "RB",
-        "ppg": 16.6
+        "ppg": 12.44
       },
       {
         "id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 22.92
+        "ppg": 19.97
       },
       {
         "id": "7547",
         "name": "Amon-Ra St. Brown",
         "position": "WR",
-        "ppg": 17.64
+        "ppg": 17.97
       },
       {
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 11.57
+        "ppg": 9.36
       },
       {
         "id": "11792",
         "name": "Will Reichard",
         "position": "K",
-        "ppg": 7.5
+        "ppg": 6.78
       },
       {
         "id": "MIN",
         "name": "Minnesota Vikings",
         "position": "DEF",
-        "ppg": 7.76
+        "ppg": 7.31
       },
       {
         "id": "9224",
         "name": "Chase Brown",
         "position": "RB",
-        "ppg": 10.46
-      },
-      {
-        "id": "12492",
-        "name": "Pat Bryant",
-        "position": "WR",
-        "ppg": 7.23
-      }
-    ]
-  },
-  "difference_ppg": -11.8,
-  "explicit_excluded_ids": [
-    "12492",
-    "13345",
-    "9502"
-  ],
-  "generated_at_utc": "2026-12-07T21:45:56.534356+00:00",
-  "hard_status_excluded": {
-    "complete": true,
-    "missing_projection": [
-      "Brandon Aiyuk",
-      "Michael Mayer"
-    ],
-    "ppg": 125.7,
-    "starters": [
-      {
-        "id": "9758",
-        "name": "C.J. Stroud",
-        "position": "QB",
-        "ppg": 16.76
-      },
-      {
-        "id": "4034",
-        "name": "Christian McCaffrey",
-        "position": "RB",
-        "ppg": 19.06
-      },
-      {
-        "id": "9224",
-        "name": "Chase Brown",
-        "position": "RB",
-        "ppg": 10.46
-      },
-      {
-        "id": "9488",
-        "name": "Jaxon Smith-Njigba",
-        "position": "WR",
-        "ppg": 22.92
-      },
-      {
-        "id": "7547",
-        "name": "Amon-Ra St. Brown",
-        "position": "WR",
-        "ppg": 17.64
-      },
-      {
-        "id": "8131",
-        "name": "Isaiah Likely",
-        "position": "TE",
-        "ppg": 11.57
-      },
-      {
-        "id": "11792",
-        "name": "Will Reichard",
-        "position": "K",
-        "ppg": 7.5
-      },
-      {
-        "id": "MIN",
-        "name": "Minnesota Vikings",
-        "position": "DEF",
-        "ppg": 7.76
+        "ppg": 8.73
       },
       {
         "id": "13296",
         "name": "Caleb Douglas",
         "position": "WR",
-        "ppg": 6.54
+        "ppg": 7.98
+      }
+    ]
+  },
+  "difference_ppg": -6.73,
+  "explicit_excluded_ids": [
+    "12492",
+    "13345",
+    "9502"
+  ],
+  "generated_at_utc": "2026-12-08T07:36:34.417906+00:00",
+  "hard_status_excluded": {
+    "complete": true,
+    "missing_projection": [],
+    "ppg": 119.9,
+    "starters": [
+      {
+        "id": "9758",
+        "name": "C.J. Stroud",
+        "position": "QB",
+        "ppg": 19.13
       },
       {
-        "id": "11435",
-        "name": "Emanuel Wilson",
+        "id": "4034",
+        "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 5.49
+        "ppg": 16.96
+      },
+      {
+        "id": "9224",
+        "name": "Chase Brown",
+        "position": "RB",
+        "ppg": 8.73
+      },
+      {
+        "id": "9488",
+        "name": "Jaxon Smith-Njigba",
+        "position": "WR",
+        "ppg": 19.97
+      },
+      {
+        "id": "7547",
+        "name": "Amon-Ra St. Brown",
+        "position": "WR",
+        "ppg": 17.97
+      },
+      {
+        "id": "8131",
+        "name": "Isaiah Likely",
+        "position": "TE",
+        "ppg": 9.36
+      },
+      {
+        "id": "11792",
+        "name": "Will Reichard",
+        "position": "K",
+        "ppg": 6.78
+      },
+      {
+        "id": "MIN",
+        "name": "Minnesota Vikings",
+        "position": "DEF",
+        "ppg": 7.31
+      },
+      {
+        "id": "13296",
+        "name": "Caleb Douglas",
+        "position": "WR",
+        "ppg": 7.98
+      },
+      {
+        "id": "11628",
+        "name": "Marvin Harrison Jr.",
+        "position": "WR",
+        "ppg": 5.71
       }
     ]
   },
@@ -321,13 +314,12 @@
   ],
   "players_needing_review": [],
   "removed_starters": [
-    "Jonah Coleman",
-    "Pat Bryant"
+    "Jonah Coleman"
   ],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-12-07T21:45:35.507628+00:00",
-  "source_availability_generated_at_utc": "2026-12-07T21:45:52.829184+00:00",
+  "snapshot_utc": "2026-12-08T07:36:23.917105+00:00",
+  "source_availability_generated_at_utc": "2026-12-08T07:36:32.957513+00:00",
   "third_party_inactive_source_status": "espn_no_explicit_inactive_names_available",
   "third_party_reported_inactives_integrated": false,
   "warnings": [
@@ -341,5 +333,5 @@
     "Official inactives must be checked near kickoff before any action.",
     "No roster or lineup change performed."
   ],
-  "week": 13
+  "week": 14
 }

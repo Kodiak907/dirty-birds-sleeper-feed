@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-07T21:45:52.829184+00:00
-Sleeper snapshot: 2026-12-07T21:45:35.507628+00:00
-nflverse observations: 2026-12-07T21:45:44.669936+00:00; injury feed loaded: True
+Generated: 2026-12-08T07:36:32.957513+00:00
+Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
+nflverse observations: 2026-12-08T07:36:28.447734+00:00; injury feed loaded: True
 
-**New observed changes:** 35. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,41 +31,8 @@ nflverse observations: 2026-12-07T21:45:44.669936+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Caleb Douglas** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Marvin Harrison Jr.** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Bo Nix** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Carnell Tate** (snap_share_change): Snap share rose 30.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Christian Watson** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Courtland Sutton** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Dalton Kincaid** (snap_share_change): Snap share rose 23.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Denzel Boston** (snap_share_change): Snap share fell 39.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Devin Singletary** (snap_share_change): Snap share rose 32.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Dylan Sampson** (snap_share_change): Snap share fell 26.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Elic Ayomanor** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Emeka Egbuka** (snap_share_change): Snap share fell 26.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jahmyr Gibbs** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jalen Coker** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jameson Williams** (snap_share_change): Snap share fell 21.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jayden Daniels** (snap_share_change): Snap share fell 78.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jaylen Waddle** (snap_share_change): Snap share fell 23.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jordan Addison** (snap_share_change): Snap share fell 55.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jordyn Tyson** (snap_share_change): Snap share fell 24.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Josh Cameron** (snap_share_change): Snap share rose 26.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Josh Jacobs** (snap_share_change): Snap share rose 50.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Keaton Mitchell** (snap_share_change): Snap share rose 36.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Noah Fant** (snap_share_change): Snap share fell 39.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Quinshon Judkins** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Rachaad White** (snap_share_change): Snap share fell 17.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Rico Dowdle** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Rome Odunze** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Romeo Doubs** (snap_share_change): Snap share rose 24.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Saquon Barkley** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Shedeur Sanders** (snap_share_change): Snap share rose 99.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Spencer Rattler** (snap_share_change): Snap share rose 90.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Stefon Diggs** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Will Shipley** (snap_share_change): Snap share fell 34.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Zach Ertz** (snap_share_change): Snap share fell 31.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Zachariah Branch** (snap_share_change): Snap share rose 46.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

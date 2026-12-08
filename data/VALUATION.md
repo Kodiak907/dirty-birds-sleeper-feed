@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-07T21:45:45.321006+00:00
-Sleeper snapshot: 2026-12-07T21:45:35.507628+00:00
+Generated: 2026-12-08T07:36:29.011063+00:00
+Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -9,46 +9,46 @@ League: 12 teams; half-PPR; 1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF.
 Trade deadline week setting: 11
 
 ## Dirty Birds historical production signals
-The points below average actual fantasy scoring over completed Weeks 1–12, with zeroes included. They are NOT future projections.
+The points below average actual fantasy scoring over completed Weeks 1–13, with zeroes included. They are NOT future projections.
 
 | Player | Pos | Total pts | Pts per calendar week | Nonzero weeks |
 |---|---|---:|---:|---:|
-| Jaxon Smith-Njigba | WR | 257.96 | 21.50 | 11/12 |
-| Christian McCaffrey | RB | 228.80 | 19.07 | 11/12 |
-| C.J. Stroud | QB | 185.26 | 15.44 | 8/12 |
-| Amon-Ra St. Brown | WR | 184.20 | 15.35 | 11/12 |
-| Bryce Young | QB | 162.36 | 13.53 | 10/12 |
-| Isaiah Likely | TE | 139.50 | 11.62 | 11/12 |
-| Chase Brown | RB | 115.80 | 9.65 | 11/12 |
-| Jonah Coleman | RB | 100.50 | 8.38 | 6/12 |
-| Minnesota Vikings | DEF | 100.00 | 8.33 | 8/12 |
-| Will Reichard | K | 75.00 | 6.25 | 7/12 |
-| Emanuel Wilson | RB | 62.30 | 5.19 | 5/12 |
-| Kaelon Black | RB | 52.40 | 4.37 | 11/12 |
-| Michael Mayer | TE | 42.80 | 3.57 | 7/12 |
-| Caleb Douglas | WR | 35.30 | 2.94 | 5/12 |
-| Marvin Harrison Jr. | WR | 32.00 | 2.67 | 6/12 |
-| Tank Dell | WR | 21.20 | 1.77 | 4/12 |
-| Pat Bryant | WR | 10.90 | 0.91 | 2/12 |
-| Brandon Aiyuk | WR | 0.00 | 0.00 | 0/12 |
+| Jaxon Smith-Njigba | WR | 262.16 | 20.17 | 12/13 |
+| Christian McCaffrey | RB | 251.10 | 19.32 | 12/13 |
+| C.J. Stroud | QB | 197.08 | 15.16 | 9/13 |
+| Amon-Ra St. Brown | WR | 193.30 | 14.87 | 12/13 |
+| Bryce Young | QB | 182.56 | 14.04 | 11/13 |
+| Isaiah Likely | TE | 154.70 | 11.90 | 12/13 |
+| Chase Brown | RB | 124.10 | 9.55 | 12/13 |
+| Jonah Coleman | RB | 116.30 | 8.95 | 7/13 |
+| Minnesota Vikings | DEF | 104.00 | 8.00 | 9/13 |
+| Will Reichard | K | 88.00 | 6.77 | 8/13 |
+| Emanuel Wilson | RB | 73.00 | 5.62 | 6/13 |
+| Kaelon Black | RB | 56.00 | 4.31 | 12/13 |
+| Caleb Douglas | WR | 44.30 | 3.41 | 6/13 |
+| Michael Mayer | TE | 42.80 | 3.29 | 7/13 |
+| Marvin Harrison Jr. | WR | 38.80 | 2.98 | 7/13 |
+| Pat Bryant | WR | 38.40 | 2.95 | 3/13 |
+| Tank Dell | WR | 25.70 | 1.98 | 5/13 |
+| Brandon Aiyuk | WR | 0.00 | 0.00 | 0/13 |
 
 ## Opponent historical lineup signal
 Illustrative lineup using best season-to-date averages, not an achievable or recommended lineup.
 
 | Team | Record | Historical optimal average | Completed trades |
 |---|---|---:|---:|
-| Shameless Shoebills | 7-5 | 120.78 | 15 |
-| suck my dickerson | 9-3 | 111.98 | 1 |
-| Victorious Secret | 6-6 | 110.37 | 5 |
-| kfsn | 8-4 | 108.98 | 2 |
-| Cokerthestroker | 8-4 | 108.58 | 5 |
-| JA’MARRTRIX | 5-7 | 106.90 | 5 |
-| To Infinity and Bijan | 5-7 | 101.16 | 6 |
-| DeeboSix0 | 9-3 | 99.77 | 1 |
-| BigOlBoyle | 4-8 | 95.44 | 1 |
-| DANGER CLOSE | 4-8 | 89.22 | 1 |
-| EmanAndYoMomma | 2-10 | 85.91 | 0 |
-| CREAM MACHINE | 5-7 | 74.35 | 0 |
+| Shameless Shoebills | 7-6 | 120.31 | 15 |
+| Cokerthestroker | 9-4 | 110.33 | 5 |
+| suck my dickerson | 10-3 | 109.78 | 1 |
+| kfsn | 8-5 | 109.25 | 2 |
+| Victorious Secret | 6-7 | 108.34 | 5 |
+| JA’MARRTRIX | 6-7 | 103.61 | 5 |
+| DeeboSix0 | 10-3 | 101.73 | 1 |
+| To Infinity and Bijan | 6-7 | 101.13 | 6 |
+| BigOlBoyle | 4-9 | 89.54 | 1 |
+| EmanAndYoMomma | 3-10 | 88.76 | 0 |
+| DANGER CLOSE | 4-9 | 87.87 | 1 |
+| CREAM MACHINE | 5-8 | 74.63 | 0 |
 
 ## Trade evaluation gate
 

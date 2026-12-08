@@ -1,25 +1,8 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-07T21:45:51.846828+00:00 | Forecast as of: 2026-12-07T21:45:47.322197+00:00
+Generated: 2026-12-08T07:36:32.483499+00:00 | Forecast as of: 2026-12-07T21:45:47.322197+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
-
-## Week 13
-
-**Projected optimal score:** 137.50
-
-| Starter | Position | Opponent | Projection |
-|---|---|---|---:|
-| C.J. Stroud | QB | PIT | 16.76 |
-| Christian McCaffrey | RB | NYG | 19.06 |
-| Jonah Coleman | RB | MIA | 16.60 |
-| Jaxon Smith-Njigba | WR | DAL | 22.92 |
-| Amon-Ra St. Brown | WR | ATL | 17.64 |
-| Isaiah Likely | TE | SF | 11.57 |
-| Will Reichard | K | CAR | 7.50 |
-| Minnesota Vikings | DEF | CAR | 7.76 |
-| Chase Brown | RB | CLE | 10.46 |
-| Pat Bryant | WR | MIA | 7.23 |
 
 ## Week 14
 

@@ -1,22 +1,22 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-07T21:45:35.507628+00:00
+Updated: 2026-12-08T07:36:23.917105+00:00
 League: 1399157532559192064
-NFL week: 13
+NFL week: 14
 
 ## All rosters / records
-- Roster 1: Shameless Shoebills | 7-5 | FAAB used: 220
-- Roster 2: CREAM MACHINE  | 5-7 | FAAB used: 68
-- Roster 3: BigOlBoyle | 4-8 | FAAB used: 0
-- Roster 4: DANGER CLOSE  | 4-8 | FAAB used: 125
-- Roster 5:     Victorious Secret | 6-6 | FAAB used: 45
-- Roster 6: kfsn | 8-4 | FAAB used: 25
-- Roster 7: JA’MARRTRIX | 5-7 | FAAB used: 205
-- Roster 8: DeeboSix0 | 9-3 | FAAB used: 65
-- Roster 9: To Infinity and Bijan | 5-7 | FAAB used: 100
-- Roster 10: EmanAndYoMomma | 2-10 | FAAB used: 0
-- Roster 11: suck my dickerson | 9-3 | FAAB used: 0
-- Roster 12: Cokerthestroker | 8-4 | FAAB used: 188
+- Roster 1: Shameless Shoebills | 7-6 | FAAB used: 220
+- Roster 2: CREAM MACHINE  | 5-8 | FAAB used: 68
+- Roster 3: BigOlBoyle | 4-9 | FAAB used: 0
+- Roster 4: DANGER CLOSE  | 4-9 | FAAB used: 125
+- Roster 5:     Victorious Secret | 6-7 | FAAB used: 45
+- Roster 6: kfsn | 8-5 | FAAB used: 25
+- Roster 7: JA’MARRTRIX | 6-7 | FAAB used: 205
+- Roster 8: DeeboSix0 | 10-3 | FAAB used: 65
+- Roster 9: To Infinity and Bijan | 6-7 | FAAB used: 100
+- Roster 10: EmanAndYoMomma | 3-10 | FAAB used: 0
+- Roster 11: suck my dickerson | 10-3 | FAAB used: 0
+- Roster 12: Cokerthestroker | 9-4 | FAAB used: 188
 
 ## Changes detected in this run
 No changes versus previous captured snapshot.

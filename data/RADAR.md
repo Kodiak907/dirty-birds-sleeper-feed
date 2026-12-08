@@ -1,7 +1,7 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-07T21:45:45.194791+00:00
-Sleeper snapshot: 2026-12-07T21:45:35.507628+00:00
+Generated: 2026-12-08T07:36:28.867712+00:00
+Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
