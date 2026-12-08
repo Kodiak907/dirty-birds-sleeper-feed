@@ -2,19 +2,17 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-06T21:55:07.630076+00:00
+Updated: 2026-12-08T03:34:29.663587+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 5. Unpriced candidate packages: 0.
+Fully priced in-range opportunities: 2. Unpriced candidate packages: 0.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-| 1 | 9 | Bryce Young, Chase Brown | DeVonta Smith | 0.98× | +1.67 | +2.41 |
-| 2 | 9 | Bryce Young, Chase Brown | Tetairoa McMillan | 1.08× | +1.63 | +2.44 |
-| 3 | 4 | C.J. Stroud, Caleb Douglas | Brock Purdy | 1.11× | +1.41 | +0.92 |
-| 4 | 11 | C.J. Stroud, Caleb Douglas | Parker Washington | 1.02× | +0.85 | +0.03 |
+| 1 | 9 | Bryce Young, Chase Brown | DeVonta Smith | 1.00× | +1.71 | +2.45 |
+| 2 | 10 | C.J. Stroud, Pat Bryant | Jordan Love | 1.07× | +1.95 | +1.34 |
 
 ## Negotiation protocol
 
