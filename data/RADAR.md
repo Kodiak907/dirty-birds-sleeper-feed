@@ -1,15 +1,22 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-08T07:36:28.867712+00:00
-Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
+Generated: 2026-12-08T20:17:19.726952+00:00
+Sleeper snapshot: 2026-12-08T20:17:15.372669+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1435966132937838592` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Malik Washington → JA’MARRTRIX (#7)
+- **NEW** · transaction `1435966051677392896` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Terrance Ferguson → JA’MARRTRIX (#7)
+- **NEW** · transaction `1435966012603256832` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-08T20:17:19.726952+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
+- 2026-12-08T20:17:19.726952+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Terrance Ferguson → JA’MARRTRIX (#7)
+- 2026-12-08T20:17:19.726952+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Malik Washington → JA’MARRTRIX (#7)
 - 2026-12-06T22:28:04.360873+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Antonio Williams → Shameless Shoebills (#1)
 - 2026-12-06T22:28:04.360873+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Emanuel Wilson → Shameless Shoebills (#1)
 - 2026-12-05T23:11:06.657112+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Dropped: Darnell Washington → DeeboSix0 (#8)
@@ -32,9 +39,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-02T08:50:59.198912+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Marvin Harrison Jr. → Shameless Shoebills (#1) | FAAB bid: $13
 - 2026-12-02T08:50:59.198912+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Justin Herbert → BigOlBoyle (#3)
 - 2026-12-02T08:50:59.198912+00:00 · new_transaction · WAIVER · COMPLETE · BigOlBoyle (#3) | Added: Spencer Rattler → BigOlBoyle (#3) | FAAB bid: $0
-- 2026-12-02T08:50:59.198912+00:00 · new_transaction · WAIVER · COMPLETE · BigOlBoyle (#3) | Added: Justice Hill → BigOlBoyle (#3) | FAAB bid: $0
-- 2026-11-29T23:59:54.578822+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Added: Michael Mayer → Dirty Birds (#1) | Dropped: Brevyn Spann-Ford → Dirty Birds (#1)
-- 2026-11-29T22:51:15.575533+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Michael Pittman Jr. → Dirty Birds (#1)
 
 ## Important limits
 

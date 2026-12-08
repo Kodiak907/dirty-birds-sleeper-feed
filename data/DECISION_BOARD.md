@@ -18,12 +18,13 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Keaton Mitchell | 4.78 | +1.05 | 21.7% | Carries 2.0 | No modeled flags (not medically cleared) |
-| 2 | Audric Estime | 3.64 | -0.09 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
-| 3 | Tank Bigsby | 2.45 | -1.28 | 28.7% | Carries 9.0 | sleeper_injury_ir, injury_report_observation_review |
-| 4 | Kendre Miller | 1.74 | -1.98 | 38.0% | Carries 12.7 | No modeled flags (not medically cleared) |
-| 5 | MarShawn Lloyd | 1.16 | -2.57 | 16.0% | Carries 2.7 | injury_report_observation_review |
-| 6 | Jaleel McLaughlin | 0.71 | -3.01 | 1.3% | Carries 3.0 | No modeled flags (not medically cleared) |
+| 1 | Tyrone Tracy Jr. | 5.50 | +1.77 | 24.0% | Carries 5.0 | injury_report_observation_review |
+| 2 | Keaton Mitchell | 4.78 | +1.05 | 21.7% | Carries 2.0 | No modeled flags (not medically cleared) |
+| 3 | Audric Estime | 3.64 | -0.09 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
+| 4 | Tank Bigsby | 2.45 | -1.28 | 28.7% | Carries 9.0 | sleeper_injury_ir, injury_report_observation_review |
+| 5 | Kendre Miller | 1.74 | -1.98 | 38.0% | Carries 12.7 | No modeled flags (not medically cleared) |
+| 6 | MarShawn Lloyd | 1.16 | -2.57 | 16.0% | Carries 2.7 | injury_report_observation_review |
+| 7 | Jaleel McLaughlin | 0.71 | -3.01 | 1.3% | Carries 3.0 | No modeled flags (not medically cleared) |
 
 ## WR — reference: Brandon Aiyuk (2.30 PPG)
 
@@ -35,7 +36,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 4 | Adonai Mitchell | 5.66 | +3.36 | 71.3% | Tgt 5.0 | injury_report_observation_review |
 | 5 | Mack Hollins | 5.34 | +3.04 | 79.3% | Tgt 4.7 | sleeper_injury_ir |
 | 6 | Michael Pittman Jr. | 5.31 | +3.01 | 45.3% | — | sleeper_injury_ir, targets_missing |
-| 7 | Rashid Shaheed | 4.86 | +2.56 | 48.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 7 | Rashid Shaheed | 4.86 | +2.56 | 55.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
 | 8 | Chris Bell | 4.58 | +2.28 | 69.3% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 9 | Quentin Johnston | 4.22 | +1.92 | 75.0% | Tgt 3.0 | No modeled flags (not medically cleared) |
 | 10 | Ja'Kobi Lane | 4.19 | +1.89 | 49.0% | Tgt 4.0 | injury_report_observation_review |
@@ -53,7 +54,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 5 | David Njoku | 3.34 | -0.84 | 44.0% | Tgt 3.7 | sleeper_injury_ir, injury_report_observation_review |
 | 6 | Noah Fant | 3.06 | -1.12 | 65.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 7 | Zach Ertz | 2.73 | -1.44 | 25.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 8 | Brevyn Spann-Ford | 1.20 | -2.97 | 69.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 8 | Brevyn Spann-Ford | 1.20 | -2.97 | 73.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
 
 ## K — reference: Will Reichard (7.23 PPG)
 

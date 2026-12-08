@@ -1,9 +1,12 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-08T07:36:28.933144+00:00
-Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
+Generated: 2026-12-08T20:17:19.767080+00:00
+Sleeper snapshot: 2026-12-08T20:17:15.372669+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 2. New completed trade entries: 0.
+
+- JA’MARRTRIX: added none; dropped Malik Washington, Tyrone Tracy Jr., Terrance Ferguson
+- JA’MARRTRIX: reserve status changed
 
 ## Limits
 

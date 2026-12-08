@@ -1,16 +1,16 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-08T07:36:29.070345+00:00
-Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
+Generated: 2026-12-08T20:17:19.899285+00:00
+Sleeper snapshot: 2026-12-08T20:17:15.372669+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
 | QB | 327 |
-| RB | 622 |
-| WR | 1290 |
-| TE | 615 |
+| RB | 623 |
+| WR | 1291 |
+| TE | 616 |
 | K | 138 |
 | DEF | 14 |
 
@@ -29,12 +29,13 @@ Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Keaton Mitchell | LAC | 4.78 | 100% | 21.7% | Not flagged |
-| 2 | Audric Estime | CLE | 3.64 | 100% | 30.0% | Not flagged |
-| 3 | Tank Bigsby | PHI | 2.45 | 80% | 28.7% | IR |
-| 4 | Kendre Miller | NO | 1.74 | 80% | 38.0% | Not flagged |
-| 5 | MarShawn Lloyd | GB | 1.16 | 80% | 16.0% | Not flagged |
-| 6 | Jaleel McLaughlin | CLE | 0.71 | 80% | 1.3% | Not flagged |
+| 1 | Tyrone Tracy Jr. | NYG | 5.50 | 80% | 24.0% | Not flagged |
+| 2 | Keaton Mitchell | LAC | 4.78 | 100% | 21.7% | Not flagged |
+| 3 | Audric Estime | CLE | 3.64 | 100% | 30.0% | Not flagged |
+| 4 | Tank Bigsby | PHI | 2.45 | 80% | 28.7% | IR |
+| 5 | Kendre Miller | NO | 1.74 | 80% | 38.0% | Not flagged |
+| 6 | MarShawn Lloyd | GB | 1.16 | 80% | 16.0% | Not flagged |
+| 7 | Jaleel McLaughlin | CLE | 0.71 | 80% | 1.3% | Not flagged |
 
 ### WR
 
@@ -46,7 +47,7 @@ Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
 | 4 | Adonai Mitchell | NYJ | 5.66 | 80% | 71.3% | Not flagged |
 | 5 | Mack Hollins | NE | 5.34 | 80% | 79.3% | IR |
 | 6 | Michael Pittman Jr. | PIT | 5.31 | 100% | 45.3% | IR |
-| 7 | Rashid Shaheed | SEA | 4.86 | 100% | 48.3% | Not flagged |
+| 7 | Rashid Shaheed | SEA | 4.86 | 100% | 55.0% | Not flagged |
 | 8 | Chris Bell | MIA | 4.58 | 100% | 69.3% | Not flagged |
 | 9 | Quentin Johnston | LAC | 4.22 | 100% | 75.0% | Not flagged |
 | 10 | Ja'Kobi Lane | BAL | 4.19 | 80% | 49.0% | Not flagged |
@@ -64,7 +65,7 @@ Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
 | 5 | David Njoku | LAC | 3.34 | 100% | 44.0% | IR |
 | 6 | Noah Fant | NO | 3.06 | 100% | 65.0% | Not flagged |
 | 7 | Zach Ertz | PHI | 2.73 | 100% | 25.3% | Not flagged |
-| 8 | Brevyn Spann-Ford | DAL | 1.20 | 80% | 69.3% | Not flagged |
+| 8 | Brevyn Spann-Ford | DAL | 1.20 | 80% | 73.0% | Not flagged |
 
 ### K
 
@@ -108,22 +109,22 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Kalif Raymond | WR | CHI | 5.86 | 56.7% |
 | Makai Lemon | WR | PHI | 5.75 | 88.0% |
 | Adonai Mitchell | WR | NYJ | 5.66 | 71.3% |
+| Tyrone Tracy Jr. | RB | NYG | 5.50 | 24.0% |
 | Mack Hollins | WR | NE | 5.34 | 79.3% |
 | Michael Pittman Jr. | WR | PIT | 5.31 | 45.3% |
 | Cade Otton | TE | TB | 5.03 | 90.3% |
-| Rashid Shaheed | WR | SEA | 4.86 | 48.3% |
+| Rashid Shaheed | WR | SEA | 4.86 | 55.0% |
 | Keaton Mitchell | RB | LAC | 4.78 | 21.7% |
 | Chris Bell | WR | MIA | 4.58 | 69.3% |
 | Quentin Johnston | WR | LAC | 4.22 | 75.0% |
 | Ja'Kobi Lane | WR | BAL | 4.19 | 49.0% |
 | Darnell Washington | TE | PIT | 4.18 | 67.0% |
 | Rashod Bateman | WR | BAL | 4.14 | 83.7% |
-| A.J. Brown | WR | NE | 3.73 | 71.3% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **39**
+Candidates with independently sourced projections AND usage data: **40**
 
 ## Coverage and rules
 

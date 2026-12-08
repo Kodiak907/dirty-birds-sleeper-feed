@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-08T07:36:29.302684+00:00
+Generated: 2026-12-08T20:17:20.172153+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **132.93**. Weeks with partial projections and injury status require manual verification.
@@ -18,12 +18,13 @@ Baseline illustrative optimal PPG: **132.93**. Weeks with partial projections an
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Keaton Mitchell | 4.78 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.05 | No flagged data gap; review still required |
-| 2 | Audric Estime | 3.64 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.09 | Limited snap sample |
-| 3 | Tank Bigsby | 2.45 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.28 | Availability status: ir; Partial projection coverage |
-| 4 | Kendre Miller | 1.74 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.98 | Partial projection coverage |
-| 5 | MarShawn Lloyd | 1.16 | Bench-depth scenario: Emanuel Wilson | +0.00 | -2.57 | Partial projection coverage |
-| 6 | Jaleel McLaughlin | 0.71 | Bench-depth scenario: Emanuel Wilson | +0.00 | -3.01 | Partial projection coverage |
+| 1 | Tyrone Tracy Jr. | 5.50 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.77 | Partial projection coverage |
+| 2 | Keaton Mitchell | 4.78 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.05 | No flagged data gap; review still required |
+| 3 | Audric Estime | 3.64 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.09 | Limited snap sample |
+| 4 | Tank Bigsby | 2.45 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.28 | Availability status: ir; Partial projection coverage |
+| 5 | Kendre Miller | 1.74 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.98 | Partial projection coverage |
+| 6 | MarShawn Lloyd | 1.16 | Bench-depth scenario: Emanuel Wilson | +0.00 | -2.57 | Partial projection coverage |
+| 7 | Jaleel McLaughlin | 0.71 | Bench-depth scenario: Emanuel Wilson | +0.00 | -3.01 | Partial projection coverage |
 
 ## WR
 

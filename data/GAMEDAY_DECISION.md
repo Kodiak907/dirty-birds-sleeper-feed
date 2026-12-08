@@ -1,15 +1,15 @@
 # Dirty Birds — Gameday Availability Decision Board
 
-Week 14 | Snapshot: 2026-12-08T07:36:23.917105+00:00
+Week 14 | Snapshot: 2026-12-08T20:17:15.372669+00:00
 
 **PROVISIONAL: Sleeper injury tags plus explicit ESPN-reported inactives. NOT verified official NFL submissions.**
 ESPN event status: espn_no_explicit_inactive_names_available. Confirm any report with the NFL/team inactive release.
 Manually verified official-release submissions: 0; no_verified_official_submissions.
 This report is a read-only scenario showing the impact of explicit unavailable tags.
 
-Baseline projected lineup: 126.63.
-Hard-tag exclusion projected lineup: 119.9.
-Conditional projected difference: -6.73.
+Baseline projected lineup: 124.79.
+Hard-tag exclusion projected lineup: 117.77.
+Conditional projected difference: -7.02.
 
 ## Hard-tag excluded from provisional lineup
 
@@ -27,8 +27,8 @@ None in Sleeper tags; absence of flags is NOT active confirmation.
 
 ## Proposed conditional substitutions
 
-Potentially added: Marvin Harrison Jr.
-Potentially removed: Jonah Coleman
+Potentially added: Caleb Douglas, Marvin Harrison Jr.
+Potentially removed: Jonah Coleman, Pat Bryant
 
 ## Mandatory verification
 

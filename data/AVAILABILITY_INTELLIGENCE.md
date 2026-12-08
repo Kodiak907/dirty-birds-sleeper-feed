@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-08T07:36:32.957513+00:00
-Sleeper snapshot: 2026-12-08T07:36:23.917105+00:00
-nflverse observations: 2026-12-08T07:36:28.447734+00:00; injury feed loaded: True
+Generated: 2026-12-08T20:17:24.958400+00:00
+Sleeper snapshot: 2026-12-08T20:17:15.372669+00:00
+nflverse observations: 2026-12-08T20:17:19.435791+00:00; injury feed loaded: True
 
-**New observed changes:** 0. Initial baseline: False.
+**New observed changes:** 5. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -24,15 +24,18 @@ nflverse observations: 2026-12-08T07:36:28.447734+00:00; injury feed loaded: Tru
 | Chase Brown | No tag | No matched report (not clearance) | 60.7% | Verify current status before kickoff |
 | Bryce Young | No tag | Week 13 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
 | Michael Mayer | No tag | Week 12 observation: Full Participation in Practice | 75.3% | Verify current status before kickoff |
-| Jaxon Smith-Njigba | No tag | Week 13 observation: Full Participation in Practice | 83.3% | Verify current status before kickoff |
+| Jaxon Smith-Njigba | No tag | Week 13 observation: Full Participation in Practice | 78.7% | Verify current status before kickoff |
 | Tank Dell | IR | Week 13 observation: Questionable, Limited Participation in Practice, Shoulder | 43.0% | Verify official NFL roster and game status before lineup decisions |
 | C.J. Stroud | No tag | Week 13 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
 | Minnesota Vikings | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 
 ## Changes since last published snapshot
 
-No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
-
+- **Emanuel Wilson** (snap_share_change): Snap share rose 32.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+- **Jaxon Smith-Njigba** (snap_share_change): Snap share fell 37.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+- **Cooper Kupp** (snap_share_change): Snap share fell 44.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+- **Javonte Williams** (snap_share_change): Snap share fell 23.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+- **Rashid Shaheed** (snap_share_change): Snap share fell 17.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
 
 ## Guardrails
 
