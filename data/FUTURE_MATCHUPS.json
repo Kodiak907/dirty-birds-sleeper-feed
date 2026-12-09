@@ -1,40 +1,9 @@
 {
-  "current_week": 13,
+  "current_week": 14,
   "errors": [],
-  "future_weeks": {
-    "14": {
-      "complete": true,
-      "pairs": [
-        [
-          1,
-          5
-        ],
-        [
-          2,
-          10
-        ],
-        [
-          3,
-          9
-        ],
-        [
-          4,
-          8
-        ],
-        [
-          6,
-          7
-        ],
-        [
-          11,
-          12
-        ]
-      ],
-      "records": 12
-    }
-  },
+  "future_weeks": {},
   "league_id": "1399157532559192064",
-  "retrieved_at_utc": "2026-12-08T04:34:58.549113+00:00",
+  "retrieved_at_utc": "2026-12-09T01:26:20.415179+00:00",
   "source": "Sleeper matchup API; https://api.sleeper.app/v1/league/1399157532559192064/matchups/{week}",
-  "verified_full_schedule": true
+  "verified_full_schedule": false
 }
