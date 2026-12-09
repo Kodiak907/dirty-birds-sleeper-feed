@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T05:35:33.253769+00:00",
+  "generated_at_utc": "2026-12-09T20:39:38.670692+00:00",
   "note": "Research-only; counts/imbalances are not valuations, offers, or intentions.",
   "profiles": [
     {
@@ -405,7 +405,7 @@
       "trades_completed": 2
     },
     {
-      "faab_used": 205,
+      "faab_used": 225,
       "id": 7,
       "manager": "kingslayer1o4",
       "points_for": 1510.18,
@@ -415,36 +415,44 @@
           "Seattle Seahawks"
         ],
         "K": [
-          "Brandon Aubrey",
-          "Matt Gay"
+          "Justin Tucker"
         ],
         "QB": [
+          "Anthony Richardson Sr.",
           "Jayden Daniels"
         ],
         "RB": [
+          "Audric Estime",
           "Cam Skattebo",
           "Emmett Johnson",
+          "Isiah Pacheco",
           "Jeremiyah Love",
           "Kenneth Walker III",
           "Ollie Gordon II",
+          "Sione Vaki",
           "Zach Charbonnet"
         ],
         "TE": [
-          "Brock Bowers",
-          "Chig Okonkwo"
+          "Brock Bowers"
         ],
         "WR": [
           "Chris Olave",
           "Denzel Boston",
           "Ja'Marr Chase",
           "Jordyn Tyson",
-          "Konata Mumpfield",
-          "Malachi Fields",
           "Michael Wilson"
         ]
       },
       "record": "6-7",
       "successful_paid_waivers": [
+        {
+          "bid": 5,
+          "player": "Audric Estime"
+        },
+        {
+          "bid": 15,
+          "player": "Baker Mayfield"
+        },
         {
           "bid": 30,
           "player": "Dalton Schultz"
@@ -754,5 +762,5 @@
       "trades_completed": 5
     }
   ],
-  "source_snapshot_utc": "2026-12-09T05:35:29.343287+00:00"
+  "source_snapshot_utc": "2026-12-09T20:39:32.709077+00:00"
 }

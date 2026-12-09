@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-09T05:35:33.772157+00:00
+Generated: 2026-12-09T20:39:38.974861+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,7 @@ Generated: 2026-12-09T05:35:33.772157+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Audric Estime | RB | +0.00 | 2.5 | Emanuel Wilson | depth candidate |
+| Chig Okonkwo | TE | +0.00 | 2.03 | Michael Mayer | depth candidate |
 
 ## Trade proposals
 

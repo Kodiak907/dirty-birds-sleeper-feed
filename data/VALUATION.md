@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-09T05:35:33.320526+00:00
-Sleeper snapshot: 2026-12-09T05:35:29.343287+00:00
+Generated: 2026-12-09T20:39:38.712963+00:00
+Sleeper snapshot: 2026-12-09T20:39:32.709077+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -42,9 +42,9 @@ Illustrative lineup using best season-to-date averages, not an achievable or rec
 | suck my dickerson | 10-3 | 109.78 | 1 |
 | kfsn | 8-5 | 109.25 | 2 |
 | Victorious Secret | 6-7 | 108.34 | 5 |
-| JA’MARRTRIX | 6-7 | 103.61 | 5 |
 | DeeboSix0 | 10-3 | 101.73 | 1 |
 | To Infinity and Bijan | 6-7 | 101.13 | 6 |
+| JA’MARRTRIX | 6-7 | 94.92 | 5 |
 | BigOlBoyle | 4-9 | 89.54 | 1 |
 | EmanAndYoMomma | 3-10 | 88.76 | 0 |
 | DANGER CLOSE | 4-9 | 87.87 | 1 |

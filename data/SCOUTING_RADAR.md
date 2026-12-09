@@ -1,9 +1,12 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-09T05:35:33.253769+00:00
-Sleeper snapshot: 2026-12-09T05:35:29.343287+00:00
+Generated: 2026-12-09T20:39:38.670692+00:00
+Sleeper snapshot: 2026-12-09T20:39:32.709077+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 2. New completed trade entries: 0.
+
+- JA’MARRTRIX: added Audric Estime, Sione Vaki, Justin Tucker, Isiah Pacheco, Anthony Richardson Sr.; dropped Brandon Aubrey, Konata Mumpfield, Malachi Fields, Matt Gay, Chig Okonkwo
+- JA’MARRTRIX: reserve status changed
 
 ## Limits
 

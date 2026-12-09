@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-09T05:35:33.680255+00:00
+Generated: 2026-12-09T20:39:38.921209+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **131.37**. Weeks with partial projections and injury status require manual verification.
@@ -18,17 +18,16 @@ Baseline illustrative optimal PPG: **131.37**. Weeks with partial projections an
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Audric Estime | 7.34 | Bench-depth scenario: Emanuel Wilson | +0.00 | +2.50 | Limited snap sample |
-| 2 | Tyrone Tracy Jr. | 6.79 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.95 | No flagged data gap; review still required |
-| 3 | Keaton Mitchell | 4.77 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.07 | No flagged data gap; review still required |
-| 4 | Seth McGowan | 4.24 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.60 | Partial projection coverage |
-| 5 | Brian Robinson Jr. | 3.51 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.33 | Availability status: out; Partial projection coverage |
-| 6 | Tank Bigsby | 3.08 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.76 | Availability status: ir |
-| 7 | TreVeyon Henderson | 2.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | -2.38 | Partial projection coverage |
-| 8 | Zonovan Knight | 1.51 | Bench-depth scenario: Emanuel Wilson | +0.00 | -3.33 | Partial projection coverage |
-| 9 | Jaleel McLaughlin | 0.89 | Bench-depth scenario: Emanuel Wilson | +0.00 | -3.95 | No flagged data gap; review still required |
-| 10 | Kendre Miller | 0.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | -4.38 | Partial projection coverage |
-| 11 | Robert Henry Jr. | 0.06 | Bench-depth scenario: Emanuel Wilson | +0.00 | -4.78 | No sourced usage; Partial projection coverage; Limited snap sample |
+| 1 | Tyrone Tracy Jr. | 6.79 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.95 | No flagged data gap; review still required |
+| 2 | Keaton Mitchell | 4.77 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.07 | No flagged data gap; review still required |
+| 3 | Seth McGowan | 4.24 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.60 | Partial projection coverage |
+| 4 | Brian Robinson Jr. | 3.51 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.33 | Availability status: out; Partial projection coverage |
+| 5 | Tank Bigsby | 3.08 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.76 | Availability status: ir |
+| 6 | TreVeyon Henderson | 2.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | -2.38 | Partial projection coverage |
+| 7 | Zonovan Knight | 1.51 | Bench-depth scenario: Emanuel Wilson | +0.00 | -3.33 | Partial projection coverage |
+| 8 | Jaleel McLaughlin | 0.89 | Bench-depth scenario: Emanuel Wilson | +0.00 | -3.95 | No flagged data gap; review still required |
+| 9 | Kendre Miller | 0.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | -4.38 | Partial projection coverage |
+| 10 | Robert Henry Jr. | 0.06 | Bench-depth scenario: Emanuel Wilson | +0.00 | -4.78 | No sourced usage; Partial projection coverage; Limited snap sample |
 
 ## WR
 
@@ -36,38 +35,41 @@ Baseline illustrative optimal PPG: **131.37**. Weeks with partial projections an
 |---:|---|---:|---|---:|---:|---|
 | 1 | Mack Hollins | 7.30 | Bench-depth scenario: Emanuel Wilson | +0.00 | +2.46 | Availability status: ir |
 | 2 | Adonai Mitchell | 7.26 | Bench-depth scenario: Emanuel Wilson | +0.00 | +2.42 | No flagged data gap; review still required |
-| 3 | Rashod Bateman | 5.62 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.78 | No flagged data gap; review still required |
-| 4 | Tre' Harris | 5.56 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.72 | Availability status: out |
-| 5 | Michael Pittman Jr. | 5.54 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.69 | Availability status: ir |
-| 6 | Makai Lemon | 5.52 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.68 | No flagged data gap; review still required |
-| 7 | Kalif Raymond | 5.29 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.46 | No flagged data gap; review still required |
-| 8 | Chris Bell | 5.00 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.16 | No flagged data gap; review still required |
-| 9 | A.J. Brown | 4.63 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.20 | Partial projection coverage |
-| 10 | Rashid Shaheed | 4.60 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.24 | No flagged data gap; review still required |
-| 11 | Quentin Johnston | 4.51 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.33 | No flagged data gap; review still required |
-| 12 | Ja'Kobi Lane | 3.43 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.41 | No flagged data gap; review still required |
+| 3 | Malachi Fields | 6.64 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.80 | No flagged data gap; review still required |
+| 4 | Konata Mumpfield | 6.06 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.22 | No sourced usage; Limited snap sample |
+| 5 | Rashod Bateman | 5.62 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.78 | No flagged data gap; review still required |
+| 6 | Tre' Harris | 5.56 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.72 | Availability status: out |
+| 7 | Michael Pittman Jr. | 5.54 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.69 | Availability status: ir |
+| 8 | Makai Lemon | 5.52 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.68 | No flagged data gap; review still required |
+| 9 | Kalif Raymond | 5.29 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.46 | No flagged data gap; review still required |
+| 10 | Chris Bell | 5.00 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.16 | No flagged data gap; review still required |
+| 11 | A.J. Brown | 4.63 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.20 | Partial projection coverage |
+| 12 | Rashid Shaheed | 4.60 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.24 | No flagged data gap; review still required |
 
 ## TE
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Darren Waller | 6.81 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.97 | No flagged data gap; review still required |
-| 2 | David Njoku | 5.42 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.58 | Availability status: ir |
-| 3 | Colby Parkinson | 5.21 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.37 | No sourced usage; Limited snap sample |
-| 4 | Cade Otton | 5.12 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.28 | No flagged data gap; review still required |
-| 5 | Darnell Washington | 4.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.38 | No flagged data gap; review still required |
-| 6 | Noah Fant | 2.98 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.86 | No flagged data gap; review still required |
-| 7 | Zach Ertz | 2.34 | Bench-depth scenario: Emanuel Wilson | +0.00 | -2.50 | No flagged data gap; review still required |
-| 8 | Brevyn Spann-Ford | 0.66 | Bench-depth scenario: Emanuel Wilson | +0.00 | -4.18 | Partial projection coverage |
+| 1 | Chig Okonkwo | 7.30 | Bench-depth scenario: Emanuel Wilson | +0.00 | +2.46 | No flagged data gap; review still required |
+| 2 | Darren Waller | 6.81 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.97 | No flagged data gap; review still required |
+| 3 | David Njoku | 5.42 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.58 | Availability status: ir |
+| 4 | Colby Parkinson | 5.21 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.37 | No sourced usage; Limited snap sample |
+| 5 | Cade Otton | 5.12 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.28 | No flagged data gap; review still required |
+| 6 | Darnell Washington | 4.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.38 | No flagged data gap; review still required |
+| 7 | Noah Fant | 2.98 | Bench-depth scenario: Emanuel Wilson | +0.00 | -1.86 | No flagged data gap; review still required |
+| 8 | Zach Ertz | 2.34 | Bench-depth scenario: Emanuel Wilson | +0.00 | -2.50 | No flagged data gap; review still required |
+| 9 | Brevyn Spann-Ford | 0.66 | Bench-depth scenario: Emanuel Wilson | +0.00 | -4.18 | Partial projection coverage |
 
 ## K
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Trey Smack | 6.60 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.76 | No sourced usage |
-| 2 | Cameron Dicker | 6.12 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.28 | No sourced usage |
-| 3 | Chris Boswell | 5.96 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.12 | No sourced usage |
-| 4 | Wil Lutz | 5.85 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.01 | No sourced usage |
+| 1 | Matt Gay | 8.04 | Emanuel Wilson | +0.88 | +3.20 | No sourced usage |
+| 2 | Trey Smack | 6.60 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.76 | No sourced usage |
+| 3 | Cameron Dicker | 6.12 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.28 | No sourced usage |
+| 4 | Chris Boswell | 5.96 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.12 | No sourced usage |
+| 5 | Wil Lutz | 5.85 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.01 | No sourced usage |
+| 6 | Brandon Aubrey | 5.16 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.32 | No sourced usage; Partial projection coverage |
 
 ## DEF
 

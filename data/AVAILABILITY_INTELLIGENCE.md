@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-09T05:35:37.643130+00:00
-Sleeper snapshot: 2026-12-09T05:35:29.343287+00:00
-nflverse observations: 2026-12-09T05:35:32.735186+00:00; injury feed loaded: True
+Generated: 2026-12-09T20:39:44.821707+00:00
+Sleeper snapshot: 2026-12-09T20:39:32.709077+00:00
+nflverse observations: 2026-12-09T20:39:38.244591+00:00; injury feed loaded: True
 
-**New observed changes:** 0. Initial baseline: False.
+**New observed changes:** 3. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,8 +31,9 @@ nflverse observations: 2026-12-09T05:35:32.735186+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
-
+- **DeMario Douglas** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '14'}
+- **Jordan Addison** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
+- **Rhamondre Stevenson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
 
 ## Guardrails
 

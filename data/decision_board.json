@@ -25,7 +25,7 @@
       "ppg": 2.857
     }
   },
-  "generated_at_utc": "2026-12-09T05:35:33.558806+00:00",
+  "generated_at_utc": "2026-12-09T20:39:38.851540+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -284,6 +284,28 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
+        "name": "Matt Gay",
+        "ppg": 8.04,
+        "replacement_reference": {
+          "name": "Will Reichard",
+          "ppg": 7.162
+        },
+        "same_position_uplift_ppg": 0.88,
+        "screen_only": true,
+        "sleeper_id": "6083",
+        "team": "LV"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
         "name": "Trey Smack",
         "ppg": 6.6,
         "replacement_reference": {
@@ -360,6 +382,30 @@
         "screen_only": true,
         "sleeper_id": "3678",
         "team": "DEN"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [
+            "projection_weeks_partial"
+          ],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 0.75,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Brandon Aubrey",
+        "ppg": 5.16,
+        "replacement_reference": {
+          "name": "Will Reichard",
+          "ppg": 7.162
+        },
+        "same_position_uplift_ppg": -2.0,
+        "screen_only": true,
+        "sleeper_id": "11533",
+        "team": "DAL"
       }
     ],
     "QB": [
@@ -471,28 +517,6 @@
       }
     ],
     "RB": [
-      {
-        "audit": {
-          "carries_per_game": 9.0,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 30.0,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": 0.0
-        },
-        "name": "Audric Estime",
-        "ppg": 7.34,
-        "replacement_reference": {
-          "name": "Kaelon Black",
-          "ppg": 4.31
-        },
-        "same_position_uplift_ppg": 3.04,
-        "screen_only": true,
-        "sleeper_id": "11579",
-        "team": "CLE"
-      },
       {
         "audit": {
           "carries_per_game": 5.0,
@@ -771,6 +795,31 @@
           "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "week": "13"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 72.0,
+          "snap_trend_3_appearances_pp": -2.0,
+          "targets_per_game": 6.0
+        },
+        "name": "Chig Okonkwo",
+        "ppg": 7.3,
+        "replacement_reference": {
+          "name": "Michael Mayer",
+          "ppg": 5.272
+        },
+        "same_position_uplift_ppg": 2.03,
+        "screen_only": true,
+        "sleeper_id": "8210",
+        "team": "WAS"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": {
             "practice_status": "Limited Participation in Practice",
             "week": "13"
           },
@@ -1028,6 +1077,54 @@
         "screen_only": true,
         "sleeper_id": "11625",
         "team": "NYJ"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 86.0,
+          "snap_trend_3_appearances_pp": -4.0,
+          "targets_per_game": 6.67
+        },
+        "name": "Malachi Fields",
+        "ppg": 6.64,
+        "replacement_reference": {
+          "name": "Brandon Aiyuk",
+          "ppg": 2.857
+        },
+        "same_position_uplift_ppg": 3.79,
+        "screen_only": true,
+        "sleeper_id": "13285",
+        "team": "NYG"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [
+            "snap_data_missing",
+            "usage_sample_missing",
+            "targets_missing"
+          ],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Konata Mumpfield",
+        "ppg": 6.06,
+        "replacement_reference": {
+          "name": "Brandon Aiyuk",
+          "ppg": 2.857
+        },
+        "same_position_uplift_ppg": 3.21,
+        "screen_only": true,
+        "sleeper_id": "12718",
+        "team": "LAR"
       },
       {
         "audit": {
@@ -1444,5 +1541,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-09T05:35:29.343287+00:00"
+  "snapshot_utc": "2026-12-09T20:39:32.709077+00:00"
 }
