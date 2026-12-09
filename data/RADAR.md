@@ -1,16 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-08T20:17:19.726952+00:00
-Sleeper snapshot: 2026-12-08T20:17:15.372669+00:00
+Generated: 2026-12-09T05:35:33.212092+00:00
+Sleeper snapshot: 2026-12-09T05:35:29.343287+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1435966132937838592` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Malik Washington → JA’MARRTRIX (#7)
-- **NEW** · transaction `1435966051677392896` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Terrance Ferguson → JA’MARRTRIX (#7)
-- **NEW** · transaction `1435966012603256832` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

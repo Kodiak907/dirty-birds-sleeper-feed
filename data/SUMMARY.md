@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-08T20:17:15.372669+00:00
+Updated: 2026-12-09T05:35:29.343287+00:00
 League: 1399157532559192064
 NFL week: 14
 
@@ -20,12 +20,7 @@ NFL week: 14
 
 ## Changes detected in this run
 - lineup_change â roster/transaction 1
-- Roster 7: added none; dropped Malik Washington, Tyrone Tracy Jr., Terrance Ferguson
-- reserve_change â roster/transaction 7
-- lineup_change â roster/transaction 11
-- Transaction 1435966132937838592: free_agent / complete / rosters [7] / adds None / drops {'11610': 7} / FAAB bid None
-- Transaction 1435966051677392896: free_agent / complete / rosters [7] / adds None / drops {'12487': 7} / FAAB bid None
-- Transaction 1435966012603256832: free_agent / complete / rosters [7] / adds None / drops {'11655': 7} / FAAB bid None
+- lineup_change â roster/transaction 4
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

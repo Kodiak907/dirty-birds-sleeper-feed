@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-08T20:17:24.958400+00:00
-Sleeper snapshot: 2026-12-08T20:17:15.372669+00:00
-nflverse observations: 2026-12-08T20:17:19.435791+00:00; injury feed loaded: True
+Generated: 2026-12-09T05:35:37.643130+00:00
+Sleeper snapshot: 2026-12-09T05:35:29.343287+00:00
+nflverse observations: 2026-12-09T05:35:32.735186+00:00; injury feed loaded: True
 
-**New observed changes:** 5. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,11 +31,8 @@ nflverse observations: 2026-12-08T20:17:19.435791+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Emanuel Wilson** (snap_share_change): Snap share rose 32.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jaxon Smith-Njigba** (snap_share_change): Snap share fell 37.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Cooper Kupp** (snap_share_change): Snap share fell 44.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Javonte Williams** (snap_share_change): Snap share fell 23.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Rashid Shaheed** (snap_share_change): Snap share fell 17.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

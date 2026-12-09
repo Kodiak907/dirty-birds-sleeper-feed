@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-08T20:17:20.263156+00:00
+Generated: 2026-12-09T05:35:33.772157+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,18 +8,18 @@ Generated: 2026-12-08T20:17:20.263156+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Darren Waller | TE | +0.00 | 2.55 | Michael Mayer | depth candidate |
+| Audric Estime | RB | +0.00 | 2.5 | Emanuel Wilson | depth candidate |
 
 ## Trade proposals
 
-**No defensible opening offers**
+**Ideas require Coach review**
 
 The prior two trades are suppressed because both teams' projected gains were marginal relative to the assets involved.
 
 ## Rejected old offers
 
-- Bryce Young, Chase Brown for DeVonta Smith: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud, Pat Bryant for Jordan Love: Overpays in outgoing assets for a marginal gain
+- Chase Brown for Brock Purdy: Too little projected starter benefit for roster disruption
+- Chase Brown for Brock Purdy, Germie Bernard: Too little projected starter benefit for roster disruption; Requires further outgoing roster action
 
 ## Required checks
 
