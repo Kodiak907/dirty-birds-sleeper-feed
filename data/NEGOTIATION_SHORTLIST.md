@@ -1,33 +1,33 @@
 # Dirty Birds — Negotiation Intelligence Shortlist
 
-Generated: 2026-12-08T03:34:29.637822+00:00
+Generated: 2026-12-09T00:47:53.050839+00:00
 
 **Screened trade ideas only; not market-priced, predicted to be accepted, or authorized offers.**
 
 | # | Opponent roster | Give | Receive | Our gain | Their gain | Playoff weeks 15/16/17 | Warnings |
 |---:|---:|---|---|---:|---:|---|---|
-| 1 | 5 | C.J. Stroud | Patrick Mahomes, Kyren Williams | +4.58 | +0.00 | +7.1/+0.4/+6.5 | Kyren Williams: snap coverage absent; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 2 | 10 | Pat Bryant | Jordan Love | +1.95 | +1.34 | +2.5/+1.5/+2.2 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 3 | 10 | Pat Bryant | Jordan Love, Los Angeles Rams | +1.95 | +1.34 | +2.5/+1.5/+2.2 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 4 | 9 | Bryce Young, Chase Brown | Tetairoa McMillan | +1.61 | +2.55 | -0.1/+0.6/+1.6 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 5 | 4 | Pat Bryant | Jared Goff | +1.28 | +0.96 | +0.0/+0.3/+3.2 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
+| 1 | 10 | Chase Brown | Josh Allen | +2.10 | +1.12 | +2.3/-1.5/+6.1 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Negative playoff-week modeled effect |
+| 2 | 10 | Chase Brown | Josh Allen, Detroit Lions | +2.10 | +1.12 | +2.3/-1.5/+6.1 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Negative playoff-week modeled effect |
+| 3 | 5 | C.J. Stroud | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | +4.8/+0.2/+4.9 | Kyren Williams: snap coverage absent; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
+| 4 | 9 | Bryce Young, Chase Brown | DeVonta Smith | +2.38 | +1.92 | -0.9/+1.4/+3.6 | Unnecessary extra outgoing asset under aggregate PPG model |
+| 5 | 9 | Bryce Young, Chase Brown | Tetairoa McMillan | +2.17 | +2.13 | +0.7/+1.0/+1.9 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
 
 ## What the other manager might gain
 
-**1. Patrick Mahomes, Kyren Williams** — Opponent projected starters improve +0.00 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 62% (not a trade price).
+**1. Josh Allen** — Opponent projected starters improve +1.12 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 41% (not a trade price).
 
-**2. Jordan Love** — Opponent projected starters improve +1.34 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 46% (not a trade price).
+**2. Josh Allen, Detroit Lions** — Opponent projected starters improve +1.12 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 52% (not a trade price).
 
-**3. Jordan Love, Los Angeles Rams** — Opponent projected starters improve +1.34 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 60% (not a trade price).
+**3. Patrick Mahomes, Kyren Williams** — Opponent projected starters improve +0.00 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 55% (not a trade price).
 
-**4. Tetairoa McMillan** — Opponent projected starters improve +2.55 PPG; no clear shallow-position signal.
+**4. DeVonta Smith** — Opponent projected starters improve +1.92 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 30% (not a trade price).
+
+**5. Tetairoa McMillan** — Opponent projected starters improve +2.13 PPG; no clear shallow-position signal.
 Diagnostic positional-percentile imbalance: 31% (not a trade price).
-
-**5. Jared Goff** — Opponent projected starters improve +0.96 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 43% (not a trade price).
 
 ## Verification before discussions
 

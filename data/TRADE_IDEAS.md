@@ -1,32 +1,30 @@
 # Dirty Birds — Mutually Beneficial Trade Ideas
 
-Generated: 2026-12-08T03:34:29.133930+00:00
+Generated: 2026-12-09T00:47:52.453303+00:00
 
 **These are statistical conversation starters, NOT predicted acceptances or recommended offers.**
 Only projected starting-lineup gains (not medical-adjusted values) are tested. Ranking deliberately requires both teams to gain.
 
 | # | Opponent roster | We give | We receive | Our gain | Their gain | Extra cut |
 |---:|---:|---|---|---:|---:|---|
-| 1 | 5 | C.J. Stroud | Patrick Mahomes, Kyren Williams | +4.58 | +0.00 | Us: Emanuel Wilson |
-| 2 | 5 | Bryce Young | Patrick Mahomes, Kyren Williams | +4.58 | +0.00 | Us: Emanuel Wilson |
-| 3 | 5 | Caleb Douglas | Patrick Mahomes, Kyren Williams | +4.58 | +0.00 | Us: Emanuel Wilson |
-| 4 | 5 | Pat Bryant | Patrick Mahomes, Kyren Williams | +4.58 | +0.00 | Us: Emanuel Wilson |
-| 5 | 9 | Bryce Young, Chase Brown | DeVonta Smith | +1.71 | +2.45 |  Them: Tre Tucker |
-| 6 | 9 | Bryce Young, Chase Brown | Tetairoa McMillan | +1.61 | +2.55 |  Them: Tre Tucker |
-| 7 | 9 | C.J. Stroud, Chase Brown | DeVonta Smith | +0.68 | +3.48 |  Them: Tre Tucker |
-| 8 | 9 | C.J. Stroud, Chase Brown | Tetairoa McMillan | +0.58 | +3.58 |  Them: Tre Tucker |
-| 9 | 10 | Pat Bryant | Jordan Love | +1.95 | +1.34 | None |
-| 10 | 10 | C.J. Stroud, Pat Bryant | Jordan Love | +1.95 | +1.34 |  Them: Keenan Allen |
-| 11 | 10 | Bryce Young, Pat Bryant | Jordan Love | +1.95 | +1.34 |  Them: Keenan Allen |
-| 12 | 10 | Pat Bryant | Jordan Love, Los Angeles Rams | +1.95 | +1.34 | Us: Emanuel Wilson |
-| 13 | 4 | Pat Bryant | Jared Goff | +1.28 | +0.96 | None |
-| 14 | 4 | C.J. Stroud, Pat Bryant | Jared Goff | +1.28 | +0.96 |  Them: Jordan Watkins |
-| 15 | 4 | Bryce Young, Pat Bryant | Jared Goff | +1.28 | +0.96 |  Them: Jordan Watkins |
-| 16 | 4 | Pat Bryant | Jared Goff, Germie Bernard | +1.28 | +0.96 | Us: Emanuel Wilson |
-| 17 | 2 | Bryce Young, Chase Brown | Rashee Rice | +0.66 | +0.77 |  Them: Jonathon Brooks |
-| 18 | 2 | C.J. Stroud, Caleb Douglas | Rashee Rice | +1.25 | +0.18 |  Them: Jonathon Brooks |
-| 19 | 2 | C.J. Stroud, Chase Brown | Carnell Tate | +0.58 | +0.85 |  Them: Jonathon Brooks |
-| 20 | 11 | C.J. Stroud, Caleb Douglas | Quinshon Judkins | +0.53 | +0.28 |  Them: Xavier Hutchinson |
+| 1 | 9 | Bryce Young, Chase Brown | Tetairoa McMillan | +2.17 | +2.13 |  Them: Tre Tucker |
+| 2 | 9 | Bryce Young, Chase Brown | DeVonta Smith | +2.38 | +1.92 |  Them: Tre Tucker |
+| 3 | 9 | Bryce Young, Chase Brown | Garrett Wilson | +1.98 | +2.32 |  Them: Tre Tucker |
+| 4 | 9 | C.J. Stroud, Chase Brown | DeVonta Smith | +1.55 | +2.75 |  Them: Tre Tucker |
+| 5 | 10 | Chase Brown | Josh Allen | +2.10 | +1.12 | None |
+| 6 | 10 | C.J. Stroud, Chase Brown | Josh Allen | +2.10 | +1.12 |  Them: Keenan Allen |
+| 7 | 10 | Bryce Young, Chase Brown | Josh Allen | +2.10 | +1.12 |  Them: Keenan Allen |
+| 8 | 10 | Chase Brown | Josh Allen, Detroit Lions | +2.10 | +1.12 | Us: Emanuel Wilson |
+| 9 | 4 | Chase Brown | Brock Purdy | +1.14 | +1.47 | None |
+| 10 | 4 | C.J. Stroud, Chase Brown | Brock Purdy | +1.14 | +1.47 |  Them: Chris Rodriguez Jr. |
+| 11 | 4 | Bryce Young, Chase Brown | Brock Purdy | +1.14 | +1.47 |  Them: Chris Rodriguez Jr. |
+| 12 | 4 | Chase Brown | Brock Purdy, Germie Bernard | +1.14 | +1.47 | Us: Emanuel Wilson |
+| 13 | 5 | C.J. Stroud | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
+| 14 | 5 | Bryce Young | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
+| 15 | 5 | Caleb Douglas | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
+| 16 | 5 | Pat Bryant | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
+| 17 | 11 | C.J. Stroud, Jonah Coleman | Tony Pollard | +0.81 | +0.19 |  Them: Xavier Hutchinson |
+| 18 | 11 | Bryce Young, Caleb Douglas | Quinshon Judkins | +0.90 | +0.10 |  Them: Xavier Hutchinson |
 
 ## Due diligence before negotiating
 
