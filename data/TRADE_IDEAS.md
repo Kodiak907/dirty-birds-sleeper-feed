@@ -1,30 +1,32 @@
 # Dirty Birds — Mutually Beneficial Trade Ideas
 
-Generated: 2026-12-09T00:47:52.453303+00:00
+Generated: 2026-12-10T05:04:54.512745+00:00
 
 **These are statistical conversation starters, NOT predicted acceptances or recommended offers.**
 Only projected starting-lineup gains (not medical-adjusted values) are tested. Ranking deliberately requires both teams to gain.
 
 | # | Opponent roster | We give | We receive | Our gain | Their gain | Extra cut |
 |---:|---:|---|---|---:|---:|---|
-| 1 | 9 | Bryce Young, Chase Brown | Tetairoa McMillan | +2.17 | +2.13 |  Them: Tre Tucker |
-| 2 | 9 | Bryce Young, Chase Brown | DeVonta Smith | +2.38 | +1.92 |  Them: Tre Tucker |
-| 3 | 9 | Bryce Young, Chase Brown | Garrett Wilson | +1.98 | +2.32 |  Them: Tre Tucker |
-| 4 | 9 | C.J. Stroud, Chase Brown | DeVonta Smith | +1.55 | +2.75 |  Them: Tre Tucker |
-| 5 | 10 | Chase Brown | Josh Allen | +2.10 | +1.12 | None |
-| 6 | 10 | C.J. Stroud, Chase Brown | Josh Allen | +2.10 | +1.12 |  Them: Keenan Allen |
-| 7 | 10 | Bryce Young, Chase Brown | Josh Allen | +2.10 | +1.12 |  Them: Keenan Allen |
-| 8 | 10 | Chase Brown | Josh Allen, Detroit Lions | +2.10 | +1.12 | Us: Emanuel Wilson |
-| 9 | 4 | Chase Brown | Brock Purdy | +1.14 | +1.47 | None |
-| 10 | 4 | C.J. Stroud, Chase Brown | Brock Purdy | +1.14 | +1.47 |  Them: Chris Rodriguez Jr. |
-| 11 | 4 | Bryce Young, Chase Brown | Brock Purdy | +1.14 | +1.47 |  Them: Chris Rodriguez Jr. |
-| 12 | 4 | Chase Brown | Brock Purdy, Germie Bernard | +1.14 | +1.47 | Us: Emanuel Wilson |
-| 13 | 5 | C.J. Stroud | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
-| 14 | 5 | Bryce Young | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
-| 15 | 5 | Caleb Douglas | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
-| 16 | 5 | Pat Bryant | Patrick Mahomes, Kyren Williams | +2.41 | +0.00 | Us: Emanuel Wilson |
-| 17 | 11 | C.J. Stroud, Jonah Coleman | Tony Pollard | +0.81 | +0.19 |  Them: Xavier Hutchinson |
-| 18 | 11 | Bryce Young, Caleb Douglas | Quinshon Judkins | +0.90 | +0.10 |  Them: Xavier Hutchinson |
+| 1 | 9 | C.J. Stroud | Garrett Wilson | +1.99 | +1.52 | None |
+| 2 | 9 | C.J. Stroud, Caleb Douglas | Garrett Wilson | +1.99 | +1.52 |  Them: Tre Tucker |
+| 3 | 9 | C.J. Stroud, Pat Bryant | Garrett Wilson | +1.99 | +1.52 |  Them: Tre Tucker |
+| 4 | 9 | C.J. Stroud | Dak Prescott, Garrett Wilson | +1.99 | +1.52 | Us: Emanuel Wilson |
+| 5 | 10 | Caleb Douglas | Josh Allen | +2.31 | +0.70 | None |
+| 6 | 10 | C.J. Stroud, Caleb Douglas | Josh Allen | +2.31 | +0.70 |  Them: Keenan Allen |
+| 7 | 10 | Bryce Young, Caleb Douglas | Josh Allen | +2.31 | +0.70 |  Them: Keenan Allen |
+| 8 | 10 | Caleb Douglas | Josh Allen, Detroit Lions | +2.31 | +0.70 | Us: Emanuel Wilson |
+| 9 | 4 | Chase Brown, Pat Bryant | Davante Adams | +1.09 | +1.13 |  Them: Chris Rodriguez Jr. |
+| 10 | 4 | Chase Brown, Pat Bryant | George Kittle | +1.90 | +0.32 |  Them: Chris Rodriguez Jr. |
+| 11 | 4 | Chase Brown, Caleb Douglas | George Kittle | +0.66 | +1.56 |  Them: Chris Rodriguez Jr. |
+| 12 | 5 | C.J. Stroud | Patrick Mahomes, Kyren Williams | +2.06 | +0.00 | Us: Emanuel Wilson |
+| 13 | 5 | Bryce Young | Patrick Mahomes, Kyren Williams | +2.06 | +0.00 | Us: Emanuel Wilson |
+| 14 | 5 | Caleb Douglas | Patrick Mahomes, Kyren Williams | +2.06 | +0.00 | Us: Emanuel Wilson |
+| 15 | 5 | Pat Bryant | Patrick Mahomes, Kyren Williams | +2.06 | +0.00 | Us: Emanuel Wilson |
+| 16 | 4 | Jonah Coleman, Pat Bryant | Derrick Henry | +0.81 | +0.38 |  Them: Jordan Watkins |
+| 17 | 7 | Bryce Young | Denzel Boston | +0.55 | +0.00 | None |
+| 18 | 7 | Caleb Douglas | Denzel Boston | +0.55 | +0.00 | None |
+| 19 | 7 | Pat Bryant | Denzel Boston | +0.55 | +0.00 | None |
+| 20 | 7 | Bryce Young, Caleb Douglas | Denzel Boston | +0.55 | +0.00 |  Them: Michael Wilson |
 
 ## Due diligence before negotiating
 
