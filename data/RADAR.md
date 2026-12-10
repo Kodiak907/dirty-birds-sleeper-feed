@@ -1,19 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-09T20:39:38.643978+00:00
-Sleeper snapshot: 2026-12-09T20:39:32.709077+00:00
+Generated: 2026-12-10T09:27:03.529864+00:00
+Sleeper snapshot: 2026-12-10T09:26:54.540047+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**6 transaction changes:** 6 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1436183982554255360` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Audric Estime → JA’MARRTRIX (#7) | Dropped: Konata Mumpfield → JA’MARRTRIX (#7) | FAAB bid: $5
-- **NEW** · transaction `1436183629129601024` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Sione Vaki → JA’MARRTRIX (#7) | Dropped: Malachi Fields → JA’MARRTRIX (#7) | FAAB bid: $0
-- **NEW** · transaction `1435892164394487808` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Justin Tucker → JA’MARRTRIX (#7) | Dropped: Matt Gay → JA’MARRTRIX (#7) | FAAB bid: $0
-- **NEW** · transaction `1435395433043095552` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Baker Mayfield → JA’MARRTRIX (#7) | Dropped: Chig Okonkwo → JA’MARRTRIX (#7) | FAAB bid: $15
-- **NEW** · transaction `1436333473924124672` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Anthony Richardson Sr. → JA’MARRTRIX (#7) | Dropped: Baker Mayfield → JA’MARRTRIX (#7)
-- **NEW** · transaction `1436330560732561420` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Isiah Pacheco → JA’MARRTRIX (#7) | Dropped: Brandon Aubrey → JA’MARRTRIX (#7)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

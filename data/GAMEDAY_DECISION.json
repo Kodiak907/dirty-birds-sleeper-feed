@@ -6,13 +6,13 @@
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
     "missing_projection": [],
-    "ppg": 125.61,
+    "ppg": 124.95,
     "starters": [
       {
         "id": "9758",
         "name": "C.J. Stroud",
         "position": "QB",
-        "ppg": 19.62
+        "ppg": 19.33
       },
       {
         "id": "4034",
@@ -30,7 +30,7 @@
         "id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 18.77
+        "ppg": 18.72
       },
       {
         "id": "7547",
@@ -42,7 +42,7 @@
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 9.78
+        "ppg": 9.69
       },
       {
         "id": "11792",
@@ -57,36 +57,36 @@
         "ppg": 7.24
       },
       {
-        "id": "12492",
-        "name": "Pat Bryant",
-        "position": "WR",
-        "ppg": 8.35
-      },
-      {
         "id": "9224",
         "name": "Chase Brown",
         "position": "RB",
-        "ppg": 8.23
+        "ppg": 8.22
+      },
+      {
+        "id": "12492",
+        "name": "Pat Bryant",
+        "position": "WR",
+        "ppg": 8.13
       }
     ]
   },
-  "difference_ppg": -7.42,
+  "difference_ppg": -7.44,
   "explicit_excluded_ids": [
     "12492",
     "13345",
     "9502"
   ],
-  "generated_at_utc": "2026-12-09T20:39:48.416533+00:00",
+  "generated_at_utc": "2026-12-10T09:27:11.548805+00:00",
   "hard_status_excluded": {
     "complete": true,
     "missing_projection": [],
-    "ppg": 118.19,
+    "ppg": 117.51,
     "starters": [
       {
         "id": "9758",
         "name": "C.J. Stroud",
         "position": "QB",
-        "ppg": 19.62
+        "ppg": 19.33
       },
       {
         "id": "4034",
@@ -98,13 +98,13 @@
         "id": "9224",
         "name": "Chase Brown",
         "position": "RB",
-        "ppg": 8.23
+        "ppg": 8.22
       },
       {
         "id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 18.77
+        "ppg": 18.72
       },
       {
         "id": "7547",
@@ -116,7 +116,7 @@
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 9.78
+        "ppg": 9.69
       },
       {
         "id": "11792",
@@ -134,13 +134,13 @@
         "id": "13296",
         "name": "Caleb Douglas",
         "position": "WR",
-        "ppg": 7.34
+        "ppg": 7.27
       },
       {
         "id": "11628",
         "name": "Marvin Harrison Jr.",
         "position": "WR",
-        "ppg": 6.23
+        "ppg": 6.06
       }
     ]
   },
@@ -320,8 +320,8 @@
   ],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-12-09T20:39:32.709077+00:00",
-  "source_availability_generated_at_utc": "2026-12-09T20:39:44.821707+00:00",
+  "snapshot_utc": "2026-12-10T09:26:54.540047+00:00",
+  "source_availability_generated_at_utc": "2026-12-10T09:27:08.474366+00:00",
   "third_party_inactive_source_status": "espn_no_explicit_inactive_names_available",
   "third_party_reported_inactives_integrated": false,
   "warnings": [

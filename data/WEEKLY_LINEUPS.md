@@ -1,42 +1,42 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-09T20:39:44.164411+00:00 | Forecast as of: 2026-12-09T20:39:39.946562+00:00
+Generated: 2026-12-10T09:27:07.719719+00:00 | Forecast as of: 2026-12-10T09:27:04.631493+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 14
 
-**Projected optimal score:** 125.61
+**Projected optimal score:** 124.95
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | WAS | 19.62 |
+| C.J. Stroud | QB | WAS | 19.33 |
 | Christian McCaffrey | RB | LA | 17.11 |
 | Jonah Coleman | RB | NYJ | 12.64 |
-| Jaxon Smith-Njigba | WR | NYG | 18.77 |
+| Jaxon Smith-Njigba | WR | NYG | 18.72 |
 | Amon-Ra St. Brown | WR | TEN | 17.07 |
-| Isaiah Likely | TE | SEA | 9.78 |
+| Isaiah Likely | TE | SEA | 9.69 |
 | Will Reichard | K | NE | 6.80 |
 | Minnesota Vikings | DEF | NE | 7.24 |
-| Pat Bryant | WR | NYJ | 8.35 |
-| Chase Brown | RB | KC | 8.23 |
+| Chase Brown | RB | KC | 8.22 |
+| Pat Bryant | WR | NYJ | 8.13 |
 
 ## Week 15 (playoffs)
 
-**Projected optimal score:** 131.59
+**Projected optimal score:** 132.02
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | JAX | 18.41 |
 | Christian McCaffrey | RB | LAC | 19.28 |
-| Jonah Coleman | RB | LV | 13.75 |
-| Jaxon Smith-Njigba | WR | PHI | 20.71 |
+| Jonah Coleman | RB | LV | 13.69 |
+| Jaxon Smith-Njigba | WR | PHI | 20.57 |
 | Amon-Ra St. Brown | WR | MIN | 14.85 |
-| Isaiah Likely | TE | CLE | 11.35 |
+| Isaiah Likely | TE | CLE | 11.07 |
 | Will Reichard | K | DET | 7.50 |
 | Minnesota Vikings | DEF | DET | 6.84 |
-| Chase Brown | RB | CAR | 10.83 |
-| Caleb Douglas | WR | GB | 8.07 |
+| Chase Brown | RB | CAR | 10.86 |
+| Pat Bryant | WR | LV | 8.95 |
 
 ## Week 16 (playoffs)
 
@@ -57,7 +57,7 @@ Generated: 2026-12-09T20:39:44.164411+00:00 | Forecast as of: 2026-12-09T20:39:3
 
 ## Week 17 (playoffs)
 
-**Projected optimal score:** 132.21
+**Projected optimal score:** 132.75
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
@@ -69,8 +69,8 @@ Generated: 2026-12-09T20:39:44.164411+00:00 | Forecast as of: 2026-12-09T20:39:3
 | Isaiah Likely | TE | DAL | 12.59 |
 | Will Reichard | K | NYJ | 6.81 |
 | Minnesota Vikings | DEF | NYJ | 7.24 |
+| Pat Bryant | WR | NE | 9.34 |
 | Chase Brown | RB | BAL | 9.18 |
-| Caleb Douglas | WR | BUF | 8.80 |
 
 ## Prediction tracking and calibration
 

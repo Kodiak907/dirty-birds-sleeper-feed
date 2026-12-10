@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-09T20:39:38.974861+00:00
+Generated: 2026-12-10T09:27:03.941293+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,7 @@ Generated: 2026-12-09T20:39:38.974861+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Chig Okonkwo | TE | +0.00 | 2.03 | Michael Mayer | depth candidate |
+| — | — | — | — | No sufficiently compelling sourced candidate | — |
 
 ## Trade proposals
 
@@ -18,8 +18,7 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- Chase Brown for Brock Purdy: Too little projected starter benefit for roster disruption
-- Chase Brown for Brock Purdy, Germie Bernard: Too little projected starter benefit for roster disruption; Requires further outgoing roster action
+- Chase Brown, Caleb Douglas for George Kittle: Too little projected starter benefit for roster disruption; Overpays in outgoing assets for a marginal gain
 
 ## Required checks
 

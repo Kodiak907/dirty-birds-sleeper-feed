@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-09T20:39:44.164411+00:00",
+  "generated_at_utc": "2026-12-10T09:27:07.719719+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-09T20:39:39.946562+00:00",
+  "projection_as_of": "2026-12-10T09:27:04.631493+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-09T20:39:32.709077+00:00",
+  "snapshot_utc": "2026-12-10T09:26:54.540047+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -21,14 +21,14 @@
     "14": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 125.61,
+      "ppg": 124.95,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "WAS",
           "position": "QB",
-          "ppg": 19.62
+          "ppg": 19.33
         },
         {
           "id": "4034",
@@ -49,7 +49,7 @@
           "name": "Jaxon Smith-Njigba",
           "opponent": "NYG",
           "position": "WR",
-          "ppg": 18.77
+          "ppg": 18.72
         },
         {
           "id": "7547",
@@ -63,7 +63,7 @@
           "name": "Isaiah Likely",
           "opponent": "SEA",
           "position": "TE",
-          "ppg": 9.78
+          "ppg": 9.69
         },
         {
           "id": "11792",
@@ -80,25 +80,25 @@
           "ppg": 7.24
         },
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "opponent": "NYJ",
-          "position": "WR",
-          "ppg": 8.35
-        },
-        {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "KC",
           "position": "RB",
-          "ppg": 8.23
+          "ppg": 8.22
+        },
+        {
+          "id": "12492",
+          "name": "Pat Bryant",
+          "opponent": "NYJ",
+          "position": "WR",
+          "ppg": 8.13
         }
       ]
     },
     "15": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 131.59,
+      "ppg": 132.02,
       "starters": [
         {
           "id": "9758",
@@ -119,14 +119,14 @@
           "name": "Jonah Coleman",
           "opponent": "LV",
           "position": "RB",
-          "ppg": 13.75
+          "ppg": 13.69
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "PHI",
           "position": "WR",
-          "ppg": 20.71
+          "ppg": 20.57
         },
         {
           "id": "7547",
@@ -140,7 +140,7 @@
           "name": "Isaiah Likely",
           "opponent": "CLE",
           "position": "TE",
-          "ppg": 11.35
+          "ppg": 11.07
         },
         {
           "id": "11792",
@@ -161,14 +161,14 @@
           "name": "Chase Brown",
           "opponent": "CAR",
           "position": "RB",
-          "ppg": 10.83
+          "ppg": 10.86
         },
         {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "opponent": "GB",
+          "id": "12492",
+          "name": "Pat Bryant",
+          "opponent": "LV",
           "position": "WR",
-          "ppg": 8.07
+          "ppg": 8.95
         }
       ]
     },
@@ -252,7 +252,7 @@
     "17": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 132.21,
+      "ppg": 132.75,
       "starters": [
         {
           "id": "9758",
@@ -311,18 +311,18 @@
           "ppg": 7.24
         },
         {
+          "id": "12492",
+          "name": "Pat Bryant",
+          "opponent": "NE",
+          "position": "WR",
+          "ppg": 9.34
+        },
+        {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "BAL",
           "position": "RB",
           "ppg": 9.18
-        },
-        {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "opponent": "BUF",
-          "position": "WR",
-          "ppg": 8.8
         }
       ]
     }
