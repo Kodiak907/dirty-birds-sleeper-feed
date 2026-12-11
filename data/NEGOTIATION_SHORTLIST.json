@@ -1,6 +1,6 @@
 {
-  "all_reviewed": 20,
-  "generated_at_utc": "2026-12-10T05:04:54.955456+00:00",
+  "all_reviewed": 23,
+  "generated_at_utc": "2026-12-11T07:09:42.252887+00:00",
   "limitations": [
     "Acceptance odds unavailable. Never convert score to a probability.",
     "Position depth heuristic is a rough proxy for roster needs, not manager preference.",
@@ -9,14 +9,14 @@
   ],
   "market_truth": "No independently verified ADP, expert trade chart or league negotiation behavior has been sourced. Position-relative projected PPG is NOT fair market value.",
   "screen_formula": "1.5*our line-up gain + 0.9*min(their gain,5) + 0.35*mean valid weeks 15-17 gain - 2*percentile imbalance - 2*redundant outgoing - 1 if playoff weeks incomplete",
-  "source_projections_as_of": "2026-12-09T20:39:39.946562+00:00",
-  "source_rosters_as_of": "2026-12-09T20:39:32.709077+00:00",
+  "source_projections_as_of": "2026-12-11T03:19:07.068123+00:00",
+  "source_rosters_as_of": "2026-12-11T03:19:01.012384+00:00",
   "top_five": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 132.707,
-      "dirty_birds_before": 130.719,
-      "dirty_birds_delta_ppg": 1.99,
+      "dirty_birds_after": 132.562,
+      "dirty_birds_before": 130.389,
+      "dirty_birds_delta_ppg": 2.17,
       "dirty_birds_drop_to_fit": "Emanuel Wilson",
       "evidence_warnings": [],
       "give": [
@@ -24,27 +24,27 @@
           "id": "9758",
           "name": "C.J. Stroud",
           "pos": "QB",
-          "projected_ppg": 18.32
+          "projected_ppg": 18.25
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 3.14,
-      "negotiation_rationale": "Opponent projected starters improve +1.52 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 5.289,
-      "opponent_after": 110.489,
-      "opponent_before": 108.973,
-      "opponent_delta_ppg": 1.52,
+      "mutual_benefit_screen_score": 3.201,
+      "negotiation_rationale": "Opponent projected starters improve +1.42 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 5.432,
+      "opponent_after": 110.793,
+      "opponent_before": 109.37,
+      "opponent_delta_ppg": 1.42,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 9,
       "playoff_week_gains_ppg": {
-        "15": 4.65,
+        "15": 3.94,
         "16": 2.07,
-        "17": 5.42
+        "17": 5.04
       },
       "position_relative_percentile_sum_received": 0.932,
-      "position_relative_percentile_sum_sent": 0.708,
+      "position_relative_percentile_sum_sent": 0.75,
       "projected_ppg_received": 25.87,
-      "projected_ppg_sent": 18.32,
+      "projected_ppg_sent": 18.25,
       "receive": [
         {
           "id": "3294",
@@ -60,91 +60,45 @@
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.24,
+      "surrogate_balance_gap_fraction": 0.195,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 132.707,
-      "dirty_birds_before": 130.719,
-      "dirty_birds_delta_ppg": 1.99,
-      "dirty_birds_drop_to_fit": null,
-      "evidence_warnings": [],
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 18.32
-        }
-      ],
-      "market_value_source": null,
-      "mutual_benefit_screen_score": 3.14,
-      "negotiation_rationale": "Opponent projected starters improve +1.52 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 4.88,
-      "opponent_after": 110.489,
-      "opponent_before": 108.973,
-      "opponent_delta_ppg": 1.52,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 9,
-      "playoff_week_gains_ppg": {
-        "15": 4.65,
-        "16": 0.63,
-        "17": 0.52
-      },
-      "position_relative_percentile_sum_received": 0.765,
-      "position_relative_percentile_sum_sent": 0.708,
-      "projected_ppg_received": 12.1,
-      "projected_ppg_sent": 18.32,
-      "receive": [
-        {
-          "id": "8146",
-          "name": "Garrett Wilson",
-          "pos": "WR",
-          "projected_ppg": 12.1
-        }
-      ],
-      "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.075,
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 133.028,
-      "dirty_birds_before": 130.719,
-      "dirty_birds_delta_ppg": 2.31,
+      "dirty_birds_after": 132.583,
+      "dirty_birds_before": 130.389,
+      "dirty_birds_delta_ppg": 2.19,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)"
       ],
       "give": [
         {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "pos": "WR",
-          "projected_ppg": 8.7
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 9.93
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 2.645,
-      "negotiation_rationale": "Opponent projected starters improve +0.70 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 4.138,
-      "opponent_after": 98.094,
-      "opponent_before": 97.391,
-      "opponent_delta_ppg": 0.7,
+      "mutual_benefit_screen_score": 3.698,
+      "negotiation_rationale": "Opponent projected starters improve +1.93 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 5.114,
+      "opponent_after": 99.219,
+      "opponent_before": 97.293,
+      "opponent_delta_ppg": 1.93,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 10,
       "playoff_week_gains_ppg": {
-        "15": 2.4,
-        "16": -0.45,
-        "17": 6.49
+        "15": 0.41,
+        "16": 0.07,
+        "17": 7.34
       },
       "position_relative_percentile_sum_received": 1.0,
-      "position_relative_percentile_sum_sent": 0.529,
+      "position_relative_percentile_sum_sent": 0.59,
       "projected_ppg_received": 21.87,
-      "projected_ppg_sent": 8.7,
+      "projected_ppg_sent": 9.93,
       "receive": [
         {
           "id": "4984",
@@ -154,45 +108,91 @@
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.471,
+      "surrogate_balance_gap_fraction": 0.41,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 133.028,
-      "dirty_birds_before": 130.719,
-      "dirty_birds_delta_ppg": 2.31,
+      "dirty_birds_after": 132.562,
+      "dirty_birds_before": 130.389,
+      "dirty_birds_delta_ppg": 2.17,
+      "dirty_birds_drop_to_fit": null,
+      "evidence_warnings": [],
+      "give": [
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 18.25
+        }
+      ],
+      "market_value_source": null,
+      "mutual_benefit_screen_score": 3.201,
+      "negotiation_rationale": "Opponent projected starters improve +1.42 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 5.042,
+      "opponent_after": 110.793,
+      "opponent_before": 109.37,
+      "opponent_delta_ppg": 1.42,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 9,
+      "playoff_week_gains_ppg": {
+        "15": 3.94,
+        "16": 0.63,
+        "17": 0.14
+      },
+      "position_relative_percentile_sum_received": 0.765,
+      "position_relative_percentile_sum_sent": 0.75,
+      "projected_ppg_received": 12.1,
+      "projected_ppg_sent": 18.25,
+      "receive": [
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "pos": "WR",
+          "projected_ppg": 12.1
+        }
+      ],
+      "redundant_outgoing_package": false,
+      "surrogate_balance_gap_fraction": 0.02,
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 132.583,
+      "dirty_birds_before": 130.389,
+      "dirty_birds_delta_ppg": 2.19,
       "dirty_birds_drop_to_fit": "Emanuel Wilson",
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)"
       ],
       "give": [
         {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "pos": "WR",
-          "projected_ppg": 8.7
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 9.93
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 2.645,
-      "negotiation_rationale": "Opponent projected starters improve +0.70 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 3.946,
-      "opponent_after": 98.094,
-      "opponent_before": 97.391,
-      "opponent_delta_ppg": 0.7,
+      "mutual_benefit_screen_score": 3.698,
+      "negotiation_rationale": "Opponent projected starters improve +1.93 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 4.908,
+      "opponent_after": 99.219,
+      "opponent_before": 97.293,
+      "opponent_delta_ppg": 1.93,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 10,
       "playoff_week_gains_ppg": {
-        "15": 2.4,
-        "16": -0.45,
-        "17": 6.49
+        "15": 0.41,
+        "16": 0.07,
+        "17": 7.34
       },
-      "position_relative_percentile_sum_received": 1.222,
-      "position_relative_percentile_sum_sent": 0.529,
-      "projected_ppg_received": 27.96,
-      "projected_ppg_sent": 8.7,
+      "position_relative_percentile_sum_received": 1.211,
+      "position_relative_percentile_sum_sent": 0.59,
+      "projected_ppg_received": 27.91,
+      "projected_ppg_sent": 9.93,
       "receive": [
         {
           "id": "4984",
@@ -204,70 +204,62 @@
           "id": "DET",
           "name": "Detroit Lions",
           "pos": "DEF",
-          "projected_ppg": 6.1
+          "projected_ppg": 6.04
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.567,
+      "surrogate_balance_gap_fraction": 0.513,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 132.777,
-      "dirty_birds_before": 130.719,
-      "dirty_birds_delta_ppg": 2.06,
-      "dirty_birds_drop_to_fit": "Emanuel Wilson",
+      "dirty_birds_after": 131.444,
+      "dirty_birds_before": 130.389,
+      "dirty_birds_delta_ppg": 1.05,
+      "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
-        "Kyren Williams: snap coverage absent",
-        "Large sum-of-positional-percentiles imbalance (NOT market pricing)"
+        "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
+        "Negative playoff-week modeled effect"
       ],
       "give": [
         {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 18.32
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 9.93
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 1.772,
-      "negotiation_rationale": "Opponent projected starters improve +0.00 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 3.216,
-      "opponent_after": 129.208,
-      "opponent_before": 129.208,
-      "opponent_delta_ppg": 0.0,
+      "mutual_benefit_screen_score": 2.649,
+      "negotiation_rationale": "Opponent projected starters improve +2.20 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 3.277,
+      "opponent_after": 99.363,
+      "opponent_before": 97.163,
+      "opponent_delta_ppg": 2.2,
       "opponent_drop_to_fit": null,
-      "opponent_roster_id": 5,
+      "opponent_roster_id": 4,
       "playoff_week_gains_ppg": {
-        "15": 4.58,
-        "16": 0.21,
-        "17": 4.86
+        "15": 0.59,
+        "16": -2.01,
+        "17": 5.16
       },
-      "position_relative_percentile_sum_received": 1.416,
-      "position_relative_percentile_sum_sent": 0.708,
-      "projected_ppg_received": 29.08,
-      "projected_ppg_sent": 18.32,
+      "position_relative_percentile_sum_received": 0.917,
+      "position_relative_percentile_sum_sent": 0.59,
+      "projected_ppg_received": 20.73,
+      "projected_ppg_sent": 9.93,
       "receive": [
         {
-          "id": "4046",
-          "name": "Patrick Mahomes",
+          "id": "8183",
+          "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 19.71
-        },
-        {
-          "id": "8150",
-          "name": "Kyren Williams",
-          "pos": "RB",
-          "projected_ppg": 9.37
+          "projected_ppg": 20.73
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.5,
+      "surrogate_balance_gap_fraction": 0.357,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": [
-        "Kyren Williams: snap coverage absent"
-      ]
+      "warnings": []
     }
   ]
 }
