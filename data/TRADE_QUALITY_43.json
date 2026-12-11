@@ -1,12 +1,12 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-11T03:19:09.970559+00:00",
-  "candidates_evaluated": 49218,
-  "market_matched": 4643,
+  "generated_at_utc": "2026-12-11T20:44:28.065609+00:00",
+  "candidates_evaluated": 49998,
+  "market_matched": 4719,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-11T03:19:06.626007+00:00",
-  "projection_as_of": "2026-12-11T03:19:07.068123+00:00",
+  "market_as_of": "2026-12-11T20:44:24.562608+00:00",
+  "projection_as_of": "2026-12-11T20:44:25.075210+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
   "qualified": [
@@ -37,13 +37,13 @@
           "pos": "QB"
         }
       ],
-      "our_gain": 2.85,
-      "their_gain": 1.27,
+      "our_gain": 2.82,
+      "their_gain": 1.26,
       "market_paid_received_ratio": 0.945,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.446,
+      "score": 3.41,
       "not_an_approved_offer": true
     },
     {
@@ -73,13 +73,13 @@
           "pos": "QB"
         }
       ],
-      "our_gain": 2.35,
-      "their_gain": 1.77,
+      "our_gain": 2.29,
+      "their_gain": 1.79,
       "market_paid_received_ratio": 1.019,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.354,
+      "score": 3.306,
       "not_an_approved_offer": true
     },
     {
@@ -109,13 +109,13 @@
           "pos": "WR"
         }
       ],
-      "our_gain": 2.62,
-      "their_gain": 0.97,
-      "market_paid_received_ratio": 0.997,
+      "our_gain": 2.5,
+      "their_gain": 0.69,
+      "market_paid_received_ratio": 0.958,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.193,
+      "score": 2.787,
       "not_an_approved_offer": true
     },
     {
@@ -123,9 +123,9 @@
       "opponent_name": "To Infinity and Bijan",
       "give": [
         {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB"
+          "id": "12492",
+          "name": "Pat Bryant",
+          "pos": "WR"
         },
         {
           "id": "9758",
@@ -135,23 +135,23 @@
       ],
       "receive": [
         {
-          "id": "12474",
-          "name": "Woody Marks",
-          "pos": "RB"
-        },
-        {
           "id": "8146",
           "name": "Garrett Wilson",
           "pos": "WR"
+        },
+        {
+          "id": "4892",
+          "name": "Baker Mayfield",
+          "pos": "QB"
         }
       ],
-      "our_gain": 2.85,
-      "their_gain": 0.74,
-      "market_paid_received_ratio": 1.034,
+      "our_gain": 2.13,
+      "their_gain": 1.06,
+      "market_paid_received_ratio": 0.989,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.191,
+      "score": 2.733,
       "not_an_approved_offer": true
     },
     {
@@ -181,13 +181,13 @@
           "pos": "TE"
         }
       ],
-      "our_gain": 1.93,
+      "our_gain": 1.9,
       "their_gain": 1.33,
       "market_paid_received_ratio": 1.021,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.665,
+      "score": 2.635,
       "not_an_approved_offer": true
     },
     {
@@ -217,13 +217,13 @@
           "pos": "TE"
         }
       ],
-      "our_gain": 1.93,
+      "our_gain": 1.9,
       "their_gain": 1.33,
       "market_paid_received_ratio": 0.978,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.662,
+      "score": 2.632,
       "not_an_approved_offer": true
     }
   ],

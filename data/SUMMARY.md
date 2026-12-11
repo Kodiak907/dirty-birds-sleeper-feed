@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-11T03:19:01.012384+00:00
+Updated: 2026-12-11T20:44:17.777715+00:00
 League: 1399157532559192064
 NFL week: 14
 
@@ -19,15 +19,11 @@ NFL week: 14
 - Roster 12: Cokerthestroker | 9-4 | FAAB used: 188
 
 ## Changes detected in this run
-- Roster 3: added Jacksonville Jaguars; dropped Colston Loveland
-- lineup_change â roster/transaction 3
-- lineup_change â roster/transaction 5
 - lineup_change â roster/transaction 6
 - lineup_change â roster/transaction 7
+- Roster 9: added Baker Mayfield; dropped Mike Washington Jr.
 - lineup_change â roster/transaction 9
-- lineup_change â roster/transaction 11
-- lineup_change â roster/transaction 12
-- Transaction 1436875149163909120: free_agent / complete / rosters [3] / adds {'JAX': 3} / drops {'12517': 3} / FAAB bid None
+- Transaction 1436818750824259584: waiver / complete / rosters [9] / adds {'4892': 9} / drops {'13305': 9} / FAAB bid 0
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

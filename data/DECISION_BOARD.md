@@ -5,56 +5,56 @@ Ownership: Sleeper snapshot. Projections: dated Sleeper ROS weekly estimates. Us
 **Screening only. No injury probabilities or automated roster decisions.**
 Same-position uplift measures only potential replacement of the lowest-projected current rostered player, not actual optimal 2-FLEX lineup gain.
 
-## QB — reference: Bryce Young (16.91 PPG)
+## QB — reference: Bryce Young (16.97 PPG)
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | J.J. McCarthy | 14.62 | -2.29 | 94.3% | — | No modeled flags (not medically cleared) |
-| 2 | Baker Mayfield | 14.16 | -2.75 | 100.0% | — | sleeper_injury_questionable |
-| 3 | Justin Herbert | 13.88 | -3.03 | 100.0% | — | injury_report_observation_review |
-| 4 | Jacoby Brissett | 12.07 | -4.84 | 86.0% | — | No modeled flags (not medically cleared) |
+| 1 | J.J. McCarthy | 14.59 | -2.38 | 94.3% | — | No modeled flags (not medically cleared) |
+| 2 | Justin Herbert | 13.88 | -3.09 | 100.0% | — | injury_report_observation_review |
+| 3 | Jacoby Brissett | 12.07 | -4.90 | 86.0% | — | No modeled flags (not medically cleared) |
 
 ## RB — reference: Kaelon Black (4.28 PPG)
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Tyrone Tracy Jr. | 6.85 | +2.57 | 24.0% | Carries 5.0 | No modeled flags (not medically cleared) |
+| 1 | Tyrone Tracy Jr. | 6.86 | +2.58 | 24.0% | Carries 5.0 | No modeled flags (not medically cleared) |
 | 2 | Seth McGowan | 5.18 | +0.91 | 26.0% | Carries 7.0 | No modeled flags (not medically cleared) |
-| 3 | Keaton Mitchell | 4.50 | +0.23 | 21.7% | Carries 2.0 | No modeled flags (not medically cleared) |
-| 4 | Brian Robinson Jr. | 3.42 | -0.85 | 27.3% | — | sleeper_injury_out, projection_weeks_partial, carries_missing |
-| 5 | Tank Bigsby | 2.89 | -1.39 | 28.7% | Carries 9.0 | sleeper_injury_ir |
-| 6 | TreVeyon Henderson | 2.46 | -1.82 | 21.3% | Carries 4.7 | projection_weeks_partial, injury_report_observation_review |
-| 7 | Zonovan Knight | 1.54 | -2.74 | 39.7% | — | projection_weeks_partial, carries_missing |
-| 8 | Jaleel McLaughlin | 0.59 | -3.69 | 1.3% | Carries 3.0 | No modeled flags (not medically cleared) |
-| 9 | Kendre Miller | 0.44 | -3.83 | 38.0% | Carries 12.7 | projection_weeks_partial |
-| 10 | Robert Henry Jr. | 0.08 | -4.20 | — | — | snap_data_missing, usage_sample_missing, projection_weeks_partial, carries_missing |
+| 3 | Mike Washington Jr. | 5.17 | +0.89 | 27.7% | Carries 8.7 | sleeper_injury_questionable, injury_report_observation_review |
+| 4 | Keaton Mitchell | 4.50 | +0.23 | 21.7% | Carries 2.0 | No modeled flags (not medically cleared) |
+| 5 | Brian Robinson Jr. | 3.43 | -0.85 | 27.3% | — | sleeper_injury_out, projection_weeks_partial, carries_missing |
+| 6 | Tank Bigsby | 2.88 | -1.39 | 28.7% | Carries 9.0 | sleeper_injury_ir |
+| 7 | TreVeyon Henderson | 2.44 | -1.83 | 21.3% | Carries 4.7 | projection_weeks_partial, injury_report_observation_review |
+| 8 | Zonovan Knight | 1.54 | -2.74 | 39.7% | — | projection_weeks_partial, carries_missing |
+| 9 | Jaleel McLaughlin | 0.59 | -3.69 | 1.3% | Carries 3.0 | No modeled flags (not medically cleared) |
+| 10 | Kendre Miller | 0.44 | -3.83 | 38.0% | Carries 12.7 | projection_weeks_partial |
+| 11 | Robert Henry Jr. | 0.08 | -4.20 | — | — | snap_data_missing, usage_sample_missing, projection_weeks_partial, carries_missing |
 
-## WR — reference: Brandon Aiyuk (2.85 PPG)
+## WR — reference: Brandon Aiyuk (2.84 PPG)
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Adonai Mitchell | 7.32 | +4.47 | 71.3% | Tgt 5.0 | injury_report_observation_review |
-| 2 | Malachi Fields | 6.62 | +3.77 | 86.0% | Tgt 6.7 | No modeled flags (not medically cleared) |
+| 2 | Malachi Fields | 6.59 | +3.75 | 86.0% | Tgt 6.7 | No modeled flags (not medically cleared) |
 | 3 | Konata Mumpfield | 6.11 | +3.26 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 4 | Mack Hollins | 5.88 | +3.04 | 79.3% | Tgt 4.7 | sleeper_injury_ir |
+| 4 | Mack Hollins | 5.98 | +3.14 | 78.7% | Tgt 5.7 | sleeper_injury_ir |
 | 5 | Rashod Bateman | 5.58 | +2.74 | 83.7% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 6 | Michael Pittman Jr. | 5.57 | +2.72 | 45.3% | — | sleeper_injury_ir, targets_missing |
-| 7 | Tre' Harris | 5.53 | +2.68 | 64.3% | Tgt 4.3 | sleeper_injury_out, injury_report_observation_review |
-| 8 | Makai Lemon | 5.43 | +2.59 | 88.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
+| 7 | Tre' Harris | 5.53 | +2.69 | 64.3% | Tgt 4.3 | sleeper_injury_out |
+| 8 | Makai Lemon | 5.44 | +2.60 | 88.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 9 | Quentin Johnston | 5.43 | +2.58 | 75.0% | Tgt 3.0 | No modeled flags (not medically cleared) |
-| 10 | Kalif Raymond | 5.31 | +2.46 | 56.7% | Tgt 4.3 | No modeled flags (not medically cleared) |
-| 11 | Chris Bell | 4.75 | +1.90 | 69.3% | Tgt 4.0 | No modeled flags (not medically cleared) |
+| 10 | Kalif Raymond | 5.18 | +2.34 | 56.7% | Tgt 4.3 | No modeled flags (not medically cleared) |
+| 11 | Chris Bell | 4.63 | +1.78 | 69.3% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 12 | Rashid Shaheed | 4.57 | +1.72 | 55.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
 
 ## TE — reference: Michael Mayer (5.27 PPG)
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Chig Okonkwo | 7.23 | +1.96 | 72.0% | Tgt 6.0 | No modeled flags (not medically cleared) |
-| 2 | Darren Waller | 6.79 | +1.51 | 52.3% | Tgt 3.0 | No modeled flags (not medically cleared) |
-| 3 | David Njoku | 5.41 | +0.14 | 44.0% | Tgt 3.7 | sleeper_injury_ir, injury_report_observation_review |
+| 1 | Chig Okonkwo | 7.22 | +1.95 | 72.0% | Tgt 6.0 | No modeled flags (not medically cleared) |
+| 2 | Darren Waller | 6.83 | +1.55 | 52.3% | Tgt 3.0 | No modeled flags (not medically cleared) |
+| 3 | David Njoku | 5.41 | +0.14 | 44.0% | Tgt 3.7 | sleeper_injury_ir |
 | 4 | Colby Parkinson | 5.26 | -0.01 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 5 | Cade Otton | 5.05 | -0.23 | 90.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
+| 5 | Cade Otton | 5.04 | -0.23 | 90.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
 | 6 | Darnell Washington | 4.50 | -0.77 | 67.0% | Tgt 2.7 | No modeled flags (not medically cleared) |
 | 7 | Noah Fant | 2.98 | -2.29 | 65.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 8 | Zach Ertz | 1.82 | -3.45 | 25.3% | Tgt 2.0 | No modeled flags (not medically cleared) |

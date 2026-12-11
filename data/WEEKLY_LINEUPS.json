@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-11T03:19:10.752109+00:00",
+  "generated_at_utc": "2026-12-11T20:44:28.502868+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-11T03:19:07.068123+00:00",
+  "projection_as_of": "2026-12-11T20:44:25.075210+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-11T03:19:01.012384+00:00",
+  "snapshot_utc": "2026-12-11T20:44:17.777715+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -21,7 +21,7 @@
     "14": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 124.8,
+      "ppg": 124.92,
       "starters": [
         {
           "id": "9758",
@@ -42,28 +42,28 @@
           "name": "Jonah Coleman",
           "opponent": "NYJ",
           "position": "RB",
-          "ppg": 12.7
+          "ppg": 12.9
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "NYG",
           "position": "WR",
-          "ppg": 18.48
+          "ppg": 18.45
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "TEN",
           "position": "WR",
-          "ppg": 17.19
+          "ppg": 17.15
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "SEA",
           "position": "TE",
-          "ppg": 9.53
+          "ppg": 9.51
         },
         {
           "id": "11792",
@@ -84,7 +84,7 @@
           "name": "Chase Brown",
           "opponent": "KC",
           "position": "RB",
-          "ppg": 8.23
+          "ppg": 8.24
         },
         {
           "id": "12492",
@@ -98,7 +98,7 @@
     "15": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 131.99,
+      "ppg": 132.15,
       "starters": [
         {
           "id": "9758",
@@ -126,7 +126,7 @@
           "name": "Jaxon Smith-Njigba",
           "opponent": "PHI",
           "position": "WR",
-          "ppg": 20.72
+          "ppg": 20.74
         },
         {
           "id": "7547",
@@ -140,7 +140,7 @@
           "name": "Isaiah Likely",
           "opponent": "CLE",
           "position": "TE",
-          "ppg": 11.1
+          "ppg": 11.12
         },
         {
           "id": "11792",
@@ -161,7 +161,7 @@
           "name": "Chase Brown",
           "opponent": "CAR",
           "position": "RB",
-          "ppg": 10.71
+          "ppg": 10.83
         },
         {
           "id": "12492",

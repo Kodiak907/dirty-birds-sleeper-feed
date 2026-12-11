@@ -1,11 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-11T03:19:05.880785+00:00
-Sleeper snapshot: 2026-12-11T03:19:01.012384+00:00
+Generated: 2026-12-11T20:44:23.836261+00:00
+Sleeper snapshot: 2026-12-11T20:44:17.777715+00:00
 
 Roster change entries: 1. New completed trade entries: 0.
 
-- BigOlBoyle: added Jacksonville Jaguars; dropped Colston Loveland
+- To Infinity and Bijan: added Baker Mayfield; dropped Mike Washington Jr.
 
 ## Limits
 

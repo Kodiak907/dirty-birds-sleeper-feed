@@ -1,7 +1,7 @@
 # Dirty Birds — Trade Market Intelligence
 
-Generated: 2026-12-11T03:19:05.880785+00:00
-Sleeper snapshot: 2026-12-11T03:19:01.012384+00:00
+Generated: 2026-12-11T20:44:23.836261+00:00
+Sleeper snapshot: 2026-12-11T20:44:17.777715+00:00
 
 **Research only. No active offers inferred; no transaction actions performed.**
 
@@ -15,7 +15,7 @@ Sleeper snapshot: 2026-12-11T03:19:01.012384+00:00
 | kfsn | 8-5 | 2 / 5 / 5 / 3 | 2 | 25 |
 | JA’MARRTRIX | 6-7 | 2 / 9 / 5 / 1 | 5 | 225 |
 | DeeboSix0 | 10-3 | 3 / 5 / 7 / 1 | 1 | 65 |
-| To Infinity and Bijan | 6-7 | 2 / 4 / 6 / 2 | 6 | 100 |
+| To Infinity and Bijan | 6-7 | 3 / 3 / 6 / 2 | 6 | 100 |
 | EmanAndYoMomma | 3-10 | 2 / 4 / 4 / 2 | 0 | 0 |
 | suck my dickerson | 10-3 | 3 / 5 / 4 / 2 | 1 | 0 |
 | Cokerthestroker | 9-4 | 2 / 5 / 7 / 2 | 5 | 188 |
