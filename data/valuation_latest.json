@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-10T09:27:03.628637+00:00",
+  "generated_at_utc": "2026-12-11T03:19:05.946510+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -2189,7 +2189,7 @@
     {
       "completed_trade_count": 1,
       "note": "Observed average lineup is a retrospective heuristic, NOT a projection or feasible past lineup.",
-      "observed_optimal_average": 89.54,
+      "observed_optimal_average": 91.64,
       "observed_optimal_lineup": [
         {
           "avg": 6.98,
@@ -2217,8 +2217,8 @@
           "position": "WR"
         },
         {
-          "avg": 5.71,
-          "name": "Colston Loveland",
+          "avg": 3.58,
+          "name": "Mike Gesicki",
           "position": "TE"
         },
         {
@@ -2227,8 +2227,8 @@
           "position": "K"
         },
         {
-          "avg": 2.54,
-          "name": "Dallas Cowboys",
+          "avg": 6.77,
+          "name": "Jacksonville Jaguars",
           "position": "DEF"
         },
         {
@@ -2465,31 +2465,6 @@
             0.0,
             0.0,
             0.0,
-            0.0
-          ]
-        },
-        {
-          "actual_points_total": 74.2,
-          "actual_points_weekly_avg": 5.71,
-          "id": "12517",
-          "n_weeks": 13,
-          "name": "Colston Loveland",
-          "nonzero_weeks": 10,
-          "on_fantasy_reserve": false,
-          "position": "TE",
-          "weekly_points": [
-            0.0,
-            0.8,
-            5.1,
-            8.7,
-            2.9,
-            15.5,
-            16.4,
-            8.0,
-            7.4,
-            0.0,
-            10.4,
-            -1.0,
             0.0
           ]
         },
@@ -2742,10 +2717,60 @@
             4.0,
             -2.0
           ]
+        },
+        {
+          "actual_points_total": 88.0,
+          "actual_points_weekly_avg": 6.77,
+          "id": "JAX",
+          "n_weeks": 13,
+          "name": "Jacksonville Jaguars",
+          "nonzero_weeks": 11,
+          "on_fantasy_reserve": false,
+          "position": "DEF",
+          "weekly_points": [
+            15.0,
+            3.0,
+            17.0,
+            8.0,
+            2.0,
+            1.0,
+            0.0,
+            20.0,
+            11.0,
+            3.0,
+            4.0,
+            4.0,
+            0.0
+          ]
         }
       ],
       "positions": {
         "DEF": [
+          {
+            "actual_points_total": 88.0,
+            "actual_points_weekly_avg": 6.77,
+            "id": "JAX",
+            "n_weeks": 13,
+            "name": "Jacksonville Jaguars",
+            "nonzero_weeks": 11,
+            "on_fantasy_reserve": false,
+            "position": "DEF",
+            "weekly_points": [
+              15.0,
+              3.0,
+              17.0,
+              8.0,
+              2.0,
+              1.0,
+              0.0,
+              20.0,
+              11.0,
+              3.0,
+              4.0,
+              4.0,
+              0.0
+            ]
+          },
           {
             "actual_points_total": 33.0,
             "actual_points_weekly_avg": 2.54,
@@ -3079,31 +3104,6 @@
           }
         ],
         "TE": [
-          {
-            "actual_points_total": 74.2,
-            "actual_points_weekly_avg": 5.71,
-            "id": "12517",
-            "n_weeks": 13,
-            "name": "Colston Loveland",
-            "nonzero_weeks": 10,
-            "on_fantasy_reserve": false,
-            "position": "TE",
-            "weekly_points": [
-              0.0,
-              0.8,
-              5.1,
-              8.7,
-              2.9,
-              15.5,
-              16.4,
-              8.0,
-              7.4,
-              0.0,
-              10.4,
-              -1.0,
-              0.0
-            ]
-          },
           {
             "actual_points_total": 46.6,
             "actual_points_weekly_avg": 3.58,
@@ -12172,6 +12172,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-10T09:26:54.540047+00:00",
+  "snapshot_utc": "2026-12-11T03:19:01.012384+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-13"
 }

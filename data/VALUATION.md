@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-10T09:27:03.628637+00:00
-Sleeper snapshot: 2026-12-10T09:26:54.540047+00:00
+Generated: 2026-12-11T03:19:05.946510+00:00
+Sleeper snapshot: 2026-12-11T03:19:01.012384+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -45,7 +45,7 @@ Illustrative lineup using best season-to-date averages, not an achievable or rec
 | DeeboSix0 | 10-3 | 101.73 | 1 |
 | To Infinity and Bijan | 6-7 | 101.13 | 6 |
 | JA’MARRTRIX | 6-7 | 94.92 | 5 |
-| BigOlBoyle | 4-9 | 89.54 | 1 |
+| BigOlBoyle | 4-9 | 91.64 | 1 |
 | EmanAndYoMomma | 3-10 | 88.76 | 0 |
 | DANGER CLOSE | 4-9 | 87.87 | 1 |
 | CREAM MACHINE | 5-8 | 74.63 | 0 |

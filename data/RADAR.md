@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-10T09:27:03.529864+00:00
-Sleeper snapshot: 2026-12-10T09:26:54.540047+00:00
+Generated: 2026-12-11T03:19:05.841718+00:00
+Sleeper snapshot: 2026-12-11T03:19:01.012384+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1436875149163909120` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jacksonville Jaguars → BigOlBoyle (#3) | Dropped: Colston Loveland → BigOlBoyle (#3)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-11T03:19:05.841718+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jacksonville Jaguars → BigOlBoyle (#3) | Dropped: Colston Loveland → BigOlBoyle (#3)
 - 2026-12-09T20:39:38.643978+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Isiah Pacheco → JA’MARRTRIX (#7) | Dropped: Brandon Aubrey → JA’MARRTRIX (#7)
 - 2026-12-09T20:39:38.643978+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Anthony Richardson Sr. → JA’MARRTRIX (#7) | Dropped: Baker Mayfield → JA’MARRTRIX (#7)
 - 2026-12-09T20:39:38.643978+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Baker Mayfield → JA’MARRTRIX (#7) | Dropped: Chig Okonkwo → JA’MARRTRIX (#7) | FAAB bid: $15
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
 - 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Will Shipley → suck my dickerson (#11) | Dropped: Tutu Atwell → suck my dickerson (#11)
 - 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Dropped: Devin Singletary → CREAM MACHINE  (#2)
-- 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE ·     Victorious Secret (#5) | Added: Green Bay Packers →     Victorious Secret (#5) | Dropped: Jacksonville Jaguars →     Victorious Secret (#5)
 
 ## Important limits
 

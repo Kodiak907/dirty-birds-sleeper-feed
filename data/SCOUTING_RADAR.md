@@ -1,11 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-10T09:27:03.561588+00:00
-Sleeper snapshot: 2026-12-10T09:26:54.540047+00:00
+Generated: 2026-12-11T03:19:05.880785+00:00
+Sleeper snapshot: 2026-12-11T03:19:01.012384+00:00
 
 Roster change entries: 1. New completed trade entries: 0.
 
-- Cokerthestroker: reserve status changed
+- BigOlBoyle: added Jacksonville Jaguars; dropped Colston Loveland
 
 ## Limits
 
