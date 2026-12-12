@@ -2,19 +2,20 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-11T07:09:42.275802+00:00
+Updated: 2026-12-12T07:06:18.163839+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 5. Unpriced candidate packages: 0.
+Fully priced in-range opportunities: 6. Unpriced candidate packages: 0.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-| 1 | 10 | C.J. Stroud, Chase Brown | Josh Allen | 0.94× | +2.19 | +1.93 |
-| 2 | 9 | C.J. Stroud | Garrett Wilson | 0.81× | +2.17 | +1.42 |
-| 3 | 4 | Chase Brown, Caleb Douglas | George Kittle | 1.04× | +1.93 | +1.33 |
-| 4 | 4 | Chase Brown | Brock Purdy | 0.96× | +1.05 | +2.20 |
+| 1 | 10 | C.J. Stroud, Chase Brown | Josh Allen | 0.94× | +2.14 | +1.94 |
+| 2 | 4 | Chase Brown, Caleb Douglas | George Kittle | 1.04× | +1.90 | +1.33 |
+| 3 | 9 | Bryce Young, Pat Bryant | Stefon Diggs | 0.92× | +1.52 | +1.67 |
+| 4 | 7 | Jaxon Smith-Njigba | Kenneth Walker III, Denzel Boston | 0.90× | +0.56 | +0.01 |
+| 5 | 7 | Pat Bryant | Denzel Boston | 0.88× | +0.57 | +0.00 |
 
 ## Negotiation protocol
 
