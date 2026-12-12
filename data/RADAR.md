@@ -1,17 +1,22 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-11T20:44:23.810497+00:00
-Sleeper snapshot: 2026-12-11T20:44:17.777715+00:00
+Generated: 2026-12-12T10:59:33.776739+00:00
+Sleeper snapshot: 2026-12-12T10:59:26.266381+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1436818750824259584` · WAIVER · COMPLETE · To Infinity and Bijan (#9) | Added: Baker Mayfield → To Infinity and Bijan (#9) | Dropped: Mike Washington Jr. → To Infinity and Bijan (#9) | FAAB bid: $0
+- **NEW** · transaction `1437255384715755520` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Wan'Dale Robinson → BigOlBoyle (#3)
+- **NEW** · transaction `1437255173046018048` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jason Sanders → BigOlBoyle (#3)
+- **NEW** · transaction `1437255118373289984` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Josh Cameron → BigOlBoyle (#3)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Josh Cameron → BigOlBoyle (#3)
+- 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jason Sanders → BigOlBoyle (#3)
+- 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Wan'Dale Robinson → BigOlBoyle (#3)
 - 2026-12-11T20:44:23.810497+00:00 · new_transaction · WAIVER · COMPLETE · To Infinity and Bijan (#9) | Added: Baker Mayfield → To Infinity and Bijan (#9) | Dropped: Mike Washington Jr. → To Infinity and Bijan (#9) | FAAB bid: $0
 - 2026-12-11T03:19:05.841718+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jacksonville Jaguars → BigOlBoyle (#3) | Dropped: Colston Loveland → BigOlBoyle (#3)
 - 2026-12-09T20:39:38.643978+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Isiah Pacheco → JA’MARRTRIX (#7) | Dropped: Brandon Aubrey → JA’MARRTRIX (#7)
@@ -34,9 +39,6 @@ League: 1399157532559192064
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Kyle Juszczyk → DANGER CLOSE  (#4)
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Dropped: Deshaun Watson → DANGER CLOSE  (#4)
 - 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Drew Stevens → DeeboSix0 (#8) | Dropped: Cameron Dicker → DeeboSix0 (#8)
-- 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Shedeur Sanders → DeeboSix0 (#8) | Dropped: Roman Wilson → DeeboSix0 (#8)
-- 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
-- 2026-12-03T11:21:41.901503+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Will Shipley → suck my dickerson (#11) | Dropped: Tutu Atwell → suck my dickerson (#11)
 
 ## Important limits
 

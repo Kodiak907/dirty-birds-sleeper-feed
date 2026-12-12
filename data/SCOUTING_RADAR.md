@@ -1,11 +1,12 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-11T20:44:23.836261+00:00
-Sleeper snapshot: 2026-12-11T20:44:17.777715+00:00
+Generated: 2026-12-12T10:59:33.803339+00:00
+Sleeper snapshot: 2026-12-12T10:59:26.266381+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
+Roster change entries: 2. New completed trade entries: 0.
 
-- To Infinity and Bijan: added Baker Mayfield; dropped Mike Washington Jr.
+- BigOlBoyle: added Jason Sanders; dropped Josh Cameron, Wan'Dale Robinson
+- BigOlBoyle: reserve status changed
 
 ## Limits
 

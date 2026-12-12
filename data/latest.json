@@ -4745,7 +4745,7 @@
       "type": "snake"
     }
   ],
-  "fetched_at_utc": "2026-12-11T20:44:17.777715+00:00",
+  "fetched_at_utc": "2026-12-12T10:59:26.266381+00:00",
   "league": {
     "avatar": "e0e5b7b1e573ccb16828abb70bd77bd5",
     "bracket_id": null,
@@ -4758,9 +4758,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1437044322481483776",
+    "last_message_id": "1437255384829005824",
     "last_message_text_map": null,
-    "last_message_time": 1796980574774,
+    "last_message_time": 1797030895959,
     "last_pinned_message_id": "1425580363685662720",
     "last_read_id": null,
     "league_id": "1399157532559192064",
@@ -9376,15 +9376,14 @@
           "12490",
           "12507",
           "12508",
-          "13394",
           "1373",
           "4227",
           "4993",
+          "5119",
           "5995",
           "6801",
           "6813",
           "7543",
-          "8126",
           "DAL",
           "JAX"
         ],
@@ -9398,15 +9397,14 @@
           "12490": 0.0,
           "12507": 0.0,
           "12508": 0.0,
-          "13394": 0.0,
           "1373": 0.0,
           "4227": 0.0,
           "4993": 0.0,
+          "5119": 0.0,
           "5995": 0.0,
           "6801": 0.0,
           "6813": 0.0,
           "7543": 0.0,
-          "8126": 0.0,
           "DAL": 0.0,
           "JAX": 0.0
         },
@@ -9415,13 +9413,13 @@
         "starters": [
           "1373",
           "11586",
-          "12490",
+          "6813",
           "11632",
           "6801",
           "4993",
           "12507",
           "7543",
-          "4227",
+          "5119",
           "JAX"
         ],
         "starters_points": [
@@ -16801,21 +16799,19 @@
         "12490",
         "12507",
         "12508",
-        "13394",
         "1373",
         "4227",
         "4993",
+        "5119",
         "5995",
         "6801",
         "6813",
         "7543",
-        "8126",
         "DAL",
         "JAX"
       ],
       "reserve": [
-        "12508",
-        "8126"
+        "12508"
       ],
       "roster_id": 3,
       "settings": {
@@ -16835,13 +16831,13 @@
       "starters": [
         "1373",
         "11586",
-        "12490",
+        "6813",
         "11632",
         "6801",
         "4993",
         "12507",
         "7543",
-        "4227",
+        "5119",
         "JAX"
       ],
       "taxi": null
@@ -20232,6 +20228,75 @@
       }
     ],
     "14": [
+      {
+        "adds": null,
+        "consenter_ids": [
+          3
+        ],
+        "created": 1797030895931,
+        "creator": "1399196890498596864",
+        "draft_picks": [],
+        "drops": {
+          "8126": 3
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          3
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797030895931,
+        "transaction_id": "1437255384715755520",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "5119": 3
+        },
+        "consenter_ids": [
+          3
+        ],
+        "created": 1797030845465,
+        "creator": "1399196890498596864",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          3
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797030845465,
+        "transaction_id": "1437255173046018048",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": null,
+        "consenter_ids": [
+          3
+        ],
+        "created": 1797030832430,
+        "creator": "1399196890498596864",
+        "draft_picks": [],
+        "drops": {
+          "13394": 3
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          3
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797030832430,
+        "transaction_id": "1437255118373289984",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "JAX": 3

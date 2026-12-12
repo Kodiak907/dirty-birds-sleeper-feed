@@ -10,7 +10,7 @@
     },
     "QB": {
       "name": "Bryce Young",
-      "ppg": 16.973
+      "ppg": 16.93
     },
     "RB": {
       "name": "Kaelon Black",
@@ -22,10 +22,10 @@
     },
     "WR": {
       "name": "Brandon Aiyuk",
-      "ppg": 2.843
+      "ppg": 2.845
     }
   },
-  "generated_at_utc": "2026-12-11T20:44:24.016302+00:00",
+  "generated_at_utc": "2026-12-12T10:59:34.183312+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -402,12 +402,12 @@
           "targets_per_game": 0.0
         },
         "name": "J.J. McCarthy",
-        "ppg": 14.59,
+        "ppg": 14.61,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 16.973
+          "ppg": 16.93
         },
-        "same_position_uplift_ppg": -2.38,
+        "same_position_uplift_ppg": -2.32,
         "screen_only": true,
         "sleeper_id": "11565",
         "team": "NYG"
@@ -431,12 +431,12 @@
           "targets_per_game": 0.0
         },
         "name": "Justin Herbert",
-        "ppg": 13.88,
+        "ppg": 13.87,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 16.973
+          "ppg": 16.93
         },
-        "same_position_uplift_ppg": -3.09,
+        "same_position_uplift_ppg": -3.06,
         "screen_only": true,
         "sleeper_id": "6797",
         "team": "LAC"
@@ -456,12 +456,12 @@
           "targets_per_game": 0.0
         },
         "name": "Jacoby Brissett",
-        "ppg": 12.07,
+        "ppg": 12.1,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 16.973
+          "ppg": 16.93
         },
-        "same_position_uplift_ppg": -4.9,
+        "same_position_uplift_ppg": -4.83,
         "screen_only": true,
         "sleeper_id": "3257",
         "team": "ARI"
@@ -471,9 +471,13 @@
       {
         "audit": {
           "carries_per_game": 5.0,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
             "practice_status": "Limited Participation in Practice",
+            "report_primary_injury": "Hamstring",
+            "report_status": "Questionable",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -496,9 +500,13 @@
       {
         "audit": {
           "carries_per_game": 7.0,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Hamstring",
+            "report_status": "Questionable",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -564,12 +572,12 @@
           "targets_per_game": 2.0
         },
         "name": "Keaton Mitchell",
-        "ppg": 4.5,
+        "ppg": 4.61,
         "replacement_reference": {
           "name": "Kaelon Black",
           "ppg": 4.275
         },
-        "same_position_uplift_ppg": 0.23,
+        "same_position_uplift_ppg": 0.33,
         "screen_only": true,
         "sleeper_id": "9511",
         "team": "LAC"
@@ -590,7 +598,7 @@
           "targets_per_game": null
         },
         "name": "Brian Robinson Jr.",
-        "ppg": 3.43,
+        "ppg": 3.42,
         "replacement_reference": {
           "name": "Kaelon Black",
           "ppg": 4.275
@@ -604,10 +612,13 @@
         "audit": {
           "carries_per_game": 9.0,
           "flags": [
-            "sleeper_injury_ir"
+            "sleeper_injury_ir",
+            "injury_report_observation_review"
           ],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
+            "report_primary_injury": "Abdomen",
+            "report_status": "Questionable",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -617,7 +628,7 @@
           "targets_per_game": 1.33
         },
         "name": "Tank Bigsby",
-        "ppg": 2.88,
+        "ppg": 2.89,
         "replacement_reference": {
           "name": "Kaelon Black",
           "ppg": 4.275
@@ -652,7 +663,7 @@
           "name": "Kaelon Black",
           "ppg": 4.275
         },
-        "same_position_uplift_ppg": -1.83,
+        "same_position_uplift_ppg": -1.84,
         "screen_only": true,
         "sleeper_id": "12529",
         "team": "NE"
@@ -775,12 +786,12 @@
           "targets_per_game": 6.0
         },
         "name": "Chig Okonkwo",
-        "ppg": 7.22,
+        "ppg": 7.23,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 5.272
         },
-        "same_position_uplift_ppg": 1.95,
+        "same_position_uplift_ppg": 1.96,
         "screen_only": true,
         "sleeper_id": "8210",
         "team": "WAS"
@@ -788,9 +799,13 @@
       {
         "audit": {
           "carries_per_game": 0.0,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Knee",
+            "report_status": "Questionable",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -800,12 +815,12 @@
           "targets_per_game": 3.0
         },
         "name": "Darren Waller",
-        "ppg": 6.83,
+        "ppg": 6.81,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 5.272
         },
-        "same_position_uplift_ppg": 1.55,
+        "same_position_uplift_ppg": 1.54,
         "screen_only": true,
         "sleeper_id": "2505",
         "team": "CAR"
@@ -832,7 +847,7 @@
           "name": "Michael Mayer",
           "ppg": 5.272
         },
-        "same_position_uplift_ppg": 0.14,
+        "same_position_uplift_ppg": 0.13,
         "screen_only": true,
         "sleeper_id": "4033",
         "team": "LAC"
@@ -883,7 +898,7 @@
           "name": "Michael Mayer",
           "ppg": 5.272
         },
-        "same_position_uplift_ppg": -0.23,
+        "same_position_uplift_ppg": -0.24,
         "screen_only": true,
         "sleeper_id": "8111",
         "team": "TB"
@@ -893,7 +908,7 @@
           "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
+            "practice_status": "Full Participation in Practice",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -903,12 +918,12 @@
           "targets_per_game": 2.67
         },
         "name": "Darnell Washington",
-        "ppg": 4.5,
+        "ppg": 4.51,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 5.272
         },
-        "same_position_uplift_ppg": -0.77,
+        "same_position_uplift_ppg": -0.76,
         "screen_only": true,
         "sleeper_id": "9479",
         "team": "PIT"
@@ -950,12 +965,12 @@
           "targets_per_game": 2.0
         },
         "name": "Zach Ertz",
-        "ppg": 1.82,
+        "ppg": 1.81,
         "replacement_reference": {
           "name": "Michael Mayer",
           "ppg": 5.272
         },
-        "same_position_uplift_ppg": -3.45,
+        "same_position_uplift_ppg": -3.46,
         "screen_only": true,
         "sleeper_id": "1339",
         "team": "PHI"
@@ -1011,7 +1026,7 @@
         "ppg": 7.32,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 4.47,
         "screen_only": true,
@@ -1033,7 +1048,7 @@
         "ppg": 6.59,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 3.75,
         "screen_only": true,
@@ -1059,7 +1074,7 @@
         "ppg": 6.11,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 3.26,
         "screen_only": true,
@@ -1083,12 +1098,12 @@
           "targets_per_game": 5.67
         },
         "name": "Mack Hollins",
-        "ppg": 5.98,
+        "ppg": 6.01,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": 3.14,
+        "same_position_uplift_ppg": 3.17,
         "screen_only": true,
         "sleeper_id": "4177",
         "team": "NE"
@@ -1096,9 +1111,13 @@
       {
         "audit": {
           "carries_per_game": 0.0,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Illness",
+            "report_status": "Doubtful",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -1108,12 +1127,12 @@
           "targets_per_game": 4.0
         },
         "name": "Rashod Bateman",
-        "ppg": 5.58,
+        "ppg": 5.6,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": 2.74,
+        "same_position_uplift_ppg": 2.75,
         "screen_only": true,
         "sleeper_id": "7571",
         "team": "BAL"
@@ -1133,12 +1152,12 @@
           "targets_per_game": null
         },
         "name": "Michael Pittman Jr.",
-        "ppg": 5.57,
+        "ppg": 5.58,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": 2.72,
+        "same_position_uplift_ppg": 2.73,
         "screen_only": true,
         "sleeper_id": "6819",
         "team": "PIT"
@@ -1147,10 +1166,13 @@
         "audit": {
           "carries_per_game": 0.0,
           "flags": [
-            "sleeper_injury_out"
+            "sleeper_injury_out",
+            "injury_report_observation_review"
           ],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Back",
+            "report_status": "Questionable",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -1163,9 +1185,9 @@
         "ppg": 5.53,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": 2.69,
+        "same_position_uplift_ppg": 2.68,
         "screen_only": true,
         "sleeper_id": "12509",
         "team": "LAC"
@@ -1174,7 +1196,10 @@
         "audit": {
           "carries_per_game": 0.0,
           "flags": [],
-          "injury_report_observation": null,
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "week": "14"
+          },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
           "recent_snap_pct": 88.0,
@@ -1182,12 +1207,12 @@
           "targets_per_game": 4.33
         },
         "name": "Makai Lemon",
-        "ppg": 5.44,
+        "ppg": 5.43,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": 2.6,
+        "same_position_uplift_ppg": 2.59,
         "screen_only": true,
         "sleeper_id": "13294",
         "team": "PHI"
@@ -1207,10 +1232,10 @@
           "targets_per_game": 3.0
         },
         "name": "Quentin Johnston",
-        "ppg": 5.43,
+        "ppg": 5.42,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 2.58,
         "screen_only": true,
@@ -1229,15 +1254,37 @@
           "targets_per_game": 4.33
         },
         "name": "Kalif Raymond",
-        "ppg": 5.18,
+        "ppg": 5.19,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 2.34,
         "screen_only": true,
         "sleeper_id": "3634",
         "team": "CHI"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 67.0,
+          "snap_trend_3_appearances_pp": 55.0,
+          "targets_per_game": 6.33
+        },
+        "name": "Josh Cameron",
+        "ppg": 4.82,
+        "replacement_reference": {
+          "name": "Brandon Aiyuk",
+          "ppg": 2.845
+        },
+        "same_position_uplift_ppg": 1.97,
+        "screen_only": true,
+        "sleeper_id": "13394",
+        "team": "JAX"
       },
       {
         "audit": {
@@ -1257,7 +1304,7 @@
         "ppg": 4.63,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 1.78,
         "screen_only": true,
@@ -1282,7 +1329,7 @@
         "ppg": 4.57,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 1.72,
         "screen_only": true,
@@ -1312,9 +1359,9 @@
         "ppg": 3.6,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": 0.76,
+        "same_position_uplift_ppg": 0.75,
         "screen_only": true,
         "sleeper_id": "5859",
         "team": "NE"
@@ -1338,10 +1385,10 @@
           "targets_per_game": 4.0
         },
         "name": "Ja'Kobi Lane",
-        "ppg": 3.41,
+        "ppg": 3.42,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": 0.57,
         "screen_only": true,
@@ -1363,12 +1410,12 @@
           "targets_per_game": 3.0
         },
         "name": "Cyrus Allen",
-        "ppg": 2.24,
+        "ppg": 2.27,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": -0.6,
+        "same_position_uplift_ppg": -0.58,
         "screen_only": true,
         "sleeper_id": "13413",
         "team": "KC"
@@ -1378,7 +1425,7 @@
           "carries_per_game": 1.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Full Participation in Practice",
             "week": "14"
           },
           "not_an_injury_probability": true,
@@ -1391,7 +1438,7 @@
         "ppg": 2.13,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": -0.71,
         "screen_only": true,
@@ -1413,9 +1460,9 @@
         "ppg": 1.7,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": -1.14,
+        "same_position_uplift_ppg": -1.15,
         "screen_only": true,
         "sleeper_id": "13264",
         "team": "CIN"
@@ -1443,7 +1490,7 @@
         "ppg": 1.39,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": -1.46,
         "screen_only": true,
@@ -1469,9 +1516,9 @@
         "ppg": 1.31,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
-        "same_position_uplift_ppg": -1.53,
+        "same_position_uplift_ppg": -1.54,
         "screen_only": true,
         "sleeper_id": "7562",
         "team": "LAR"
@@ -1488,10 +1535,10 @@
           "targets_per_game": 2.33
         },
         "name": "Efton Chism III",
-        "ppg": 1.19,
+        "ppg": 1.2,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": -1.65,
         "screen_only": true,
@@ -1513,7 +1560,7 @@
         "ppg": 0.87,
         "replacement_reference": {
           "name": "Brandon Aiyuk",
-          "ppg": 2.843
+          "ppg": 2.845
         },
         "same_position_uplift_ppg": -1.97,
         "screen_only": true,
@@ -1523,5 +1570,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-11T20:44:17.777715+00:00"
+  "snapshot_utc": "2026-12-12T10:59:26.266381+00:00"
 }

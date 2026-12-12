@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T20:44:24.143198+00:00",
-  "roster_snapshot_utc": "2026-12-11T20:44:17.777715+00:00",
+  "generated_at_utc": "2026-12-12T10:59:34.325168+00:00",
+  "roster_snapshot_utc": "2026-12-12T10:59:26.266381+00:00",
   "trade_qualified_for_negotiation_review": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 132.583,
-      "dirty_birds_before": 130.389,
-      "dirty_birds_delta_ppg": 2.19,
+      "dirty_birds_after": 132.603,
+      "dirty_birds_before": 130.459,
+      "dirty_birds_delta_ppg": 2.14,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
@@ -19,7 +19,7 @@
           "id": "9224",
           "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 9.93
+          "projected_ppg": 9.96
         }
       ],
       "market_quote": {
@@ -30,15 +30,15 @@
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 3.698,
+      "mutual_benefit_screen_score": 3.664,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 99.219,
-      "opponent_before": 97.293,
-      "opponent_delta_ppg": 1.93,
+      "opponent_after": 99.256,
+      "opponent_before": 97.316,
+      "opponent_delta_ppg": 1.94,
       "opponent_drop_to_fit": "Keenan Allen",
       "opponent_roster_id": 10,
       "projected_ppg_received": 21.87,
-      "projected_ppg_sent": 28.18,
+      "projected_ppg_sent": 28.21,
       "receive": [
         {
           "id": "4984",
@@ -48,54 +48,8 @@
         }
       ],
       "starter_benefit": {
-        "them": 1.93,
-        "us": 2.19
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 132.562,
-      "dirty_birds_before": 130.389,
-      "dirty_birds_delta_ppg": 2.17,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 18.25
-        }
-      ],
-      "market_quote": {
-        "paid": 3158,
-        "paid_to_received_ratio": 0.813,
-        "received": 3886,
-        "relative_value_difference_pct": -18.7
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 3.201,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 110.793,
-      "opponent_before": 109.37,
-      "opponent_delta_ppg": 1.42,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 9,
-      "projected_ppg_received": 12.1,
-      "projected_ppg_sent": 18.25,
-      "receive": [
-        {
-          "id": "8146",
-          "name": "Garrett Wilson",
-          "pos": "WR",
-          "projected_ppg": 12.1
-        }
-      ],
-      "starter_benefit": {
-        "them": 1.42,
-        "us": 2.17
+        "them": 1.94,
+        "us": 2.14
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
@@ -116,20 +70,47 @@
     },
     {
       "give": [
-        "Chase Brown"
+        "Bryce Young",
+        "Pat Bryant"
       ],
       "reasons": [
-        "Too little projected starter benefit for roster disruption"
+        "Overpays in outgoing assets for a marginal gain"
       ],
       "receive": [
-        "Brock Purdy"
+        "Stefon Diggs"
+      ]
+    },
+    {
+      "give": [
+        "Jaxon Smith-Njigba"
+      ],
+      "reasons": [
+        "Too little projected starter benefit for roster disruption",
+        "Opponent has insufficient demonstrated benefit",
+        "Requires further outgoing roster action"
+      ],
+      "receive": [
+        "Kenneth Walker III",
+        "Denzel Boston"
+      ]
+    },
+    {
+      "give": [
+        "Pat Bryant"
+      ],
+      "reasons": [
+        "Too little projected starter benefit for roster disruption",
+        "Opponent has insufficient demonstrated benefit"
+      ],
+      "receive": [
+        "Denzel Boston"
       ]
     }
   ],
   "trade_status": "Ideas require Coach review",
   "waiver_research_shortlist": [
     {
-      "bench_depth_difference_ppg": 2.04,
+      "bench_depth_difference_ppg": 2.02,
       "coach_authorization_required": true,
       "drop_id": "11435",
       "evidence_flags": [
