@@ -1,6 +1,29 @@
 {
-  "completed_comparable_weeks": 0,
-  "evaluations": [],
+  "completed_comparable_weeks": 1,
+  "evaluations": [
+    {
+      "comparison_note": "Retrospective only; not proof the frozen lineup was preferable using injury news at lock.",
+      "frozen_lineup_actual_points": 75.84,
+      "frozen_predicted_ppg": 126.8,
+      "model_lineup_names": [
+        "Patrick Mahomes",
+        "Bijan Robinson",
+        "Kyren Williams",
+        "Zay Flowers",
+        "Garrett Wilson",
+        "Chig Okonkwo",
+        "Will Reichard",
+        "Minnesota Vikings",
+        "A.J. Brown",
+        "Ollie Gordon II"
+      ],
+      "model_prediction_error": 50.96,
+      "retrospective_margin": -7.9,
+      "status": "comparable_retrospective",
+      "submitted_lineup_actual_points": 83.74,
+      "week": 8
+    }
+  ],
   "guardrails": [
     "Never lock after earliest NFL game of target week.",
     "Only decision snapshots captured within 72 hours of the first game qualify; earlier snapshots are planning-only.",
@@ -12,8 +35,6 @@
     "Never perform roster moves."
   ],
   "newly_archived_weeks": [],
-  "pending_weeks": [
-    8
-  ],
-  "updated_at_utc": "2026-10-27T23:33:55.471936+00:00"
+  "pending_weeks": [],
+  "updated_at_utc": "2026-12-13T18:39:17.367501+00:00"
 }

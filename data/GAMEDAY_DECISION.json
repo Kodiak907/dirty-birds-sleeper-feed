@@ -3,334 +3,444 @@
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
     "missing_projection": [
-      "Kaelon Black",
-      "Christian Kirk",
-      "Isaiah Likely",
-      "C.J. Stroud"
+      "Brandon Aiyuk"
     ],
-    "ppg": 127.16,
+    "ppg": 127.04,
     "starters": [
       {
-        "id": "4046",
-        "name": "Patrick Mahomes",
+        "id": "9758",
+        "name": "C.J. Stroud",
         "position": "QB",
-        "ppg": 16.62
+        "ppg": 19.01
       },
       {
-        "id": "9509",
-        "name": "Bijan Robinson",
+        "id": "4034",
+        "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 19.34
+        "ppg": 17.0
       },
       {
-        "id": "8150",
-        "name": "Kyren Williams",
+        "id": "13345",
+        "name": "Jonah Coleman",
         "position": "RB",
-        "ppg": 18.25
+        "ppg": 13.14
       },
       {
-        "id": "9997",
-        "name": "Zay Flowers",
+        "id": "7547",
+        "name": "Amon-Ra St. Brown",
         "position": "WR",
-        "ppg": 15.27
+        "ppg": 19.35
       },
       {
-        "id": "8146",
-        "name": "Garrett Wilson",
+        "id": "9488",
+        "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 13.47
+        "ppg": 18.7
       },
       {
-        "id": "8210",
-        "name": "Chig Okonkwo",
+        "id": "8131",
+        "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 5.75
+        "ppg": 9.28
       },
       {
         "id": "11792",
         "name": "Will Reichard",
         "position": "K",
-        "ppg": 7.33
+        "ppg": 6.8
       },
       {
         "id": "MIN",
         "name": "Minnesota Vikings",
         "position": "DEF",
-        "ppg": 6.28
+        "ppg": 7.24
       },
       {
-        "id": "5859",
-        "name": "A.J. Brown",
+        "id": "12492",
+        "name": "Pat Bryant",
         "position": "WR",
-        "ppg": 12.7
+        "ppg": 8.27
       },
       {
-        "id": "12495",
-        "name": "Ollie Gordon II",
+        "id": "9224",
+        "name": "Chase Brown",
         "position": "RB",
-        "ppg": 12.15
+        "ppg": 8.25
       }
     ]
   },
   "difference_ppg": 0.0,
-  "explicit_excluded_ids": [
-    "13345",
-    "4950",
-    "9753"
-  ],
-  "generated_at_utc": "2026-10-27T23:33:57.659278+00:00",
+  "explicit_excluded_ids": [],
+  "generated_at_utc": "2026-12-13T18:39:18.553062+00:00",
   "hard_status_excluded": {
     "complete": true,
     "missing_projection": [
-      "Kaelon Black",
-      "Isaiah Likely",
-      "C.J. Stroud"
+      "Brandon Aiyuk"
     ],
-    "ppg": 127.16,
+    "ppg": 127.04,
     "starters": [
       {
-        "id": "4046",
-        "name": "Patrick Mahomes",
+        "id": "9758",
+        "name": "C.J. Stroud",
         "position": "QB",
-        "ppg": 16.62
+        "ppg": 19.01
       },
       {
-        "id": "9509",
-        "name": "Bijan Robinson",
+        "id": "4034",
+        "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 19.34
+        "ppg": 17.0
       },
       {
-        "id": "8150",
-        "name": "Kyren Williams",
+        "id": "13345",
+        "name": "Jonah Coleman",
         "position": "RB",
-        "ppg": 18.25
+        "ppg": 13.14
       },
       {
-        "id": "9997",
-        "name": "Zay Flowers",
+        "id": "7547",
+        "name": "Amon-Ra St. Brown",
         "position": "WR",
-        "ppg": 15.27
+        "ppg": 19.35
       },
       {
-        "id": "8146",
-        "name": "Garrett Wilson",
+        "id": "9488",
+        "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 13.47
+        "ppg": 18.7
       },
       {
-        "id": "8210",
-        "name": "Chig Okonkwo",
+        "id": "8131",
+        "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 5.75
+        "ppg": 9.28
       },
       {
         "id": "11792",
         "name": "Will Reichard",
         "position": "K",
-        "ppg": 7.33
+        "ppg": 6.8
       },
       {
         "id": "MIN",
         "name": "Minnesota Vikings",
         "position": "DEF",
-        "ppg": 6.28
+        "ppg": 7.24
       },
       {
-        "id": "5859",
-        "name": "A.J. Brown",
+        "id": "12492",
+        "name": "Pat Bryant",
         "position": "WR",
-        "ppg": 12.7
+        "ppg": 8.27
       },
       {
-        "id": "12495",
-        "name": "Ollie Gordon II",
+        "id": "9224",
+        "name": "Chase Brown",
         "position": "RB",
-        "ppg": 12.15
+        "ppg": 8.25
       }
     ]
   },
   "manual_verified_official_inactives_on_roster": [],
-  "model_status": "provisional_sleeper_and_espn_reported_inactives",
+  "model_status": "provisional_unverified_sleeper_vs_official_transaction_evidence",
   "official_actives_verified": false,
   "official_game_day_inactives_integrated": false,
   "official_inactive_source_status": "no_verified_official_submissions",
   "player_statuses": [
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
+      "id": "11435",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Emanuel Wilson",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": null,
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
+      "id": "11628",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Marvin Harrison Jr.",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": null,
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
       "id": "11792",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Will Reichard",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified.",
       "fantasy_reserve": false,
-      "id": "12495",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Ollie Gordon II",
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
-    },
-    {
-      "availability_verified": false,
-      "fantasy_reserve": false,
-      "id": "13301",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Antonio Williams",
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
-    },
-    {
-      "availability_verified": false,
-      "fantasy_reserve": false,
-      "id": "13345",
-      "model_handling": "exclude_explicit_unavailable_tag",
-      "name": "Jonah Coleman",
+      "historical_metadata_conflict": true,
+      "id": "12492",
+      "model_handling": "review_conflicting_or_unverified_sleeper_tag",
+      "name": "Pat Bryant",
+      "nfl_roster_status_assessment": "verified_club_activation_history",
+      "nfl_transaction_source": "https://www.denverbroncos.com/news/broncos-activate-wr-pat-bryant-from-ir-make-series-of-roster-moves-ahead-of-week-9-game-vs-panthers",
       "sleeper_injury_status": "IR",
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": "ACTIVATED_FROM_IR"
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
+      "id": "13296",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Caleb Douglas",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": null,
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": true,
+      "id": "13345",
+      "model_handling": "review_conflicting_or_unverified_sleeper_tag",
+      "name": "Jonah Coleman",
+      "nfl_roster_status_assessment": "verified_club_activation_history",
+      "nfl_transaction_source": "https://www.denverbroncos.com/news/broncos-activate-rb-jonah-coleman-and-olb-jonathon-cooper-place-rb-tyler-badie-and-olb-jonah-elliss-on-ir",
+      "sleeper_injury_status": "IR",
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": "ACTIVATED_FROM_IR"
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
       "id": "13414",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Kaelon Black",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "4046",
+      "historical_metadata_conflict": false,
+      "id": "4034",
       "model_handling": "unverified_no_hard_exclusion",
-      "name": "Patrick Mahomes",
+      "name": "Christian McCaffrey",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "4950",
-      "model_handling": "exclude_explicit_unavailable_tag",
-      "name": "Christian Kirk",
-      "sleeper_injury_status": "IR",
-      "status_source": "Sleeper metadata, not official gameday inactive list"
-    },
-    {
-      "availability_verified": false,
-      "fantasy_reserve": false,
-      "id": "5859",
+      "historical_metadata_conflict": false,
+      "id": "6803",
       "model_handling": "unverified_no_hard_exclusion",
-      "name": "A.J. Brown",
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "name": "Brandon Aiyuk",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": "DNR",
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
+      "id": "7547",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Amon-Ra St. Brown",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": null,
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
       "id": "8131",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Isaiah Likely",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "8146",
+      "historical_metadata_conflict": false,
+      "id": "9224",
       "model_handling": "unverified_no_hard_exclusion",
-      "name": "Garrett Wilson",
+      "name": "Chase Brown",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "8150",
+      "historical_metadata_conflict": false,
+      "id": "9228",
       "model_handling": "unverified_no_hard_exclusion",
-      "name": "Kyren Williams",
+      "name": "Bryce Young",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "8210",
+      "historical_metadata_conflict": false,
+      "id": "9482",
       "model_handling": "unverified_no_hard_exclusion",
-      "name": "Chig Okonkwo",
+      "name": "Michael Mayer",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "9501",
+      "historical_metadata_conflict": false,
+      "id": "9488",
       "model_handling": "unverified_no_hard_exclusion",
-      "name": "DeMario Douglas",
+      "name": "Jaxon Smith-Njigba",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "Recent on-field work conflicts with an unverified Sleeper unavailable tag; verify current NFL and fantasy designations before lineup decisions.",
       "fantasy_reserve": false,
-      "id": "9509",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Bijan Robinson",
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "historical_metadata_conflict": true,
+      "id": "9502",
+      "model_handling": "review_conflicting_or_unverified_sleeper_tag",
+      "name": "Tank Dell",
+      "nfl_roster_status_assessment": "unresolved_historical_metadata_vs_recent_play",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": "IR",
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "9753",
-      "model_handling": "exclude_explicit_unavailable_tag",
-      "name": "Zach Charbonnet",
-      "sleeper_injury_status": "Out",
-      "status_source": "Sleeper metadata, not official gameday inactive list"
-    },
-    {
-      "availability_verified": false,
-      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
       "id": "9758",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "C.J. Stroud",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "id": "9997",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Zay Flowers",
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
-    },
-    {
-      "availability_verified": false,
-      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
       "id": "MIN",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Minnesota Vikings",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
       "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list"
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     }
   ],
-  "players_needing_review": [],
+  "players_needing_review": [
+    "Pat Bryant",
+    "Jonah Coleman",
+    "Tank Dell"
+  ],
   "removed_starters": [],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-10-27T23:33:43.928823+00:00",
-  "source_availability_generated_at_utc": "2026-10-27T23:33:55.813351+00:00",
+  "snapshot_utc": "2026-12-13T18:39:07.215181+00:00",
+  "source_availability_generated_at_utc": "2026-12-13T18:39:17.598773+00:00",
+  "stale_metadata_conflicts": [
+    {
+      "handling": "review_conflicting_or_unverified_sleeper_tag",
+      "id": "12492",
+      "player": "Pat Bryant",
+      "raw_tag": "IR",
+      "source": "https://www.denverbroncos.com/news/broncos-activate-wr-pat-bryant-from-ir-make-series-of-roster-moves-ahead-of-week-9-game-vs-panthers"
+    },
+    {
+      "handling": "review_conflicting_or_unverified_sleeper_tag",
+      "id": "13345",
+      "player": "Jonah Coleman",
+      "raw_tag": "IR",
+      "source": "https://www.denverbroncos.com/news/broncos-activate-rb-jonah-coleman-and-olb-jonathon-cooper-place-rb-tyler-badie-and-olb-jonah-elliss-on-ir"
+    },
+    {
+      "handling": "review_conflicting_or_unverified_sleeper_tag",
+      "id": "9502",
+      "player": "Tank Dell",
+      "raw_tag": "IR",
+      "source": null
+    }
+  ],
   "third_party_inactive_source_status": "espn_no_explicit_inactive_names_available",
   "third_party_reported_inactives_integrated": false,
   "warnings": [
     "This is a conditional simulation, not an official starting lineup or verified inactive list.",
     "ESPN game-status reports are third-party, not verified official NFL team submissions.",
     "Official submissions require human source review; automated link checks do not prove the source content.",
+    "Older Sleeper unavailable tags contradicted by an official later activation or recent play cannot be interpreted as current IR or justify a definitive FFL penalty.",
+    "A historical NFL activation is NOT a current game-day clearance; official inactive lists and Sleeper fantasy reserve must be checked near kickoff.",
     "Sleeper injury flags can be delayed; a blank tag is not confirmation that a player is active.",
     "NFL IR and fantasy reserve are distinct.",
     "Doubtful/questionable cases remain modeled but demand manual review.",
@@ -338,5 +448,5 @@
     "Official inactives must be checked near kickoff before any action.",
     "No roster or lineup change performed."
   ],
-  "week": 8
+  "week": 14
 }

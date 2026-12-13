@@ -1,85 +1,224 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-10-27T23:33:53.340091+00:00",
-  "candidates_evaluated": 60450,
-  "market_matched": 7626,
+  "generated_at_utc": "2026-12-13T18:39:16.075678+00:00",
+  "candidates_evaluated": 54288,
+  "market_matched": 5227,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-10-27T15:02:33.160021+00:00",
-  "projection_as_of": "2026-10-27T19:23:10.415461+00:00",
+  "market_as_of": "2026-12-13T18:39:12.653975+00:00",
+  "projection_as_of": "2026-12-13T18:39:13.141753+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
   "qualified": [
     {
-      "opponent_roster_id": 2,
-      "opponent_name": "CREAM MACHINE ",
+      "opponent_roster_id": 10,
+      "opponent_name": "EmanAndYoMomma",
       "give": [
         {
-          "id": "9753",
-          "name": "Zach Charbonnet",
+          "id": "9224",
+          "name": "Chase Brown",
           "pos": "RB"
         },
         {
-          "id": "9997",
-          "name": "Zay Flowers",
+          "id": "13296",
+          "name": "Caleb Douglas",
           "pos": "WR"
         }
       ],
       "receive": [
         {
-          "id": "11576",
-          "name": "Braelon Allen",
+          "id": "4866",
+          "name": "Saquon Barkley",
           "pos": "RB"
         },
         {
-          "id": "9493",
-          "name": "Puka Nacua",
-          "pos": "WR"
-        }
-      ],
-      "our_gain": 1.75,
-      "their_gain": 0.64,
-      "market_paid_received_ratio": 0.985,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.09,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 2,
-      "opponent_name": "CREAM MACHINE ",
-      "give": [
-        {
-          "id": "9753",
-          "name": "Zach Charbonnet",
-          "pos": "RB"
-        },
-        {
-          "id": "9997",
-          "name": "Zay Flowers",
-          "pos": "WR"
-        }
-      ],
-      "receive": [
-        {
-          "id": "9493",
-          "name": "Puka Nacua",
-          "pos": "WR"
-        },
-        {
-          "id": "4892",
-          "name": "Baker Mayfield",
+          "id": "6804",
+          "name": "Jordan Love",
           "pos": "QB"
         }
       ],
-      "our_gain": 1.75,
-      "their_gain": 0.64,
-      "market_paid_received_ratio": 1.029,
+      "our_gain": 3.35,
+      "their_gain": 1.35,
+      "market_paid_received_ratio": 0.982,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.046,
+      "score": 4.105,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 10,
+      "opponent_name": "EmanAndYoMomma",
+      "give": [
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB"
+        },
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "pos": "WR"
+        }
+      ],
+      "receive": [
+        {
+          "id": "8148",
+          "name": "Jameson Williams",
+          "pos": "WR"
+        },
+        {
+          "id": "6804",
+          "name": "Jordan Love",
+          "pos": "QB"
+        }
+      ],
+      "our_gain": 3.27,
+      "their_gain": 1.43,
+      "market_paid_received_ratio": 1.03,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 4.039,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 4,
+      "opponent_name": "DANGER CLOSE ",
+      "give": [
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB"
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "3198",
+          "name": "Derrick Henry",
+          "pos": "RB"
+        },
+        {
+          "id": "8183",
+          "name": "Brock Purdy",
+          "pos": "QB"
+        }
+      ],
+      "our_gain": 2.25,
+      "their_gain": 2.05,
+      "market_paid_received_ratio": 1.028,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 3.395,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 4,
+      "opponent_name": "DANGER CLOSE ",
+      "give": [
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB"
+        },
+        {
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "pos": "TE"
+        }
+      ],
+      "receive": [
+        {
+          "id": "4217",
+          "name": "George Kittle",
+          "pos": "TE"
+        },
+        {
+          "id": "8183",
+          "name": "Brock Purdy",
+          "pos": "QB"
+        }
+      ],
+      "our_gain": 2.07,
+      "their_gain": 2.22,
+      "market_paid_received_ratio": 0.898,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 3.096,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 9,
+      "opponent_name": "To Infinity and Bijan",
+      "give": [
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "pos": "WR"
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "12526",
+          "name": "Tetairoa McMillan",
+          "pos": "WR"
+        },
+        {
+          "id": "13330",
+          "name": "Kenyon Sadiq",
+          "pos": "TE"
+        }
+      ],
+      "our_gain": 2.68,
+      "their_gain": 0.54,
+      "market_paid_received_ratio": 1.0,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 3.004,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 9,
+      "opponent_name": "To Infinity and Bijan",
+      "give": [
+        {
+          "id": "13296",
+          "name": "Caleb Douglas",
+          "pos": "WR"
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "12526",
+          "name": "Tetairoa McMillan",
+          "pos": "WR"
+        }
+      ],
+      "our_gain": 2.68,
+      "their_gain": 0.54,
+      "market_paid_received_ratio": 1.022,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": "Tre Tucker",
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 2.939,
       "not_an_approved_offer": true
     }
   ],
