@@ -1,0 +1,121 @@
+name: PFO MSF historical scoring protected Preview
+on:
+  push:
+    branches:
+      - pfo-msf-week5-reconciliation-20261031
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pfo-msf-history-protected-preview
+  cancel-in-progress: true
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate GameCast and scoring module syntax
+        run: |
+          node --check pfo-thursday/ffo-gamecast.js
+          node --check pfo-thursday/ffo-gamecast-model.mjs
+          node --check pfo-thursday/ffo-gamecast-weeks.mjs
+          node --check pfo-thursday/ffo-scoring-reconciliation.mjs
+          node --check pfo-thursday/ffo-same-game-player-evidence.mjs
+          node --check pfo-thursday/ffo-historical-matchup-tracker.mjs
+          node --check pfo-thursday/ffo-verified-history-projection.mjs
+          node --check pfo-thursday/ffo-historical-score-certificate.mjs
+          node --check pfo-thursday/ffo-league-history-pipeline.mjs
+          node --check pfo-thursday/ffo-verified-history-backtest.mjs
+          node --check pfo-thursday/ffo-scoring-research-controller.mjs
+          node --check pfo-thursday/ffo-historical-audit-worklist.mjs
+          node --check pfo-thursday/ffo-projection-benchmark.mjs
+          node --check pfo-thursday/ffo-msf-scan-recovery.mjs
+          node --check pfo-thursday/ffo-trade-decision-60.mjs
+          node --check pfo-thursday/ffo-trade-60.js
+          node --check pfo-thursday/ffo-market-finder-61.mjs
+          node --check pfo-thursday/ffo-market-finder-61.js
+          node --check pfo-thursday/ffo-availability-62.js
+          node --check pfo-thursday/ffo-overview-62.js
+          node --check pfo-thursday/ffo-market-quality-63.mjs
+          node --check pfo-thursday/ffo-startsit-63.js
+          node --check pfo-thursday/ffo-layout-64.js
+          node --check pfo-thursday/ffo-pfo-596.js
+          node --check pfo-thursday/ffo-pfo-core.js
+          node --check pfo-thursday/ffo-pfo-611.js
+          node --check pfo-thursday/ffo-pfo-616.js
+          node --check pfo-thursday/ffo-trade-60.js
+          node --check pfo-thursday/ffo-pfo-59.js
+          node --check pfo-thursday/ffo-msf-event-score-scenarios.mjs
+          cp pfo-thursday/_worker.js /tmp/pfo-msf-worker.mjs
+          node --check /tmp/pfo-msf-worker.mjs
+      - name: Existing PFO, MSF and new historical score reconstructions
+        run: |
+          node --test pfo-thursday/qa-ffo-msf.test.mjs             pfo-thursday/qa-msf-week5-reconciliation.test.mjs             pfo-thursday/qa-msf-same-game-evidence.test.mjs             pfo-thursday/qa-msf-event-score-scenarios.test.mjs             pfo-thursday/qa-msf-gamecast-week-selector.test.mjs             pfo-thursday/qa-msf-historical-matchups.test.mjs             pfo-thursday/qa-msf-verified-projections.test.mjs             pfo-thursday/qa-598.test.mjs             pfo-thursday/qa-597.test.mjs             pfo-thursday/qa-596.test.mjs  pfo-thursday/qa-msf-scoring-pipeline.test.mjs pfo-thursday/qa-msf-scoring-research-controller.test.mjs pfo-thursday/qa-msf-scan-recovery.test.mjs pfo-thursday/qa-ffo-trade-decision-60.test.mjs pfo-thursday/qa-ffo-market-finder-61.test.mjs pfo-thursday/qa-ffo-62.test.mjs pfo-thursday/qa-ffo-market-quality-63.test.mjs pfo-thursday/qa-ffo-layout-64.test.mjs pfo-thursday/qa-ffo-66.test.mjs pfo-thursday/qa-ffo-certification-worklist-68.test.mjs pfo-thursday/qa-ffo-stat-bridge-69.test.mjs pfo-thursday/qa-ffo-auto-stats-611.test.mjs pfo-thursday/qa-ffo-613-video.test.mjs pfo-thursday/qa-ffo-614-video.test.mjs pfo-thursday/qa-ffo-615.test.mjs pfo-thursday/qa-ffo-616.test.mjs pfo-thursday/qa-ffo-615.test.mjs
+      - name: Install isolated Chromium mobile test dependencies
+        run: |
+          npm install --no-save playwright@1.55.1
+          npx playwright install --with-deps chromium
+      - name: PFO smoke test with emulated mobile browser
+        run: node --test pfo-thursday/qa-59-browser.test.mjs pfo-thursday/qa-598-browser.test.mjs pfo-thursday/qa-msf-conditional-browser.test.mjs pfo-thursday/qa-msf-gamecast-weeks-browser.test.mjs pfo-thursday/qa-ffo-trade-mobile.test.mjs pfo-thursday/qa-ffo-market-finder-mobile.test.mjs pfo-thursday/qa-ffo-layout-64-browser.test.mjs pfo-thursday/qa-ffo-66-browser.test.mjs
+  deploy-preview:
+    needs: qa
+    if: github.ref == 'refs/heads/pfo-msf-week5-reconciliation-20261031'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    environment: pfo-preview
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Package PFO without tests or secrets
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pfo-preview"
+          find pfo-thursday -maxdepth 1 -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.mjs' -o -name '*.json' \) ! -name 'qa-*' -exec cp {} "$RUNNER_TEMP/pfo-preview/" \;
+          test -s "$RUNNER_TEMP/pfo-preview/index.html"
+          test -s "$RUNNER_TEMP/pfo-preview/_worker.js"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-same-game-player-evidence.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-gamecast-weeks.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-scoring-reconciliation.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-msf-event-score-scenarios.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-historical-score-certificate.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-league-history-pipeline.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-verified-history-backtest.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-scoring-research-controller.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-msf-scan-recovery.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-trade-decision-60.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-trade-60.js"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-trade-60.css"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-market-finder-61.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-market-finder-61.js"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-market-finder-61.css"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-availability-62.js"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-overview-62.js"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-overview-62.css"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-market-quality-63.mjs"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-market-finder-63.css"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-startsit-63.js"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-startsit-63.css"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-layout-64.js"
+          test -s "$RUNNER_TEMP/pfo-preview/ffo-layout-64.css"
+          test -s "$RUNNER_TEMP/pfo-preview/FFO_FFL_SCORING_V1.json"
+      - name: Check existing protected Preview deploy connection
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: '5cc05345c4f2bc274e5db46f647b2900'
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN"
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+      - name: Deploy solely to existing protected Pages Preview branch
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: '5cc05345c4f2bc274e5db46f647b2900'
+          CLOUDFLARE_SEND_METRICS: 'false'
+        run: |
+          npx --yes wrangler@4.47.0 pages deploy "$RUNNER_TEMP/pfo-preview" --project-name dirtybirdstest --branch pfo-598-msf-core-and-mobile-20261029 --commit-hash "$GITHUB_SHA" --commit-message "PFO MSF same-game event reconciliation and history verification"
+          echo "Preview deployment only; production and Commissioner records untouched."

@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-13T02:46:46.099870+00:00
+Generated: 2026-10-27T23:33:50.434200+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,20 +8,21 @@ Generated: 2026-12-13T02:46:46.099870+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Tyrone Tracy Jr. | RB | +0.00 | 2.03 | Emanuel Wilson | depth candidate |
+| Rachaad White | RB | +0.00 | 3.86 | Jonah Coleman | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 3.5 | Jonah Coleman | depth candidate |
+| Jakobi Meyers | WR | +0.00 | 2.86 | Antonio Williams | depth candidate |
+| Keaton Mitchell | RB | +0.00 | 2.26 | Jonah Coleman | depth candidate |
 
 ## Trade proposals
 
-**Ideas require Coach review**
+**No defensible opening offers**
 
 The prior two trades are suppressed because both teams' projected gains were marginal relative to the assets involved.
 
 ## Rejected old offers
 
-- Chase Brown, Caleb Douglas for George Kittle: Overpays in outgoing assets for a marginal gain
-- Bryce Young, Pat Bryant for Stefon Diggs: Overpays in outgoing assets for a marginal gain
-- Jaxon Smith-Njigba for Kenneth Walker III, Denzel Boston: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
-- Pat Bryant for Denzel Boston: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit
+- Bijan Robinson for Jaxon Smith-Njigba: Too little projected starter benefit for roster disruption
+- Bijan Robinson for Jaxon Smith-Njigba, Tyler Shough: Too little projected starter benefit for roster disruption; Requires further outgoing roster action
 
 ## Required checks
 

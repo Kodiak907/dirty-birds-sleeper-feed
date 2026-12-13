@@ -1,0 +1,29 @@
+{
+  "schema": "FFO_OFFICIAL_NFL_ROSTER_ACTIONS_V1",
+  "evidence_reviewed_at_utc": "2026-12-13T04:42:00Z",
+  "authority": "Official Denver Broncos published roster transaction releases, manually checked against exact player and team",
+  "automatic_nfl_activations_feed_connected": false,
+  "current_game_day_active_verified": false,
+  "actions": [
+    {
+      "sleeper_player_id": "13345",
+      "player_name": "Jonah Coleman",
+      "team": "DEN",
+      "action_code": "ACTIVATED_FROM_IR",
+      "published_at_utc": "2026-10-24T14:32:00-06:00",
+      "source_kind": "nfl_team_official_release",
+      "source_url": "https://www.denverbroncos.com/news/broncos-activate-rb-jonah-coleman-and-olb-jonathon-cooper-place-rb-tyler-badie-and-olb-jonah-elliss-on-ir",
+      "evidence_scope": "NFL active roster activation on publication date only; NOT a future active/inactive determination"
+    },
+    {
+      "sleeper_player_id": "12492",
+      "player_name": "Pat Bryant",
+      "team": "DEN",
+      "action_code": "ACTIVATED_FROM_IR",
+      "published_at_utc": "2026-11-07T14:17:00-07:00",
+      "source_kind": "nfl_team_official_release",
+      "source_url": "https://www.denverbroncos.com/news/broncos-activate-wr-pat-bryant-from-ir-make-series-of-roster-moves-ahead-of-week-9-game-vs-panthers",
+      "evidence_scope": "NFL active roster activation on publication date only; NOT a future active/inactive determination"
+    }
+  ]
+}

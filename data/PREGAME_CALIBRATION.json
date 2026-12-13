@@ -5,54 +5,18 @@
     "Predictions may still be stale at capture; availability must be verified separately.",
     "Projected points are not adjusted for uncertainty or changing lineups."
   ],
-  "eligible_completed_week_samples": 112,
+  "eligible_completed_week_samples": 14,
   "evaluations": [
     {
       "bias": 1.049,
       "mae": 5.223,
       "sample": 14,
       "week": 7
-    },
-    {
-      "bias": 2.634,
-      "mae": 7.053,
-      "sample": 14,
-      "week": 8
-    },
-    {
-      "bias": 0.875,
-      "mae": 6.505,
-      "sample": 17,
-      "week": 9
-    },
-    {
-      "bias": -5.048,
-      "mae": 8.891,
-      "sample": 16,
-      "week": 10
-    },
-    {
-      "bias": 1.305,
-      "mae": 4.799,
-      "sample": 17,
-      "week": 11
-    },
-    {
-      "bias": -0.496,
-      "mae": 4.274,
-      "sample": 18,
-      "week": 12
-    },
-    {
-      "bias": -0.478,
-      "mae": 5.852,
-      "sample": 16,
-      "week": 13
     }
   ],
   "locked_this_run": 0,
-  "nfl_schedule_teams_with_verified_kickoff": 30,
-  "total_locked_week": 18,
-  "updated_at_utc": "2026-12-13T02:46:51.293712+00:00",
-  "week": 14
+  "nfl_schedule_teams_with_verified_kickoff": 28,
+  "total_locked_week": 14,
+  "updated_at_utc": "2026-10-27T23:33:55.082515+00:00",
+  "week": 8
 }

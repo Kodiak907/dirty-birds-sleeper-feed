@@ -1,19 +1,13 @@
 # Pregame forecast locks and calibration
 
-Updated: 2026-12-13T02:46:51.293712+00:00
+Updated: 2026-10-27T23:33:55.082515+00:00
 
-**Current Week 14:** 18 locked player forecasts; 0 newly locked.
-**Completed-week backtest sample:** 112 actual player outcomes.
+**Current Week 8:** 14 locked player forecasts; 0 newly locked.
+**Completed-week backtest sample:** 14 actual player outcomes.
 
 | Completed week | Players | MAE | Mean bias |
 |---:|---:|---:|---:|
 | 7 | 14 | 5.22 | +1.05 |
-| 8 | 14 | 7.05 | +2.63 |
-| 9 | 17 | 6.50 | +0.88 |
-| 10 | 16 | 8.89 | -5.05 |
-| 11 | 17 | 4.80 | +1.30 |
-| 12 | 18 | 4.27 | -0.50 |
-| 13 | 16 | 5.85 | -0.48 |
 
 Forecast locks occur only before a verified NFL kickoff for the given team.
 This is forecast error measurement, not proof of decision effectiveness.

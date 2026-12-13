@@ -1,42 +1,28 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-13T02:46:45.539381+00:00
-Sleeper snapshot: 2026-12-13T02:46:35.531146+00:00
+Generated: 2026-10-27T23:33:50.026013+00:00
+Sleeper snapshot: 2026-10-27T23:33:43.928823+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1437586495442522112` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7) | Dropped: Justin Tucker → JA’MARRTRIX (#7)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 
-- 2026-12-13T02:46:45.539381+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7) | Dropped: Justin Tucker → JA’MARRTRIX (#7)
-- 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Josh Cameron → BigOlBoyle (#3)
-- 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jason Sanders → BigOlBoyle (#3)
-- 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Wan'Dale Robinson → BigOlBoyle (#3)
-- 2026-12-11T20:44:23.810497+00:00 · new_transaction · WAIVER · COMPLETE · To Infinity and Bijan (#9) | Added: Baker Mayfield → To Infinity and Bijan (#9) | Dropped: Mike Washington Jr. → To Infinity and Bijan (#9) | FAAB bid: $0
-- 2026-12-11T03:19:05.841718+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jacksonville Jaguars → BigOlBoyle (#3) | Dropped: Colston Loveland → BigOlBoyle (#3)
-- 2026-12-09T20:39:38.643978+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Isiah Pacheco → JA’MARRTRIX (#7) | Dropped: Brandon Aubrey → JA’MARRTRIX (#7)
-- 2026-12-09T20:39:38.643978+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Anthony Richardson Sr. → JA’MARRTRIX (#7) | Dropped: Baker Mayfield → JA’MARRTRIX (#7)
-- 2026-12-09T20:39:38.643978+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Baker Mayfield → JA’MARRTRIX (#7) | Dropped: Chig Okonkwo → JA’MARRTRIX (#7) | FAAB bid: $15
-- 2026-12-09T20:39:38.643978+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Justin Tucker → JA’MARRTRIX (#7) | Dropped: Matt Gay → JA’MARRTRIX (#7) | FAAB bid: $0
-- 2026-12-09T20:39:38.643978+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Sione Vaki → JA’MARRTRIX (#7) | Dropped: Malachi Fields → JA’MARRTRIX (#7) | FAAB bid: $0
-- 2026-12-09T20:39:38.643978+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Audric Estime → JA’MARRTRIX (#7) | Dropped: Konata Mumpfield → JA’MARRTRIX (#7) | FAAB bid: $5
-- 2026-12-08T20:17:19.726952+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Tyrone Tracy Jr. → JA’MARRTRIX (#7)
-- 2026-12-08T20:17:19.726952+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Terrance Ferguson → JA’MARRTRIX (#7)
-- 2026-12-08T20:17:19.726952+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Malik Washington → JA’MARRTRIX (#7)
-- 2026-12-06T22:28:04.360873+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Antonio Williams → Shameless Shoebills (#1)
-- 2026-12-06T22:28:04.360873+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Emanuel Wilson → Shameless Shoebills (#1)
-- 2026-12-05T23:11:06.657112+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Dropped: Darnell Washington → DeeboSix0 (#8)
-- 2026-12-05T17:05:23.067737+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7)
-- 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
-- 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · FAILED · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $0
-- 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Chase McLaughlin → kfsn (#6)
-- 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · COMPLETE · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $40
-- 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Kyle Juszczyk → DANGER CLOSE  (#4)
-- 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Dropped: Deshaun Watson → DANGER CLOSE  (#4)
+- 2026-10-26T20:35:46.570564+00:00 · new_transaction · WAIVER · COMPLETE · Dirty Birds (#1) | Added: Antonio Williams → Dirty Birds (#1) | FAAB bid: $2
+- 2026-10-26T00:34:26.121208+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Michael Mayer → Dirty Birds (#1)
+- 2026-10-25T20:59:31.748139+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Darius Cooper → CREAM MACHINE  (#2) | Dropped: Jaleel McLaughlin → CREAM MACHINE  (#2)
+- 2026-10-25T15:30:52.555237+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Baker Mayfield → CREAM MACHINE  (#2) | Dropped: Jacoby Brissett → CREAM MACHINE  (#2)
+- 2026-10-25T03:33:07.412316+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Jerry Jeudy → DANGER CLOSE  (#4)
+- 2026-10-25T03:33:07.412316+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Michael Penix Jr. → kfsn (#6) | Dropped: Michael Pittman Jr. → kfsn (#6)
+- 2026-10-25T03:33:07.412316+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Kenny Gainwell → DANGER CLOSE  (#4)
+- 2026-10-25T03:33:07.412316+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Carolina Panthers → kfsn (#6) | Dropped: Jacksonville Jaguars → kfsn (#6)
+- 2026-10-25T03:33:07.412316+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Trey Smack → kfsn (#6) | Dropped: Blake Grupe → kfsn (#6)
+- 2026-10-25T03:33:07.412316+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Dropped: Trey Smack → kfsn (#6)
+- 2026-10-24T21:29:58.825461+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Antonio Williams → Dirty Birds (#1)
+- 2026-10-24T21:29:58.825461+00:00 · new_transaction · FREE_AGENT · COMPLETE · Dirty Birds (#1) | Dropped: Caleb Douglas → Dirty Birds (#1)
+- 2026-10-24T21:29:58.825461+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Dominic Zvada → JA’MARRTRIX (#7)
 
 ## Important limits
 

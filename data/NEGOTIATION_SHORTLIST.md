@@ -1,33 +1,33 @@
 # Dirty Birds — Negotiation Intelligence Shortlist
 
-Generated: 2026-12-12T07:06:18.140114+00:00
+Generated: 2026-10-27T15:02:33.220713+00:00
 
 **Screened trade ideas only; not market-priced, predicted to be accepted, or authorized offers.**
 
 | # | Opponent roster | Give | Receive | Our gain | Their gain | Playoff weeks 15/16/17 | Warnings |
 |---:|---:|---|---|---:|---:|---|---|
-| 1 | 10 | Chase Brown | Josh Allen | +2.14 | +1.94 | +0.3/+0.1/+7.3 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 2 | 10 | Chase Brown | Josh Allen, Detroit Lions | +2.14 | +1.94 | +0.3/+0.1/+7.3 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 3 | 9 | Bryce Young | Stefon Diggs | +1.52 | +1.67 | +1.4/+0.0/+1.3 | No flagged data gap |
-| 4 | 5 | C.J. Stroud | Patrick Mahomes, Kyren Williams | +2.18 | +0.00 | +3.8/+0.2/+4.8 | Kyren Williams: snap coverage absent; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 5 | 9 | Bryce Young | Baker Mayfield, Stefon Diggs | +1.52 | +1.67 | +1.4/+0.0/+1.3 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
+| 1 | 9 | Bijan Robinson | Jaxon Smith-Njigba | +1.05 | +1.41 | +0.1/+1.1/-0.9 | No flagged data gap |
+| 2 | 9 | Bijan Robinson | Jaxon Smith-Njigba, Tyler Shough | +1.05 | +1.41 | +0.1/+2.9/-0.9 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
+| 3 | 4 | Ollie Gordon II, Zach Charbonnet | Derrick Henry | +1.71 | +0.75 | +2.6/+3.2/+5.4 | Ollie Gordon II: snap coverage absent; Zach Charbonnet: snap coverage absent; Unnecessary extra outgoing asset under aggregate PPG model |
+| 4 | 2 | Ollie Gordon II, A.J. Brown | Puka Nacua | +1.23 | +1.39 | +3.8/+0.3/+4.8 | Ollie Gordon II: snap coverage absent; Puka Nacua: snap coverage absent; Unnecessary extra outgoing asset under aggregate PPG model |
+| 5 | 4 | Isaiah Likely, Zach Charbonnet | George Kittle | +1.97 | +0.49 | +3.3/+1.0/+1.0 | Zach Charbonnet: snap coverage absent; Unnecessary extra outgoing asset under aggregate PPG model |
 
 ## What the other manager might gain
 
-**1. Josh Allen** — Opponent projected starters improve +1.94 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 40% (not a trade price).
+**1. Jaxon Smith-Njigba** — Opponent projected starters improve +1.41 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 4% (not a trade price).
 
-**2. Josh Allen, Detroit Lions** — Opponent projected starters improve +1.94 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 50% (not a trade price).
+**2. Jaxon Smith-Njigba, Tyler Shough** — Opponent projected starters improve +1.41 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 31% (not a trade price).
 
-**3. Stefon Diggs** — Opponent projected starters improve +1.67 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 14% (not a trade price).
+**3. Derrick Henry** — Opponent projected starters improve +0.75 PPG; potential shallow position(s): RB.
+Diagnostic positional-percentile imbalance: 33% (not a trade price).
 
-**4. Patrick Mahomes, Kyren Williams** — Opponent projected starters improve +0.00 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 47% (not a trade price).
+**4. Puka Nacua** — Opponent projected starters improve +1.39 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 34% (not a trade price).
 
-**5. Baker Mayfield, Stefon Diggs** — Opponent projected starters improve +1.67 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 38% (not a trade price).
+**5. George Kittle** — Opponent projected starters improve +0.49 PPG; potential shallow position(s): RB.
+Diagnostic positional-percentile imbalance: 29% (not a trade price).
 
 ## Verification before discussions
 

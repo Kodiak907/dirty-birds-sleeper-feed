@@ -1,8 +1,8 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-13T02:46:52.222727+00:00
-Sleeper snapshot: 2026-12-13T02:46:35.531146+00:00
-nflverse observations: 2026-12-13T02:46:44.906816+00:00; injury feed loaded: True
+Generated: 2026-10-27T23:33:55.813351+00:00
+Sleeper snapshot: 2026-10-27T23:33:43.928823+00:00
+nflverse observations: 2026-10-27T23:33:49.511092+00:00; injury feed loaded: True
 
 **New observed changes:** 0. Initial baseline: False.
 
@@ -10,23 +10,23 @@ nflverse observations: 2026-12-13T02:46:44.906816+00:00; injury feed loaded: Tru
 
 | Player | Sleeper injury tag | Official report observation | Snap % (last 3 appearances) | Notes |
 |---|---|---|---:|---|
-| Emanuel Wilson | No tag | Week 14 observation: Full Participation in Practice | 26.7% | Verify current status before kickoff |
-| Marvin Harrison Jr. | No tag | Week 13 observation: Questionable, Full Participation in Practice, Hamstring | 55.3% | Verify current status before kickoff |
 | Will Reichard | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
-| Pat Bryant | IR | Week 12 observation: Full Participation in Practice | 58.3% | Verify official NFL roster and game status before lineup decisions |
-| Caleb Douglas | No tag | Week 11 observation: Full Participation in Practice | 77.0% | Verify current status before kickoff |
-| Jonah Coleman | IR | Week 7 observation: Questionable, Full Participation in Practice, Ankle | 68.7% | Verify official NFL roster and game status before lineup decisions |
-| Kaelon Black | No tag | Week 6 observation: Did Not Participate In Practice | 21.7% | Verify current status before kickoff |
-| Christian McCaffrey | No tag | Week 14 observation: Full Participation in Practice | 76.7% | Verify current status before kickoff |
-| Brandon Aiyuk | DNR | No matched report (not clearance) | — | Verify current status before kickoff |
-| Amon-Ra St. Brown | No tag | Week 10 observation: Questionable, Limited Participation in Practice, Rib | 83.7% | Verify current status before kickoff |
-| Isaiah Likely | No tag | Week 14 observation: Full Participation in Practice | 78.0% | Verify current status before kickoff |
-| Chase Brown | No tag | No matched report (not clearance) | 60.7% | Verify current status before kickoff |
-| Bryce Young | No tag | Week 14 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
-| Michael Mayer | No tag | Week 12 observation: Full Participation in Practice | 75.3% | Verify current status before kickoff |
-| Jaxon Smith-Njigba | No tag | Week 14 observation: Full Participation in Practice | 78.7% | Verify current status before kickoff |
-| Tank Dell | IR | Week 14 observation: Questionable, Full Participation in Practice, Shoulder | 43.0% | Verify official NFL roster and game status before lineup decisions |
-| C.J. Stroud | No tag | Week 13 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
+| Ollie Gordon II | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
+| Antonio Williams | No tag | No matched report (not clearance) | 68.0% | Verify current status before kickoff |
+| Jonah Coleman | IR | Week 7 observation: Questionable, Full Participation in Practice, Ankle | 31.7% | Verify official NFL roster and game status before lineup decisions |
+| Kaelon Black | No tag | Week 6 observation: Did Not Participate In Practice | 29.3% | Verify current status before kickoff |
+| Patrick Mahomes | No tag | Week 7 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
+| Christian Kirk | IR | Week 7 observation: Questionable, Full Participation in Practice, Calf | 30.0% | Verify official NFL roster and game status before lineup decisions |
+| A.J. Brown | No tag | Week 7 observation: Full Participation in Practice | 70.3% | Verify current status before kickoff |
+| Isaiah Likely | No tag | Week 6 observation: Full Participation in Practice | 85.7% | Verify current status before kickoff |
+| Garrett Wilson | No tag | No matched report (not clearance) | 92.0% | Verify current status before kickoff |
+| Kyren Williams | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
+| Chig Okonkwo | No tag | Week 5 observation: Full Participation in Practice | 68.3% | Verify current status before kickoff |
+| DeMario Douglas | No tag | No matched report (not clearance) | 57.7% | Verify current status before kickoff |
+| Bijan Robinson | No tag | No matched report (not clearance) | 80.0% | Verify current status before kickoff |
+| Zach Charbonnet | Out | Week 7 observation: Out, Full Participation in Practice, Knee | — | Verify official NFL roster and game status before lineup decisions |
+| C.J. Stroud | No tag | No matched report (not clearance) | 100.0% | Verify current status before kickoff |
+| Zay Flowers | No tag | Week 6 observation: Limited Participation in Practice | 85.0% | Verify current status before kickoff |
 | Minnesota Vikings | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 
 ## Changes since last published snapshot
