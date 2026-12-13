@@ -39,3 +39,22 @@ test('duplicate exact identities and ambiguous fallback variants are withheld',(
  ctx.block('examplejunior|GB','examplejunior|GB|WR');
  assert.equal(ctx.get('b'),null);
 });
+
+test('targeted recovery requires independently returned player ID, team, position and sample count',()=>{
+ const src=readFileSync(new URL('./ffo-pfo-616.js',import.meta.url),'utf8');
+ const start=src.indexOf(' const samePlayer='),end=src.indexOf(' async function recoverPlayer(id)',start);
+ assert.ok(start>=0&&end>start);
+ const ctx=createContext({canonical:t=>String(t||'').toUpperCase(),pos:p=>String(p?.position||'').toUpperCase(),pfo50Key:(n,t)=>n+'|'+t,pfo50AmbiguousKeys:new Set(),pfo50AmbiguousStems:new Set()});
+ new Script(src.slice(start,end)+'\nthis.verify=verifiedRecoveryResponse;this.blocked=recoveryBlocked;this.identity=recoveryIdentity;').runInContext(ctx);
+ const p={name:'Test Player',team:'GB',position:'RB'};
+ const good={...p,source:'MySportsFeeds',msf_id:123,forecast:{rush_yd:50},games_observed:2};
+ assert.equal(ctx.verify(good,p,'123'),true);
+ for(const patch of [{msf_id:null},{msf_id:124},{team:'CHI'},{position:'WR'},{position:''},{name:'Other Player'},{games_observed:1},{games_observed:2.5}]){
+  assert.equal(ctx.verify({...good,...patch},p,'123'),false);
+ }
+ assert.equal(ctx.blocked(p),false);
+ ctx.pfo50AmbiguousKeys.add('Test Player|GB');assert.equal(ctx.blocked(p),true);
+ assert.notEqual(ctx.identity(p),ctx.identity({...p,team:'CHI'}));
+ assert.match(src,/recoveryIdentity\(current\)!==requestedIdentity/);
+ assert.match(src,/newer_source_forecast_preserved/);
+});

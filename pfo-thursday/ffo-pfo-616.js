@@ -255,6 +255,26 @@
   .replace(/[\u0300-\u036f]/g,'').replace(/\b(jr|sr|ii|iii|iv)\b\.?/gi,'').replace(/[^a-z]/g,'')===
   String(b||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'')
   .replace(/\b(jr|sr|ii|iii|iv)\b\.?/gi,'').replace(/[^a-z]/g,'');
+ // Bind a recovery response to the requested identity, not merely the name.
+ function recoveryIdentity(p){
+  if(!p?.name||!p?.team||!pos(p))return null;
+  return JSON.stringify([p.name,canonical(p.team),pos(p)]);
+ }
+ function recoveryBlocked(p){
+  if(!p||typeof pfo50Key!=='function')return true;
+  const key=pfo50Key(p.name,p.team);
+  const stem=typeof pfo50IdentityStem==='function'?pfo50IdentityStem(p.name,p.team,p.position):null;
+  return (typeof pfo50AmbiguousKeys!=='undefined'&&pfo50AmbiguousKeys.has(key))||
+   (typeof pfo50AmbiguousStems!=='undefined'&&pfo50AmbiguousStems.has(stem));
+ }
+ const recoveryProviderId=v=>v!=null&&/^[0-9]{1,12}$/.test(String(v))?String(v):null;
+ function verifiedRecoveryResponse(data,p,requestedMsfId){
+  const actualId=recoveryProviderId(data?.msf_id);
+  return data?.source==='MySportsFeeds'&&data.available!==false&&
+   canonical(data.team)===canonical(p.team)&&samePlayer(p.name,data.name)&&
+   pos(p)===pos(data)&&!!actualId&&(!requestedMsfId||actualId===requestedMsfId)&&
+   !!data.forecast&&Number.isInteger(data.games_observed)&&data.games_observed>=2;
+ }
  async function recoverPlayer(id){
   id=String(id);
   if(playerPending.has(id))return playerPending.get(id);
@@ -264,6 +284,8 @@
   if(Date.now()-(playerSeen.get(id)||0)<90000)return null;
   const p=info(id),team=canonical(p?.team);
   if(!p?.name||!team||pos(p)==='DEF'||!/^[A-Za-z .'-]{3,70}$/.test(p.name))return null;
+  const requestedIdentity=recoveryIdentity(p);
+  if(!requestedIdentity||recoveryBlocked(p)){recoveryStatus.set(id,'ambiguous_player_identity');return null;}
   const row=typeof pfo50StatsFor==='function'?pfo50StatsFor(id):null;
   const scored=window.ffoPfo597?.scoreFrozen?.(row?.forecast);
   if(scored?.points!=null&&Number.isFinite(Number(scored.points)))return null;
@@ -272,7 +294,7 @@
    try{
     const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),32000);
     let response;
-    const msfId=row?.msf_id!=null&&/^[0-9]{1,12}$/.test(String(row.msf_id))?String(row.msf_id):'';
+    const msfId=recoveryProviderId(row?.msf_id)||'';
     try{response=await fetch('/api/ffo/stats/player-coverage?team='+encodeURIComponent(team)+
      '&name='+encodeURIComponent(p.name)+(msfId?'&msf_id='+encodeURIComponent(msfId):'')+
      '&position='+encodeURIComponent(pos(p))+
@@ -281,13 +303,18 @@
     finally{clearTimeout(timer)}
     if(!response.ok)throw Error('MSF player game coverage HTTP '+response.status);
     const data=await response.json();
-    if(data.source!=='MySportsFeeds'||data.available===false||canonical(data.team)!==team||
-     !samePlayer(p.name,data.name)||!data.forecast||data.games_observed<2)
+    if(!verifiedRecoveryResponse(data,p,msfId))
      throw Error(String(data.error||'verified_player_gamelogs_unavailable')+
       (pos(p)==='K'&&data.schema_audit?
        ' · verified_kicker_field_paths: '+String(data.schema_audit).replace(/[^A-Za-z0-9_,.]/g,'').slice(0,240):''));
-    if(data.position&&pos(p)!==String(data.position).toUpperCase().replace(/^D\/?ST$/,'DEF'))
-     throw Error('provider_position_conflict');
+    const current=info(id);
+    if(recoveryIdentity(current)!==requestedIdentity||recoveryBlocked(current))throw Error('player_identity_changed_during_recovery');
+    const currentRow=typeof pfo50StatsFor==='function'?pfo50StatsFor(id):null;
+    const currentMsfId=recoveryProviderId(currentRow?.msf_id);
+    if(currentMsfId&&currentMsfId!==recoveryProviderId(data.msf_id))throw Error('provider_player_id_conflict');
+    if(currentRow!==row&&window.ffoPfo597?.scoreFrozen?.(currentRow?.forecast)?.points!=null){
+     recoveryStatus.set(id,'newer_source_forecast_preserved');return currentRow;
+    }
     // Guard against partial game logs that contain no scorable FFL fields.
     const score=window.ffoPfo597?.scoreFrozen?.(data.forecast);
     if(score?.points==null||!Number.isFinite(Number(score.points)))
@@ -317,7 +344,7 @@
    const row=typeof pfo50StatsFor==='function'?pfo50StatsFor(id):null;
    if(playerRecovered.has(id)&&row?.coverage!=='verified_player_game_logs_partial')playerRecovered.delete(id);
    if(row?.forecast&&window.ffoPfo597?.scoreFrozen?.(row.forecast)?.points!=null)continue;
-   if(playerPending.has(id)||playerRecovered.has(id)||Date.now()-(playerSeen.get(id)||0)<90000)continue;
+   if(playerPending.has(id)||playerRecovered.has(id)||recoveryBlocked(info(id))||Date.now()-(playerSeen.get(id)||0)<90000)continue;
    requested++;void recoverPlayer(id);
   }
  }
