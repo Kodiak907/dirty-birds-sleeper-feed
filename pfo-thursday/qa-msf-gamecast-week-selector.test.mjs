@@ -127,3 +127,20 @@ test('boxscore and weekboard use the same timestamp arbitration',()=>{
  const correction=mergeVerifiedWeekScore(prior,older,{source,providerUpdatedAt:'2026-11-01T18:02:00Z'});
  assert.equal(correction.accepted,true);assert.equal(correction.game.homePoints,14);assert.equal(correction.game.scoreSource,source);
 });
+
+test('only complete finalized historical weeks qualify for reduced polling',async()=>{
+ const {canReuseFinalWeek}=await import('./ffo-gamecast-weeks.mjs');
+ const now=1000000,games=[{id:'g',status:'FINAL_OT'}],cache={at:now-1000,complete:true,games:[{}]};
+ assert.equal(canReuseFinalWeek(cache,games,now),true);
+ assert.equal(canReuseFinalWeek({...cache,complete:false},games,now),false);
+ assert.equal(canReuseFinalWeek(cache,[{id:'g',status:'LIVE'}],now),false);
+ assert.equal(canReuseFinalWeek(cache,[],now),false);
+ assert.equal(canReuseFinalWeek({...cache,at:now-600001},games,now),false);
+});
+test('empty or contradictory schedule cannot replace last known evidence',async()=>{
+ const {validScheduleSnapshot}=await import('./ffo-gamecast-weeks.mjs');
+ const g={id:'g',home:'GB',away:'CHI',start:'2026-11-08T18:00:00Z'};
+ assert.equal(validScheduleSnapshot([g]),true);
+ for(const rows of [[],[g,g],[{...g,away:'GB'}],[{...g,start:null}],[{...g,home:'?'}]])
+  assert.equal(validScheduleSnapshot(rows),false);
+});

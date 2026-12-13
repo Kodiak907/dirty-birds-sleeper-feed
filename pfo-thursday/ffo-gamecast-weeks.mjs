@@ -152,3 +152,16 @@ export function backgroundPlayCandidates(games,selectedId,seen={},now=Date.now()
   (!seen[g.id]||now-seen[g.id]>=minimumIntervalMs));
  return eligible.sort((a,b)=>(seen[a.id]||0)-(seen[b.id]||0));
 }
+
+/** A partial or nonfinal historical week must not be treated as complete cache. */
+export function canReuseFinalWeek(cached,games,now=Date.now()){
+ return cached?.complete===true&&Number.isFinite(cached.at)&&now>=cached.at&&now-cached.at<600000&&
+  Array.isArray(games)&&games.length>0&&games.every(g=>/^(final|finished|complete|completed|closed|game over|postgame|post game|ended|official final)(?:\b|$)/i.test(String(g.status||'').replace(/[_-]+/g,' ')))&&
+  Array.isArray(cached.games)&&cached.games.length===games.length;
+}
+/** Validate identity and shape before replacing a previously usable schedule.
+ * Does not establish complete season coverage; that remains a source gate. */
+export function validScheduleSnapshot(games){
+ return Array.isArray(games)&&games.length>0&&new Set(games.map(g=>g.id)).size===games.length&&
+ games.every(g=>g.id&&g.home&&g.away&&g.home!=='?'&&g.away!=='?'&&g.home!==g.away&&Number.isFinite(Date.parse(g.start||'')));
+}

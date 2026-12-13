@@ -53,6 +53,8 @@ export function msfIngestionHealth({
   observed=new Set(Array.isArray(verifiedCategories)?verifiedCategories:[]);
  const missing=[...needed].filter(k=>!observed.has(k));
  if(missing.length)problems.push('required_categories_unverified');
+ if(needed.size===0||requiredPlayers===0)problems.push('coverage_denominator_unverified');
+ if([...needed,...observed].some(k=>typeof k!=='string'||!k.trim()))problems.push('invalid_category_identifier');
  const complete=integer(requiredPlayers)&&integer(numericProjections)&&
   requiredPlayers>0?round(numericProjections/requiredPlayers*100):null;
  const rateLimited=httpStatus===429;

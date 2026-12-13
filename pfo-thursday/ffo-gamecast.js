@@ -1326,7 +1326,7 @@
   const cached=weekboardHistory.get(requestedWeek),current=
    weekNav.currentCalendarWeek(new Date(),Number(s.season.slice(0,4)))||Number(window.dbNflWeek||0);
   // Finalized past weeks do not need a fresh provider HTTP request every 5s.
-  if(requestedWeek<current&&cached&&Date.now()-cached.at<10*60*1000)return;
+  if(requestedWeek<current&&weekNav.canReuseFinalWeek(cached,s.games,Date.now()))return;
   lastWeekboardPoll=Date.now();
   weekboardPending=(async()=>{
    try{
@@ -1334,10 +1334,7 @@
     if(s.selectedWeek!==requestedWeek)return;
     if(res.notModified){if(!cached)throw Error('Not-modified response without prior scoreboard');lastWeekboardSuccess=Date.now();weekboardError='';weekboardFailures=0;drawGames();return}
     if(!Array.isArray(res.data?.games))throw Error('MSF weekly scoreboard schema not verified');
-    weekboardHistory.set(requestedWeek,{at:Date.now(),games:res.data.games,
-     providerUpdatedAt:res.provider_updated_at||null,
-     checkedAt:res.checked_at||new Date().toISOString()});
-    const seen=new Set();let changed=0;
+    const seen=new Set(),acceptedRows=[];let changed=0;
     for(const raw of res.data.games){
      const update=friendlyGame(raw),index=s.games.findIndex(g=>g.id===update.id);
      if(index<0||seen.has(update.id))continue;
@@ -1345,9 +1342,12 @@
      const verified=weekNav.mergeVerifiedWeekScore(s.games[index],update,{
       providerUpdatedAt:res.provider_updated_at||null,checkedAt:res.checked_at||new Date().toISOString()});
      if(!verified.accepted)continue;
-     s.games[index]=verified.game;changed++;
+     s.games[index]=verified.game;acceptedRows.push(raw);changed++;
     }
     if(!changed)throw Error('No verified weekly scoreboard scores accepted; retaining prior evidence');
+    weekboardHistory.set(requestedWeek,{at:Date.now(),games:acceptedRows,
+     providerUpdatedAt:res.provider_updated_at||null,checkedAt:res.checked_at||null,
+     complete:changed===s.games.length});
     weekboardGameCount=changed;lastWeekboardSuccess=Date.now();
     weekboardProviderUpdatedAt=res.provider_updated_at||null;
     weekboardError='';weekboardFailures=0;drawGames();
@@ -1372,8 +1372,13 @@
    try{
     const res=await feed('plays',{season:s.season,game_id:target.id},true);
     if(s.selectedWeek!==week)return;
+    if(res.notModified){
+     if(!backgroundPlayEvidence.has(target.id))throw Error('Not-modified response without prior play evidence');
+     return;
+    }
     const published=model.plays(res.data);
-    const last=published.length?published[published.length-1]:null;
+    if(!published.length)throw Error('No published plays in latest response');
+    const last=published[published.length-1];
     backgroundPlayEvidence.set(target.id,{checkedAt:Date.now(),count:published.length,
      message:'Other-game MSF PBP: '+published.length+' plays checked'+
       (res.coverage==='scoring_only'?' · scoring only':'')+
@@ -1398,7 +1403,9 @@
     if(!s.enabled){status('GameCast staging: configure encrypted MSF_API_KEY and enable Worker flag. No live data yet.');drawSignals();return}
     const sched=await feed('schedule',{season:s.season},force);
     const src=sched.data?.games||sched.data?.gameSchedule||sched.data?.schedule?.games||[];
+    if(sched.notModified){if(!s.archiveGames.length)throw Error('Not-modified schedule without prior evidence');return;}
     const allGames=Array.isArray(src)?src.map(friendlyGame).filter(x=>x.id):[];
+    if(!weekNav.validScheduleSnapshot(allGames))throw Error('Empty, duplicate or invalid schedule response; retaining previous evidence');
     s.archiveGames=allGames;
     // Authenticated complete season schedule; week selection is not a rolling
     // calendar viewport that silently drops Sunday games.
@@ -1416,7 +1423,7 @@
      const live=s.games.find(x=>['live','overtime'].includes(model.gamePhase(x.status)));
      if(live)void selectGame(live.id);
     }else if(s.game)drawField();
-  }catch(error){s.enabled=false;status('GameCast not connected: '+String(error.message||error));drawGames();drawPlayer()}})();
+  }catch(error){s.enabled=false;s.lastError=String(error.message||error);status('GameCast refresh failed · retained data is not fresh: '+s.lastError);drawGames();drawPlayer()}})();
   try{return await overviewPending}finally{overviewPending=null}
  }
  function clearPlayer(){

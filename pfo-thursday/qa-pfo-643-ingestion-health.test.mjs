@@ -91,3 +91,10 @@ test('incomplete numeric coverage or failed HTTP cannot be healthy',()=>{
   const r=msfIngestionHealth({...fresh,...changes});assert.notEqual(r.status,'fresh');assert.equal(r.canShowFresh,false);
  }
 });
+
+test('an empty or invalid coverage denominator is never a healthy feed',()=>{
+ for(const changes of [{requiredCategories:[],verifiedCategories:[]},{requiredPlayers:0,numericProjections:0},{requiredCategories:[null],verifiedCategories:[null]}]){
+  const r=msfIngestionHealth({...fresh,...changes});
+  assert.equal(r.canShowFresh,false);assert.equal(r.canShowLive,false);
+ }
+});
