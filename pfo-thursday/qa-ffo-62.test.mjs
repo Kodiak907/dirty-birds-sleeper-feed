@@ -55,3 +55,20 @@ test('New brief has no hardcoded trade block or legacy third-party scoreboard',(
  assert.match(text,/Model coverage/);
  assert.match(text,/Data freshness & limitations/);
 });
+
+test('verified ledger matches exact identity and does not certify current game status or erase new injuries',()=>{
+ const actions=JSON.parse(read('../data/VERIFIED_NFL_ROSTER_ACTIONS.json'));
+ ctx.window.ffoAvailability62.setVerifiedLedger(actions);
+ const proof=ctx.window.ffoAvailability62.verifiedReserveEvidence;
+ const clock=Date.parse('2026-12-13T18:00:00Z');
+ for(const [id,name] of [['13345','Jonah Coleman'],['12492','Pat Bryant']]){
+  const p={id,name,team:'DEN',injury_status:'IR',status:'Inactive'};
+  assert.equal(proof(p,clock).superseded,true);
+  assert.equal(proof(p,clock).gameDayActiveVerified,false);
+  assert.equal(classify(p,[],clock).standardEligible,true);
+  assert.equal(proof({...p,team:'KC'},clock).superseded,false);
+  assert.equal(proof({...p,injury_status:'Out'},clock).superseded,false);
+  assert.equal(proof({...p,injury_status_updated_at:'2026-12-12T00:00:00Z'},clock).superseded,false);
+  assert.equal(proof(p,Date.parse('2026-10-01T00:00:00Z')).superseded,false);
+ }
+});
