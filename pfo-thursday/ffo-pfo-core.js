@@ -661,7 +661,7 @@ async function refreshLive(){
  if(document.querySelector('nav button[data-page="market"].active'))void refreshFaab();
  if(window.dbLeagueId&&!liveRosterSnapshot)refreshInjuryOnly();
  // Injury refresh runs on a separate timer and cannot be blocked by FAAB or GitHub.
- const msg=good===LIVE_FILES.length?'CONNECTED • checked '+lastGoodSync.toLocaleTimeString()+' • all 6 reports retrieved (source generation dates may be older)':good?'PARTIAL SYNC • '+good+'/6 reports • '+errors.join('; '):'OFFLINE • keeping last saved snapshot • '+errors.join('; ');
+ const msg=good===LIVE_FILES.length?'CONNECTED • checked '+lastGoodSync.toLocaleTimeString()+' • all '+LIVE_FILES.length+' reports retrieved (source generation dates may be older)':good?'PARTIAL SYNC • '+good+'/'+LIVE_FILES.length+' reports • '+errors.join('; '):'OFFLINE • keeping last saved snapshot • '+errors.join('; ');
  const stamp=dateMs(injurySnapshot?.stamp);$('liveindicator').textContent=msg+' • '+fastStatus+' • Injury research published '+(stamp?ageText(Date.now()-stamp)+' ago':'at an unknown time')+'. Hourly research is separate from the live ESPN/NFL checks. Checking GitHub does not generate a new report.';
  activeSync=false;if(document.querySelector('nav button[data-page="scouting"].active'))gm47Render();
 }
