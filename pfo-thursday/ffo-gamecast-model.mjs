@@ -6,9 +6,24 @@ export function resolvePlayer(sleeper,msfRows){
  const matches=msfRows.filter(r=>normalizeName(r.name)===n&&(!tm||String(r.team||'').toUpperCase()===tm));
  return matches.length===1?{player:matches[0],status:'unique_name_team_match'}:{player:null,status:matches.length?'ambiguous_player_identity':'not_mapped'};
 }
+/** Require a provider game identifier and reject any contradictory team evidence.
+ * Some licensed boxscore shapes omit team fields; ID-only matching is not
+ * independent team-pair certification. Never infer a missing provider ID.
+ */
+export function boxGameIdentity(boxResponse,game){
+ const data=boxResponse?.data||boxResponse||{},body=data.gameboxscore||data.gameBoxscore||data.boxscore||data;
+ const info=body.game||body.schedule||data.game||{};
+ const ids=[info.id,info.gameId,body.gameId,boxResponse?.game_id].filter(x=>x!=null&&String(x).trim()!=='').map(String);
+ if(!game?.id||!ids.length||ids.some(id=>id!==String(game.id)))return {accepted:false,reason:'box_game_id_mismatch_or_missing'};
+ const norm=x=>{const t=String(typeof x==='object'?(x?.abbreviation||x?.abbr||''):x||'').toUpperCase();return ({GBP:'GB',GNB:'GB',JAC:'JAX',WAS:'WSH',LA:'LAR',KAN:'KC',KCC:'KC'})[t]||t};
+ const home=[info.homeTeam,info.homeTeamAbbreviation,body.homeTeam,body.homeTeamAbbreviation].map(norm).filter(Boolean);
+ const away=[info.awayTeam,info.awayTeamAbbreviation,body.awayTeam,body.awayTeamAbbreviation].map(norm).filter(Boolean);
+ if(!norm(game.home)||!norm(game.away)||norm(game.home)===norm(game.away)||home.some(t=>t!==norm(game.home))||away.some(t=>t!==norm(game.away)))return {accepted:false,reason:'box_team_identity_mismatch'};
+ return {accepted:true,teamPairVerified:home.length>0&&away.length>0};
+}
 /** Game-specific stats must never leak from a different selected fixture. */
 export function selectedGamePlayer(boxResponse,game,player){
- if(!boxResponse||!game?.id||!player?.name||!player?.team)return null;
+ if(!boxResponse||!game?.id||!player?.name||!player?.team||!boxGameIdentity(boxResponse,game).accepted)return null;
  const data=boxResponse.data||boxResponse;
  const body=data.gameboxscore||data.gameBoxscore||data.boxscore||data;
  const info=body.game||body.schedule||data.game||{};
@@ -1141,7 +1156,8 @@ export function mergePlayTimeline(previous=[],incoming=[]){
   const k=key(p),before=old.get(k),changed=before&&canon(before)!==canon(p);
   dedup.set(k,{...p,update:!before?'new':changed?'corrected':'unchanged'});
  }
- const full=incoming.length>=previous.length&&previous.every(p=>incoming.some(n=>key(n)===key(p)));
+ const incomingIds=new Set(incoming.filter(p=>p?.text).map(key));
+ const full=incoming.length>=previous.length&&previous.every(p=>incomingIds.has(key(p)));
  const ordered=full?[...new Map(incoming.filter(p=>p?.text).map(p=>[key(p),dedup.get(key(p))])).values()]:
   [...dedup.values()];
  return ordered.slice(-360);
@@ -1170,18 +1186,16 @@ export function gameScoreUpdate(game,boxResponse){
   const v=path.split('.').reduce((a,k)=>a?.[k],o);
   if(v!==null&&v!==undefined&&v!=='')return v;
  }return null;};
- const n=v=>v===null||v===undefined||v===''||typeof v==='object'?null:
-  Number.isFinite(Number(v))&&Number(v)>=0&&Number(v)<=300?Number(v):null;
- const id=String(info.id??info.gameId??body.gameId??'');
- if(id&&String(game?.id||'')&&id!==String(game.id))return {...game};
+ const n=v=>(typeof v==='number'||typeof v==='string'&&/^\d+$/.test(v.trim()))&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=300?Number(v):null;
+ if(!boxGameIdentity(boxResponse,game).accepted)return {...game,homePoints:null,awayPoints:null,scoreSource:null};
  const home=n(get(score,['homeScoreTotal','homeScore','homeTotal','home.score','home.scoreTotal','homeTeamScore','homeTeam.score','homeTeam.scoreTotal','homeTeam.totalScore'])??
    get(body,['homeScoreTotal','homeScore','homeTeamScore','homeTeam.score','homeTeam.scoreTotal'])??get(info,['homeScoreTotal','homeScore','homeTeamScore','homeTeam.score']));
  const away=n(get(score,['awayScoreTotal','awayScore','awayTotal','away.score','away.scoreTotal','awayTeamScore','awayTeam.score','awayTeam.scoreTotal','awayTeam.totalScore'])??
    get(body,['awayScoreTotal','awayScore','awayTeamScore','awayTeam.score','awayTeam.scoreTotal'])??get(info,['awayScoreTotal','awayScore','awayTeamScore','awayTeam.score']));
  const state=get(info,['playedStatus','gameStatus','status'])??get(body,['playedStatus','gameStatus','status']);
  return {...game,
-  homePoints:home===null?game?.homePoints??null:home,
-  awayPoints:away===null?game?.awayPoints??null:away,
-  status:state?(gamePhase(game?.status)==='final'&&gamePhase(state)!=='final'?game.status:String(state)):game?.status||'Unverified',
-  scoreSource:home!==null||away!==null?'MySportsFeeds game boxscore':game?.scoreSource||null};
+  homePoints:home,
+  awayPoints:away,
+  status:state?String(state):'Unverified game status',
+  scoreSource:home!==null&&away!==null?'MySportsFeeds game boxscore':null};
 }
