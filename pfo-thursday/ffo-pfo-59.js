@@ -278,8 +278,8 @@
   if(generation===null||tradeGeneration!==generation||tradeEstimateSource!==source||tradeEstimateNames!==state.names){tradeEstimateCache.clear();tradeEstimateSource=source;tradeEstimateNames=state.names;tradeGeneration=generation;}
   const players=(roster.players||[]).map(id=>{
    const p=state.names?.[String(id)];let x=null;
-   if(p){const key=String(id);if(!tradeEstimateCache.has(key))tradeEstimateCache.set(key,scoreInfo({id:key,name:p.name,team:p.team}));
-    x=tradeEstimateCache.get(key);}
+   if(p){const key=String(id);x=tradeEstimateCache.get(key)||scoreInfo({id:key,name:p.name,team:p.team});
+    if(Number.isFinite(x?.project))tradeEstimateCache.set(key,x);}
    return {id:String(id),p,x};
   });
   players.sort((a,b)=>(a.p?.position||'ZZ').localeCompare(b.p?.position||'ZZ')||String(a.p?.name||a.id).localeCompare(String(b.p?.name||b.id)));

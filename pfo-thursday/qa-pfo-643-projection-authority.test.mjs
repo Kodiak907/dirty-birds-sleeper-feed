@@ -52,3 +52,12 @@ test('offset timestamps and separate defense provenance are preserved',()=>{
  assert.equal(api.get('a',14).providerAsOfUtc,'2026-12-13T17:00:00.000Z');
  ctx.window.ffoPfo616.status=()=>({});assert.equal(api.get('d',14).retrievalCheckedAtUtc,null);
 });
+
+test('market generation also invalidates on roster identity and independent batch replacement',()=>{
+ const {ctx,api}=fixture();
+ let g=api.generation();
+ for(const [name,value] of [['pfo50Independent',{}],['pfo49Players',[]],['cachedPlayerNames',{}],['liveRosterSnapshot',{}],['tb45Data',{names:{}}]]){
+  ctx[name]=value;assert.ok(api.generation()>g,name);g=api.generation();
+  assert.equal(api.generation(),g);
+ }
+});

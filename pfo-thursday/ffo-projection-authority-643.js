@@ -12,7 +12,12 @@
  function generation(){
   const refs=[typeof pfo50Indexed==='undefined'?null:pfo50Indexed,
    window.ffoPfo597?.verifiedSchedule?.()??null,window.ffoPfo597?.hasFrozenRules?.()===true,
-   window.ffoPfo616?.revision?.()??null,currentWeek(),season()];
+   window.ffoPfo616?.revision?.()??null,currentWeek(),season(),
+   typeof pfo50Independent==='undefined'?null:pfo50Independent,
+   typeof pfo49Players==='undefined'?null:pfo49Players,
+   typeof cachedPlayerNames==='undefined'?null:cachedPlayerNames,
+   typeof liveRosterSnapshot==='undefined'?null:liveRosterSnapshot,
+   typeof tb45Data==='undefined'?null:tb45Data?.names];
   if(!previous||refs.some((v,i)=>v!==previous[i])){revision++;previous=refs;}
   return revision;
  }
