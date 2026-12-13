@@ -1,21 +1,21 @@
 # Dirty Birds — Gameday Availability Decision Board
 
-Week 8 | Snapshot: 2026-10-27T23:33:43.928823+00:00
+Week 14 | Snapshot: 2026-12-13T04:49:42.876911+00:00
 
 **PROVISIONAL: Sleeper injury tags plus explicit ESPN-reported inactives. NOT verified official NFL submissions.**
 ESPN event status: espn_no_explicit_inactive_names_available. Confirm any report with the NFL/team inactive release.
 Manually verified official-release submissions: 0; no_verified_official_submissions.
 This report is a read-only scenario showing the impact of explicit unavailable tags.
 
-Baseline projected lineup: 127.16.
-Hard-tag exclusion projected lineup: 127.16.
-Conditional projected difference: 0.0.
+Baseline projected lineup: 124.86.
+Hard-tag exclusion projected lineup: 116.72.
+Conditional projected difference: -8.14.
 
 ## Hard-tag excluded from provisional lineup
 
+- Pat Bryant — fantasy reserve: False; Sleeper injury: IR
 - Jonah Coleman — fantasy reserve: False; Sleeper injury: IR
-- Christian Kirk — fantasy reserve: False; Sleeper injury: IR
-- Zach Charbonnet — fantasy reserve: False; Sleeper injury: Out
+- Tank Dell — fantasy reserve: False; Sleeper injury: IR
 
 ## ESPN / Sleeper discrepancies
 
@@ -27,7 +27,8 @@ None in Sleeper tags; absence of flags is NOT active confirmation.
 
 ## Proposed conditional substitutions
 
-No modeled starter changes.
+Potentially added: Caleb Douglas, Marvin Harrison Jr.
+Potentially removed: Jonah Coleman, Pat Bryant
 
 ## Mandatory verification
 

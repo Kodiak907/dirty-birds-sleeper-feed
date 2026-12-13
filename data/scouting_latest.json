@@ -1,7 +1,421 @@
 {
-  "generated_at_utc": "2026-10-27T23:33:50.055938+00:00",
+  "generated_at_utc": "2026-12-13T04:49:49.615434+00:00",
   "is_initial_baseline": false,
-  "new_completed_trades": [],
-  "roster_changes": [],
-  "source_snapshot_utc": "2026-10-27T23:33:43.928823+00:00"
+  "new_completed_trades": [
+    {
+      "faab_transfers": [],
+      "id": "1428536640191619072",
+      "players_received": {
+        "Jacksonville Jaguars": "Victorious Secret",
+        "Kyren Williams": "Victorious Secret",
+        "Minnesota Vikings": "Shameless Shoebills"
+      },
+      "roster_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "faab_transfers": [],
+      "id": "1429605589096357888",
+      "players_received": {
+        "Chase Brown": "Shameless Shoebills",
+        "Zay Flowers": "Victorious Secret"
+      },
+      "roster_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "faab_transfers": [
+        {
+          "amount": 15,
+          "receiver": 1,
+          "sender": 12
+        }
+      ],
+      "id": "1429199362788954112",
+      "players_received": {
+        "Amon-Ra St. Brown": "Shameless Shoebills",
+        "Brevyn Spann-Ford": "Shameless Shoebills",
+        "Bryce Young": "Shameless Shoebills",
+        "Deebo Samuel Sr.": "Cokerthestroker",
+        "Kirk Cousins": "Cokerthestroker",
+        "Michael Mayer": "Cokerthestroker"
+      },
+      "roster_ids": [
+        1,
+        12
+      ]
+    },
+    {
+      "faab_transfers": [],
+      "id": "1423424591807643648",
+      "players_received": {
+        "Bhayshul Tuten": "BigOlBoyle",
+        "Jaylen Warren": "Cokerthestroker",
+        "Mike Gesicki": "BigOlBoyle"
+      },
+      "roster_ids": [
+        3,
+        12
+      ]
+    },
+    {
+      "faab_transfers": [
+        {
+          "amount": 15,
+          "receiver": 1,
+          "sender": 9
+        }
+      ],
+      "id": "1423173897599082496",
+      "players_received": {
+        "Bijan Robinson": "To Infinity and Bijan",
+        "Chris Olave": "Shameless Shoebills",
+        "Garrett Wilson": "To Infinity and Bijan",
+        "Jaxon Smith-Njigba": "Shameless Shoebills"
+      },
+      "roster_ids": [
+        1,
+        9
+      ]
+    },
+    {
+      "faab_transfers": [],
+      "id": "1421285011176292352",
+      "players_received": {
+        "Harold Fannin Jr.": "Cokerthestroker",
+        "Jeremiyah Love": "JA’MARRTRIX"
+      },
+      "roster_ids": [
+        7,
+        12
+      ]
+    },
+    {
+      "faab_transfers": [
+        {
+          "amount": 20,
+          "receiver": 1,
+          "sender": 5
+        }
+      ],
+      "id": "1424643656148684800",
+      "players_received": {
+        "Jacksonville Jaguars": "Shameless Shoebills",
+        "Kirk Cousins": "Shameless Shoebills",
+        "Minnesota Vikings": "Victorious Secret",
+        "Patrick Mahomes": "Victorious Secret"
+      },
+      "roster_ids": [
+        1,
+        5
+      ]
+    },
+    {
+      "faab_transfers": [
+        {
+          "amount": 25,
+          "receiver": 1,
+          "sender": 7
+        }
+      ],
+      "id": "1424214542132523008",
+      "players_received": {
+        "Chris Olave": "JA’MARRTRIX",
+        "Christian McCaffrey": "Shameless Shoebills",
+        "Ollie Gordon II": "JA’MARRTRIX",
+        "Zach Charbonnet": "JA’MARRTRIX"
+      },
+      "roster_ids": [
+        1,
+        7
+      ]
+    }
+  ],
+  "roster_changes": [
+    {
+      "adds": [
+        "Emanuel Wilson",
+        "Marvin Harrison Jr.",
+        "Pat Bryant",
+        "Caleb Douglas",
+        "Christian McCaffrey",
+        "Brandon Aiyuk",
+        "Amon-Ra St. Brown",
+        "Chase Brown",
+        "Bryce Young",
+        "Michael Mayer",
+        "Jaxon Smith-Njigba",
+        "Tank Dell"
+      ],
+      "drops": [
+        "Ollie Gordon II",
+        "Antonio Williams",
+        "Patrick Mahomes",
+        "Christian Kirk",
+        "A.J. Brown",
+        "Garrett Wilson",
+        "Kyren Williams",
+        "Chig Okonkwo",
+        "DeMario Douglas",
+        "Bijan Robinson",
+        "Zach Charbonnet",
+        "Zay Flowers"
+      ],
+      "roster_id": 1,
+      "team": "Shameless Shoebills"
+    },
+    {
+      "adds": [
+        "AJ Barner",
+        "Dylan Sampson",
+        "Fernando Mendoza",
+        "Samaje Perine",
+        "Matthew Stafford",
+        "Jakobi Meyers",
+        "Jake Ferguson",
+        "Malik Willis",
+        "Cleveland Browns",
+        "Kansas City Chiefs"
+      ],
+      "drops": [
+        "Emanuel Wilson",
+        "Braelon Allen",
+        "Jordan Watkins",
+        "Darren Waller",
+        "Baker Mayfield",
+        "Dameon Pierce",
+        "Rashid Shaheed",
+        "Tennessee Titans"
+      ],
+      "roster_id": 2,
+      "team": "CREAM MACHINE"
+    },
+    {
+      "kind": "reserve_change",
+      "roster_id": 2,
+      "team": "CREAM MACHINE"
+    },
+    {
+      "adds": [
+        "Spencer Rattler",
+        "Kimani Vidal",
+        "Bhayshul Tuten",
+        "Mike Gesicki",
+        "Jason Sanders",
+        "Justice Hill",
+        "Jacksonville Jaguars"
+      ],
+      "drops": [
+        "Colston Loveland",
+        "Nick Folk",
+        "Justin Herbert",
+        "Wan'Dale Robinson",
+        "Jaylen Warren",
+        "Los Angeles Chargers"
+      ],
+      "roster_id": 3,
+      "team": "BigOlBoyle"
+    },
+    {
+      "adds": [
+        "Chris Rodriguez Jr.",
+        "Jordan Watkins",
+        "Kyle Juszczyk",
+        "Devin Singletary",
+        "Jahan Dotson"
+      ],
+      "drops": [
+        "Keon Coleman",
+        "Tyjae Spears",
+        "New England Patriots"
+      ],
+      "roster_id": 4,
+      "team": "DANGER CLOSE"
+    },
+    {
+      "kind": "reserve_change",
+      "roster_id": 4,
+      "team": "DANGER CLOSE"
+    },
+    {
+      "adds": [
+        "Keon Coleman",
+        "Corey Kiner",
+        "Dominic Zvada",
+        "Patrick Mahomes",
+        "Kyren Williams",
+        "Tyjae Spears",
+        "Zay Flowers",
+        "Cincinnati Bengals",
+        "Green Bay Packers"
+      ],
+      "drops": [
+        "Kirk Cousins",
+        "Tre' Harris",
+        "Efton Chism III",
+        "Chase McLaughlin",
+        "Cade Otton",
+        "Chase Brown",
+        "Kendre Miller",
+        "Cleveland Browns"
+      ],
+      "roster_id": 5,
+      "team": "Victorious Secret"
+    },
+    {
+      "kind": "reserve_change",
+      "roster_id": 5,
+      "team": "Victorious Secret"
+    },
+    {
+      "adds": [
+        "Chase McLaughlin"
+      ],
+      "drops": [],
+      "roster_id": 6,
+      "team": "kfsn"
+    },
+    {
+      "adds": [
+        "Audric Estime",
+        "Sione Vaki",
+        "Ollie Gordon II",
+        "Jeremiyah Love",
+        "Emmett Johnson",
+        "Matt Gay",
+        "Chris Olave",
+        "Anthony Richardson Sr.",
+        "Zach Charbonnet"
+      ],
+      "drops": [
+        "Brandon Aubrey",
+        "Malik Washington",
+        "Terrance Ferguson",
+        "Harold Fannin Jr.",
+        "Kyle Monangai",
+        "Konata Mumpfield",
+        "Christian McCaffrey",
+        "Kyler Murray",
+        "Zonovan Knight",
+        "Tank Dell"
+      ],
+      "roster_id": 7,
+      "team": "JA’MARRTRIX"
+    },
+    {
+      "kind": "reserve_change",
+      "roster_id": 7,
+      "team": "JA’MARRTRIX"
+    },
+    {
+      "adds": [
+        "Elic Ayomanor",
+        "Shedeur Sanders",
+        "Kyle Monangai",
+        "Drew Stevens",
+        "Alvin Kamara",
+        "Rachaad White",
+        "Buffalo Bills"
+      ],
+      "drops": [
+        "Roschon Johnson",
+        "Marvin Harrison Jr.",
+        "Roman Wilson",
+        "TreVeyon Henderson",
+        "Matthew Stafford",
+        "Matt Gay",
+        "Darnell Washington",
+        "New York Jets"
+      ],
+      "roster_id": 8,
+      "team": "DeeboSix0"
+    },
+    {
+      "kind": "reserve_change",
+      "roster_id": 8,
+      "team": "DeeboSix0"
+    },
+    {
+      "adds": [
+        "Tre Tucker",
+        "Cairo Santos",
+        "Baker Mayfield",
+        "Garrett Wilson",
+        "Bijan Robinson"
+      ],
+      "drops": [
+        "Alvin Kamara",
+        "Kendrick Bourne",
+        "Chris Olave",
+        "Brian Robinson Jr.",
+        "Jaxon Smith-Njigba"
+      ],
+      "roster_id": 9,
+      "team": "To Infinity and Bijan"
+    },
+    {
+      "adds": [
+        "Austin Ekeler"
+      ],
+      "drops": [
+        "Tre Tucker"
+      ],
+      "roster_id": 10,
+      "team": "EmanAndYoMomma"
+    },
+    {
+      "adds": [
+        "Xavier Hutchinson",
+        "Will Shipley",
+        "Brian Thomas Jr.",
+        "Cam Little",
+        "Cam Ward",
+        "Gardner Minshew II",
+        "Chicago Bears"
+      ],
+      "drops": [
+        "Brandin Cooks",
+        "Lamar Jackson",
+        "Deebo Samuel Sr.",
+        "Dontayvion Wicks"
+      ],
+      "roster_id": 11,
+      "team": "suck my dickerson"
+    },
+    {
+      "kind": "reserve_change",
+      "roster_id": 11,
+      "team": "suck my dickerson"
+    },
+    {
+      "adds": [
+        "Joe Milton",
+        "Braelon Allen",
+        "Kirk Cousins",
+        "Harold Fannin Jr.",
+        "Deebo Samuel Sr.",
+        "Tyler Bass",
+        "Jaylen Warren",
+        "DeMario Douglas"
+      ],
+      "drops": [
+        "Drake Maye",
+        "MarShawn Lloyd",
+        "Bhayshul Tuten",
+        "Tyler Loop",
+        "Jeremiyah Love",
+        "Kalif Raymond",
+        "Mike Gesicki",
+        "Amon-Ra St. Brown",
+        "Bryce Young"
+      ],
+      "roster_id": 12,
+      "team": "Cokerthestroker"
+    }
+  ],
+  "source_snapshot_utc": "2026-12-13T04:49:42.876911+00:00"
 }
