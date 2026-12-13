@@ -4,7 +4,7 @@
  * Source: licensed MSF only; never claim LIVE or success on an unsuccessful fetch.
  */
 export const INGESTION_STATUS_SCHEMA='PFO_643_MSF_INGESTION_HEALTH_V1';
-const validIso=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\dT/.test(x)&&
+const validIso=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\dT.*(?:Z|[+-]\d\d:\d\d)$/.test(x)&&
  Number.isFinite(Date.parse(x))?Date.parse(x):null;
 const clamp=(x,lo,hi)=>Math.max(lo,Math.min(hi,x));
 const integer=x=>Number.isInteger(x)&&x>=0;
@@ -42,9 +42,13 @@ export function msfIngestionHealth({
  if(responseVerified!==true)problems.push('provider_response_not_verified');
  if(lastSuccess===null)problems.push('no_verified_successful_ingestion');
  if(checked===null)problems.push('no_verified_recent_check');
- const age=lastSuccess!==null&&Number.isFinite(time)?
-  time-lastSuccess:null;
- if(age!==null&&age>maxAge)problems.push('provider_data_stale');
+ const retrievalAge=lastSuccess!==null&&Number.isFinite(time)?time-lastSuccess:null;
+ const age=providerUpdate!==null&&Number.isFinite(time)?time-providerUpdate:null;
+ if(providerUpdate===null)problems.push('provider_publication_timestamp_unverified');
+ if(providerUpdate!==null&&lastSuccess!==null&&providerUpdate>lastSuccess+5000)problems.push('provider_timestamp_after_retrieval');
+ if((age!==null&&age>maxAge)||(retrievalAge!==null&&retrievalAge>maxAge))problems.push('provider_data_stale');
+ if(!success)problems.push('latest_http_response_not_successful');
+ if(integer(requiredPlayers)&&integer(numericProjections)&&numericProjections<requiredPlayers)problems.push('numeric_projection_coverage_incomplete');
  const needed=new Set(Array.isArray(requiredCategories)?requiredCategories:[]),
   observed=new Set(Array.isArray(verifiedCategories)?verifiedCategories:[]);
  const missing=[...needed].filter(k=>!observed.has(k));
@@ -61,18 +65,20 @@ export function msfIngestionHealth({
  const valid=problems.length===0;
  const status=authBlocked?'access_blocked':rateLimited?'rate_limited':
   !Number.isFinite(time)||lastSuccess===null?'unavailable':
-  age>maxAge?'stale':problems.includes('provider_server_outage')?'outage':
+  problems.includes('provider_data_stale')?'stale':problems.includes('provider_server_outage')?'outage':
   problems.length?'partial_or_unverified':'fresh';
  const failures=integer(consecutiveFailures)?consecutiveFailures:1;
  const retryAfterSeconds=rateLimited?clamp(120*2**Math.min(failures,5),120,1800):
   authBlocked?null:status==='fresh'?null:clamp(30*2**Math.min(failures,6),30,1800);
- const freshnessAsOf=lastSuccess!==null?new Date(lastSuccess).toISOString():null;
+ const freshnessAsOf=providerUpdate!==null?new Date(providerUpdate).toISOString():null;
  return {
   schema:INGESTION_STATUS_SCHEMA,source:'licensed_MySportsFeeds',
   mode,status,sourceAsOfUtc:freshnessAsOf,
   checkedAtUtc:checked!==null?new Date(checked).toISOString():null,
   providerUpdatedAtUtc:providerUpdate!==null?new Date(providerUpdate).toISOString():null,
   sourceAgeSeconds:age!==null?round(Math.max(0,age)/1000):null,
+  retrievalAgeSeconds:retrievalAge!==null?round(Math.max(0,retrievalAge)/1000):null,
+  lastSuccessAtUtc:lastSuccess!==null?new Date(lastSuccess).toISOString():null,
   numericCoveragePercent:complete,requiredPlayers,numericProjections,
   verifiedCategoryCount:observed.size,requiredCategoryCount:needed.size,
   missingCategories:missing,problems:[...new Set(problems)],

@@ -16,7 +16,8 @@ test('only verified, recent, complete licensed MSF response qualifies as fresh',
  assert.equal(r.status,'fresh');
  assert.equal(r.canShowFresh,true);
  assert.equal(r.canShowLive,false);
- assert.equal(r.sourceAgeSeconds,60);
+ assert.equal(r.sourceAgeSeconds,120);
+ assert.equal(r.retrievalAgeSeconds,60);
  assert.equal(r.numericCoveragePercent,100);
  assert.equal(r.canCertifyFinalResults,false);
  assert.equal(r.canWriteAccuracyRecords,false);
@@ -67,9 +68,26 @@ test('provider clock or fabricated healthy state must fail closed',()=>{
  assert.ok(bad.problems.includes('check_timestamp_in_future'));
 });
 test('in-game 60-second freshness is stricter than pregame; no false live scoring',()=>{
- const live=msfIngestionHealth({...fresh,mode:'in_game'});
+ const live=msfIngestionHealth({...fresh,providerUpdatedAtUtc:fresh.lastSuccessAtUtc,mode:'in_game'});
  assert.equal(live.canShowLive,true,'one-minute old is at allowed threshold');
- const stale=msfIngestionHealth({...fresh,mode:'in_game',now:new Date('2026-11-08T18:00:01Z')});
+ const stale=msfIngestionHealth({...fresh,providerUpdatedAtUtc:fresh.lastSuccessAtUtc,mode:'in_game',now:new Date('2026-11-08T18:00:01Z')});
  assert.equal(stale.canShowLive,false);
  assert.equal(stale.status,'stale');
+});
+
+test('fresh retrieval does not make old provider data fresh',()=>{
+ const r=msfIngestionHealth({...fresh,providerUpdatedAtUtc:'2026-11-08T16:00:00Z'});
+ assert.equal(r.status,'stale');assert.equal(r.canShowFresh,false);
+ assert.equal(r.sourceAgeSeconds,7200);assert.equal(r.retrievalAgeSeconds,60);
+});
+test('missing or timezone-less publication cannot prove freshness',()=>{
+ for(const value of [null,'2026-11-08T17:58:00']){
+  const r=msfIngestionHealth({...fresh,providerUpdatedAtUtc:value});
+  assert.equal(r.canShowFresh,false);assert.equal(r.sourceAsOfUtc,null);
+ }
+});
+test('incomplete numeric coverage or failed HTTP cannot be healthy',()=>{
+ for(const changes of [{numericProjections:9},{httpStatus:404},{httpStatus:null}]){
+  const r=msfIngestionHealth({...fresh,...changes});assert.notEqual(r.status,'fresh');assert.equal(r.canShowFresh,false);
+ }
 });

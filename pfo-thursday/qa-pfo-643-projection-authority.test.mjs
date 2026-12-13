@@ -9,7 +9,7 @@ function fixture(){
  const state={week:14,defRev:0,ready:true,rows:{a:{points:0},d:{points:-2.5},b:{points:null,bye:true},x:{points:12,modelPending:true}}};
  const window={dbNflSeason:2026,ffoPfo597:{verifiedSchedule:()=>schedule,hasFrozenRules:()=>state.ready},
   ffoPfo616:{revision:()=>state.defRev,status:()=>({checked_at:'2026-12-13T18:00:00Z'})}};
- const ctx=createContext({window,pfo52Cur:()=>state.week,pfo52Info:id=>({team:'DEN',position:id==='d'?'DEF':'RB'}),pfo52Points:id=>state.rows[id]||null,
+ const ctx=createContext({window,pfo52Cur:()=>state.week,pfo52Info:id=>({team:'DEN',position:id==='d'?'D/ST':'RB'}),pfo52Points:id=>state.rows[id]||null,
   pfo49ProjectedWeek:()=>999,pfo50Indexed:new Map(),pfo50StatsFor:()=>({}),pfo50Independent:{checked_at:'2026-12-13T17:00:00Z'}});
  new Script(src).runInContext(ctx);
  return {ctx,state,api:window.ffoProjection643};
@@ -45,4 +45,10 @@ test('actual asset order and market cache consumers are connected',()=>{
  assert.match(market,/scoredGeneration===generation/);
  assert.match(market,/tradeGeneration!==generation/);
  assert.match(market,/pfo52Points\(id,week\)/);
+});
+
+test('offset timestamps and separate defense provenance are preserved',()=>{
+ const {ctx,api}=fixture();ctx.pfo50StatsFor=()=>({provider_updated_at:'2026-12-13T09:00:00-08:00'});
+ assert.equal(api.get('a',14).providerAsOfUtc,'2026-12-13T17:00:00.000Z');
+ ctx.window.ffoPfo616.status=()=>({});assert.equal(api.get('d',14).retrievalCheckedAtUtc,null);
 });
