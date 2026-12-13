@@ -7,7 +7,7 @@
  const producer=typeof pfo52Points==='function'?pfo52Points:null;
  const currentWeek=()=>typeof pfo52Cur==='function'?Number(pfo52Cur()):Number(window.dbNflWeek||0);
  const season=()=>Number(window.dbNflSeason||2026);
- const iso=v=>typeof v==='string'&&/T.*(?:Z|[+-]\\d\\d:\\d\\d)$/.test(v)&&Number.isFinite(Date.parse(v))?new Date(v).toISOString():null;
+ const iso=v=>typeof v==='string'&&/T.*(?:Z|[+-]\d\d:\d\d)$/.test(v)&&Number.isFinite(Date.parse(v))?new Date(v).toISOString():null;
  let revision=0,previous=null;
  function generation(){
   const refs=[typeof pfo50Indexed==='undefined'?null:pfo50Indexed,
@@ -21,7 +21,7 @@
   const pid=String(id??''),w=Number(week),s=season();
   if(!pid||pid==='0'||!Number.isInteger(w)||w<1||w>18||s!==2026)return null;
   const player=typeof pfo52Info==='function'?pfo52Info(pid):null;
-  const pos=String(player?.position||'').toUpperCase().replace(/^D\\/?ST$/,'DEF');
+  const pos=String(player?.position||'').toUpperCase().replace(/^D\/?ST$/,'DEF');
   const ready=window.ffoPfo597?.hasFrozenRules?.()===true;
   const result=producer&&ready?producer(pid,w,false):null;
   const numeric=typeof result?.points==='number'&&Number.isFinite(result.points)&&result.bye!==true&&result.modelPending!==true&&result.schedulePending!==true;
@@ -30,7 +30,7 @@
    typeof pfo50StatsFor==='function'?pfo50StatsFor(pid):null;
   // A response retrieval timestamp is not an upstream stat publication date.
   const providerAsOf=iso(row?.provider_updated_at??row?.source_updated_at??null);
-  const retrieval=iso(row?.checked_at??batch?.checked_at??null);
+  const retrieval=iso(row?.checked_at??(pos==='DEF'?null:batch?.checked_at)??null);
   const envelope={...result,points:numeric?result.points:null,playerId:pid,season:s,week:w,position:pos||null,
    rulesVersion,authorityVersion:version,modelVersion:result?.model||'PFO_636_MSF_BASELINE',
    projectionGeneration:generation(),providerAsOfUtc:providerAsOf,retrievalCheckedAtUtc:retrieval,
