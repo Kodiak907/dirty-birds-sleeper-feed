@@ -1370,9 +1370,9 @@ function gm47Analysis(p){const usage=gm47UsagePerson(p),estimated=pfo50Estimate(
 }
 function gm47Card(report,compact=false){
  if(!report)return '<div class="note">Current roster evidence unavailable.</div>';
- const {p,opponent:o,gaps,contrary}=report;const m=pfo50StatsFor(p.player_id),proj=pfo50Estimate(p.player_id),official=pfo49Injury(p.player_id);
+ const {p,opponent:o,gaps,contrary}=report;const m=pfo50StatsFor(p.player_id),proj=pfo52Points(p.player_id,report.week)?.points??null,official=pfo49Injury(p.player_id);
  let h='<div class="scout47-title"><div><h2>'+e(p.name)+'</h2><p class="muted">'+e(p.position||'')+' · '+e(p.team||'')+' · Week '+e(report.week)+' · '+e(o.name||'Opponent not verified')+'</p></div><span class="roster-label forecast">RESEARCH ONLY</span></div>';
- h+='<div class="pfo49-statgrid">'+pfo50StatTile('FFO FFL forecast*',pfo49Num(proj,1)) + pfo50StatTile('Last NFL game · FFL est.*',pfo49Num(m?.latest?pfo49ScoreFromStats(m.latest)?.points:null,1)) +pfo50StatTile('Targets / game',pfo49Num(m?.targets_per_game,1))+pfo50StatTile('Snap share',pfo49Num(report.usage?.snap_share_pct,0)+'%')+'</div>';
+ h+='<div class="pfo49-statgrid">'+pfo50StatTile('Week '+report.week+' FFL forecast*',pfo49Num(proj,1)) + pfo50StatTile('Last NFL game · FFL est.*',pfo49Num(m?.latest?pfo49ScoreFromStats(m.latest)?.points:null,1)) +pfo50StatTile('Targets / game',pfo49Num(m?.targets_per_game,1))+pfo50StatTile('Snap share',pfo49Num(report.usage?.snap_share_pct,0)+'%')+'</div>';
  h+='<div class="pfo49-callout"><b>Decision summary</b><p>'+(official.official?'Official NFL designation: '+e(official.official.game_status||'No game designation.'):'No verified current NFL injury designation matched. Not evidence of clearance.')+'</p><p>'+(proj==null?'Independent forecast unavailable: insufficient published NFL game sample.':'Independent projection: '+e(pfo49Num(proj,1))+' FFL pts, based on published NFL game stats (not matchup adjusted).')+'</p><p>'+e(gaps.length)+' research categories need further evidence before a strong recommendation.</p></div>';
  h+='<button class="button" type="button" data-pfo49-id="'+e(p.player_id)+'">Open player stats, schedule and news</button>';
  if(contrary.length)h+='<details class="pfo49-disclose"><summary>Key risks ('+contrary.length+')</summary>'+contrary.slice(0,5).map(z=>'<p>'+e(z)+'</p>').join('')+'</details>';
@@ -2879,8 +2879,8 @@ pfo50StatsStrip=function(id){const row=pfo50StatsFor(id),p=pfo52Info(id),pos=pfo
   return '<div class="pfo49-statgrid">'+(games.length?[['Latest actual W'+games.at(-1).week,pfo52Money(games.at(-1).points)],['FFL PPG',pfo52Money(games.reduce((a,b)=>a+b.points,0)/games.length)],['Games',games.length]].map(([label,v])=>pfo50StatTile(label,v)).join(''):'<div class="pfo52-fine">FFL scored history unavailable for this '+e(pos)+'. Missing is not zero.</div>')+'</div>';
  }
  if(!row||!['QB','RB','WR','TE'].includes(pos))return pfo52OldStrip(id);
- const g=row.latest||{},wk=Number(g.week)||null,actual=wk!=null?pfo49Observed(id)?.[wk]?.points:null,pts=actual??(wk!=null?pfo50Score(g):null),proj=pfo50Estimate(id);
- const fields=[[wk?'W'+wk+(actual!=null?' actual FFL':' reconstructed*'):'Latest FFL pts',pfo49Num(pts,1)],['Next game model*',pfo49Num(proj,1)]];
+ const g=row.latest||{},wk=Number(g.week)||null,actual=wk!=null?pfo49Observed(id)?.[wk]?.points:null,pts=actual??(wk!=null?pfo50Score(g):null),proj=pfo52Points(id,pfo52Cur())?.points??null;
+ const fields=[[wk?'W'+wk+(actual!=null?' actual FFL':' reconstructed*'):'Latest FFL pts',pfo49Num(pts,1)],['Week '+pfo52Cur()+' model*',pfo49Num(proj,1)]];
  if(pos==='QB')fields.push(['Completions / attempts',(g.pass_cmp??'—')+' / '+(g.pass_att??'—')],['Pass yds',g.pass_yd??'—'],['Pass TD',g.pass_td??'—'],['Interceptions',g.pass_int??'—'],['Rush yds',g.rush_yd??'—']);
  if(pos==='RB')fields.push(['Carries',g.rush_att??'—'],['Rush yds',g.rush_yd??'—'],['Targets',g.targets??'—'],['Catches',g.rec??'—'],['Rec yds',g.rec_yd??'—']);
  if(['WR','TE'].includes(pos))fields.push(['Targets',g.targets??'—'],['Catches',g.rec??'—'],['Rec yds',g.rec_yd??'—'],['Rec TD',g.rec_td??'—'],['Target share',g.target_share_pct!=null?g.target_share_pct+'%':'—']);
@@ -3175,18 +3175,12 @@ pfo52RosterPoints=function(){pfo54OldRoster();const host=$('actual-lineup'),w=pf
   cell.append(mark);
  }
  const totalRows=(liveRosterSnapshot?.starters||[]).map(String);
- const required=totalRows.length||pfo52Slots().length;
- const lineupModels=totalRows.map(id=>({id,
-  projection:id&&id!=='0'?pfo52Points(id,w):null
- }));
- const audit=window.ffoPfo597?.auditLineup?.(lineupModels,required)||null;
- // A PFO numeric forecast is provisional even when all starter positions
- // have estimates. Never call 10/10 coverage fully scored/certified.
- const covered=audit?.covered??lineupModels.filter(x=>x.projection?.points!=null&&
-  Number.isFinite(Number(x.projection.points))).length;
- const subtotal=audit?.subtotal??lineupModels.reduce((n,x)=>
-  n+(Number.isFinite(Number(x.projection?.points))&&x.projection?.points!=null?
-   Number(x.projection.points):0),0);
+ const slots=pfo52Slots();
+ // Matchup and Roster share the exact same strict ten-slot calculation.
+ // Preserve submitted length so malformed 9/11-slot lists fail closed.
+ const assignments=totalRows.map((id,i)=>({slot:slots[i]||'',id}));
+ const audit=pfo52LineupScore(null,assignments,w,false);
+ const {known:covered,required,subtotal,complete}=audit;
  const status=$('actualstatus');
  let sumNode=$('pfo610-roster-total');
  if(status&&!sumNode){
@@ -3196,14 +3190,13 @@ pfo52RosterPoints=function(){pfo54OldRoster();const host=$('actual-lineup'),w=pf
  }
  if(sumNode){
   const number=covered&&subtotal!=null?Number(subtotal).toFixed(2)+' FFL pts':'not available';
-  const partialCount=audit?.partial??lineupModels.filter(x=>x.projection?.points!=null&&
-   (x.projection.partial!==false||x.projection.certified!==true)).length;
+  const partialCount=covered; // All current weekly estimates remain provisional.
   sumNode.textContent='Week '+w+' FFO submitted-team forecast: '+number+
    ' · '+covered+'/'+required+' numeric starter estimates'+
-   (covered!==required?' · PARTIAL subtotal; missing projections are UNKNOWN, NOT zero':' · all starter estimates present')+
+   (!complete?' · PARTIAL subtotal; incomplete/invalid lineup; missing projections are UNKNOWN, NOT zero':' · all starter estimates present')+
    ' · '+partialCount+' scoring-evidence profiles provisional'+
    ' · restored FFL video rules · model-only, NOT a certified final team score'+
-   (audit?.issues?.includes('duplicate_starter_identity')?' · duplicate starter identity detected':'');
+   (audit.issues.includes('duplicate_starter')?' · duplicate starter identity detected':'');
  }
 
 };
