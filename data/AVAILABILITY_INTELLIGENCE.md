@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-13T04:49:54.762344+00:00
-Sleeper snapshot: 2026-12-13T04:49:42.876911+00:00
-nflverse observations: 2026-12-13T04:49:49.218029+00:00; injury feed loaded: True
+Generated: 2026-12-13T17:26:34.275279+00:00
+Sleeper snapshot: 2026-12-13T17:26:23.954334+00:00
+nflverse observations: 2026-12-13T17:26:28.670074+00:00; injury feed loaded: True
 
-**New observed changes:** 196. Initial baseline: False.
+**New observed changes:** 5. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,66 +31,11 @@ nflverse observations: 2026-12-13T04:49:49.218029+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Amon-Ra St. Brown** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Rib', 'report_status': 'Questionable', 'week': '10'}
-- **Bryce Young** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **C.J. Stroud** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Caleb Douglas** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '11'}
-- **Caleb Douglas** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Christian McCaffrey** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Emanuel Wilson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Emanuel Wilson** (snap_share_change): Snap share rose 32.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Isaiah Likely** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Jaxon Smith-Njigba** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Jaxon Smith-Njigba** (snap_share_change): Snap share fell 37.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Jonah Coleman** (sleeper_status_change): Sleeper injury designation: IR → not listed
-- **Jonah Coleman** (sleeper_status_change): Sleeper status: Inactive → not listed
-- **Marvin Harrison Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Hamstring', 'report_status': 'Questionable', 'week': '13'}
-- **Marvin Harrison Jr.** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Michael Mayer** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '12'}
-- **Tank Dell** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Questionable', 'week': '14'}
-- **A.J. Brown** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Hamstring', 'report_status': 'Out', 'week': '12'}
-- **A.J. Brown** (snap_share_change): Snap share fell 44.0 percentage points between last two recorded appearances (week 10); confirm role/injury context.
-- **Aaron Rodgers** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '12'}
-- **Aaron Rodgers** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 11); confirm role/injury context.
-- **Adonai Mitchell** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Knee', 'report_status': 'Questionable', 'week': '10'}
-- **Alvin Kamara** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Ashton Jeanty** (snap_share_change): Snap share fell 20.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Baker Mayfield** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '12'}
-- **Bhayshul Tuten** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '14'}
-- **Bhayshul Tuten** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 11); confirm role/injury context.
-- **Bijan Robinson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Bo Nix** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Braelon Allen** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '8'}
-- **Braelon Allen** (snap_share_change): Snap share rose 24.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Brandin Cooks** (snap_share_change): Snap share fell 24.0 percentage points between last two recorded appearances (week 9); confirm role/injury context.
-- **Breece Hall** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '9'}
-- **Breece Hall** (snap_share_change): Snap share fell 28.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Brenton Strange** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Brenton Strange** (snap_share_change): Snap share fell 24.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Brock Bowers** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_status': 'Questionable', 'week': '14'}
-- **Brock Bowers** (snap_share_change): Snap share fell 81.0 percentage points between last two recorded appearances (week 10); confirm role/injury context.
-- **Brock Purdy** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Bucky Irving** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Cade Otton** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Caleb Williams** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Cam Skattebo** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '14'}
-- **Cam Skattebo** (snap_share_change): Snap share fell 30.0 percentage points between last two recorded appearances (week 12); confirm role/injury context.
-- **Carnell Tate** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Carnell Tate** (snap_share_change): Snap share rose 30.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Chig Okonkwo** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Chris Bell** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '11'}
-- **Chris Godwin Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Questionable', 'week': '14'}
-- **Chris Rodriguez Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '12'}
-- **Christian Watson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '14'}
-- **Christian Watson** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Chuba Hubbard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Cooper Kupp** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '13'}
-- **Cooper Kupp** (snap_share_change): Snap share fell 44.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **Courtland Sutton** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
-- **Courtland Sutton** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 13); confirm role/injury context.
-- **D'Andre Swift** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Knee', 'report_status': 'Questionable', 'week': '14'}
-- **DJ Moore** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '9'}
-- **DK Metcalf** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '13'}
+- **Bhayshul Tuten** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_secondary_injury': 'Foot', 'report_status': 'Questionable', 'week': '14'}
+- **Jakobi Meyers** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
+- **Parker Washington** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Out', 'week': '14'}
+- **Rico Dowdle** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Concussion', 'report_secondary_injury': 'Illness', 'report_status': 'Questionable', 'week': '14'}
+- **Tyrone Tracy Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '14'}
 
 ## Guardrails
 

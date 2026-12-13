@@ -1,128 +1,97 @@
 {
-  "generated_at_utc": "2026-12-13T04:49:50.036860+00:00",
-  "roster_snapshot_utc": "2026-12-13T04:49:42.876911+00:00",
-  "trade_qualified_for_negotiation_review": [],
+  "generated_at_utc": "2026-12-13T17:26:29.508121+00:00",
+  "roster_snapshot_utc": "2026-12-13T17:26:23.954334+00:00",
+  "trade_qualified_for_negotiation_review": [
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 132.675,
+      "dirty_birds_before": 130.45,
+      "dirty_birds_delta_ppg": 2.23,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 18.3
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 9.97
+        }
+      ],
+      "market_quote": {
+        "paid": 6967,
+        "paid_to_received_ratio": 0.938,
+        "received": 7425,
+        "relative_value_difference_pct": -6.2
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 3.704,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 99.312,
+      "opponent_before": 97.408,
+      "opponent_delta_ppg": 1.9,
+      "opponent_drop_to_fit": "Keenan Allen",
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 21.96,
+      "projected_ppg_sent": 28.26,
+      "receive": [
+        {
+          "id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "projected_ppg": 21.96
+        }
+      ],
+      "starter_benefit": {
+        "them": 1.9,
+        "us": 2.23
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    }
+  ],
   "trade_rejected": [
     {
       "give": [
-        "Bijan Robinson"
+        "Chase Brown",
+        "Caleb Douglas"
       ],
       "reasons": [
-        "Too little projected starter benefit for roster disruption"
+        "Overpays in outgoing assets for a marginal gain"
       ],
       "receive": [
-        "Jaxon Smith-Njigba"
+        "George Kittle"
       ]
     },
     {
       "give": [
-        "Bijan Robinson"
+        "Bryce Young",
+        "Pat Bryant"
       ],
       "reasons": [
-        "Too little projected starter benefit for roster disruption",
-        "Requires further outgoing roster action"
+        "Overpays in outgoing assets for a marginal gain"
       ],
       "receive": [
-        "Jaxon Smith-Njigba",
-        "Tyler Shough"
+        "Stefon Diggs"
       ]
     }
   ],
-  "trade_status": "No defensible opening offers",
+  "trade_status": "Ideas require Coach review",
   "waiver_research_shortlist": [
     {
-      "bench_depth_difference_ppg": 9.43,
-      "coach_authorization_required": true,
-      "drop_id": "11628",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Marvin Harrison Jr.",
-      "modeled_starter_gain_ppg": 5.4,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "A.J. Brown",
-      "position": "WR",
-      "research_tier": "starting-lineup candidate",
-      "source_player_id": "5859",
-      "team": "NE"
-    },
-    {
-      "bench_depth_difference_ppg": 7.11,
-      "coach_authorization_required": true,
-      "drop_id": "11628",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Marvin Harrison Jr.",
-      "modeled_starter_gain_ppg": 3.08,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Wan'Dale Robinson",
-      "position": "WR",
-      "research_tier": "starting-lineup candidate",
-      "source_player_id": "8126",
-      "team": "TEN"
-    },
-    {
-      "bench_depth_difference_ppg": 6.87,
-      "coach_authorization_required": true,
-      "drop_id": "11628",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Marvin Harrison Jr.",
-      "modeled_starter_gain_ppg": 2.84,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Malik Washington",
-      "position": "WR",
-      "research_tier": "starting-lineup candidate",
-      "source_player_id": "11610",
-      "team": "MIA"
-    },
-    {
-      "bench_depth_difference_ppg": 2.16,
-      "coach_authorization_required": true,
-      "drop_id": "9482",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Michael Mayer",
-      "modeled_starter_gain_ppg": 2.16,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Colston Loveland",
-      "position": "TE",
-      "research_tier": "starting-lineup candidate",
-      "source_player_id": "12517",
-      "team": "CHI"
-    },
-    {
-      "bench_depth_difference_ppg": 5.14,
+      "bench_depth_difference_ppg": 2.0,
       "coach_authorization_required": true,
       "drop_id": "11435",
       "evidence_flags": [
         "No listed coverage caveats"
       ],
       "hypothetical_drop": "Emanuel Wilson",
-      "modeled_starter_gain_ppg": 2.14,
+      "modeled_starter_gain_ppg": 0.0,
       "not_yet_verified": [
         "current waiver lock",
         "official game availability",
@@ -131,124 +100,19 @@
       ],
       "player": "Tyrone Tracy Jr.",
       "position": "RB",
-      "research_tier": "starting-lineup candidate",
+      "research_tier": "depth candidate",
       "source_player_id": "11655",
       "team": "NYG"
     },
     {
-      "bench_depth_difference_ppg": 1.71,
-      "coach_authorization_required": true,
-      "drop_id": "9228",
-      "evidence_flags": [
-        "Availability status: questionable"
-      ],
-      "hypothetical_drop": "Bryce Young",
-      "modeled_starter_gain_ppg": 1.71,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Lamar Jackson",
-      "position": "QB",
-      "research_tier": "starting-lineup candidate",
-      "source_player_id": "4881",
-      "team": "BAL"
-    },
-    {
-      "bench_depth_difference_ppg": 0.97,
+      "bench_depth_difference_ppg": 2.0,
       "coach_authorization_required": true,
       "drop_id": "9482",
       "evidence_flags": [
         "No listed coverage caveats"
       ],
       "hypothetical_drop": "Michael Mayer",
-      "modeled_starter_gain_ppg": 0.97,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Darren Waller",
-      "position": "TE",
-      "research_tier": "depth candidate",
-      "source_player_id": "2505",
-      "team": "CAR"
-    },
-    {
-      "bench_depth_difference_ppg": 4.98,
-      "coach_authorization_required": true,
-      "drop_id": "11628",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Marvin Harrison Jr.",
-      "modeled_starter_gain_ppg": 0.95,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Kendrick Bourne",
-      "position": "WR",
-      "research_tier": "depth candidate",
-      "source_player_id": "4454",
-      "team": "ARI"
-    },
-    {
-      "bench_depth_difference_ppg": 4.98,
-      "coach_authorization_required": true,
-      "drop_id": "11628",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Marvin Harrison Jr.",
-      "modeled_starter_gain_ppg": 0.94,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Antonio Williams",
-      "position": "WR",
-      "research_tier": "depth candidate",
-      "source_player_id": "13301",
-      "team": "WAS"
-    },
-    {
-      "bench_depth_difference_ppg": 3.9,
-      "coach_authorization_required": true,
-      "drop_id": "11435",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Emanuel Wilson",
-      "modeled_starter_gain_ppg": 0.9,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Keaton Mitchell",
-      "position": "RB",
-      "research_tier": "depth candidate",
-      "source_player_id": "9511",
-      "team": "LAC"
-    },
-    {
-      "bench_depth_difference_ppg": 0.81,
-      "coach_authorization_required": true,
-      "drop_id": "9482",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Michael Mayer",
-      "modeled_starter_gain_ppg": 0.81,
+      "modeled_starter_gain_ppg": 0.0,
       "not_yet_verified": [
         "current waiver lock",
         "official game availability",
@@ -260,30 +124,9 @@
       "research_tier": "depth candidate",
       "source_player_id": "8210",
       "team": "WAS"
-    },
-    {
-      "bench_depth_difference_ppg": 3.66,
-      "coach_authorization_required": true,
-      "drop_id": "11435",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Emanuel Wilson",
-      "modeled_starter_gain_ppg": 0.66,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "TreVeyon Henderson",
-      "position": "RB",
-      "research_tier": "depth candidate",
-      "source_player_id": "12529",
-      "team": "NE"
     }
   ],
-  "waiver_screened_count": 24,
+  "waiver_screened_count": 2,
   "warnings": [
     "Waiver research is NOT a pickup/drop recommendation; all moves need fresh eligibility and role confirmation.",
     "A zero-starter-gain player can still have depth value; this list uses limited projections.",

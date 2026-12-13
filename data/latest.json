@@ -4745,7 +4745,7 @@
       "type": "snake"
     }
   ],
-  "fetched_at_utc": "2026-12-13T04:49:42.876911+00:00",
+  "fetched_at_utc": "2026-12-13T17:26:23.954334+00:00",
   "league": {
     "avatar": "e0e5b7b1e573ccb16828abb70bd77bd5",
     "bracket_id": null,
@@ -4753,14 +4753,14 @@
     "company_id": null,
     "draft_id": "1399157533943312384",
     "group_id": null,
-    "last_author_avatar": "06a7a98b6f1801cd134db689a08ddb92",
-    "last_author_display_name": "Kodiak907",
-    "last_author_id": "1399093464662073344",
-    "last_author_is_bot": false,
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1437698697575034880",
+    "last_message_id": "1437883162091851776",
     "last_message_text_map": null,
-    "last_message_time": 1797136589954,
+    "last_message_time": 1797180569721,
     "last_pinned_message_id": "1425580363685662720",
     "last_read_id": null,
     "league_id": "1399157532559192064",
@@ -9532,8 +9532,8 @@
           "9480",
           "9508",
           "9997",
-          "CIN",
-          "GB"
+          "ATL",
+          "CIN"
         ],
         "players_points": {
           "11584": 0.0,
@@ -9553,13 +9553,13 @@
           "9480": 0.0,
           "9508": 0.0,
           "9997": 0.0,
-          "CIN": 0.0,
-          "GB": 0.0
+          "ATL": 0.0,
+          "CIN": 0.0
         },
         "points": 5.5,
         "roster_id": 5,
         "starters": [
-          "4046",
+          "6770",
           "11584",
           "7611",
           "8112",
@@ -9568,7 +9568,7 @@
           "2216",
           "4983",
           "13833",
-          "CIN"
+          "ATL"
         ],
         "starters_points": [
           0.0,
@@ -9708,7 +9708,7 @@
           "8144",
           "11604",
           "11579",
-          "13337",
+          "11729",
           "6083",
           "SEA"
         ],
@@ -16935,8 +16935,8 @@
         "9480",
         "9508",
         "9997",
-        "CIN",
-        "GB"
+        "ATL",
+        "CIN"
       ],
       "reserve": [
         "9508"
@@ -16957,7 +16957,7 @@
         "wins": 6
       },
       "starters": [
-        "4046",
+        "6770",
         "11584",
         "7611",
         "8112",
@@ -16966,7 +16966,7 @@
         "2216",
         "4983",
         "13833",
-        "CIN"
+        "ATL"
       ],
       "taxi": null
     },
@@ -17088,7 +17088,7 @@
         "8144",
         "11604",
         "11579",
-        "13337",
+        "11729",
         "6083",
         "SEA"
       ],
@@ -20224,6 +20224,31 @@
       }
     ],
     "14": [
+      {
+        "adds": {
+          "ATL": 5
+        },
+        "consenter_ids": [
+          5
+        ],
+        "created": 1797180569684,
+        "creator": "1399485071181774848",
+        "draft_picks": [],
+        "drops": {
+          "GB": 5
+        },
+        "leg": 14,
+        "metadata": null,
+        "roster_ids": [
+          5
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797180569684,
+        "transaction_id": "1437883161936691200",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": null,
         "consenter_ids": [

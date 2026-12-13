@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-13T04:49:49.666780+00:00",
+  "generated_at_utc": "2026-12-13T17:26:29.133320+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -4796,6 +4796,31 @@
           ]
         },
         {
+          "actual_points_total": 0.0,
+          "actual_points_weekly_avg": 0.0,
+          "id": "ATL",
+          "n_weeks": 13,
+          "name": "Atlanta Falcons",
+          "nonzero_weeks": 0,
+          "on_fantasy_reserve": false,
+          "position": "DEF",
+          "weekly_points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
           "actual_points_total": 32.0,
           "actual_points_weekly_avg": 2.46,
           "id": "CIN",
@@ -4818,31 +4843,6 @@
             0.0,
             8.0,
             4.0
-          ]
-        },
-        {
-          "actual_points_total": 20.0,
-          "actual_points_weekly_avg": 1.54,
-          "id": "GB",
-          "n_weeks": 13,
-          "name": "Green Bay Packers",
-          "nonzero_weeks": 5,
-          "on_fantasy_reserve": false,
-          "position": "DEF",
-          "weekly_points": [
-            1.0,
-            5.0,
-            -2.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            4.0,
-            0.0,
-            0.0,
-            12.0
           ]
         }
       ],
@@ -4874,28 +4874,28 @@
             ]
           },
           {
-            "actual_points_total": 20.0,
-            "actual_points_weekly_avg": 1.54,
-            "id": "GB",
+            "actual_points_total": 0.0,
+            "actual_points_weekly_avg": 0.0,
+            "id": "ATL",
             "n_weeks": 13,
-            "name": "Green Bay Packers",
-            "nonzero_weeks": 5,
+            "name": "Atlanta Falcons",
+            "nonzero_weeks": 0,
             "on_fantasy_reserve": false,
             "position": "DEF",
             "weekly_points": [
-              1.0,
-              5.0,
-              -2.0,
               0.0,
               0.0,
               0.0,
               0.0,
               0.0,
               0.0,
-              4.0,
               0.0,
               0.0,
-              12.0
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
@@ -12072,6 +12072,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-13T04:49:42.876911+00:00",
+  "snapshot_utc": "2026-12-13T17:26:23.954334+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-13"
 }

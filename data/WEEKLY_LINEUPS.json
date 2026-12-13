@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-13T04:49:54.294827+00:00",
+  "generated_at_utc": "2026-12-13T17:26:33.548359+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-13T04:49:51.168460+00:00",
+  "projection_as_of": "2026-12-13T17:26:30.073436+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-13T04:49:42.876911+00:00",
+  "snapshot_utc": "2026-12-13T17:26:23.954334+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -23,14 +23,14 @@
       "missing_projection": [
         "Brandon Aiyuk"
       ],
-      "ppg": 124.86,
+      "ppg": 127.26,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "WAS",
           "position": "QB",
-          "ppg": 19.53
+          "ppg": 19.11
         },
         {
           "id": "4034",
@@ -44,28 +44,28 @@
           "name": "Jonah Coleman",
           "opponent": "NYJ",
           "position": "RB",
-          "ppg": 13.09
-        },
-        {
-          "id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "opponent": "NYG",
-          "position": "WR",
-          "ppg": 18.6
+          "ppg": 13.14
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "TEN",
           "position": "WR",
-          "ppg": 16.89
+          "ppg": 19.35
+        },
+        {
+          "id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "opponent": "NYG",
+          "position": "WR",
+          "ppg": 18.7
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "SEA",
           "position": "TE",
-          "ppg": 9.13
+          "ppg": 9.28
         },
         {
           "id": "11792",
@@ -82,18 +82,18 @@
           "ppg": 7.24
         },
         {
-          "id": "9224",
-          "name": "Chase Brown",
-          "opponent": "KC",
-          "position": "RB",
-          "ppg": 8.26
-        },
-        {
           "id": "12492",
           "name": "Pat Bryant",
           "opponent": "NYJ",
           "position": "WR",
-          "ppg": 8.2
+          "ppg": 8.27
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "opponent": "KC",
+          "position": "RB",
+          "ppg": 8.25
         }
       ]
     },
@@ -102,21 +102,21 @@
       "missing_projection": [
         "Brandon Aiyuk"
       ],
-      "ppg": 132.17,
+      "ppg": 131.73,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "JAX",
           "position": "QB",
-          "ppg": 18.41
+          "ppg": 17.75
         },
         {
           "id": "4034",
           "name": "Christian McCaffrey",
           "opponent": "LAC",
           "position": "RB",
-          "ppg": 19.22
+          "ppg": 19.29
         },
         {
           "id": "13345",
@@ -130,7 +130,7 @@
           "name": "Jaxon Smith-Njigba",
           "opponent": "PHI",
           "position": "WR",
-          "ppg": 20.76
+          "ppg": 20.85
         },
         {
           "id": "7547",
@@ -144,7 +144,7 @@
           "name": "Isaiah Likely",
           "opponent": "CLE",
           "position": "TE",
-          "ppg": 11.13
+          "ppg": 11.19
         },
         {
           "id": "11792",
@@ -181,14 +181,14 @@
       "missing_projection": [
         "Brandon Aiyuk"
       ],
-      "ppg": 134.47,
+      "ppg": 134.16,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "PHI",
           "position": "QB",
-          "ppg": 18.37
+          "ppg": 18.06
         },
         {
           "id": "4034",

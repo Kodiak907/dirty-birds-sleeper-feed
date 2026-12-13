@@ -1,38 +1,38 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-13T04:49:54.294827+00:00 | Forecast as of: 2026-12-13T04:49:51.168460+00:00
+Generated: 2026-12-13T17:26:33.548359+00:00 | Forecast as of: 2026-12-13T17:26:30.073436+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 14
 
-**Projected optimal score:** 124.86
+**Projected optimal score:** 127.26
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | WAS | 19.53 |
+| C.J. Stroud | QB | WAS | 19.11 |
 | Christian McCaffrey | RB | LA | 17.12 |
-| Jonah Coleman | RB | NYJ | 13.09 |
-| Jaxon Smith-Njigba | WR | NYG | 18.60 |
-| Amon-Ra St. Brown | WR | TEN | 16.89 |
-| Isaiah Likely | TE | SEA | 9.13 |
+| Jonah Coleman | RB | NYJ | 13.14 |
+| Amon-Ra St. Brown | WR | TEN | 19.35 |
+| Jaxon Smith-Njigba | WR | NYG | 18.70 |
+| Isaiah Likely | TE | SEA | 9.28 |
 | Will Reichard | K | NE | 6.80 |
 | Minnesota Vikings | DEF | NE | 7.24 |
-| Chase Brown | RB | KC | 8.26 |
-| Pat Bryant | WR | NYJ | 8.20 |
+| Pat Bryant | WR | NYJ | 8.27 |
+| Chase Brown | RB | KC | 8.25 |
 
 ## Week 15 (playoffs)
 
-**Projected optimal score:** 132.17
+**Projected optimal score:** 131.73
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | JAX | 18.41 |
-| Christian McCaffrey | RB | LAC | 19.22 |
+| C.J. Stroud | QB | JAX | 17.75 |
+| Christian McCaffrey | RB | LAC | 19.29 |
 | Jonah Coleman | RB | LV | 13.69 |
-| Jaxon Smith-Njigba | WR | PHI | 20.76 |
+| Jaxon Smith-Njigba | WR | PHI | 20.85 |
 | Amon-Ra St. Brown | WR | MIN | 14.85 |
-| Isaiah Likely | TE | CLE | 11.13 |
+| Isaiah Likely | TE | CLE | 11.19 |
 | Will Reichard | K | DET | 7.50 |
 | Minnesota Vikings | DEF | DET | 6.84 |
 | Chase Brown | RB | CAR | 10.82 |
@@ -40,11 +40,11 @@ Generated: 2026-12-13T04:49:54.294827+00:00 | Forecast as of: 2026-12-13T04:49:5
 
 ## Week 16 (playoffs)
 
-**Projected optimal score:** 134.47
+**Projected optimal score:** 134.16
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | PHI | 18.37 |
+| C.J. Stroud | QB | PHI | 18.06 |
 | Christian McCaffrey | RB | KC | 17.66 |
 | Jonah Coleman | RB | BUF | 12.39 |
 | Jaxon Smith-Njigba | WR | LA | 20.07 |
