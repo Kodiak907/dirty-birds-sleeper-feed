@@ -1460,17 +1460,33 @@ function pfo69ShowSourceHealth(){
   '. Season averages are provisional; unavailable categories remain unknown.';
 }
 function pfo50Key(name,team){return normPlayer(name)+'|'+gm47CanonicalTeam(team||'');}
+// One fallback identity index per immutable MSF source generation. Keep exact
+// duplicate keys blocked, including when a similar suffix-stripped name exists.
+let pfo50AmbiguousKeys=new Set(),pfo50AmbiguousStems=new Set();
+let pfo50IdentityRef=null,pfo50IdentityIndex=new Map();
+function pfo50IdentityStem(name,team,position){
+ const stem=String(name||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'')
+  .replace(/\b(jr|sr|ii|iii|iv)\b\.?/gi,'').replace(/[^a-z]/g,'');
+ const club=gm47CanonicalTeam(team||''),pos=String(position||'').toUpperCase().replace(/^(D\/ST|DST)$/,'DEF');
+ return stem&&club&&pos?stem+'|'+club+'|'+pos:null;
+}
 function pfo50StatsFor(id){
  const p=pfo49Info(id),key=pfo50Key(p.name,p.team),exact=pfo50Indexed.get(key);
- if(exact)return exact;
- // Provider name variants may differ; only a unique same-team and same-position match is safe.
- const stem=x=>String(x||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'')
-  .replace(/\b(jr|sr|ii|iii|iv)\b\.?/gi,'').replace(/[^a-z]/g,'');
- const base=stem(p.name),team=gm47CanonicalTeam(p.team),position=String(p.position||'').toUpperCase().replace(/D\/ST|DST/,'DEF');
- if(!base||!team)return null;
- const matches=[...pfo50Indexed.values()].filter(x=>gm47CanonicalTeam(x.team)===team&&stem(x.name)===base&&
-  (!position||!x.position||String(x.position).toUpperCase()===position));
- return matches.length===1?matches[0]:null;
+ const identity=pfo50IdentityStem(p.name,p.team,p.position);
+ if(!identity||pfo50AmbiguousKeys.has(key))return null;
+ // Never accept a name/team match that contradicts the roster position.
+ if(exact)return pfo50IdentityStem(exact.name,exact.team,exact.position)===identity?exact:null;
+ if(pfo50AmbiguousStems.has(identity))return null;
+ if(pfo50IdentityRef!==pfo50Indexed){
+  pfo50IdentityRef=pfo50Indexed;pfo50IdentityIndex=new Map();
+  for(const row of pfo50Indexed.values()){
+   const k=pfo50IdentityStem(row.name,row.team,row.position);
+   if(!k)continue;
+   if(pfo50IdentityIndex.has(k))pfo50IdentityIndex.set(k,null);
+   else pfo50IdentityIndex.set(k,row);
+  }
+ }
+ return pfo50IdentityIndex.get(identity)||null;
 }
 function pfo50Score(stats){const s=pfo49ScoreFromStats(stats);return s&&Number.isFinite(s.points)?s.points:null;}
 function pfo50Estimate(id){const row=pfo50StatsFor(id);return row?.forecast?pfo50Score(row.forecast):null;}
@@ -1545,6 +1561,9 @@ async function pfo50LoadIndependent(force=false){const season=Number(window.dbNf
   // Duplicate identities are ambiguous. Withhold these players until MSF identity is resolved.
   const matched=new Map(),ambiguous=new Set();
   for(const item of j.players){const key=pfo50Key(item.name,item.team);if(matched.has(key))ambiguous.add(key);else matched.set(key,item);}
+  pfo50AmbiguousKeys=ambiguous;
+  pfo50AmbiguousStems=new Set(j.players.filter(item=>ambiguous.has(pfo50Key(item.name,item.team)))
+   .map(item=>pfo50IdentityStem(item.name,item.team,item.position)).filter(Boolean));
   for(const key of ambiguous)matched.delete(key);
   pfo50Independent=j;pfo50Indexed=matched;pfo50IndependentError='';pfo50IndependentAt=Date.now();
   pfo69StatCoverage={scope:j.scope||'league',teams:j.teams_loaded||[],
