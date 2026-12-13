@@ -28,7 +28,7 @@
   const players=ids.map(id=>{
    const p=directory.get(id)||(typeof pfo52Info==='function'?pfo52Info(id):null)||{};
    return {id,name:p.name||'',position:pos(p),team:String(p.team||'').toUpperCase(),
-    injury:String(p.sleeper_injury_status||p.injury_status||''),starter:started.has(id),reserved:reserved.has(id)};
+    injury:String(p.sleeper_injury_status||p.injury_status||''),availabilityRecord:{...p,id},starter:started.has(id),reserved:reserved.has(id)};
   }).filter(p=>p.name&&!/^Unknown player|^Player \d+/.test(p.name));
   return {players:players.filter(p=>!p.reserved),reserve:players.filter(p=>p.reserved),
    source:live?'Sleeper live roster':team?'Sleeper roster snapshot':'Awaiting roster'};
@@ -60,13 +60,29 @@
    slot===a.position&&slot===b.position||slot==='FLEX'&&['RB','WR','TE'].includes(a.position)&&['RB','WR','TE'].includes(b.position));
  }
  const tile=(label,value)=>'<div class="pfo612-stat"><small>'+esc(label)+'</small><b>'+esc(value)+'</b></div>';
+ function comparisonAvailability(p,w){
+  const raw={...(p.availabilityRecord||{}),id:p.id,name:p.name,team:p.team,injury_status:p.injury};
+  const assessment=window.ffoAvailability62?.classify?.(raw);
+  if(p.reserved)return {blocked:true,label:'Fantasy reserve slot'};
+  if(w!==(typeof pfo52Cur==='function'?pfo52Cur():Number(window.dbNflWeek)))return {blocked:true,label:'Selected-week availability not verified'};
+  const record=typeof officialInactiveEvidence!=='undefined'&&typeof reportMatchesCurrentWeek==='function'&&reportMatchesCurrentWeek(officialInactiveEvidence)?
+   officialInactiveEvidence?.confirmed_official_inactives?.[String(p.id)]:null;
+  if(record?.status==='inactive'&&record.verified_at_utc&&record.source_url&&record.verified_by)return {blocked:true,label:'Official current-week inactive'};
+  const official=typeof pfo49Injury==='function'?pfo49Injury(p.id)?.official:null;
+  if(/^(OUT|DOUBTFUL|QUESTIONABLE)$/i.test(String(official?.game_status||'')))return {blocked:true,label:'Official report: '+official.game_status+'; verify current status'};
+  if(!assessment)return {blocked:true,label:'Availability source pending'};
+  if(assessment.metadataConflict)return {blocked:true,label:'Historical reserve conflict; current game status unverified'};
+  if(!assessment.standardEligible||assessment.practiceWindowOpen||/^(IR|PUP|NFI|OUT|DOUBTFUL|QUESTIONABLE|SUS|SUSPENDED)$/i.test(p.injury)||/^inactive$/i.test(String(raw.status||'')))
+   return {blocked:true,label:assessment.reason+'; current game status requires verification'};
+  return {blocked:false,label:'No blocking designation in supplied evidence; not official clearance'};
+ }
  function card(p,v){
   return '<section class="pfo612-compare-card"><div class="pfo612-player-name"><b>'+esc(p.name)+'</b><small>'+
    esc(p.position)+' · '+esc(p.team)+' · '+(p.starter?'Submitted starter':'Bench')+'</small></div>'+
    '<div class="pfo612-projected">'+(state.horizon!=='WEEK'?'Period forecast not certified':
    v.bye?'Verified BYE':v.points==null?'Weekly model pending':fmt(v.points,2)+' FFL pts'+(String(v.source).includes('partial model')?' · partial':'') )+'</div>'+
    '<small class="pfo612-context">'+esc(v.bye?'Confirmed BYE':v.fixture?.opponent?'Opponent '+v.fixture.opponent:'Opponent not verified')+
-   ' · '+esc(p.injury?'Sleeper tag '+p.injury+' · Not official clearance':'Official availability unverified')+
+   ' · '+esc(v.availability?.label||'Official availability unverified')+
    '<span class="pfo614-pending-reason">'+esc(v.points==null&&!v.bye?v.source:'')+'</span></small></section>';
  }
  function moreStats(p,v){
@@ -105,10 +121,11 @@
   const root=home()?.querySelector('#pfo66-compare-output');if(!root)return;
   const a=players.find(p=>p.id===state.first),b=players.find(p=>p.id===state.second);
   if(!a||!b||a.id===b.id){root.textContent='Choose two different players.';return;}
-  const av=metrics(a,w),bv=metrics(b,w),ok=compatible(a,b);
+  const av={...metrics(a,w),availability:comparisonAvailability(a,w)},bv={...metrics(b,w),availability:comparisonAvailability(b,w)},ok=compatible(a,b);
   const caution=!ok?'These players are not interchangeable in a verified FFL starting slot. Statistics may still be compared; no Start/Sit advantage is claimed.':
    state.horizon!=='WEEK'?'Period-specific independent forecasts are not validated yet. Week-level baseline estimates must not be mislabeled as ROS or playoff predictions.':
    av.bye||bv.bye?'Verified bye affects eligibility; no automatic lineup action is taken.':
+   av.availability.blocked||bv.availability.blocked?'Availability unresolved: '+a.name+' — '+av.availability.label+'; '+b.name+' — '+bv.availability.label+'. Statistical advantage withheld; underlying projections remain conditional.':
    av.points==null||bv.points==null?'Independent FFL projection missing for one or both players; comparison withheld rather than imputing zero.':
    'Independent FFL model difference: '+fmt(Math.abs(av.points-bv.points),2)+' points in favor of '+(av.points>=bv.points?a.name:b.name)+'. This is statistical context, not a lineup recommendation.';
   const showForecast=state.horizon==='WEEK';
