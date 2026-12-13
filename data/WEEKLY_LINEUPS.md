@@ -1,41 +1,41 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-12T10:59:38.467381+00:00 | Forecast as of: 2026-12-12T10:59:34.905717+00:00
+Generated: 2026-12-13T02:46:51.236267+00:00 | Forecast as of: 2026-12-13T02:46:47.333271+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 14
 
-**Projected optimal score:** 125.27
+**Projected optimal score:** 124.89
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | WAS | 19.33 |
-| Christian McCaffrey | RB | LA | 17.19 |
-| Jonah Coleman | RB | NYJ | 12.90 |
-| Jaxon Smith-Njigba | WR | NYG | 18.61 |
-| Amon-Ra St. Brown | WR | TEN | 17.15 |
-| Isaiah Likely | TE | SEA | 9.64 |
+| C.J. Stroud | QB | WAS | 19.53 |
+| Christian McCaffrey | RB | LA | 17.12 |
+| Jonah Coleman | RB | NYJ | 13.09 |
+| Jaxon Smith-Njigba | WR | NYG | 18.62 |
+| Amon-Ra St. Brown | WR | TEN | 16.89 |
+| Isaiah Likely | TE | SEA | 9.14 |
 | Will Reichard | K | NE | 6.80 |
 | Minnesota Vikings | DEF | NE | 7.24 |
-| Chase Brown | RB | KC | 8.22 |
-| Pat Bryant | WR | NYJ | 8.19 |
+| Chase Brown | RB | KC | 8.26 |
+| Pat Bryant | WR | NYJ | 8.20 |
 
 ## Week 15 (playoffs)
 
-**Projected optimal score:** 131.96
+**Projected optimal score:** 132.16
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | JAX | 18.41 |
 | Christian McCaffrey | RB | LAC | 19.22 |
 | Jonah Coleman | RB | LV | 13.69 |
-| Jaxon Smith-Njigba | WR | PHI | 20.65 |
+| Jaxon Smith-Njigba | WR | PHI | 20.75 |
 | Amon-Ra St. Brown | WR | MIN | 14.85 |
-| Isaiah Likely | TE | CLE | 11.12 |
+| Isaiah Likely | TE | CLE | 11.13 |
 | Will Reichard | K | DET | 7.50 |
 | Minnesota Vikings | DEF | DET | 6.84 |
-| Chase Brown | RB | CAR | 10.73 |
+| Chase Brown | RB | CAR | 10.82 |
 | Pat Bryant | WR | LV | 8.95 |
 
 ## Week 16 (playoffs)

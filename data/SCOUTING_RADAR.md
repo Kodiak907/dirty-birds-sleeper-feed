@@ -1,12 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-12T10:59:33.803339+00:00
-Sleeper snapshot: 2026-12-12T10:59:26.266381+00:00
+Generated: 2026-12-13T02:46:45.578071+00:00
+Sleeper snapshot: 2026-12-13T02:46:35.531146+00:00
 
-Roster change entries: 2. New completed trade entries: 0.
+Roster change entries: 1. New completed trade entries: 0.
 
-- BigOlBoyle: added Jason Sanders; dropped Josh Cameron, Wan'Dale Robinson
-- BigOlBoyle: reserve status changed
+- JA’MARRTRIX: added Matt Gay; dropped Justin Tucker
 
 ## Limits
 

@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-12T10:59:34.035890+00:00",
+  "generated_at_utc": "2026-12-13T02:46:45.656381+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -6318,7 +6318,7 @@
     {
       "completed_trade_count": 5,
       "note": "Observed average lineup is a retrospective heuristic, NOT a projection or feasible past lineup.",
-      "observed_optimal_average": 94.92,
+      "observed_optimal_average": 101.15,
       "observed_optimal_lineup": [
         {
           "avg": 12.35,
@@ -6351,8 +6351,8 @@
           "position": "TE"
         },
         {
-          "avg": 0.0,
-          "name": "Justin Tucker",
+          "avg": 6.23,
+          "name": "Matt Gay",
           "position": "K"
         },
         {
@@ -6548,31 +6548,6 @@
           ]
         },
         {
-          "actual_points_total": 0.0,
-          "actual_points_weekly_avg": 0.0,
-          "id": "1264",
-          "n_weeks": 13,
-          "name": "Justin Tucker",
-          "nonzero_weeks": 0,
-          "on_fantasy_reserve": false,
-          "position": "K",
-          "weekly_points": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
           "actual_points_total": 28.1,
           "actual_points_weekly_avg": 2.16,
           "id": "13281",
@@ -6670,6 +6645,31 @@
             0.0,
             0.0,
             2.4
+          ]
+        },
+        {
+          "actual_points_total": 81.0,
+          "actual_points_weekly_avg": 6.23,
+          "id": "6083",
+          "n_weeks": 13,
+          "name": "Matt Gay",
+          "nonzero_weeks": 8,
+          "on_fantasy_reserve": false,
+          "position": "K",
+          "weekly_points": [
+            10.0,
+            8.0,
+            12.0,
+            16.0,
+            5.0,
+            12.0,
+            8.0,
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
           ]
         },
         {
@@ -6928,23 +6928,23 @@
         ],
         "K": [
           {
-            "actual_points_total": 0.0,
-            "actual_points_weekly_avg": 0.0,
-            "id": "1264",
+            "actual_points_total": 81.0,
+            "actual_points_weekly_avg": 6.23,
+            "id": "6083",
             "n_weeks": 13,
-            "name": "Justin Tucker",
-            "nonzero_weeks": 0,
+            "name": "Matt Gay",
+            "nonzero_weeks": 8,
             "on_fantasy_reserve": false,
             "position": "K",
             "weekly_points": [
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
+              10.0,
+              8.0,
+              12.0,
+              16.0,
+              5.0,
+              12.0,
+              8.0,
+              10.0,
               0.0,
               0.0,
               0.0,
@@ -12122,6 +12122,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-12T10:59:26.266381+00:00",
+  "snapshot_utc": "2026-12-13T02:46:35.531146+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-13"
 }

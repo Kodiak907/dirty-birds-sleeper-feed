@@ -1,19 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-12T10:59:33.776739+00:00
-Sleeper snapshot: 2026-12-12T10:59:26.266381+00:00
+Generated: 2026-12-13T02:46:45.539381+00:00
+Sleeper snapshot: 2026-12-13T02:46:35.531146+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1437255384715755520` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Wan'Dale Robinson → BigOlBoyle (#3)
-- **NEW** · transaction `1437255173046018048` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jason Sanders → BigOlBoyle (#3)
-- **NEW** · transaction `1437255118373289984` · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Josh Cameron → BigOlBoyle (#3)
+- **NEW** · transaction `1437586495442522112` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7) | Dropped: Justin Tucker → JA’MARRTRIX (#7)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-13T02:46:45.539381+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Matt Gay → JA’MARRTRIX (#7) | Dropped: Justin Tucker → JA’MARRTRIX (#7)
 - 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Josh Cameron → BigOlBoyle (#3)
 - 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Added: Jason Sanders → BigOlBoyle (#3)
 - 2026-12-12T10:59:33.776739+00:00 · new_transaction · FREE_AGENT · COMPLETE · BigOlBoyle (#3) | Dropped: Wan'Dale Robinson → BigOlBoyle (#3)
@@ -38,7 +37,6 @@ League: 1399157532559192064
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · WAIVER · COMPLETE · DANGER CLOSE  (#4) | Added: Devin Singletary → DANGER CLOSE  (#4) | FAAB bid: $40
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Kyle Juszczyk → DANGER CLOSE  (#4)
 - 2026-12-04T23:50:02.292694+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Dropped: Deshaun Watson → DANGER CLOSE  (#4)
-- 2026-12-04T07:49:06.294501+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Drew Stevens → DeeboSix0 (#8) | Dropped: Cameron Dicker → DeeboSix0 (#8)
 
 ## Important limits
 

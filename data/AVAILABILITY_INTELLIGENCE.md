@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-12T10:59:39.065236+00:00
-Sleeper snapshot: 2026-12-12T10:59:26.266381+00:00
-nflverse observations: 2026-12-12T10:59:33.394866+00:00; injury feed loaded: True
+Generated: 2026-12-13T02:46:52.222727+00:00
+Sleeper snapshot: 2026-12-13T02:46:35.531146+00:00
+nflverse observations: 2026-12-13T02:46:44.906816+00:00; injury feed loaded: True
 
-**New observed changes:** 34. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,40 +31,8 @@ nflverse observations: 2026-12-12T10:59:33.394866+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Emanuel Wilson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Tank Dell** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Questionable', 'week': '14'}
-- **Brock Bowers** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_status': 'Questionable', 'week': '14'}
-- **Bucky Irving** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Chris Godwin Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Questionable', 'week': '14'}
-- **D'Andre Swift** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Knee', 'report_status': 'Questionable', 'week': '14'}
-- **Dallas Goedert** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Out', 'week': '14'}
-- **Darnell Washington** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Darren Waller** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Knee', 'report_status': 'Questionable', 'week': '14'}
-- **DeVonta Smith** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Deebo Samuel Sr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Questionable', 'week': '14'}
-- **Denzel Boston** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Harold Fannin Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Isiah Pacheco** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Back', 'report_status': 'Questionable', 'week': '14'}
-- **Jahan Dotson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Jahmyr Gibbs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_status': 'Questionable', 'week': '14'}
-- **Jerry Jeudy** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Josh Jacobs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Finger', 'report_secondary_injury': 'Ankle', 'report_status': 'Questionable', 'week': '14'}
-- **Kimani Vidal** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Knee', 'report_status': 'Out', 'week': '14'}
-- **Makai Lemon** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Malik Nabers** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '14'}
-- **Malik Willis** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Groin', 'report_status': 'Questionable', 'week': '14'}
-- **Mike Evans** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Achilles', 'report_status': 'Questionable', 'week': '14'}
-- **Ollie Gordon II** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Ankle', 'report_status': 'Doubtful', 'week': '14'}
-- **Quinshon Judkins** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Concussion', 'report_status': 'Out', 'week': '14'}
-- **Rashod Bateman** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Illness', 'report_status': 'Doubtful', 'week': '14'}
-- **Rico Dowdle** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Seth McGowan** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Hamstring', 'report_status': 'Questionable', 'week': '14'}
-- **Tank Bigsby** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Abdomen', 'report_status': 'Questionable', 'week': '14'}
-- **Tony Pollard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
-- **Tre' Harris** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Back', 'report_status': 'Questionable', 'week': '14'}
-- **Tyler Shough** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Out', 'week': '14'}
-- **Tyrone Tracy Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Hamstring', 'report_status': 'Questionable', 'week': '14'}
-- **Zachariah Branch** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '14'}
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

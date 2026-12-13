@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-12T10:59:34.325168+00:00
+Generated: 2026-12-13T02:46:46.099870+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,7 @@ Generated: 2026-12-12T10:59:34.325168+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Tyrone Tracy Jr. | RB | +0.00 | 2.02 | Emanuel Wilson | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 2.03 | Emanuel Wilson | depth candidate |
 
 ## Trade proposals
 

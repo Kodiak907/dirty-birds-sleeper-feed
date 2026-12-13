@@ -5,44 +5,46 @@
   ],
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
-    "missing_projection": [],
-    "ppg": 125.27,
+    "missing_projection": [
+      "Brandon Aiyuk"
+    ],
+    "ppg": 124.89,
     "starters": [
       {
         "id": "9758",
         "name": "C.J. Stroud",
         "position": "QB",
-        "ppg": 19.33
+        "ppg": 19.53
       },
       {
         "id": "4034",
         "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 17.19
+        "ppg": 17.12
       },
       {
         "id": "13345",
         "name": "Jonah Coleman",
         "position": "RB",
-        "ppg": 12.9
+        "ppg": 13.09
       },
       {
         "id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 18.61
+        "ppg": 18.62
       },
       {
         "id": "7547",
         "name": "Amon-Ra St. Brown",
         "position": "WR",
-        "ppg": 17.15
+        "ppg": 16.89
       },
       {
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 9.64
+        "ppg": 9.14
       },
       {
         "id": "11792",
@@ -60,63 +62,65 @@
         "id": "9224",
         "name": "Chase Brown",
         "position": "RB",
-        "ppg": 8.22
+        "ppg": 8.26
       },
       {
         "id": "12492",
         "name": "Pat Bryant",
         "position": "WR",
-        "ppg": 8.19
+        "ppg": 8.2
       }
     ]
   },
-  "difference_ppg": -8.1,
+  "difference_ppg": -7.47,
   "explicit_excluded_ids": [
     "12492",
     "13345",
     "9502"
   ],
-  "generated_at_utc": "2026-12-12T10:59:41.912136+00:00",
+  "generated_at_utc": "2026-12-13T02:46:55.260790+00:00",
   "hard_status_excluded": {
     "complete": true,
-    "missing_projection": [],
-    "ppg": 117.17,
+    "missing_projection": [
+      "Brandon Aiyuk"
+    ],
+    "ppg": 117.42,
     "starters": [
       {
         "id": "9758",
         "name": "C.J. Stroud",
         "position": "QB",
-        "ppg": 19.33
+        "ppg": 19.53
       },
       {
         "id": "4034",
         "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 17.19
+        "ppg": 17.12
       },
       {
         "id": "9224",
         "name": "Chase Brown",
         "position": "RB",
-        "ppg": 8.22
+        "ppg": 8.26
       },
       {
         "id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 18.61
+        "ppg": 18.62
       },
       {
         "id": "7547",
         "name": "Amon-Ra St. Brown",
         "position": "WR",
-        "ppg": 17.15
+        "ppg": 16.89
       },
       {
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 9.64
+        "ppg": 9.14
       },
       {
         "id": "11792",
@@ -134,13 +138,13 @@
         "id": "13296",
         "name": "Caleb Douglas",
         "position": "WR",
-        "ppg": 6.57
+        "ppg": 7.33
       },
       {
         "id": "11628",
         "name": "Marvin Harrison Jr.",
         "position": "WR",
-        "ppg": 6.42
+        "ppg": 6.49
       }
     ]
   },
@@ -320,8 +324,8 @@
   ],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-12-12T10:59:26.266381+00:00",
-  "source_availability_generated_at_utc": "2026-12-12T10:59:39.065236+00:00",
+  "snapshot_utc": "2026-12-13T02:46:35.531146+00:00",
+  "source_availability_generated_at_utc": "2026-12-13T02:46:52.222727+00:00",
   "third_party_inactive_source_status": "espn_no_explicit_inactive_names_available",
   "third_party_reported_inactives_integrated": false,
   "warnings": [
