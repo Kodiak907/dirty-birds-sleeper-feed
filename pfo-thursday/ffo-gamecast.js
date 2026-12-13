@@ -33,7 +33,7 @@
  const feedCache=new Map(),feedPending=new Map();
  // Authenticated MSF scoreboard snapshots for previously visited weeks.
  // Display provider-sourced data immediately; revalidate without inventing plays.
- const weekboardHistory=new Map();
+ const weekboardHistory=new Map(),verifiedGameScores=new Map();
  let playerFeedPending=null,gamePending=null,overviewPending=null,historyAuditStarted=false,statAuditRunning=false;
  let scoringResearch=null,manualWeek=false,selectionRevision=0;
  let weekboardPending=null,backgroundPlayPending=null,lastWeekboardPoll=0,lastWeekboardSuccess=0,lastBackgroundDispatch=0;
@@ -153,7 +153,8 @@
   const previous=new Map(s.games.map(g=>[g.id,g]));
   s.games=weekNav.scheduleForWeek(s.archiveGames,s.selectedWeek,seasonYear)
    .map(g=>{
-    const prior=previous.get(g.id);
+    const remembered=verifiedGameScores.get(g.id);
+    const prior=remembered&&remembered.home===g.home&&remembered.away===g.away?remembered:previous.get(g.id);
     if(!prior)return g;
     const merged=model.mergeScheduledGame(prior,g);
     // When the MSF per-game boxscore is newer than the slower full-season
@@ -1283,7 +1284,7 @@
        const merged=weekNav.mergeVerifiedWeekScore(previous,parsed,{
         providerUpdatedAt:bs.value.provider_updated_at||null,checkedAt:bs.value.checked_at||null,
         source:'MySportsFeeds game boxscore'});
-       if(merged.accepted){s.games[idx]=merged.game;lastScorePollAt=Date.now();}
+       if(merged.accepted){s.games[idx]=merged.game;verifiedGameScores.set(merged.game.id,merged.game);lastScorePollAt=Date.now();}
        if(model.gamePhase(s.games[idx].status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
        drawGames();
       }
@@ -1318,12 +1319,13 @@
   const data=weekboardHistory.get(Number(week));
   if(!data||!Array.isArray(data.games))return false;
   let count=0;
-  for(const raw of data.games){
-   const update=friendlyGame(raw),index=s.games.findIndex(g=>g.id===update.id);
+  for(const update of data.games){
+   const index=s.games.findIndex(g=>g.id===update.id);
    if(index<0)continue;
    const merged=weekNav.mergeVerifiedWeekScore(s.games[index],update,{
-    providerUpdatedAt:data.providerUpdatedAt||null,checkedAt:data.checkedAt||null});
-   if(merged.accepted){s.games[index]=merged.game;count++}
+    providerUpdatedAt:update.scoreProviderUpdatedAt||null,checkedAt:update.scoreCheckedAt||null,
+    source:update.scoreSource||'MySportsFeeds weekly games'});
+   if(merged.accepted){s.games[index]=merged.game;verifiedGameScores.set(update.id,merged.game);count++}
   }
   if(count){lastWeekboardSuccess=data.at;weekboardGameCount=count;drawGames()}
   return !!count;
@@ -1343,7 +1345,7 @@
     if(s.selectedWeek!==requestedWeek)return;
     if(res.notModified){if(!cached)throw Error('Not-modified response without prior scoreboard');lastWeekboardSuccess=Date.now();weekboardError='';weekboardFailures=0;drawGames();return}
     if(!Array.isArray(res.data?.games))throw Error('MSF weekly scoreboard schema not verified');
-    const seen=new Set(),acceptedRows=[];let changed=0;
+    const seen=new Set(),acceptedRows=new Map((cached?.games||[]).map(g=>[g.id,g]));let changed=0;
     for(const raw of res.data.games){
      const update=friendlyGame(raw),index=s.games.findIndex(g=>g.id===update.id);
      if(index<0||seen.has(update.id))continue;
@@ -1351,12 +1353,14 @@
      const verified=weekNav.mergeVerifiedWeekScore(s.games[index],update,{
       providerUpdatedAt:res.provider_updated_at||null,checkedAt:res.checked_at||new Date().toISOString()});
      if(!verified.accepted)continue;
-     s.games[index]=verified.game;acceptedRows.push(raw);changed++;
+     s.games[index]=verified.game;verifiedGameScores.set(update.id,verified.game);acceptedRows.set(update.id,verified.game);changed++;
     }
     if(!changed)throw Error('No verified weekly scoreboard scores accepted; retaining prior evidence');
-    weekboardHistory.set(requestedWeek,{at:Date.now(),games:acceptedRows,
+    // Store per-game evidence, not a batch timestamp applied to older retained rows.
+    const retained=s.games.map(g=>verifiedGameScores.get(g.id)||acceptedRows.get(g.id)).filter(Boolean);
+    weekboardHistory.set(requestedWeek,{at:Date.now(),games:retained,
      providerUpdatedAt:res.provider_updated_at||null,checkedAt:res.checked_at||null,
-     complete:changed===s.games.length});
+     complete:retained.length===s.games.length&&retained.every(g=>model.gamePhase(g.status)==='final')});
     weekboardGameCount=changed;lastWeekboardSuccess=Date.now();
     weekboardProviderUpdatedAt=res.provider_updated_at||null;
     weekboardError='';weekboardFailures=0;drawGames();
