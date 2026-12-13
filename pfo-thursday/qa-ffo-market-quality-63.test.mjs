@@ -94,3 +94,15 @@ test('Favorable research asks make no claims about acceptance or executable tran
  const report=screenTradePackages({...base(),mode:'FLEECE',preferUneven:true});
  assert.ok(report.results.every(x=>x.acceptanceProbability===null&&x.fairnessConfidence===null&&x.researchOnly));
 });
+
+test('automatic waiver recommendations never resurrect cached candidate points after authoritative withdrawal',()=>{
+ const candidate={id:'w8',name:'Fixture w8',position:'WR',team:'DEN',modelPPG:99};
+ const args={...base(),roster:roster1,unrostered:[candidate]};
+ assert.ok(recommendWaiverPairs(args).results.some(r=>r.id==='w8'));
+ for(const value of [null,undefined,NaN,Infinity]){
+  const result=recommendWaiverPairs({...args,estimate:id=>id==='w8'?value:estimate(id)});
+  assert.equal(result.results.length,0,'withdrawn value '+String(value));
+ }
+ const blocked=recommendWaiverPairs({...args,availability:id=>({standardEligible:id!=='w8',irTabEligible:false})});
+ assert.equal(blocked.results.length,0);
+});
