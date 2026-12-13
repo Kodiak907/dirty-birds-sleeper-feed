@@ -71,10 +71,20 @@ def reconcile(pid,player,action_ledger,*,current_week=None,
     metadata_hard=raw in STATUS_HARD or sleeper_status=="INACTIVE"
     recent_play=(isinstance(current_week,int) and isinstance(latest_snap_week,int)
         and 0<=current_week-latest_snap_week<=2)
-    metadata_conflict=bool(metadata_hard and (activated or recent_play))
+    # A historical activation or a previous game's snaps cannot negate a new
+    # Out/suspension designation. Restrict conflicts to long-term reserve tags.
+    reserve_tag=raw in {"IR","PUP","NFI"} or (not raw and sleeper_status=="INACTIVE")
+    matching_return=activated and (raw in {"IR","PUP","NFI"} and
+        action_code in {"ACTIVATED_FROM_"+raw,"RETURNED_TO_ACTIVE_ROSTER"} or
+        not raw and sleeper_status=="INACTIVE")
+    metadata_at=utc(player.get("injury_status_updated_at") or player.get("status_updated_at"))
+    action_at=utc(latest.get("published_at_utc")) if latest else None
+    newer_tag=bool(metadata_at and action_at and metadata_at>action_at)
+    superseded=bool(matching_return and not newer_tag)
+    metadata_conflict=bool(reserve_tag and (superseded or (recent_play and not newer_tag)))
     if reserved:
         state="verified_club_reserve_transaction"
-    elif activated:
+    elif activated and (not metadata_hard or superseded):
         state="verified_club_activation_history"
     elif metadata_conflict:
         state="unresolved_historical_metadata_vs_recent_play"
@@ -94,7 +104,7 @@ def reconcile(pid,player,action_ledger,*,current_week=None,
       "verified_transaction_code":action_code,
       "verified_transaction_source_url":latest.get("source_url") if latest else None,
       "verified_transaction_at":latest.get("published_at_utc") if latest else None,
-      "metadata_status_was_superseded_by_club_activation":bool(activated and metadata_hard),
+      "metadata_status_was_superseded_by_club_activation":superseded,
       "game_day_active_verified":False,
       "game_day_inactive_verified":False,
       # Only independently official same-week inactives may ultimately be
@@ -104,7 +114,7 @@ def reconcile(pid,player,action_ledger,*,current_week=None,
       "warning":(
        "Verified official club activation supersedes the older Sleeper IR label; "
        "the player's CURRENT game-day active/inactive status is NOT verified."
-       if activated else
+       if superseded else
        "Recent on-field work conflicts with an unverified Sleeper unavailable tag; "
        "verify current NFL and fantasy designations before lineup decisions."
        if metadata_conflict else

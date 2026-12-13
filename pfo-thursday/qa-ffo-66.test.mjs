@@ -31,7 +31,9 @@ test('Bench and IR remain distinct, including when directory tags differ from fa
  assert.match(core,/Directory IR\/PUP tags/);
  assert.match(core,/class="pfo64-bench"/);
  assert.match(core,/class="pfo64-reserve"/);
- assert.match(core,/knownReserve\|\|tagged\.size/);
+ assert.match(core,/const irIds=new Set\(reserve\)/);
+ assert.match(core,/const reservePlayers=players\.filter\(p=>reserves\.has\(String\(p\.player_id\)\)\)/);
+ assert.match(core,/const bench=players\.filter\(p=>!starterIds\.has\(String\(p\.player_id\)\)&&!reserves\.has\(String\(p\.player_id\)\)\)/);
  assert.match(core,/filter\(p=>!reserved\.has\(String\(p\.id\|\|p\.player_id\)\)/);
 });
 test('Start/Sit opens directly from rostered players without Market advisory hydration',()=>{

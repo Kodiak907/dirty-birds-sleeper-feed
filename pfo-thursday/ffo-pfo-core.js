@@ -508,11 +508,10 @@ function renderRosterComparison(){
  if(!live){status.textContent='Actual lineup unavailable — '+(liveRosterError||'waiting for current Sleeper data')+'. The model below is NOT the submitted lineup.';actual.innerHTML='<tr><td colspan="3">No verified live starters. Do not use projected names as actual.</td></tr>';$('actual-bench').textContent='Live roster unavailable';$('actual-reserve').textContent='Live roster unavailable';$('bench-count').textContent='';$('reserve-count').textContent='';$('lineupdiff').textContent='Comparison unavailable until Sleeper connects.';return;}
  const started=(live.starters||[]).map(String),slots=live.starting_slots||[];
  const reserves=new Set((live.reserve||[]).map(String));const starterIds=new Set(started.filter(id=>id&&id!=='0'));
- // Directory IR/PUP tags are placed in a separate review group, even when
- // the manager has not assigned the player to a fantasy reserve slot.
+ // Directory IR/PUP tags are warnings, not evidence of fantasy reserve placement.
  const irTag=p=>/^(IR|PUP|NFI|INJURED RESERVE)$/i.test(String(p.sleeper_injury_status||p.injury_status||''));
- const bench=players.filter(p=>!starterIds.has(String(p.player_id))&&!reserves.has(String(p.player_id))&&!irTag(p));
- const reservePlayers=players.filter(p=>reserves.has(String(p.player_id))||(!starterIds.has(String(p.player_id))&&irTag(p)));
+ const bench=players.filter(p=>!starterIds.has(String(p.player_id))&&!reserves.has(String(p.player_id)));
+ const reservePlayers=players.filter(p=>reserves.has(String(p.player_id)));
  const cell=(p)=>((p.player_id&&String(p.player_id)!=='0')?pfo49Link(p.player_id):e(p.name))+(p.sleeper_injury_status?'<div class="tag-note">Sleeper: '+e(p.sleeper_injury_status)+'</div>':'')+(!reserves.has(String(p.player_id))&&irTag(p)?'<div class="tag-note">IR tag only · not confirmed fantasy-reserve placement</div>':'');
  actual.innerHTML=started.length?started.map((id,i)=>{const p=id==='0'?{name:'Empty slot',team:'—'}:rosterPerson(id,byId);return '<tr><td>'+e(slots[i]||'START')+'</td><td>'+cell(p)+'</td><td>'+e(p.team||'—')+'</td></tr>';}).join(''):'<tr><td colspan="3">Sleeper returned no submitted starter slots.</td></tr>';
  const list=(items)=>items.length?'<table><thead><tr><th>Pos.</th><th>Player</th><th>Team</th></tr></thead><tbody>'+items.map(p=>'<tr><td>'+e(p.position||'—')+'</td><td>'+cell(p)+'</td><td>'+e(p.team||'—')+'</td></tr>').join('')+'</tbody></table>':'<div class="muted" style="margin-top:12px">None currently listed.</div>';
@@ -2598,7 +2597,7 @@ function pfo64BenchMenu(team,w,past){
  const reserve=new Set((team.reserve||team.record?.reserve||[]).map(String));
  const members=team.members||[];
  const tagged=new Set(past?[]:members.filter(p=>/^(IR|PUP|NFI|INJURED RESERVE)$/i.test(String(p.sleeper_injury_status||p.injury_status||p.status||''))).map(p=>String(p.id)));
- const irIds=new Set([...reserve,...tagged]);
+ const irIds=new Set(reserve);
  const bench=members.filter(p=>!starters.has(String(p.id))&&!irIds.has(String(p.id)));
  const ir=members.filter(p=>irIds.has(String(p.id))&&!starters.has(String(p.id)));
  const available=!!team.completeRoster;
@@ -2611,13 +2610,13 @@ function pfo64BenchMenu(team,w,past){
  }).join('');
  const benchRows=available?(bench.length?playerRows(bench,true):'<p class="pfo52-dim">No recorded bench players.</p>'):
    '<p class="pfo52-dim">Historical bench ownership not supplied.</p>';
- const reserveRows=(knownReserve||tagged.size)?(ir.length?playerRows(ir,false):'<p class="pfo52-dim">No current reserve or IR-tag players.</p>'):
+ const reserveRows=knownReserve?(ir.length?playerRows(ir,false):'<p class="pfo52-dim">No recorded fantasy reserve players.</p>'):
    '<p class="pfo52-dim">Reserve membership not recorded for this week. Historical non-starters cannot be certified as bench-eligible.</p>';
  return '<div class="pfo66-roster-groups">'+
   '<details class="pfo64-bench"><summary>Bench ('+(available?bench.length:'?')+')</summary>'+
   '<div class="pfo64-bench-grid">'+benchRows+'</div>'+
   (past&&!knownReserve?'<p class="pfo52-fine">Historical IR membership unverified; use caution with non-starter labels.</p>':'')+
-  '</details><details class="pfo64-reserve"><summary>IR / Reserve ('+(knownReserve||tagged.size?ir.length:'?')+')</summary>'+
+  '</details><details class="pfo64-reserve"><summary>IR / Reserve ('+(knownReserve?ir.length:'?')+')</summary>'+
   '<div class="pfo64-bench-grid">'+reserveRows+'</div>'+
   '<p class="pfo52-fine">Fantasy reserve placement and a directory IR tag differ. A tag may be stale; verify return status in Injury Watch.</p>'+
   '</details></div>';

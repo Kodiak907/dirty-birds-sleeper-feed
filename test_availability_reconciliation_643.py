@@ -74,6 +74,17 @@ class AvailabilityReconciliationTests(unittest.TestCase):
       current_week=14,latest_snap_week=7,now=NOW)
     self.assertEqual(r["classification"],"unverified_sleeper_unavailable_tag")
     self.assertFalse(r["hard_unavailability_confirmed"])
+ def test_old_activation_does_not_erase_new_out_or_suspension(self):
+    for tag in ("Out","SUS","Suspended","PUP"):
+      r=reconcile("13345",{**COLEMAN,"injury_status":tag},ACTIONS,
+        current_week=14,latest_snap_week=13,now=NOW)
+      self.assertFalse(r["metadata_status_was_superseded_by_club_activation"])
+      if tag!="PUP":self.assertFalse(r["metadata_conflict"])
+ def test_newer_reserve_metadata_is_not_erased_by_old_activation(self):
+    r=reconcile("13345",{**COLEMAN,"injury_status_updated_at":"2026-12-12T18:00:00Z"},
+      ACTIONS,current_week=14,latest_snap_week=13,now=NOW)
+    self.assertFalse(r["metadata_status_was_superseded_by_club_activation"])
+    self.assertFalse(r["metadata_conflict"])
  def test_timestamp_timezone(self):
     self.assertEqual(utc("2026-11-07T14:17:00-07:00"),
       dt.datetime(2026,11,7,21,17,tzinfo=dt.timezone.utc))
