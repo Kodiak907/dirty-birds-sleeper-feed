@@ -218,7 +218,7 @@ async function refreshFaab(){
 // Auto-refresh uses public source JSON only. The dashboard is behind Cloudflare Access,
 // but none of these source URLs is private. No authentication tokens are involved.
 const FEED='https://raw.githubusercontent.com/Kodiak907/dirty-birds-sleeper-feed/main/data/';
-const LIVE_FILES=['latest.json','FULL_SEASON_PLAYOFF_SIMULATION.json','WEEKLY_LINEUPS.json','AVAILABILITY_INTELLIGENCE.json','GAMEDAY_DECISION.json','ACTIONABLE_GM_BOARD.json'];
+const LIVE_FILES=['VERIFIED_NFL_ROSTER_ACTIONS.json','latest.json','FULL_SEASON_PLAYOFF_SIMULATION.json','WEEKLY_LINEUPS.json','AVAILABILITY_INTELLIGENCE.json','GAMEDAY_DECISION.json','ACTIONABLE_GM_BOARD.json'];
 const FAST_FILE='fast_latest.json'; // lightweight independently published Sleeper snapshot
 let activeSync=false, lastGoodSync=null;
 const LEAGUE_ID_OVERRIDE=''; // Optional: set if the GitHub latest report lacks league_id
@@ -479,6 +479,7 @@ function mergeFeed(name,x){
   if(w?.starters){data.lineup=w.starters.map(v=>[v.position,v.name,v.opponent,v.ppg]);data.projection=w.ppg;
    modelLineupMeta={week:Number(weeks[String(target)]?target:(keys.find(k=>k>=target)||keys[keys.length-1])),published:x.generated_at_utc||x.fetched_at_utc||null,source:'WEEKLY_LINEUPS.json'};if(document.querySelector('#roster.page.active,#matchup.page.active'))renderRosterComparison();}
  }
+ if(name==='VERIFIED_NFL_ROSTER_ACTIONS.json'){window.ffoAvailability62?.setVerifiedLedger?.(x);}
  if(name==='AVAILABILITY_INTELLIGENCE.json'){
   gm47Availability=x;
   if(Array.isArray(x.dirty_birds_watch)){injurySnapshot={stamp:x.generated_at_utc||x.fetched_at_utc||null,watch:x.dirty_birds_watch};if(document.querySelector('#availability.page.active'))updateInjuryView();}
@@ -497,6 +498,8 @@ function mergeFeed(name,x){
 let injurySnapshot=null, nflVerified=null, transactionEvidence=null, latestInjuryCheck=null, injuryError=null;
 let liveRosterSnapshot=null,liveRosterError=null,liveRosterCheckedAt=null;
 // Submitted Sleeper roster and model remain separate. Never alter Sleeper state.
+function pfo643ReserveProof(p){return window.ffoAvailability62?.verifiedReserveEvidence?.(p)||{superseded:false};}
+function pfo643InjuryTag(p){return pfo643ReserveProof(p).superseded?'':String(p.sleeper_injury_status||p.injury_status||'');}
 function rosterPerson(pid,lookup){return lookup.get(String(pid))||{name:'Unknown player ('+pid+')',team:'—',position:'—',sleeper_injury_status:null};}
 function renderRosterComparison(){
  const status=$('actualstatus'),actual=$('actual-lineup');if(!status||!actual)return;
@@ -509,10 +512,10 @@ function renderRosterComparison(){
  const started=(live.starters||[]).map(String),slots=live.starting_slots||[];
  const reserves=new Set((live.reserve||[]).map(String));const starterIds=new Set(started.filter(id=>id&&id!=='0'));
  // Directory IR/PUP tags are warnings, not evidence of fantasy reserve placement.
- const irTag=p=>/^(IR|PUP|NFI|INJURED RESERVE)$/i.test(String(p.sleeper_injury_status||p.injury_status||''));
+ const irTag=p=>/^(IR|PUP|NFI|INJURED RESERVE)$/i.test(pfo643InjuryTag(p));
  const bench=players.filter(p=>!starterIds.has(String(p.player_id))&&!reserves.has(String(p.player_id)));
  const reservePlayers=players.filter(p=>reserves.has(String(p.player_id)));
- const cell=(p)=>((p.player_id&&String(p.player_id)!=='0')?pfo49Link(p.player_id):e(p.name))+(p.sleeper_injury_status?'<div class="tag-note">Sleeper: '+e(p.sleeper_injury_status)+'</div>':'')+(!reserves.has(String(p.player_id))&&irTag(p)?'<div class="tag-note">IR tag only · not confirmed fantasy-reserve placement</div>':'');
+ const cell=(p)=>((p.player_id&&String(p.player_id)!=='0')?pfo49Link(p.player_id):e(p.name))+(pfo643ReserveProof(p).superseded?'<div class="tag-note">Historical IR tag conflicts with dated club activation · verify current game status</div>':p.sleeper_injury_status?'<div class="tag-note">Sleeper: '+e(p.sleeper_injury_status)+'</div>':'')+(!reserves.has(String(p.player_id))&&irTag(p)?'<div class="tag-note">IR tag only · not confirmed fantasy-reserve placement</div>':'');
  actual.innerHTML=started.length?started.map((id,i)=>{const p=id==='0'?{name:'Empty slot',team:'—'}:rosterPerson(id,byId);return '<tr><td>'+e(slots[i]||'START')+'</td><td>'+cell(p)+'</td><td>'+e(p.team||'—')+'</td></tr>';}).join(''):'<tr><td colspan="3">Sleeper returned no submitted starter slots.</td></tr>';
  const list=(items)=>items.length?'<table><thead><tr><th>Pos.</th><th>Player</th><th>Team</th></tr></thead><tbody>'+items.map(p=>'<tr><td>'+e(p.position||'—')+'</td><td>'+cell(p)+'</td><td>'+e(p.team||'—')+'</td></tr>').join('')+'</tbody></table>':'<div class="muted" style="margin-top:12px">None currently listed.</div>';
  $('actual-bench').innerHTML=list(bench);$('actual-reserve').innerHTML=list(reservePlayers);
@@ -543,11 +546,11 @@ function updateInjuryView(){
  health.innerHTML='<b>Official NFL report:</b> '+e(pfo49Today(nflVerified?.checked_at))+' · <b>ESPN:</b> '+e(pfo49Today(espnFetchedAt))+' · <b>Roster:</b> '+e(pfo49Today(liveRosterSnapshot?.checked_at))+'<div class="pfo49-small">Only a direct NFL injury-report match is called official. Sleeper tags are fantasy indicators, not confirmed inactives.</div>';
  if(!roster.length){body.innerHTML='<tr><td colspan="3">Current roster has not loaded. No injury status can be verified yet.</td></tr>';return;}
  const starterIds=new Set((liveRosterSnapshot?.starters||[]).map(String));
- const rows=roster.map(p=>{const o=official.find(x=>normPlayer(x.name)===normPlayer(p.name)),a=alt.find(x=>normPlayer(x.name)===normPlayer(p.name));const tag=p.sleeper_injury_status||'';
+ const rows=roster.map(p=>{const o=official.find(x=>normPlayer(x.name)===normPlayer(p.name)),a=alt.find(x=>normPlayer(x.name)===normPlayer(p.name));const tag=pfo643InjuryTag(p);
   const game=String(o?.game_status||'').trim(),checkedOfficial=recent&&matchingWeek;
   const label=o&&game?(game+' · NFL'):o?'On NFL report':
    a?('ESPN reported '+String(a.status||'injury')+' · not NFL-confirmed'):
-   tag?(tag+' · fantasy'):checkedOfficial?'Not listed · NFL':'Source pending';
+   tag?(tag+' · fantasy'):pfo643ReserveProof(p).superseded?'Historical IR conflict · current game status unverified':checkedOfficial?'Not listed · NFL':'Source pending';
   const checked=o||checkedOfficial?'<a href="https://www.nfl.com/injuries/" target="_blank" rel="noopener noreferrer">NFL</a>':(a?'<a href="https://www.espn.com/nfl/injuries" target="_blank" rel="noopener noreferrer">ESPN</a>':'');
   // Global header contains source limitations; don't paste the same three-line
   // missing-clearance warning into every row and drown out real injuries.
@@ -2578,7 +2581,7 @@ function pfo52RosterCard(team,w,past){if(!team)return '<p class="pfo52-dim">Oppo
  const starters=new Set(team.starters),ids=team.members,reserve=new Set((past?[]:team.record?.reserve||[]).map(String));
  const list=items=>items.length?items.map(p=>{const v=!past?pfo52Points(String(p.id),w):null;return '<button type="button" class="pfo52-pill pfo597-player-pill" data-pfo49-id="'+e(p.id)+'">'+e(pfo52Pos(p)||'?')+' '+e(p.name)+' · '+(v?.bye?'BYE':v?.modelPending||v?.schedulePending?'PENDING':pfo52PointLabel(pfo52Value(team,String(p.id),w,past)))+(v?.partial?' · PARTIAL':'')+'</button>';}).join(''):'<span class="pfo52-dim">None verified</span>';
  const bench=ids.filter(p=>!starters.has(String(p.id))&&!reserve.has(String(p.id)));
- const health=ids.filter(p=>pfo52Pos(p)!=='DEF').map(p=>{const raw=pfo52HealthCatalog.get(String(p.id))||(liveRosterSnapshot?.players||[]).find(x=>String(x.player_id)===String(p.id))||{};const tag=raw.injury_status||raw.sleeper_injury_status||null;
+ const health=ids.filter(p=>pfo52Pos(p)!=='DEF').map(p=>{const raw=pfo52HealthCatalog.get(String(p.id))||(liveRosterSnapshot?.players||[]).find(x=>String(x.player_id)===String(p.id))||{};const tag=pfo643ReserveProof({...p,...raw,id:String(p.id)}).superseded?'Historical IR conflict · verify current status':raw.injury_status||raw.sleeper_injury_status||null;
   const confirmed=w===pfo52Cur()&&reportMatchesCurrentWeek(officialInactiveEvidence)?officialInactiveEvidence?.confirmed_official_inactives?.[String(p.id)]:null;
   const third=w===pfo52Cur()&&reportMatchesCurrentWeek(espnGamedayEvidence)?espnGamedayEvidence?.explicit_inactives?.[String(p.id)]:null;
   const isBye=!!pfo49Schedule?.complete&&!pfo49ScheduleWeek(p,w);
@@ -2759,6 +2762,7 @@ let pfo52HealthCatalog=new Map(),pfo52HealthCheckedAt=null;
 function pfo52HealthDecision(id){const player=pfo52Info(id),inj=pfo49Injury(id),m=pfo49Metric(id),raw=pfo52HealthCatalog.get(String(id))||cachedPlayerNames?.[String(id)]||{};
  const text=[raw.injury_notes,raw.injury_body_part,raw.status,m?.injury_report_record?.detail,m?.injury_report_record?.game_status,inj.official?.game_status].filter(Boolean).join(' ');
  const flag=String(raw.injury_status||raw.status||inj.fantasy||'').toUpperCase();
+ if(pfo643ReserveProof({...player,...raw,id:String(id)}).superseded&&!inj.official?.game_status&&!/season.ending|out for (the |this )?season|will miss remainder/i.test(text))return {allow:true,reason:'Historical IR conflict; current game status requires verification'};
  if(/(out for (the |this )?season|season.ending|will miss remainder|torn achilles|torn acl)/i.test(text))return {allow:false,reason:'Season-ending condition in available metadata; independent dated confirmation is required'};
  if(/\bIR\b|INJURED.RESERVE|RESERVE.INJURED|\bPUP\b/.test(flag)){
   const weeks=Number(raw.weeks_out||raw.expected_weeks_out);if(Number.isFinite(weeks)&&weeks>6)return {allow:false,reason:'Estimated absence longer than six weeks; source metadata requires validation'};
@@ -3216,6 +3220,7 @@ pfo53CompactStatRows=function(root,radar=false){pfo54OldDense(root,radar);if(!ro
 /* Exclude uncertain IR candidates from action suggestions until cleared, not from historical profiles. */
 const pfo54HealthBefore=pfo52HealthDecision;
 pfo52HealthDecision=function(id){const existing=pfo54HealthBefore(id),m=pfo52HealthCatalog?.get(String(id))||{},notes=String(m.injury_notes||'').toLowerCase(),st=String(m.injury_status||m.status||'').toUpperCase();
+ if(pfo643ReserveProof({...pfo52Info(id),...m,id:String(id)}).superseded&&!/season[- ]ending|out for (the )?season|will miss remainder/.test(notes))return existing;
  if(['IR','PUP','NFI','SUSPENDED'].includes(st)||/season[- ]ending|out for (the )?season|will miss remainder/.test(notes))return {allow:false,reason:'Roster metadata indicates extended unavailability; confirm a dated activation before actionable research'};
  return existing;};
 /* Coaching hindsight percentage is position-legal selected starter overlap, NOT subjective judgment. */
