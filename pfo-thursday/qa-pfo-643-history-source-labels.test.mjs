@@ -13,6 +13,7 @@ test('historical Matchups labels state recorded Sleeper league scores are not in
 test('independent accuracy audit continues requiring MSF source-certificates, not historical Sleeper scoreboard',()=>{
  assert.match(accuracy,/c\?\.provider==='MSF'/);
  assert.match(accuracy,/c\?\.fantasyScoreFromSleeper===false/);
- assert.match(accuracy,/f\.fromSleeperActual===true/);
+ assert.match(accuracy,/f\.fromSleeperActual!==false/);
+ assert.match(accuracy,/f\.afterGameKnowledge!==false/);
  assert.match(accuracy,/capturedAt/);
 });
