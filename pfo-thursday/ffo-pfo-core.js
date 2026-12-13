@@ -863,7 +863,7 @@ function tb45Player(pid){const x=tb45Data.names?.[String(pid)]||{};return {id:St
 function tb45RosterPlayers(rid){return (tb45Data.snap?.rosters||[]).find(r=>Number(r.roster_id)===Number(rid))?.players?.map(String)||[];}
 function tb45Manager(rid){const r=(tb45Data.snap?.rosters||[]).find(r=>Number(r.roster_id)===Number(rid));const u=(tb45Data.snap?.users||[]).find(u=>String(u.user_id)===String(r?.owner_id))||{};return u.metadata?.team_name||u.display_name||'Roster '+rid;}
 function tb45Owner(pid){return (tb45Data.snap?.rosters||[]).find(r=>(r.players||[]).map(String).includes(String(pid)))?.roster_id||null;}
-function tb45PPG(pid){const row=pfo50StatsFor(pid)||pfo50Indexed.get(pfo50Key(tb45Player(pid).name,tb45Player(pid).team));return row?.forecast?pfo50Score(row.forecast):null;}
+function tb45PPG(pid){return pfo52Points(pid,pfo52Cur())?.points??null;}
 function tb45Val(pid){const v=tb45Data.market?.players?.[String(pid)]?.value;return Number.isFinite(Number(v))&&Number(v)>0?Number(v):null;}
 function tb45FP(pid){let n=tb45Player(pid).name;return TB45_FP[n]??TB45_FP[""+n.replace(/ II$/,'') ]??null;}
 function tb45CoreLineup(ids){
@@ -1298,7 +1298,7 @@ const GM47_POSITION={
  K:[['Scoring environment','Team implied score, drives, red-zone stalls, field-goal attempt rate'],['Weather & kicking conditions','Verified wind speed/gusts, rain, surface and kicking distance'],['Role security','Official kicker availability and recent accuracy/attempt opportunities']],
  DEF:[['Opponent QB & protections','QB status, turnover-worthy plays, sack rate, OL health'],['Pressure & disruption','Defensive pressure/sack creation, takeaways, short fields, special teams'],['Script & environment','Game spread/total, opponent pass rate, pace and weather impact']]
 };
-function gm47Analysis(p){const usage=gm47UsagePerson(p),estimated=pfo50Estimate(p.player_id),proj=estimated==null?null:{ppg:estimated},o=gm47Opponent(p),game=o.game;
+function gm47Analysis(p){const usage=gm47UsagePerson(p),estimated=pfo52Points(p.player_id,gm47Week())?.points??null,proj=estimated==null?null:{ppg:estimated},o=gm47Opponent(p),game=o.game;
  const pos=String(p.position||'').toUpperCase();const official=(nflVerified?.players||[]).find(z=>normPlayer(z.name)===normPlayer(p.name)&&String(z.position||'').toUpperCase()===pos);
  const officialFresh=gm47Fresh(nflVerified?.checked_at,2);const sp=String(p.sleeper_injury_status||usage?.sleeper_injury_status||'');
  const espn=(espnInjuries||[]).find(z=>normPlayer(z.name)===normPlayer(p.name));
@@ -1344,7 +1344,7 @@ function gm47Analysis(p){const usage=gm47UsagePerson(p),estimated=pfo50Estimate(
  const action=rosterActions.find(a=>normPlayer(a.name)===normPlayer(p.name));
  if(action) add('Documented roster action','context','Club report '+action.date+': '+action.description+'. A prior activation is not gameday clearance.',{url:action.source_url,title:'Dated club report'});
  const pweek=gm47Lineups?.weeks?.[String(week)];
- if(proj&&Number.isFinite(Number(proj.ppg))&&Number(proj.ppg)>0){add('FFO independent statistical projection','context',gm47Num(proj.ppg,2)+' estimated FFL points using independent nflverse game statistics (65% last three observed games + 35% season baseline), not opponent-adjusted. This is not a published expert forecast.',{url:'https://github.com/nflverse/nflverse-data',title:'Independent NFL statistics source'});}
+ if(proj&&Number.isFinite(proj.ppg)){add('FFO independent statistical projection','context','Week '+week+': '+gm47Num(proj.ppg,2)+' provisional FFL points using the shared PFO weekly model. This is not a certified result or an expert forecast.',{url:'https://www.mysportsfeeds.com/',title:'Independent NFL statistics source'});}
  else add('FFO independent statistical projection','missing','No supported independent FFO estimate for this player yet; sufficient published NFL game samples or scoring rules are missing. This is not a zero-point forecast.',{url:'https://github.com/nflverse/nflverse-data',title:'Source coverage'});
  add('Independent expert disagreement','missing','No matched, timestamped multi-expert weekly start/sit consensus for this player. A trade value chart does not count as a matchup-specific projection.',{url:'https://www.fantasypros.com/nfl/start/',title:'Check weekly consensus'});
  if(o.name){let txt='Opponent '+o.name+' for NFL Week '+week+' from '+o.source+'.';if(game){txt+=' '+(gm47CanonicalTeam(game.home)===gm47CanonicalTeam(p.team)?'Home':'Away')+' · '+(game.status||'status pending')+' · '+(game.date?new Date(game.date).toLocaleString():'date unknown')+'.';if(game.total!=null)txt+=' Published over/under '+game.total+' (not a player forecast).';}
@@ -1854,7 +1854,7 @@ function renderWaiverScouting(){const el=$('waiverlive');if(!el)return;const ori
  for(const x of all.slice(0,18)){
   const id=String(x.source_player_id||x.player_id||x.id||pfo49Players.find(p=>normPlayer(p.name)===normPlayer(x.player))?.id||'');const m=pfo49Metric(id),auto=autoScoutByName.get(normPlayer(x.player));const news=(auto?.news||[]).slice(0,3),inj=pfo49Injury(id),proj=pfo49Projected(id);
   h+='<article class="pfo49-waiver"><div class="pfo49-row"><div><b>'+ (id?pfo49Link(id):e(x.player))+'</b><div class="muted">'+e(x.position||pfo49Info(id).position)+' · '+e(x.team||pfo49Info(id).team)+'</div></div><span class="roster-label forecast">RESEARCH</span></div>';
-  h+='<div class="pfo49-statgrid"><div><b>'+pfo49Num(m?.targets_per_game,1)+'</b><span>Targets/game*</span></div><div><b>'+pfo49Num(m?.receptions_per_game,1)+'</b><span>Rec/game*</span></div><div><b>'+pfo49Num(m?.snap_share_pct,0)+'%</b><span>Published snaps*</span></div><div><b>'+pfo49Num(pfo50Estimate(id),1)+'</b><span>FFO FFL projected PPG*</span></div></div>';
+  h+='<div class="pfo49-statgrid"><div><b>'+pfo49Num(m?.targets_per_game,1)+'</b><span>Targets/game*</span></div><div><b>'+pfo49Num(m?.receptions_per_game,1)+'</b><span>Rec/game*</span></div><div><b>'+pfo49Num(m?.snap_share_pct,0)+'%</b><span>Published snaps*</span></div><div><b>'+pfo49Num(pfo52Points(id,pfo52Cur())?.points??null,1)+'</b><span>Week '+pfo52Cur()+' FFL forecast*</span></div></div>';
   h+=pfo50StatsStrip(id); h+='<p class="pfo49-small"><b>Verified league scores (if rostered):</b> '+e(pfo49ScoreLine(id))+'</p>';
   h+='<p class="pfo49-small"><b>Injury:</b> '+(inj.official?'NFL game status '+e(inj.official.game_status||'not final')+' · Official source checked '+e(pfo49Today(nflVerified?.checked_at)):(inj.older?'Historical practice W'+e(inj.older.week)+' '+e(inj.older.practice_status||'')+' · not current clearance':'No current official designation established; not proof of health'))+'</p>';
   h+='<details><summary>News, role context &amp; source limits</summary><div class="pfo49-panel">'+(news.length?news.map(n=>'<p><a href="'+e(n.url)+'" target="_blank" rel="noopener noreferrer">'+e(n.title)+'</a><br><small>'+e(n.publisher||'Publisher')+' · '+e(n.published||'Undated')+' · Headline only / not independently verified</small></p>').join(''):'<p>No dated articles currently attached.</p>')+'<p><b>Coach comment:</b> No individually verified direct coach quote in the connected feed unless explicitly linked in the player profile.</p><p>*Stat sample coverage can vary; team target share and routes are not invented. Review opponent and injuries before any decision.</p></div></details></article>';
@@ -2059,15 +2059,15 @@ function pfo51PlayerSummary(id){
   ['Season catches',total('rec')]);
  const snaps=pfo49Metric(id)?.snap_share_pct;
  if(snaps!=null&&['RB','WR','TE','QB'].includes(key))metrics.push(['Snap %',pfo51Fmt(snaps,0)+'%']);
- return {id,p,row,latest,week,finalPts,label,avg,avgLabel,forecast:pfo50Estimate(id),metrics};
+ return {id,p,row,latest,week,finalPts,label,avg,avgLabel,forecast:pfo52Points(id,pfo52Cur())?.points??null,metrics};
 }
 function pfo51MetricStat(label,value){return '<div class="pfo51-stat"><span>'+pfo51Escape(label)+'</span><b>'+pfo51Escape(value==null?'—':value)+'</b></div>';}
 function pfo51SnapshotHTML(id,compact=false){
- const s=pfo51PlayerSummary(id),all=[[s.week?'Week '+s.week+' FFL pts':'Latest FFL pts',pfo51Fmt(s.finalPts,1)],['Season PPG*',pfo51Fmt(s.avg,1)],['Next FFO baseline*',pfo51Fmt(s.forecast,1)],...s.metrics.map(([k,v])=>[k,v])];
+ const s=pfo51PlayerSummary(id),all=[[s.week?'Week '+s.week+' FFL pts':'Latest FFL pts',pfo51Fmt(s.finalPts,1)],['Season PPG*',pfo51Fmt(s.avg,1)],['Week '+pfo52Cur()+' FFL forecast*',pfo51Fmt(s.forecast,1)],...s.metrics.map(([k,v])=>[k,v])];
  return '<div class="pfo51-universal '+(compact?'compact':'')+'"><div class="pfo51-universal-grid">'+all.map(([label,v])=>pfo51MetricStat(label,v)).join('')+'</div><small>'+
   pfo51Escape(s.row?(s.week?'Latest sourced NFL game W'+s.week+' · '+s.label+' · '+s.avgLabel+'.':
   'MSF season-level totals available; game-by-game statistics not provided.'):'Independent NFL statistics unavailable.')+
-  ' Forecast is a provisional FFO baseline, not a verified weekly game result.</small></div>';
+  ' Forecast is a provisional shared weekly FFL estimate, not a verified game result.</small></div>';
 }
 // Keep one consistent stat treatment in existing waiver/trade/profile contexts.
 pfo50StatsStrip=function(id){return pfo51SnapshotHTML(id,false);};
@@ -2121,10 +2121,12 @@ function pfo51RosterForBrief(){
 }
 function pfo51OpponentPreview(opp){
  if(!opp?.starters?.length)return '<p>Opponent starter submissions are unavailable; no starters inferred.</p>';
- const items=opp.starters.filter(id=>String(id)!=='0').map(id=>({id:String(id),p:pfo49Info(id),proj:pfo50Estimate(id)}));
- const measured=items.filter(x=>x.proj!=null),sum=measured.reduce((v,x)=>v+x.proj,0);
- let html='<ul class="pfo51-opponent-list">'+items.slice(0,12).map(x=>'<li>'+pfo51Link(x.id)+'<small>'+e(x.p.position||'Unverified position')+' · FFO baseline '+pfo51Fmt(x.proj,1)+'* FFL points</small></li>').join('')+'</ul>';
- html+='<p class="pfo51-fine">'+e(measured.length)+' of '+e(items.length)+' submitted players have an independent model baseline'+(measured.length===items.length?' · '+pfo51Fmt(sum,1)+' combined baseline FFL points':' · total withheld because coverage is incomplete')+'. *Not an opponent-adjusted projection or a prediction of future manager actions.</p>';
+ const w=Number(opp.week)||pfo52Cur(),slots=pfo52Slots();
+ const assignments=opp.starters.map((id,i)=>({id:String(id),slot:slots[i]||''}));
+ const total=pfo52LineupScore(null,assignments,w,false);
+ const items=assignments.filter(x=>x.id&&x.id!=='0').map(x=>({id:x.id,p:pfo52Info(x.id),proj:pfo52Points(x.id,w)?.points??null}));
+ let html='<ul class="pfo51-opponent-list">'+items.map(x=>'<li>'+pfo51Link(x.id)+'<small>'+e(x.p.position||'Unverified position')+' · Week '+w+' FFL forecast '+pfo51Fmt(x.proj,1)+'*</small></li>').join('')+'</ul>';
+ html+='<p class="pfo51-fine">'+total.known+'/'+total.required+' numeric starter estimates'+(total.complete?' · '+pfo51Fmt(total.total,1)+' combined provisional FFL points':' · total withheld; lineup or projection coverage incomplete')+'. *Conditional weekly research, not a certified result.</p>';
  return html;
 }
 function pfo51BriefSection(title,html,subtitle=''){
