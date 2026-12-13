@@ -18,12 +18,12 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: '5cc05345c4f2bc274e5db46f647b2900'
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_SEND_METRICS: 'false'
-      SNAPSHOT: '3de6d3dcd27d60fc9b44bd58e4ef6025cf2057ff'
+      SNAPSHOT: '425db5ab8a88d9b35a685c4a800d9f0b80394c28'
       PREVIEW_BRANCH: 'pfo-598-msf-core-and-mobile-20261029'
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '3de6d3dcd27d60fc9b44bd58e4ef6025cf2057ff'
+          ref: '425db5ab8a88d9b35a685c4a800d9f0b80394c28'
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -64,16 +64,49 @@ jobs:
           b="fetch((file==='VERIFIED_NFL_ROSTER_ACTIONS.json'?'/':FEED)+file+'?v='+Math.floor(now/ttl),{cache:'no-store',signal:ctrl.signal,credentials:file==='VERIFIED_NFL_ROSTER_ACTIONS.json'?'same-origin':'omit'})"
           assert s.count(a)==1
           p.write_text(s.replace(a,b))
+          import re
+          build='643-dev-20261213-label2'
+          p=root/'ffo-pfo-616.js'
+          s=p.read_text()
+          for old,new in [
+            ('PFO 6.27 · kicker scoring-play and data-quality audit','Kicker scoring-play and data-quality audit'),
+            ('PFO 6.36 · restored-video FFL scoring · projection evidence audit','PFO 6.43 DEVELOPMENT · FFL scoring and projection evidence audit')]:
+            assert s.count(old)==1,old
+            s=s.replace(old,new)
+          p.write_text(s)
+          p=root/'index.html'
+          s=p.read_text()
+          assert '<title>Dirty Birds Private Front Office · FFO 5.9 Development Preview</title>' in s
+          s=s.replace('<title>Dirty Birds Private Front Office · FFO 5.9 Development Preview</title>','<title>PFO 6.43 DEVELOPMENT · Private Front Office</title>')
+          assert 'PFO · PRIVATE PREVIEW' in s
+          s=s.replace('PFO · PRIVATE PREVIEW','PFO 6.43 DEVELOPMENT · PRIVATE PREVIEW · 3de6d3d')
+          for old,new in [('5.7 LIVE ROSTER','LIVE ROSTER'),('5.9.2 UX REFINEMENT','PLAYER EVALUATION'),('5.4 PRECISION','MATCHUP INTELLIGENCE'),('6.0 TRADE INTELLIGENCE · PREVIEW','TRADE INTELLIGENCE · PREVIEW')]:
+            s=s.replace(old,new)
+          p.write_text(s)
+          # Version local JS/CSS entrypoints and dynamic imports without changing
+          # API query parameters, frozen scoring identifiers, or source versions.
+          asset=re.compile(r'((?:/|\./)ffo-[A-Za-z0-9_.-]+\.(?:mjs|js|css))(\?v=[A-Za-z0-9_.-]+)?(?=["\x27`])')
+          for p in root.iterdir():
+            if p.suffix not in ('.html','.js','.mjs','.css'): continue
+            s=p.read_text()
+            updated=asset.sub(lambda m:m.group(1)+'?v='+build,s)
+            if updated!=s:p.write_text(updated)
+          assert 'PFO 6.43 DEVELOPMENT · PRIVATE PREVIEW · 3de6d3d' in (root/'index.html').read_text()
+          assert 'PFO 6.27 · kicker scoring-play' not in (root/'ffo-pfo-616.js').read_text()
+          assert '/ffo-pfo-616.js?v='+build in (root/'index.html').read_text()
+          assert '/ffo-gamecast.js?v='+build in (root/'index.html').read_text()
+          print('6.43 DEVELOPMENT title, header, diagnostics and coordinated asset versions verified.')
           (root/'PFO_DEVELOPMENT_BUILD.json').write_text('{"version":"6.43-development","source_commit":"'+os.environ['SNAPSHOT']+'","official_release":false}')
           PY
           node --check "$RUNNER_TEMP/pfo-preview/ffo-pfo-core.js"
+          node --check "$RUNNER_TEMP/pfo-preview/ffo-pfo-616.js"
           for f in index.html _worker.js ffo-projection-authority-643.js ffo-gamecast.js ffo-availability-62.js FFO_FFL_SCORING_V1.json; do
             test -s "$RUNNER_TEMP/pfo-preview/$f"
           done
       - name: Deploy one existing protected preview target only
         run: |
           set -euo pipefail
-          npx --yes wrangler@4.47.0 pages deploy "$RUNNER_TEMP/pfo-preview" --project-name dirtybirdstest --branch "$PREVIEW_BRANCH" --commit-hash "$SNAPSHOT" --commit-message "PFO 6.43 development inspection only; not release certified"
+          npx --yes wrangler@4.47.0 pages deploy "$RUNNER_TEMP/pfo-preview" --project-name dirtybirdstest --branch "$PREVIEW_BRANCH" --commit-hash "$SNAPSHOT" --commit-message "PFO 6.43 development inspection; corrected build labels and cache versions; not release certified"
       - name: Confirm protected deployment metadata
         run: |
           set -euo pipefail
