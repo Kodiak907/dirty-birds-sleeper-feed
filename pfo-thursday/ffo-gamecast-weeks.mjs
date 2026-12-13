@@ -110,12 +110,13 @@ export function mergeVerifiedWeekScore(previous,weekly,{providerUpdatedAt=null,c
   return {accepted:false,reason:'game_id_mismatch',game:previous};
  const normTeam=x=>({GBP:'GB',GNB:'GB',JAC:'JAX',KAN:'KC',KCC:'KC',
   WAS:'WSH',LA:'LAR'}[String(x||'').toUpperCase()]||String(x||'').toUpperCase());
- if(normTeam(previous.home)!==normTeam(weekly.home)||normTeam(previous.away)!==normTeam(weekly.away))
+ if(!previous.home||!previous.away||!weekly.home||!weekly.away||[previous.home,previous.away,weekly.home,weekly.away].includes('?')||normTeam(previous.home)===normTeam(previous.away)||normTeam(previous.home)!==normTeam(weekly.home)||normTeam(previous.away)!==normTeam(weekly.away))
   return {accepted:false,reason:'game_team_mismatch',game:previous};
- const points=x=>x===null||x===undefined||x===''||typeof x==='object'?null:
+ const points=x=>(typeof x==='number'||typeof x==='string'&&/^\d+$/.test(x.trim()))&&
   Number.isInteger(Number(x))&&Number(x)>=0&&Number(x)<=300?Number(x):null;
  const home=points(weekly.homePoints),away=points(weekly.awayPoints);
  const incomingAt=Number.isFinite(Date.parse(providerUpdatedAt||''))?Date.parse(providerUpdatedAt):null;
+ if(providerUpdatedAt!=null&&incomingAt===null)return {accepted:false,reason:'invalid_provider_update_time',game:previous};
  const previousAt=Number.isFinite(Date.parse(previous.scoreProviderUpdatedAt||''))?
   Date.parse(previous.scoreProviderUpdatedAt):null;
  if(incomingAt!==null&&previousAt!==null&&incomingAt<previousAt)
@@ -123,7 +124,7 @@ export function mergeVerifiedWeekScore(previous,weekly,{providerUpdatedAt=null,c
  const phase=x=>String(x||'').trim().toLowerCase().replace(/[_-]+/g,' ');
  const final=x=>/^(final|finished|complete|completed|closed|game over|postgame|post game|ended|official final)(?:\b|$)/.test(phase(x));
  const prevFinal=final(previous.status),isFinal=final(weekly.status);
- const prevLive=/^(live|in progress|inprogress|started|playing|halftime|overtime|ot)(?:\b|$)/.test(phase(previous.status));
+ const prevLive=/^(live|in progress|inprogress|started|playing|halftime|half time|half|overtime|ot|q[1-4]|quarter [1-4]|[1-4](?:st|nd|rd|th) quarter)(?:\b|$)/.test(phase(previous.status));
  const nextScheduled=/^(scheduled|not started|notstarted|pre game|pregame|unplayed|future|pending)(?:\b|$)/.test(phase(weekly.status));
  if(prevLive&&nextScheduled)return {accepted:false,reason:'live_status_downgrade',game:previous};
  if(prevFinal&&!isFinal)
