@@ -2,7 +2,7 @@ name: PFO 6.43 expanded audit (NO DEPLOY)
 on:
   push:
     branches: [pfo-643-unified-production-upgrade-20261106]
-    paths: ['.github/workflows/pfo-643-full-audit.yml']
+    paths: ['.github/workflows/pfo-643-full-audit.yml','availability_reconciliation.py','test_availability_reconciliation_643.py','pfo-thursday/ffo-pfo-core.js','pfo-thursday/ffo-availability-62.js','pfo-thursday/ffo-pfo-59.js','pfo-thursday/qa-ffo-62.test.mjs']
   workflow_dispatch:
 permissions:
   contents: read
