@@ -81,3 +81,25 @@ test('the roster never labels independent partial gamelog research as certified 
  assert.doesNotMatch(core,/partial FFO model pts · NFL stats verified/);
  assert.match(core,/partial FFL reconstruction · not certified/);
 });
+
+test('actual Roster summary delegates to the strict shared Matchup lineup calculation',()=>{
+ const start=core.indexOf(' const totalRows=(liveRosterSnapshot?.starters||[]).map(String);');
+ const stop=core.indexOf(" const status=$('actualstatus');",start);
+ assert.ok(start>0&&stop>start);
+ const rosterCode=core.slice(start,stop);
+ for(const [submitted,expected] of [[slots().map(x=>x.id),126],[slots().slice(0,9).map(x=>x.id),null],[[...slots().map(x=>x.id),'extra'],null]]){
+  const vm=createContext({positions:person,points:base,liveRosterSnapshot:{starters:submitted},w:10});
+  new Script([
+   'function pfo52Slots(){return '+JSON.stringify(FFL_STARTER_SLOTS)+';}',
+   'function pfo52Info(id){return positions[id]||null;}',
+   'function pfo52Legal(slot,p){const pos=p?.position;return slot==="FLEX"?["RB","WR","TE"].includes(pos):slot===pos;}',
+   'function pfo52Value(team,id){return Object.hasOwn(points,id)?points[id]:null;}',
+   source,rosterCode,'this.result=audit;'
+  ].join('\n')).runInContext(vm,{timeout:1000});
+  assert.equal(vm.result.total,expected);assert.equal(vm.result.required,10);
+ }
+});
+test('negative defense forecasts survive strict ten-slot summation',()=>{
+ const r=evaluate(slots(),{...base,P9:-4});
+ assert.equal(r.complete,true);assert.equal(r.total,122);
+});

@@ -7,7 +7,7 @@
 const POS=new Set(['QB','RB','WR','TE','K','DEF']);
 const norm=x=>String(x||'').toUpperCase().replace('D/ST','DEF').replace('DST','DEF');
 const key=x=>String(x);
-const finite=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0&&x<=200;
+const finite=x=>typeof x==='number'&&Number.isFinite(x);
 const round=x=>Math.round((x+Number.EPSILON)*10)/10;
 const sourceTime=x=>{const t=Date.parse(x||'');return Number.isFinite(t)?t:null};
 const STARTER_SLOTS=new Set(['QB','RB','WR','TE','K','DEF','FLEX','W/R/T','W/R','W/T','R/T','SUPER_FLEX','SUPERFLEX','OP']);
@@ -43,6 +43,7 @@ export function lineupFromFFLResearch(ids=[],slots=[],playerIndex={}){
  if(starters.length===0||starters.length>13)
   return {status:'withheld',reason:'starter_slot_config_unverified',points:null};
  const all=ids.map(key),unknown=[],eligible=[],injuries=[];
+ if(new Set(all).size!==all.length)return {status:'withheld',reason:'duplicate_roster_identity',points:null};
  for(const id of all){
   const p=playerIndex[id];
   if(!p||!POS.has(norm(p.position))){
