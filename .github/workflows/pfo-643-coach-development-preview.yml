@@ -1,0 +1,92 @@
+name: PFO 6.43 Coach development inspection (PRIVATE PREVIEW ONLY)
+on:
+  push:
+    branches: [pfo-643-unified-production-upgrade-20261106]
+    paths: ['.github/workflows/pfo-643-coach-development-preview.yml']
+permissions:
+  contents: read
+concurrency:
+  group: pfo-643-coach-development-preview
+  cancel-in-progress: false
+jobs:
+  private-preview:
+    if: github.ref == 'refs/heads/pfo-643-unified-production-upgrade-20261106'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    environment: pfo-preview
+    env:
+      CLOUDFLARE_ACCOUNT_ID: '5cc05345c4f2bc274e5db46f647b2900'
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_SEND_METRICS: 'false'
+      SNAPSHOT: '3de6d3dcd27d60fc9b44bd58e4ef6025cf2057ff'
+      PREVIEW_BRANCH: 'pfo-598-msf-core-and-mobile-20261029'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '3de6d3dcd27d60fc9b44bd58e4ef6025cf2057ff'
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Require existing private preview protection and nonproduction target
+        run: |
+          set -euo pipefail
+          test -n "$CLOUDFLARE_API_TOKEN"
+          test "$(git rev-parse HEAD)" = "$SNAPSHOT"
+          node --input-type=module <<'NODE'
+          const endpoint='https://api.cloudflare.com/client/v4/accounts/'+process.env.CLOUDFLARE_ACCOUNT_ID+'/pages/projects/dirtybirdstest';
+          const r=await fetch(endpoint,{headers:{authorization:'Bearer '+process.env.CLOUDFLARE_API_TOKEN},redirect:'error',signal:AbortSignal.timeout(12000)});
+          if(!r.ok)throw Error('Existing project metadata not verified: HTTP '+r.status);
+          const j=await r.json(),p=j.result;
+          if(j.success!==true||p?.name!=='dirtybirdstest'||!p.production_branch||p.production_branch===process.env.PREVIEW_BRANCH)throw Error('Nonproduction target not verified');
+          const urls=['https://pfo-598-msf-core-and-mobile.dirtybirdstest.pages.dev','https://4dff1bc0.dirtybirdstest.pages.dev'];
+          for(const url of urls){
+           const r=await fetch(url,{redirect:'manual',signal:AbortSignal.timeout(12000)});
+           const loc=r.headers.get('location')||'';
+           if(![302,303,307,308].includes(r.status)||!/^https:\/\/[a-z0-9-]+\.cloudflareaccess\.com\//i.test(loc))throw Error('Existing preview Access challenge not verified; do not deploy');
+          }
+          console.log('Existing preview target is nonproduction and both prior preview URLs require Cloudflare Access.');
+          NODE
+      - name: Package exact tested application with preview-only ledger routing
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/pfo-preview"
+          find pfo-thursday -maxdepth 1 -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.mjs' -o -name '*.json' \) ! -name 'qa-*' -exec cp {} "$RUNNER_TEMP/pfo-preview/" \;
+          test "$(git hash-object pfo-thursday/FFO_FFL_SCORING_V1.json)" = 0e61cbe05f83419834c5d6619edd5ffbac5b2013
+          cp data/VERIFIED_NFL_ROSTER_ACTIONS.json "$RUNNER_TEMP/pfo-preview/"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])/'pfo-preview'
+          p=root/'ffo-pfo-core.js'
+          s=p.read_text()
+          a="fetch(FEED+file+'?v='+Math.floor(now/ttl),{cache:'no-store',signal:ctrl.signal,credentials:'omit'})"
+          b="fetch((file==='VERIFIED_NFL_ROSTER_ACTIONS.json'?'/':FEED)+file+'?v='+Math.floor(now/ttl),{cache:'no-store',signal:ctrl.signal,credentials:file==='VERIFIED_NFL_ROSTER_ACTIONS.json'?'same-origin':'omit'})"
+          assert s.count(a)==1
+          p.write_text(s.replace(a,b))
+          (root/'PFO_DEVELOPMENT_BUILD.json').write_text('{"version":"6.43-development","source_commit":"'+os.environ['SNAPSHOT']+'","official_release":false}')
+          PY
+          node --check "$RUNNER_TEMP/pfo-preview/ffo-pfo-core.js"
+          for f in index.html _worker.js ffo-projection-authority-643.js ffo-gamecast.js ffo-availability-62.js FFO_FFL_SCORING_V1.json; do
+            test -s "$RUNNER_TEMP/pfo-preview/$f"
+          done
+      - name: Deploy one existing protected preview target only
+        run: |
+          set -euo pipefail
+          npx --yes wrangler@4.47.0 pages deploy "$RUNNER_TEMP/pfo-preview" --project-name dirtybirdstest --branch "$PREVIEW_BRANCH" --commit-hash "$SNAPSHOT" --commit-message "PFO 6.43 development inspection only; not release certified"
+      - name: Confirm protected deployment metadata
+        run: |
+          set -euo pipefail
+          node --input-type=module <<'NODE'
+          import {appendFileSync} from 'node:fs';
+          const endpoint='https://api.cloudflare.com/client/v4/accounts/'+process.env.CLOUDFLARE_ACCOUNT_ID+'/pages/projects/dirtybirdstest/deployments';
+          const r=await fetch(endpoint,{headers:{authorization:'Bearer '+process.env.CLOUDFLARE_API_TOKEN},redirect:'error',signal:AbortSignal.timeout(12000)});
+          if(!r.ok)throw Error('Deployment metadata unavailable');
+          const j=await r.json();
+          const d=j.result?.find(x=>x.environment==='preview'&&x.deployment_trigger?.metadata?.commit_hash===process.env.SNAPSHOT&&x.deployment_trigger?.metadata?.branch===process.env.PREVIEW_BRANCH);
+          if(!d||!/^https:\/\/[a-z0-9-]+\.dirtybirdstest\.pages\.dev$/i.test(d.url||''))throw Error('Exact development deployment not verified');
+          const check=await fetch(d.url,{redirect:'manual',signal:AbortSignal.timeout(12000)});
+          if(![302,303,307,308].includes(check.status)||!/^https:\/\/[a-z0-9-]+\.cloudflareaccess\.com\//i.test(check.headers.get('location')||''))throw Error('New deployment Access challenge not verified; do not distribute URL');
+          const line='PFO_643_PRIVATE_DEVELOPMENT_URL='+d.url+' source='+process.env.SNAPSHOT;
+          console.log(line);appendFileSync(process.env.GITHUB_STEP_SUMMARY,line+'\n');
+          NODE
