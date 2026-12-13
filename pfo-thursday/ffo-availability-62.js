@@ -14,16 +14,26 @@
  const https=x=>/^https:\/\/[a-z0-9.-]+\//i.test(String(x||''));
  const reserve=x=>/\bIR\b|\bPUP\b|\bNFI\b|INJURED[ _-]?RESERVE|SEASON[ _-]?ENDING|OUT[ _-]?FOR[ _-]?SEASON|EXPECTED[ _-]?IR/i.test(String(x||''));
  const kind=x=>String(x?.action_code||x?.type||'').toUpperCase().replace(/[\s-]+/g,'_');
- let verifiedLedger=null;
+ let verifiedLedger=null,ledgerFingerprint='',ledgerRevision=0;
  function setVerifiedLedger(ledger){
-  if(ledger?.schema==='FFO_OFFICIAL_NFL_ROSTER_ACTIONS_V1'&&Array.isArray(ledger.actions))verifiedLedger=ledger;
+  if(ledger?.schema!=='FFO_OFFICIAL_NFL_ROSTER_ACTIONS_V1'||!Array.isArray(ledger.actions))return false;
+  const review=when(ledger.evidence_reviewed_at_utc);
+  if(review===null||review>Date.now()||ledger.actions.some(a=>!a||typeof a!=='object'))return false;
+  const previousReview=when(verifiedLedger?.evidence_reviewed_at_utc);
+  if(previousReview!==null&&review<previousReview)return false;
+  const fingerprint=JSON.stringify([review,ledger.actions.map(a=>JSON.stringify([
+   a.sleeper_player_id,a.player_name,a.team,a.action_code,a.published_at_utc,a.source_kind,a.source_url
+  ])).sort()]);
+  if(fingerprint===ledgerFingerprint)return true;
+  verifiedLedger={evidence_reviewed_at_utc:ledger.evidence_reviewed_at_utc,actions:ledger.actions.map(a=>({...a}))};
+  ledgerFingerprint=fingerprint;ledgerRevision++;return true;
  }
  function verifiedReserveEvidence(player={},now=Date.now()){
   const id=String(player.id||player.player_id||''),team=String(player.team||'').toUpperCase(),name=String(player.name||'').toLowerCase();
   const rows=(verifiedLedger?.actions||[]).filter(a=>String(a.sleeper_player_id)===id&&String(a.player_name||'').toLowerCase()===name&&String(a.team||'').toUpperCase()===team&&team==='DEN'&&a.source_kind==='nfl_team_official_release'&&/^https:\/\/www\.denverbroncos\.com\/news\//.test(a.source_url||'')&&/^(ACTIVATED_FROM_(IR|PUP|NFI)|RETURNED_TO_ACTIVE_ROSTER|PLACED_ON_(IR|PUP|NFI))$/.test(a.action_code||'')&&when(a.published_at_utc)!==null&&when(a.published_at_utc)<=now);
   rows.sort((a,b)=>when(b.published_at_utc)-when(a.published_at_utc));
   const action=rows[0]||null,raw=String(player.injury_status||player.sleeper_injury_status||'').toUpperCase(),status=String(player.status||'').toUpperCase(),at=when(player.injury_status_updated_at||player.status_updated_at);
-  const matching=!!action&&(/^(IR|PUP|NFI)$/.test(raw)?['ACTIVATED_FROM_'+raw,'RETURNED_TO_ACTIVE_ROSTER'].includes(action.action_code):!raw&&status==='INACTIVE'&&/^ACTIVATED_FROM_|^RETURNED_TO_ACTIVE_ROSTER$/.test(action.action_code));
+  const matching=!!action&&!/^(SUS|SUSPENDED|RETIRED|DECEASED)$/.test(status)&&(/^(IR|PUP|NFI)$/.test(raw)?['ACTIVATED_FROM_'+raw,'RETURNED_TO_ACTIVE_ROSTER'].includes(action.action_code):!raw&&status==='INACTIVE'&&/^ACTIVATED_FROM_|^RETURNED_TO_ACTIVE_ROSTER$/.test(action.action_code));
   const superseded=matching&&(at===null||at<=when(action.published_at_utc));
   return {action,superseded,gameDayActiveVerified:false};
  }
@@ -72,8 +82,9 @@
   const release=(activated&&!newerTag&&!hardGameTag&&(action===verified?proof.superseded:matchingLegacyReturn))||windowOpen;
   const blocked=(reserve(metadataStatus)||!!flag||movedToReserve)&&!release;
   const sourceAction=(movedToReserve||activated||clubWindow)&&action;
-  return {standardEligible:!blocked,irTabEligible:blocked,
-   status:blocked?'reserve_only':windowOpen?'practice_window':'standard',
+  return {standardEligible:!blocked&&!hardGameTag,irTabEligible:blocked,
+   status:blocked?'reserve_only':hardGameTag?'game_status_warning':windowOpen?'practice_window':'standard',
+   gameStatusWarning:hardGameTag,
    practiceWindowOpen:windowOpen,metadataConflict:proof.superseded,gameDayActiveVerified:false,
    source:sourceAction?String(action.source||'Official team report'):flag?.source||null,
    sourceUrl:sourceAction?action.source_url:flag?.source_url||null,
@@ -83,5 +94,5 @@
     activated?'Dated club activation (not game-day clearance)':'No current long-term reserve evidence in supplied sources',
    metadataStatus:metadataStatus||null};
  }
- window.ffoAvailability62=Object.freeze({classify,sourceFlags,setVerifiedLedger,verifiedReserveEvidence});
+ window.ffoAvailability62=Object.freeze({classify,sourceFlags,setVerifiedLedger,verifiedReserveEvidence,ledgerVersion:()=>ledgerRevision});
 })();
