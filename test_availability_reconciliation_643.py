@@ -54,7 +54,9 @@ class AvailabilityReconciliationTests(unittest.TestCase):
       {"source_url":"https://www.denverbroncos.com.evil.test/news/claim"},
       {"source_url":"http://www.denverbroncos.com/news/claim"}
     ]:
-      s={"schema":ACTIONS["schema"],"actions":[action("13345","Jonah Coleman","2026-10-24T20:32:00Z",**edit)]}
+      candidate=action("13345","Jonah Coleman","2026-10-24T20:32:00Z")
+      candidate.update(edit)
+      s={"schema":ACTIONS["schema"],"actions":[candidate]}
       self.assertFalse(vetted_actions("13345",COLEMAN,s,now=NOW),str(edit))
  def test_fantasy_reserve_is_separate_from_nfl_roster_status(self):
     r=reconcile("13345",COLEMAN,ACTIONS,current_week=14,
