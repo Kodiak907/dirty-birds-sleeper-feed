@@ -5,6 +5,7 @@
 (()=>{'use strict';
  const auditTitle='PFO 6.27 · kicker scoring-play and data-quality audit';
  const defense=new Map(),pending=new Map(),failures=new Map(),seen=new Map();
+ let defenseRevision=0;
  const playerPending=new Map(),playerFailures=new Map(),playerSeen=new Map(),playerRecovered=new Set();
  const recoveryStatus=new Map();
  const canonical=x=>typeof gm47CanonicalTeam==='function'?gm47CanonicalTeam(x):String(x||'').toUpperCase();
@@ -242,8 +243,8 @@
     }
     if(!Number.isInteger(data.games_observed)||data.games_observed<2)
      throw Error('insufficient_finished_team_games');
-    defense.set(team,data);failures.delete(team);seen.set(team,Date.now());redraw();return data;
-   }catch(error){failures.set(team,String(error?.message||error));seen.set(team,Date.now());redraw();return null}
+    defense.set(team,data);defenseRevision++;failures.delete(team);seen.set(team,Date.now());redraw();return data;
+   }catch(error){defenseRevision++;failures.set(team,String(error?.message||error));seen.set(team,Date.now());redraw();return null}
    finally{pending.delete(team)}
   })();
   pending.set(team,job);return job;
@@ -380,7 +381,7 @@
   document.getElementById('ffo69-retry-stats')?.addEventListener('click',()=>setTimeout(refresh,200));
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
- window.ffoPfo616={refresh,load,status:team=>defense.get(canonical(team))||null,
+ window.ffoPfo616={refresh,load,revision:()=>defenseRevision,status:team=>defense.get(canonical(team))||null,
   diagnostics:()=>({teams:[...defense.keys()],pending:[...pending.keys()],failures:[...failures],recovery_status:[...recoveryStatus],
    players_recovered:[...playerRecovered],players_pending:[...playerPending.keys()],player_failures:[...playerFailures],
    source:'licensed MSF, never Sleeper projections'})};

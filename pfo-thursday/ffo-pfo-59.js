@@ -7,6 +7,7 @@
  const posList=['ALL','QB','RB','WR','TE','K','DEF'];
  let statRequested=false, broadCatalogPending=null,broadCatalogLoaded=false;
  let leagueLeadersCache=null,leagueLeadersIndexed=null,leagueLeadersNames=null;
+ let scoredGeneration=null,tradeGeneration=null;
  // Keep expensive per-player model lookups out of every Trade repaint.
  const tradeEstimateCache=new Map();let tradeEstimateSource=null,tradeEstimateNames=null;
  const state={market:'trade',manager:'1',waiverManager:'1',tradeGive:[],tradeTake:[],position:'ALL',waiverView:'available',search:'',snap:null,names:null,scout:null,ideas:null,actions:null,schedule:new Map(),loading:false,advisoryAt:0,history:null,historyLoading:null,scheduleAt:0,waiverLoaded:false,tradeLoaded:false,playerPoolCache:null,playerPoolRefs:null,scoredCache:null,scoredRef:null,scoredAt:0};
@@ -110,10 +111,11 @@
  }
  function scoredPool(){
   const pool=entryPool(),ind=typeof pfo50Indexed==='undefined'?null:pfo50Indexed;
-  if(state.scoredCache&&state.scoredRef===ind&&Date.now()-state.scoredAt<90000&&state.scoredCache.length===pool.length)return state.scoredCache;
+  const generation=window.ffoProjection643?.generation?.()??null;
+  if(generation!==null&&scoredGeneration===generation&&state.scoredCache&&state.scoredRef===ind&&Date.now()-state.scoredAt<90000&&state.scoredCache.length===pool.length)return state.scoredCache;
   // Calculate forward-model outputs ONCE per source refresh; never inside sort callbacks.
   state.scoredCache=pool.map(p=>{const x=scoreInfo(p);return {...p,modelPPG:x.project,seasonTotals:x.season}});
-  state.scoredRef=ind;state.scoredAt=Date.now();
+  state.scoredRef=ind;state.scoredAt=Date.now();scoredGeneration=generation;
   return state.scoredCache;
  }
  // Leaders is league-wide NFL production, NOT a rebranded list of unrostered players.
@@ -272,7 +274,8 @@
   if(!roster)return '<p class="pfo59-foot">Roster source unavailable. No players were invented.</p>';
   const selected=side==='give'?state.tradeGive:state.tradeTake;
   const source=typeof pfo50Indexed==='undefined'?null:pfo50Indexed;
-  if(tradeEstimateSource!==source||tradeEstimateNames!==state.names){tradeEstimateCache.clear();tradeEstimateSource=source;tradeEstimateNames=state.names;}
+  const generation=window.ffoProjection643?.generation?.()??null;
+  if(generation===null||tradeGeneration!==generation||tradeEstimateSource!==source||tradeEstimateNames!==state.names){tradeEstimateCache.clear();tradeEstimateSource=source;tradeEstimateNames=state.names;tradeGeneration=generation;}
   const players=(roster.players||[]).map(id=>{
    const p=state.names?.[String(id)];let x=null;
    if(p){const key=String(id);if(!tradeEstimateCache.has(key))tradeEstimateCache.set(key,scoreInfo({id:key,name:p.name,team:p.team}));
@@ -624,7 +627,8 @@
    rosters:state.snap?.rosters||[],names:state.names||{},
    ownerRosterId:'1',waiverRosterId:state.waiverManager,excludedRosterIds:['3'],
    snapshotAt:state.snap?.fetched_at_utc||null,
-   modelVersion:String(typeof pfo50Indexed!=='undefined'&&pfo50Indexed?.source_date||'unknown'),
+   modelVersion:window.ffoProjection643?.version||'unknown',
+   projectionGeneration:window.ffoProjection643?.generation?.()??null,
    slots:state.snap?.league?.roster_positions||[],
    rulesReady:window.ffoPfo597?.hasFrozenRules?.()===true,
    availability:(id,p)=>availabilityFor(id,p),

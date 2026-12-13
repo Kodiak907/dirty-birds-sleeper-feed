@@ -145,7 +145,9 @@
  const sourceForecast=id=>{
   const index=typeof pfo50Indexed==='undefined'?null:pfo50Indexed;
   if(index!==estimateIndexRef){estimateIndexRef=index;estimateCache.clear();}
-  const key=String(id);
+  const identity=typeof pfo52Info==='function'?pfo52Info(id):null;
+  if(!identity?.name||!identity?.team||!frozenFFLRules)return null;
+  const key=JSON.stringify([String(id),identity.name,identity.team,identity.position||'']);
   if(estimateCache.has(key))return estimateCache.get(key);
   const evaluate=()=>{
   if(typeof pfo50Indexed==='undefined'||!pfo50Indexed?.size||typeof pfo50Score!=='function')return null;
@@ -183,7 +185,7 @@
   if(played>=2)return quality(row.forecast||row.season_totals||null,seasonMean,'FFO independent NFL-season stats / verified games played · low-confidence average');
   return null;
   };
-  const computed=evaluate();estimateCache.set(key,computed);return computed;
+  const computed=evaluate();if(computed!==null)estimateCache.set(key,computed);return computed;
  };
  // A single independently scored forecast feeds Team HQ, weekly matchup, trade
  // analysis and playoff calendar. It replaces a null-only native forecast, not NFL facts.

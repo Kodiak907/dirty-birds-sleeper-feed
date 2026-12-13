@@ -1476,7 +1476,7 @@ function pfo50Score(stats){const s=pfo49ScoreFromStats(stats);return s&&Number.i
 function pfo50Estimate(id){const row=pfo50StatsFor(id);return row?.forecast?pfo50Score(row.forecast):null;}
 function pfo50StatTile(label,val){return '<div><b>'+e(val==null?'—':val)+'</b><span>'+e(label)+'</span></div>';}
 function pfo50StatsStrip(id){const row=pfo50StatsFor(id),p=pfo49Info(id);if(!row)return '<div class="pfo50-evidence warning"><b>Independent player statistics pending.</b> '+e(pfo50IndependentError||'We are checking a separate published NFL player-stat feed. Official Sleeper scoring and GameCast availability are independently tracked.')+' <button type="button" class="button" id="pfo57-retry-stats">Retry NFL statistics</button></div>';
- const weekly=row.latest||{},project=pfo50Estimate(id);const w=Number(weekly.week);const league=pfo49Observed(id)?.[w];const actual=league?.points??(w?pfo50Score(weekly):null);
+ const weekly=row.latest||{},project=typeof pfo52Points==='function'?pfo52Points(id,pfo52Cur())?.points??null:null;const w=Number(weekly.week);const league=pfo49Observed(id)?.[w];const actual=league?.points??(w?pfo50Score(weekly):null);
  const hist=league?'Actual FFL':'Reconstructed FFL*';
  const key=p.position||row.position;
  let fields=[['Latest NFL game '+(w?'W'+w:'unavailable'),w?pfo49Num(actual,1):'—'],['Next-game model*',pfo49Num(project,1)]];
