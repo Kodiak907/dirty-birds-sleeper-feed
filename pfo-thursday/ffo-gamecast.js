@@ -264,19 +264,14 @@
    const r=model.resolvePlayer(s.player,s.playerRows);s.playerMatch=r.status;s.msfPlayer=r.player;
  }
  function fmt(x){return x===null||x===undefined?'—':Number.isFinite(Number(x))?Number(x).toLocaleString(undefined,{maximumFractionDigits:2}):String(x)}
- function gameLivePlayer(){if(!s.liveBox||!s.player)return null;
-   const data=s.liveBox.data||{};
-   const groups=[data.playerStats,data.boxscore?.playerStats,data.boxscore?.playerStatsTotals,data.gameboxscore?.playerStats,data.gameboxscore?.playerStatsTotals,data.playerStatsTotals,data.boxscore?.players];
-   for(const list of groups){const rows=model.playerRows({playerStats:Array.isArray(list)?list:[]});const match=model.resolvePlayer(s.player,rows);if(match.player)return match.player;}
-   return null;
- }
+ function gameLivePlayer(){return model.selectedGamePlayer(s.liveBox,s.games.find(g=>g.id===s.game),s.player);}
  function getRules(){return s.ownedRules}
  async function loadFfoRules(){
   if(s.ownedRules)return s.ownedRules;
   const r=await fetch('/FFO_FFL_SCORING_V1.json',{credentials:'same-origin',cache:'no-store'});
   if(!r.ok)throw Error('FFO scoring definition HTTP '+r.status);
   const x=await r.json();
-  if(x?.schema!=='FFO_SCORING_RULES_V1'||x.league!=='FFL'||x.season!==2026||!x.scoring||Object.keys(x.scoring).length<100)
+  if(x?.schema!=='FFO_SCORING_RULES_V1'||x.league!=='FFL'||x.season!==2026||x.version!=='2026-11-05-ffl-screen-recording-verified-v4'||!x.scoring||Object.keys(x.scoring).length<100)
    throw Error('FFO scoring file integrity check failed');
   s.ownedRules=x.scoring;s.rulesVersion=x.version;s.rulesError=null;
   return s.ownedRules;
@@ -311,7 +306,7 @@
   // weekly model cannot independently certify the selected player's value.
   const week=typeof pfo52Cur==='function'?pfo52Cur():Number(window.dbNflWeek||0);
   const weeklyModel=typeof pfo52Points==='function'&&week>0?pfo52Points(pfoPlayerId(),week):null;
-  const forecastScore=typeof pfo52Points==='function'?weeklyModel?.points:proj?.points;
+  const forecastScore=weeklyModel?.points??null;
   const livePoints=scoring?.points!=null?fmt(scoring.points)+'*':'—',
    projPoints=typeof forecastScore==='number'&&Number.isFinite(forecastScore)?fmt(forecastScore)+'*':'—';
   const matchNote=hasProviderSeason?'MySportsFeeds seasonal NFL statistics; verified game-level splits may be missing.':
@@ -320,12 +315,12 @@
  'Season totals unavailable. Check the provider connection.';
   const official=inj?.official?.official?String(inj.official.official.game_status||'Official designation present'):'No verified current official designation linked. Absence of report is not clearance.';
   const html=`<div class="ffo-gc-intro"><div><span class="ffo-gc-pill">GAMECAST · ${s.enabled?'PROVIDER CONNECTED':'NOT LIVE VERIFIED'}</span><h3>${safe(p.name)}</h3><p>${safe(p.position||'')} · ${safe(p.team||'Team unverified')}</p></div><button type="button" class="button" data-ffo-player-refresh="1">↻</button></div>
-  <div class="ffo-gc-statgrid"><div><b>${livePoints}</b><span>FFO MSF score*</span></div><div><b>${projPoints}</b><span>FFO forecast research</span></div>${seasonTags.slice(0,4).join('')||'<div><b>—</b><span>Season stats pending</span></div>'}</div>
+  <div class="ffo-gc-statgrid"><div><b>${livePoints}</b><span>MSF game subtotal*</span></div><div><b>${projPoints}</b><span>Week ${safe(week||'—')} FFL forecast*</span></div>${seasonTags.slice(0,4).join('')||'<div><b>—</b><span>Season stats pending</span></div>'}</div>
   <p class="ffo-gc-note">${safe(matchNote)}</p>
   <div class="ffo-gc-section"><h3>Current game player stats</h3><div class="ffo-gc-rawstats">${liveTags.length?liveTags.join(''):'<div>Game-specific player box score not verified yet.</div>'}</div></div>
   <div class="ffo-gc-section"><h3>Most recent published NFL game</h3><div class="ffo-gc-rawstats">${latestTags.length?latestTags.join(''):'<div>Independent game statistics not yet loaded.</div>'}</div></div>
    <div class="ffo-gc-section"><h3>2026 NFL season totals</h3><div class="ffo-gc-rawstats">${seasonTags.length?seasonTags.join(''):'<div>Awaiting verifiable published player season totals.</div>'}</div></div>
-  <div class="ffo-gc-evidence"><b>FFL scoring audit</b><p class="ffo-gc-note">${rules?'FFO-owned 2026 FFL rules '+safe(s.rulesVersion||'v1')+'; stats from MySportsFeeds.':'FFO own scoring rules not loaded: '+safe(s.rulesError||'pending')+'.'} ${scoring?.points!=null?'Reconstructed '+fmt(scoring.points)+' from '+scoring.covered.length+' stat categories.':'No certified player box-score reconstruction.'} ${scoring&&!scoring.complete?'Missing / unverified scoring categories: '+safe(scoring.missing.slice(0,10).join(', '))+'.':''} ${proj&&!proj.complete?'Projection uses incomplete stat categories and must NOT overwrite trade/waiver valuation.':''}</p><p class="ffo-gc-note">Official injury cross-check: ${safe(official)} <a href="https://www.nfl.com/injuries/" target="_blank" rel="noopener noreferrer">Official NFL injuries</a></p></div>
+  <div class="ffo-gc-evidence"><b>FFL scoring audit</b><p class="ffo-gc-note">${rules?'FFO-owned 2026 FFL rules '+safe(s.rulesVersion||'v1')+'; stats from MySportsFeeds.':'FFO own scoring rules not loaded: '+safe(s.rulesError||'pending')+'.'} ${scoring?.points!=null?'Reconstructed '+fmt(scoring.points)+' from '+scoring.covered.length+' stat categories.':'No certified player box-score reconstruction.'} ${scoring&&!scoring.complete?'Missing / unverified scoring categories: '+safe(scoring.missing.slice(0,10).join(', '))+'.':''} ${weeklyModel?.partial?'Shared PFO weekly forecast is provisional; missing evidence stays unknown.':''}</p><p class="ffo-gc-note">Official injury cross-check: ${safe(official)} <a href="https://www.nfl.com/injuries/" target="_blank" rel="noopener noreferrer">Official NFL injuries</a></p></div>
   <p class="ffo-gc-note">* Game points and projections are experimental when category coverage is incomplete. FFO game fantasy scoring is independent of Sleeper; incomplete MSF stat/event coverage is explicitly provisional. Sleeper comparison is a validation check only. Latest source check: ${safe(s.latestCheck||'not connected')}. No 15–20-second SLA proven.</p>
   <div class="ffo-gc-actionrow"><button type="button" data-ffo-goto="1">Full GameCast</button><button type="button" data-ffo-player-refresh="1">Refresh player feeds</button></div>${id==='ffo-gc-profile-embed'?'<details open><summary style="font-weight:800;font-size:12px;color:#f2c67c;margin:10px 0">Game field · player-linked plays</summary><div id="ffo-gc-player-field"></div></details>':''}`;
   el.innerHTML=html;
