@@ -1269,15 +1269,16 @@
     }
     if(!acceptedPlay)consecutivePlayFailures=Math.min(3,consecutivePlayFailures+1);
     if(bs.status==='fulfilled'&&bs.value&&!bs.value.notModified){
-      const body=bs.value.data?.gameboxscore||bs.value.data?.gameBoxscore||bs.value.data?.boxscore||bs.value.data||{};
-      const gameInfo=body.game||body.schedule||{};
-      const responseId=String(gameInfo.id??gameInfo.gameId??body.gameId??'');
-      if(responseId&&responseId!==selectedGameId){evidenceErrors.push('Box score game identity mismatch');}
-      else {
+      const fixture=s.games.find(g=>g.id===selectedGameId);
+      const identity=model.boxGameIdentity(bs.value,fixture);
       const priorAt=Date.parse(s.liveBox?.provider_updated_at||''),incomingAt=Date.parse(bs.value.provider_updated_at||'');
-      if(!Number.isFinite(priorAt)||(Number.isFinite(incomingAt)&&incomingAt>=priorAt))s.liveBox=bs.value;
+      if(!identity.accepted){evidenceErrors.push(identity.reason);}
+      else if(bs.value.provider_updated_at!=null&&!Number.isFinite(incomingAt)){evidenceErrors.push('Invalid boxscore provider timestamp');}
+      else if(Number.isFinite(priorAt)&&(!Number.isFinite(incomingAt)||incomingAt<priorAt)){evidenceErrors.push('Older or undated boxscore; retaining previous evidence');}
+      else {
+      s.liveBox=bs.value;
       s.latestCheck=bs.value.checked_at||s.latestCheck;
-      if(bs.value.provider_updated_at&&Number.isFinite(Date.parse(bs.value.provider_updated_at)))lastProviderUpdateAt=Math.max(lastProviderUpdateAt,Date.parse(bs.value.provider_updated_at));
+      if(Number.isFinite(incomingAt))lastProviderUpdateAt=Math.max(lastProviderUpdateAt,incomingAt);
       const idx=s.games.findIndex(g=>g.id===s.game);
       if(idx>=0){
        const previous=s.games[idx],parsed=model.gameScoreUpdate({...previous,homePoints:null,awayPoints:null,scoreSource:null},bs.value);
@@ -1285,6 +1286,7 @@
         providerUpdatedAt:bs.value.provider_updated_at||null,checkedAt:bs.value.checked_at||null,
         source:'MySportsFeeds game boxscore'});
        if(merged.accepted){s.games[idx]=merged.game;verifiedGameScores.set(merged.game.id,merged.game);lastScorePollAt=Date.now();}
+       else evidenceErrors.push('Boxscore totals withheld: '+merged.reason);
        if(model.gamePhase(s.games[idx].status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
        drawGames();
       }
