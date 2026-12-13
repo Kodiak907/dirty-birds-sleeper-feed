@@ -69,6 +69,13 @@
   return {counts,targets,priority,rank,weakness,historical,starterPPG,injuryRisk,unknown,known:!!r};
  }
  function ownership(){const s=new Set();for(const r of state.snap?.rosters||[])for(const id of r.players||[])s.add(String(id));return s}
+ // Retain inactive metadata for reconciliation, not as proof of eligibility.
+ // The live ownership check and shared availability classifier run afterward.
+ function waiverDirectoryRecord(p){
+  const position=String(p?.position||'').toUpperCase().replace('D/ST','DEF');
+  if(!p?.name||!p.team||!posList.includes(position)||/^(retired|deceased|suspended)$/i.test(String(p.status||'')))return null;
+  return {...p,position,injury_status:p.injury_status??null,status:p.status??null};
+ }
  async function broadenWaiverDirectory(){
   if(broadCatalogLoaded||broadCatalogPending)return broadCatalogPending;
   broadCatalogPending=(async()=>{
@@ -77,10 +84,8 @@
     if(!meta||Object.keys(meta).length<500)throw Error('Broader waiver metadata not published');
     const relevant={};
     for(const [id,p] of Object.entries(meta)){
-     const position=String(p?.position||'').toUpperCase().replace('D/ST','DEF');
-     if(!p?.name||!p.team||!posList.includes(position)||!p.active)continue;
-     if(/^(retired|inactive|deceased|suspended)$/i.test(String(p.status||'')))continue;
-     relevant[id]={name:p.name,team:p.team,position,injury_status:p.injury_status||null,status:p.status||null};
+     const record=waiverDirectoryRecord(p);
+     if(record)relevant[id]=record;
     }
     state.names={...relevant,...(state.names||{})};
     state.playerPoolCache=null;state.scoredCache=null;broadCatalogLoaded=true;
@@ -148,11 +153,17 @@
  function availabilityFor(id,player={}){
   const key=String(id||player.id||player.player_id||'');
   const base=state.names?.[key]||{},meta=window.ffoWaiverMeta597?.[key]||{};
-  const info={...base,...meta,...player,id:key,
-   injury_status:player.injury_status||meta.injury_status||base.injury_status||null,
-   status:player.status||meta.status||base.status||null};
-  return window.ffoAvailability62?.classify?.(info,state.actions?.records||[])||{
-   status:'standard',standardEligible:true,irTabEligible:false,practiceWindowOpen:false};
+  // The bundled metadata is historical. Prefer explicitly present current
+  // catalog fields, including null; do not resurrect an old IR tag with ||.
+  const info={...meta,...base,...player,id:key};
+  const assessment=window.ffoAvailability62?.classify?.(info,state.actions?.records||[]);
+  if(!assessment)return {status:'unverified',standardEligible:false,irTabEligible:false,practiceWindowOpen:false};
+  const inactive=/^inactive$/i.test(String(info.status||''))||info.active===false;
+  const returned=window.ffoAvailability62?.verifiedReserveEvidence?.(info)?.superseded===true;
+  const unresolved=inactive&&!returned&&!assessment.practiceWindowOpen&&!assessment.irTabEligible;
+  const terminal=/^(retired|deceased|suspended)$/i.test(String(info.status||''));
+  if(unresolved||terminal)return {...assessment,standardEligible:false,irTabEligible:false,status:'unverified_unavailable'};
+  return assessment;
  }
  function leaderBoardView(){
   const all=seasonLeaders();
@@ -225,11 +236,11 @@
     if(current===null||next===null||!Number.isFinite(next)||next-current<threshold)return false;
    }
    const pos=state.position;
-   const meta={...(state.names?.[p.id]||{}),...(window.ffoWaiverMeta597?.[p.id]||{})};
+   const meta={...(window.ffoWaiverMeta597?.[p.id]||{}),...(state.names?.[p.id]||{})};
    const availability=availabilityFor(p.id,{...meta,name:p.name,position:p.position});
    const ir=availability.irTabEligible;
    // Practice-window activations return to the standard position boards.
-   if(state.position==='IR'?!ir:ir)return false;
+   if(state.position==='IR'?!ir:!availability.standardEligible)return false;
    const years=meta.years_exp!=null?Number(meta.years_exp):null;
    const veteran=years!=null&&Number.isFinite(years)&&years>=1&&years<30;
    const matches=pos==='ALL'||pos===p.position||(pos==='FLEX'&&['RB','WR','TE'].includes(p.position))||(pos==='ROOKIES'&&years===0)||(pos==='VETS'&&veteran)||(pos==='IR'&&ir);
@@ -341,7 +352,7 @@
   try{
    const picks=await Promise.allSettled([fetchReport('fast_latest.json'),fetchReport('player_names.json'),fetchReport('AUTOMATED_WAIVER_SCOUTING.json'),fetchReport('TRADE_IDEAS.json'),fetchReport('NFL_ROSTER_ACTIONS.json'),fetchReport('VERIFIED_NFL_ROSTER_ACTIONS.json')]);
    if(picks[0].status==='fulfilled')state.snap=picks[0].value;
-   if(picks[1].status==='fulfilled')state.names=picks[1].value;
+   if(picks[1].status==='fulfilled'){state.names=picks[1].value;broadCatalogLoaded=false;}
    if(picks[2].status==='fulfilled')state.scout=picks[2].value;
    if(picks[3].status==='fulfilled')state.ideas=picks[3].value;
    if(picks[4].status==='fulfilled')state.actions=picks[4].value;
@@ -632,7 +643,7 @@
    slots:state.snap?.league?.roster_positions||[],
    rulesReady:window.ffoPfo597?.hasFrozenRules?.()===true,
    availability:(id,p)=>availabilityFor(id,p),
-   actionsVersion:state.actions?.reviewed_at_utc||null,
+   actionsVersion:JSON.stringify([state.actions?.reviewed_at_utc||null,window.ffoAvailability62?.ledgerVersion?.()??null]),
    partners:(state.snap?.rosters||[]).filter(r=>String(r.roster_id)!=='1'&&
     String(r.roster_id)!=='3').map(r=>({id:String(r.roster_id),name:teamName(r.roster_id)})),
    unrostered:includeWaivers?scoredPool():[],
