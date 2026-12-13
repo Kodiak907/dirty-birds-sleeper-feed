@@ -336,12 +336,13 @@
   if(!force&&state.advisoryAt&&Date.now()-state.advisoryAt<60000&&state.snap&&state.names){managerOptions();renderSelectedMarket();return;}
   state.loading=true;
   try{
-   const picks=await Promise.allSettled([fetchReport('fast_latest.json'),fetchReport('player_names.json'),fetchReport('AUTOMATED_WAIVER_SCOUTING.json'),fetchReport('TRADE_IDEAS.json'),fetchReport('NFL_ROSTER_ACTIONS.json')]);
+   const picks=await Promise.allSettled([fetchReport('fast_latest.json'),fetchReport('player_names.json'),fetchReport('AUTOMATED_WAIVER_SCOUTING.json'),fetchReport('TRADE_IDEAS.json'),fetchReport('NFL_ROSTER_ACTIONS.json'),fetchReport('VERIFIED_NFL_ROSTER_ACTIONS.json')]);
    if(picks[0].status==='fulfilled')state.snap=picks[0].value;
    if(picks[1].status==='fulfilled')state.names=picks[1].value;
    if(picks[2].status==='fulfilled')state.scout=picks[2].value;
    if(picks[3].status==='fulfilled')state.ideas=picks[3].value;
    if(picks[4].status==='fulfilled')state.actions=picks[4].value;
+   if(picks[5].status==='fulfilled')window.ffoAvailability62?.setVerifiedLedger?.(picks[5].value);
    if(state.snap&&!state.snap.rosters?.some(r=>String(r.roster_id)===state.manager))state.manager='1';
    if(state.snap&&!state.snap.rosters?.some(r=>String(r.roster_id)===state.waiverManager))state.waiverManager='1';
    if(state.snap&&state.names)state.advisoryAt=Date.now();
