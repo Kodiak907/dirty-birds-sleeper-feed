@@ -32,3 +32,57 @@ test('actual GameCast uses only weekly PFO authority for forecast and frozen rul
  assert.match(source,/model\.selectedGamePlayer\(s\.liveBox/);
  assert.match(source,/MSF game subtotal/);
 });
+
+test('boxscore rejects missing or contradictory fixture IDs and teams without inventing a score pair',async()=>{
+ const {boxGameIdentity,gameScoreUpdate}=await import('./ffo-gamecast-model.mjs');
+ const game={id:'G1',home:'GB',away:'CHI',homePoints:21,awayPoints:10,status:'LIVE'};
+ const box=(info,scoring={homeScoreTotal:14,awayScoreTotal:10},extra={})=>({data:{gameboxscore:{game:info,scoring}},...extra});
+ const good={id:'G1',homeTeam:{abbreviation:'GBP'},awayTeam:{abbreviation:'CHI'},playedStatus:'LIVE'};
+ assert.equal(boxGameIdentity(box(good),game).teamPairVerified,true);
+ assert.equal(boxGameIdentity(box({id:'G1'}),game).teamPairVerified,false);
+ assert.equal(gameScoreUpdate(game,box(good)).homePoints,14);
+ for(const response of [box({}),box({...good,id:'G2'}),box({...good,awayTeam:{abbreviation:'DET'}}),box(good,undefined,{game_id:'G2'})]){
+  assert.equal(boxGameIdentity(response,game).accepted,false);
+  const result=gameScoreUpdate(game,response);
+  assert.equal(result.homePoints,null);assert.equal(result.awayPoints,null);
+ }
+ for(const invalid of [true,false,' ',{},[],14.5,-1,301,'14.5']){
+  const result=gameScoreUpdate(game,box(good,{homeScoreTotal:invalid,awayScoreTotal:10}));
+  assert.equal(result.homePoints,null);assert.equal(result.scoreSource,null);
+ }
+ const partial=gameScoreUpdate(game,box(good,{homeScoreTotal:14}));
+ assert.equal(partial.homePoints,14);assert.equal(partial.awayPoints,null);assert.equal(partial.scoreSource,null);
+ assert.equal(gameScoreUpdate(game,box(good,{homeScoreTotal:'0',awayScoreTotal:0})).homePoints,0);
+});
+test('weekly reconciliation rejects invalid score values and clocks while retaining legitimate downward corrections',async()=>{
+ const {mergeVerifiedWeekScore}=await import('./ffo-gamecast-weeks.mjs');
+ const old={id:'G1',home:'GB',away:'CHI',homePoints:21,awayPoints:10,status:'Q3',scoreProviderUpdatedAt:'2026-12-13T20:00:00Z'};
+ const opts={providerUpdatedAt:'2026-12-13T20:00:10Z'};
+ for(const invalid of [true,false,' ',[],{},-1,1.5,301]){
+  const r=mergeVerifiedWeekScore(old,{...old,homePoints:invalid},opts);
+  assert.equal(r.accepted,false);assert.equal(r.game.homePoints,21);
+ }
+ assert.equal(mergeVerifiedWeekScore(old,{...old,status:'SCHEDULED'},opts).accepted,false);
+ assert.equal(mergeVerifiedWeekScore(old,{...old,away:'?'},opts).accepted,false);
+ assert.equal(mergeVerifiedWeekScore(old,old,{providerUpdatedAt:'bad'}).accepted,false);
+ assert.equal(mergeVerifiedWeekScore(old,{...old,homePoints:14},opts).game.homePoints,14);
+});
+test('actual browser restores individual score evidence without replacing its original clock with the batch clock',async()=>{
+ const {createContext,Script}=await import('node:vm');
+ const weekNav=await import('./ffo-gamecast-weeks.mjs');
+ const old={id:'G1',home:'GB',away:'CHI',homePoints:21,awayPoints:10,status:'LIVE',scoreProviderUpdatedAt:'2026-12-13T20:00:00Z',scoreSource:'MySportsFeeds game boxscore'};
+ const stale={...old,homePoints:14,scoreProviderUpdatedAt:'2026-12-13T19:59:00Z'};
+ const current={...old,id:'G2',home:'DEN',away:'KC',homePoints:7,awayPoints:0};
+ const start=source.indexOf(' function restoreWeekboard('),end=source.indexOf(' async function refreshWeekboard(',start);
+ assert.ok(start>=0&&end>start);
+ const s={games:[old,current]},verifiedGameScores=new Map(),weekboardHistory=new Map([[14,{at:123,games:[stale,{...current,homePoints:10,scoreProviderUpdatedAt:'2026-12-13T20:01:00Z'}],providerUpdatedAt:'2026-12-13T20:05:00Z'}]]);
+ const vm=createContext({s,weekNav,verifiedGameScores,weekboardHistory,lastWeekboardSuccess:0,weekboardGameCount:0,drawGames:()=>{}});
+ new Script(source.slice(start,end)+'\nthis.restored=restoreWeekboard(14);').runInContext(vm);
+ assert.equal(vm.restored,true);
+ assert.equal(s.games[0].homePoints,21);
+ assert.equal(s.games[1].homePoints,10);
+ assert.equal(s.games[1].scoreProviderUpdatedAt,'2026-12-13T20:01:00Z');
+ assert.equal(verifiedGameScores.get('G2').homePoints,10);
+ assert.match(source,/verifiedGameScores\.get\(g\.id\)/);
+ assert.match(source,/const retained=s\.games\.map/);
+});
