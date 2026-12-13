@@ -9,7 +9,7 @@ const POS=new Set(['QB','RB','WR','TE','K','DEF']);
 const done=x=>['FINAL','COMPLETED','FINAL_OT','FINAL_OVERTIME'].includes(String(x||'').toUpperCase());
 const num=x=>typeof x==='number'&&Number.isFinite(x);
 const id=x=>x===null||x===undefined||String(x).trim()===''?null:String(x);
-const date=x=>typeof x==='string'&&x.trim()?Date.parse(x):NaN;
+const date=x=>typeof x==='string'&&/^\d{4}-\d\d-\d\dT.*(?:Z|[+-]\d\d:\d\d)$/.test(x)?Date.parse(x):NaN;
 const round=x=>Math.round((x+Number.EPSILON)*100)/100;
 const avg=a=>a.length?a.reduce((n,v)=>n+v,0)/a.length:null;
 const percentile=(a,p)=>a.length?[...a].sort((x,y)=>x-y)[Math.max(0,Math.ceil(a.length*p)-1)]:null;
@@ -69,7 +69,7 @@ export function auditFFLProjectionAccuracy({
  for(const f of forecasts||[]){
   if(!expectedSnapshot(f)){inc(excluded,'non_pfo_or_non_ffl_forecast');continue}
   if(f.rulesVersion!==rulesVersion){inc(excluded,'legacy_or_wrong_scoring_version');continue}
-  if(f.fromSleeperActual===true||f.afterGameKnowledge===true){
+  if(f.fromSleeperActual!==false||f.afterGameKnowledge!==false){
    inc(excluded,'hindsight_or_sleeper_score_input');continue
   }
   if(!num(f.points)||!id(f.playerId)||!id(f.gameId)||!POS.has(String(f.position||'').toUpperCase())||
@@ -97,8 +97,11 @@ export function auditFFLProjectionAccuracy({
     capture>kick-cutoffMinutes*60_000||capture<kick-7*86_400_000){
    inc(excluded,'pregame_time_or_kickoff_unverified');continue
   }
-  if(!f.modelVersion||typeof f.modelVersion!=='string'){
+  if(typeof f.modelVersion!=='string'||!f.modelVersion.trim()){
    inc(excluded,'model_version_missing');continue
+  }
+  if(f.sourceAsOf!==undefined&&(!Number.isFinite(date(f.sourceAsOf))||date(f.sourceAsOf)>capture)){
+   inc(excluded,'source_timestamp_after_capture_or_unverified');continue;
   }
   paired.push({playerId:String(cert.playerId),gameId:String(cert.gameId),
    position:String(cert.position).toUpperCase(),week:cert.week,
@@ -108,14 +111,14 @@ export function auditFFLProjectionAccuracy({
  }
  const group=(getter)=>Object.fromEntries(
   [...new Set(paired.map(getter))].sort().map(group=>[group,metrics(paired.filter(x=>getter(x)===group))]));
- const byPosition=group(x=>x.position),byWeek=group(x=>String(x.week));
+ const byPosition=group(x=>x.position),byWeek=group(x=>String(x.week)),byModelVersion=group(x=>x.modelVersion);
  const positionGaps=Object.fromEntries([...POS].sort().filter(p=>(byPosition[p]?.n||0)<minPosition)
   .map(p=>[p,Math.max(0,minPosition-(byPosition[p]?.n||0))]));
  const sufficientSample=paired.length>=minOverall&&Object.keys(positionGaps).length===0;
  return {status:paired.length?'research_metrics_only':'no_verified_pregame_pairs',
   rulesVersion,measuredPlayerGames:paired.length,
   eligibleCertifiedScores:byKey.size,acceptedPregameForecasts:forecastByKey.size,
-  metrics:metrics(paired),byPosition,byWeek,exclusions:{...excluded},
+  metrics:metrics(paired),byPosition,byWeek,byModelVersion,exclusions:{...excluded},
   perPositionSampleGaps:positionGaps,sampleThresholdMet:sufficientSample,
   analysisRows:paired,readOnly:true,productionEligible:false,
   backtestCertified:false,independentMSFTruthOnly:true,

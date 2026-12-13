@@ -32,6 +32,10 @@ export function evaluateFFLCalibration({
  const rows=auditReport.analysisRows||[];
  if(!Array.isArray(rows)||!rows.length||!rows.every(safeRow))
   return blocked('complete_source_verified_prediction_pairs_required');
+ const versions=new Set(rows.map(r=>r.modelVersion));
+ if(versions.size!==1||typeof rows[0].modelVersion!=='string'||!rows[0].modelVersion.trim())
+  return blocked('single_attested_model_version_required');
+ const modelVersion=rows[0].modelVersion;
  const keys=new Set();
  for(const row of rows){
   const key=row.playerId+'|'+row.gameId;
@@ -76,7 +80,7 @@ export function evaluateFFLCalibration({
  const researchPass=improvement>=minImprovementMae&&noRegression;
  return {schema:'FFO_PFO_CALIBRATION_RESEARCH_V1',version:'PFO 6.41',
   status:researchPass?'heldout_candidate_passed':'heldout_candidate_rejected',
-  rulesVersion:expectedVersion,trainingThroughWeek:split,
+  rulesVersion:expectedVersion,modelVersion,trainingThroughWeek:split,
   firstValidationWeek:Math.min(...holdout.map(r=>r.week)),
   trainingSamples:train.length,validationSamples:holdout.length,
   baseline,adjusted,improvementMae:improvement,byPosition,corrections,
