@@ -105,7 +105,7 @@ export function todayCoverage(games,now=new Date(),season=2026){
  * newer selected-game box scores when the weekly provider timestamp is older.
  * A correction may legitimately REDUCE a score; never assume monotonic points.
  */
-export function mergeVerifiedWeekScore(previous,weekly,{providerUpdatedAt=null,checkedAt=null}={}){
+export function mergeVerifiedWeekScore(previous,weekly,{providerUpdatedAt=null,checkedAt=null,source='MySportsFeeds weekly games'}={}){
  if(!previous?.id||!weekly?.id||String(previous.id)!==String(weekly.id))
   return {accepted:false,reason:'game_id_mismatch',game:previous};
  const normTeam=x=>({GBP:'GB',GNB:'GB',JAC:'JAX',KAN:'KC',KCC:'KC',
@@ -120,8 +120,12 @@ export function mergeVerifiedWeekScore(previous,weekly,{providerUpdatedAt=null,c
   Date.parse(previous.scoreProviderUpdatedAt):null;
  if(incomingAt!==null&&previousAt!==null&&incomingAt<previousAt)
   return {accepted:false,reason:'older_provider_update',game:previous};
- const prevFinal=/^(final|completed)$/i.test(String(previous.status||''));
- const isFinal=/^(final|completed)$/i.test(String(weekly.status||''));
+ const phase=x=>String(x||'').trim().toLowerCase().replace(/[_-]+/g,' ');
+ const final=x=>/^(final|finished|complete|completed|closed|game over|postgame|post game|ended|official final)(?:\b|$)/.test(phase(x));
+ const prevFinal=final(previous.status),isFinal=final(weekly.status);
+ const prevLive=/^(live|in progress|inprogress|started|playing|halftime|overtime|ot)(?:\b|$)/.test(phase(previous.status));
+ const nextScheduled=/^(scheduled|not started|notstarted|pre game|pregame|unplayed|future|pending)(?:\b|$)/.test(phase(weekly.status));
+ if(prevLive&&nextScheduled)return {accepted:false,reason:'live_status_downgrade',game:previous};
  if(prevFinal&&!isFinal)
   return {accepted:false,reason:'final_status_downgrade',game:previous};
  // Missing or partial score evidence never erases a previously verified score.
@@ -131,10 +135,14 @@ export function mergeVerifiedWeekScore(previous,weekly,{providerUpdatedAt=null,c
  // weekboard snapshot lacking one is NOT proof of a more recent correction.
  if(incomingAt===null&&previousAt!==null)
   return {accepted:false,reason:'provider_update_time_missing',game:previous};
+ if(incomingAt!==null&&previousAt===incomingAt&&(home!==previous.homePoints||away!==previous.awayPoints))
+  return {accepted:false,reason:'conflicting_score_same_provider_timestamp',game:previous};
+ if(incomingAt===null&&previous.scoreSource==='MySportsFeeds game boxscore'&&source!=='MySportsFeeds game boxscore')
+  return {accepted:false,reason:'undated_lower_priority_score',game:previous};
  const game={...previous,
   homePoints:home,awayPoints:away,
   status:weekly.status&&weekly.status!=='Unverified game status'?weekly.status:previous.status,
-  scoreSource:'MySportsFeeds weekly games',scoreProviderUpdatedAt:providerUpdatedAt||previous.scoreProviderUpdatedAt||null,
+  scoreSource:source,scoreProviderUpdatedAt:providerUpdatedAt||previous.scoreProviderUpdatedAt||null,
   scoreCheckedAt:checkedAt||null};
  return {accepted:true,reason:'verified_msf_weekly_score',game};
 }

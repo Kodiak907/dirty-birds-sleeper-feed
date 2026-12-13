@@ -35,7 +35,7 @@
  // Display provider-sourced data immediately; revalidate without inventing plays.
  const weekboardHistory=new Map();
  let playerFeedPending=null,gamePending=null,overviewPending=null,historyAuditStarted=false,statAuditRunning=false;
- let scoringResearch=null;
+ let scoringResearch=null,manualWeek=false,selectionRevision=0;
  let weekboardPending=null,backgroundPlayPending=null,lastWeekboardPoll=0,lastWeekboardSuccess=0,lastBackgroundDispatch=0;
  let weekboardFailures=0,weekboardError='',weekboardProviderUpdatedAt=null,weekboardGameCount=0;
  const backgroundPlayCheckedAt={},backgroundPlayEvidence=new Map();
@@ -1223,8 +1223,10 @@
   if(!target)return;
   const sourceWeek=weekNav.gameWeek(target,Number(s.season.slice(0,4))).week;
   if(sourceWeek&&sourceWeek!==s.selectedWeek)s.selectedWeek=sourceWeek;
+  const revision=++selectionRevision;
   if(gamePending)await gamePending;
-  s.game=targetId;s.followLatest=true;s.visiblePlays=60;s.playCache=[];s.portraitRows=[];s.playSource=null;s.activePlay=-1;s.liveBox=null;lastPlayCount=0;lastNewPlayAt=0;lastProviderUpdateAt=0;consecutivePlayFailures=0;s.lastGamePoll=0;s.lastBoxPoll=0;finalObservedAt=0;lastStadiumPlayId=null;lastStadiumGameId=null;priorVerifiedBallX=null;drawGames();drawPlays();void ensurePortraits(s.game);await refreshGame()}
+  if(revision!==selectionRevision)return;
+  s.game=targetId;s.followLatest=true;s.visiblePlays=60;s.playCache=[];s.portraitRows=[];s.playSource=null;s.activePlay=-1;s.liveBox=null;lastPlayCount=0;lastNewPlayAt=0;lastProviderUpdateAt=0;lastSuccessfulGamePollAt=0;lastScorePollAt=0;s.lastError='';consecutivePlayFailures=0;s.lastGamePoll=0;s.lastBoxPoll=0;finalObservedAt=0;lastStadiumPlayId=null;lastStadiumGameId=null;priorVerifiedBallX=null;drawGames();drawPlays();void ensurePortraits(s.game);await refreshGame()}
  async function refreshGame(){if(!s.enabled||!s.game||gamePending)return gamePending;
   gamePending=(async()=>{
   const selectedGameId=s.game,selected=s.games.find(g=>g.id===selectedGameId);
@@ -1245,6 +1247,7 @@
     if(pb.status==='fulfilled'&&!pb.value.notModified){
       consecutivePlayFailures=0;
       const ps=model.plays(pb.value.data);
+      if(!ps.length&&s.playCache.length){s.lastError='Latest PBP response contains no published plays; retaining previous evidence';}
       s.playCache=model.mergePlayTimeline(s.playCache,ps);
       if(lastPlayCount>0&&s.playCache.length>lastPlayCount)lastNewPlayAt=Date.now();
       lastPlayCount=s.playCache.length;
@@ -1260,38 +1263,38 @@
     }
     if(pb.status==='rejected')consecutivePlayFailures=Math.min(3,consecutivePlayFailures+1);
     if(bs.status==='fulfilled'&&bs.value&&!bs.value.notModified){
-      s.liveBox=bs.value;s.latestCheck=bs.value.checked_at;
+      const body=bs.value.data?.gameboxscore||bs.value.data?.gameBoxscore||bs.value.data?.boxscore||bs.value.data||{};
+      const gameInfo=body.game||body.schedule||{};
+      const responseId=String(gameInfo.id??gameInfo.gameId??body.gameId??'');
+      if(responseId&&responseId!==selectedGameId){s.lastError='Box score game identity mismatch';}
+      else {
+      const priorAt=Date.parse(s.liveBox?.provider_updated_at||''),incomingAt=Date.parse(bs.value.provider_updated_at||'');
+      if(!Number.isFinite(priorAt)||(Number.isFinite(incomingAt)&&incomingAt>=priorAt))s.liveBox=bs.value;
+      s.latestCheck=bs.value.checked_at||s.latestCheck;
       if(bs.value.provider_updated_at&&Number.isFinite(Date.parse(bs.value.provider_updated_at)))lastProviderUpdateAt=Math.max(lastProviderUpdateAt,Date.parse(bs.value.provider_updated_at));
       const idx=s.games.findIndex(g=>g.id===s.game);
       if(idx>=0){
-       const previous=s.games[idx],enriched=model.gameScoreUpdate(previous,bs.value);
-       if(enriched.scoreSource==='MySportsFeeds game boxscore'){
-        enriched.scoreProviderUpdatedAt=bs.value.provider_updated_at||null;
-        enriched.scoreCheckedAt=bs.value.checked_at||new Date().toISOString();
-       }
-       s.games[idx]=enriched;
-       if(model.gamePhase(enriched.status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
-       if(enriched.scoreSource)lastScorePollAt=Date.now();
+       const previous=s.games[idx],parsed=model.gameScoreUpdate({...previous,homePoints:null,awayPoints:null,scoreSource:null},bs.value);
+       const merged=weekNav.mergeVerifiedWeekScore(previous,parsed,{
+        providerUpdatedAt:bs.value.provider_updated_at||null,checkedAt:bs.value.checked_at||null,
+        source:'MySportsFeeds game boxscore'});
+       if(merged.accepted){s.games[idx]=merged.game;lastScorePollAt=Date.now();}
+       if(model.gamePhase(s.games[idx].status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
        drawGames();
       }
-    }
-    // Some licensed play-by-play records also include explicit verified score totals.
-    // Do not infer a score from scoring-play descriptions.
-    if(pb.status==='fulfilled'&&s.playCache.length){
-      const last=s.playCache[s.playCache.length-1];
-      const idx=s.games.findIndex(g=>g.id===s.game);
-      const st=last?.raw?.playStatus||{};
-      if(idx>=0&&(st.homeScoreTotal!=null||st.awayScoreTotal!=null)){
-       const scored=model.gameScoreUpdate(s.games[idx],{gameboxscore:{scoring:st}});
-       if(scored.scoreSource){s.games[idx]=scored;drawGames()}
       }
     }
+    // A play event is historical evidence, not the current scoreboard.
+    // Do not overwrite a weekly or box-score total with an earlier play.
+
     // MySportsFeeds-only live evaluation: never substitute ESPN play timelines.
     // An unauthorized MSF play feed is shown as a genuine entitlement gap.
     const supplemental=pb.status==='fulfilled'&&pb.value.coverage==='scoring_only'
       ?' · MySportsFeeds scoring plays only: full PBP entitlement not confirmed'
       :'';
     const errs=[pb,bs].filter(x=>x.status==='rejected').map(x=>String(x.reason.message||x.reason));
+    if(errs.length)s.lastError=errs.join('; ');
+    else if(!s.lastError.includes('identity mismatch')&&!s.lastError.includes('retaining previous'))s.lastError='';
     const age=lastNewPlayAt?Math.round((Date.now()-lastNewPlayAt)/1000):null;
     const current=s.games.find(g=>g.id===s.game);
      if(model.gamePhase(current?.status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
@@ -1334,7 +1337,7 @@
    try{
     const res=await feed('weekboard',{season:s.season,week:requestedWeek},true);
     if(s.selectedWeek!==requestedWeek)return;
-    if(res.notModified){lastWeekboardSuccess=Date.now();weekboardError='';weekboardFailures=0;drawGames();return}
+    if(res.notModified){if(!cached)throw Error('Not-modified response without prior scoreboard');lastWeekboardSuccess=Date.now();weekboardError='';weekboardFailures=0;drawGames();return}
     if(!Array.isArray(res.data?.games))throw Error('MSF weekly scoreboard schema not verified');
     weekboardHistory.set(requestedWeek,{at:Date.now(),games:res.data.games,
      providerUpdatedAt:res.provider_updated_at||null,
@@ -1349,7 +1352,8 @@
      if(!verified.accepted)continue;
      s.games[index]=verified.game;changed++;
     }
-    weekboardGameCount=seen.size;lastWeekboardSuccess=Date.now();
+    if(!changed)throw Error('No verified weekly scoreboard scores accepted; retaining prior evidence');
+    weekboardGameCount=changed;lastWeekboardSuccess=Date.now();
     weekboardProviderUpdatedAt=res.provider_updated_at||null;
     weekboardError='';weekboardFailures=0;drawGames();
     if(s.game&&changed)drawField();
@@ -1389,6 +1393,7 @@
  }
  async function refreshOverview(force=false){
   const calendar=weekNav.currentCalendarWeek(new Date(),Number(s.season.slice(0,4)))||Number(window.dbNflWeek||0);
+  if(!manualWeek&&calendar&&s.selectedWeek!==null&&s.selectedWeek!==calendar)setWeek(calendar);
   if(!force&&s.enabled&&s.archiveGames.length&&s.selectedWeek<calendar){
    drawGames();restoreWeekboard(s.selectedWeek);return;
   }
@@ -1438,7 +1443,8 @@
  function setWeek(week){
   const n=Number(week);
   if(!Number.isInteger(n)||n<1||n>18||n===s.selectedWeek)return;
-  s.selectedWeek=n;s.game=null;s.playCache=[];s.liveBox=null;s.playSource=null;
+  selectionRevision++;s.selectedWeek=n;s.game=null;s.playCache=[];s.liveBox=null;s.playSource=null;
+  lastSuccessfulGamePollAt=0;lastScorePollAt=0;lastProviderUpdateAt=0;lastNewPlayAt=0;lastPlayCount=0;finalObservedAt=0;consecutivePlayFailures=0;s.lastError='';
   s.activePlay=-1;s.lastGamePoll=0;s.lastBoxPoll=0;lastWeekboardPoll=0;
   lastWeekboardSuccess=0;weekboardGameCount=0;weekboardError='';
   lastStadiumGameId=null;
@@ -1449,10 +1455,10 @@
    if(s.selectedWeek===n&&!weekboardHistory.has(n))return refreshWeekboard();
   });
  }
- $('ffo-gc-week')?.addEventListener('change',e=>setWeek(e.currentTarget.value));
+ $('ffo-gc-week')?.addEventListener('change',e=>{manualWeek=true;setWeek(e.currentTarget.value)});
  $('ffo-gc-week-today')?.addEventListener('click',()=>{
   const current=weekNav.currentCalendarWeek(new Date(),Number(s.season.slice(0,4)));
-  if(current)setWeek(current);
+  manualWeek=false;if(current)setWeek(current);
  });
  document.querySelectorAll('#ffo-gc-filters [data-ffo-filter]').forEach(b=>b.addEventListener('click',()=>{s.playFilter=b.dataset.ffoFilter;document.querySelectorAll('#ffo-gc-filters [data-ffo-filter]').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));drawPlays()}));
  $('ffo-gc-refresh')?.addEventListener('click',async()=>{
@@ -1519,7 +1525,7 @@
     if(s.game){s.lastGamePoll=Date.now();void refreshGame()}
    }
  });
- setInterval(()=>{if(document.visibilityState==='visible'&&gameActive()&&s.enabled)refreshOverview()},60000);
+ setInterval(()=>{if(document.visibilityState==='visible'&&gameActive())refreshOverview()},60000);
  window.ffoGameCast={selectPlayer:setPlayer,clearPlayer,refresh:refreshOverview,refreshWeekboard,setWeek,getStatus:()=>({enabled:s.enabled,season:s.season,game:s.game,player:s.player?.name||null,latestCheck:s.latestCheck,playCount:s.playCache.length,playSource:s.playSource||null,selectedWeek:s.selectedWeek,visibleGames:s.games.length,
   scheduledToday:s.coverage?.uniqueMatchups??null,expectedToday:s.coverage?.expectedGames??null,
   missingToday:s.coverage?.missing||[],dailySlateVerified:s.coverage?.slateVerified===true,
