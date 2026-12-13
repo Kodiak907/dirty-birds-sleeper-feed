@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-13T17:26:33.548359+00:00",
+  "generated_at_utc": "2026-10-27T23:33:55.034378+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-13T17:26:30.073436+00:00",
+  "projection_as_of": "2026-10-27T19:23:10.415461+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-13T17:26:23.954334+00:00",
+  "snapshot_utc": "2026-10-27T23:33:43.928823+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -18,212 +18,525 @@
     "Pregame archives are only written if no existing file for the target week."
   ],
   "weeks": {
-    "14": {
+    "10": {
       "complete": true,
       "missing_projection": [
-        "Brandon Aiyuk"
+        "Jonah Coleman"
       ],
-      "ppg": 127.26,
+      "ppg": 134.13,
       "starters": [
         {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "opponent": "WAS",
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "ATL",
           "position": "QB",
-          "ppg": 19.11
+          "ppg": 17.47
         },
         {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "opponent": "LA",
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "KC",
           "position": "RB",
-          "ppg": 17.12
+          "ppg": 18.63
         },
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "ARI",
+          "position": "RB",
+          "ppg": 17.7
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "LAC",
+          "position": "WR",
+          "ppg": 16.25
+        },
+        {
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "DET",
+          "position": "WR",
+          "ppg": 12.92
+        },
+        {
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "opponent": "WAS",
+          "position": "TE",
+          "ppg": 11.96
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "opponent": "GB",
+          "position": "K",
+          "ppg": 7.13
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "opponent": "GB",
+          "position": "DEF",
+          "ppg": 6.84
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "IND",
+          "position": "RB",
+          "ppg": 12.79
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "BUF",
+          "position": "WR",
+          "ppg": 12.44
+        }
+      ]
+    },
+    "11": {
+      "complete": true,
+      "missing_projection": [
+        "A.J. Brown",
+        "Kyren Williams",
+        "DeMario Douglas",
+        "Bijan Robinson",
+        "Zach Charbonnet"
+      ],
+      "ppg": 105.26,
+      "starters": [
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "ARI",
+          "position": "QB",
+          "ppg": 23.05
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "BUF",
+          "position": "RB",
+          "ppg": 11.94
+        },
+        {
+          "id": "13414",
+          "name": "Kaelon Black",
+          "opponent": "MIN",
+          "position": "RB",
+          "ppg": 4.18
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "CAR",
+          "position": "WR",
+          "ppg": 15.37
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "LAC",
+          "position": "WR",
+          "ppg": 13.05
+        },
+        {
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "opponent": "JAX",
+          "position": "TE",
+          "ppg": 10.59
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "opponent": "SF",
+          "position": "K",
+          "ppg": 7.13
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "opponent": "SF",
+          "position": "DEF",
+          "ppg": 7.19
+        },
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "opponent": "CIN",
+          "position": "WR",
+          "ppg": 6.42
+        },
+        {
+          "id": "8210",
+          "name": "Chig Okonkwo",
+          "opponent": "CIN",
+          "position": "TE",
+          "ppg": 6.34
+        }
+      ]
+    },
+    "12": {
+      "complete": true,
+      "missing_projection": [],
+      "ppg": 135.31,
+      "starters": [
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "BUF",
+          "position": "QB",
+          "ppg": 19.75
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "GB",
+          "position": "RB",
+          "ppg": 17.85
+        },
+        {
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "MIN",
+          "position": "RB",
+          "ppg": 17.64
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "HOU",
+          "position": "WR",
+          "ppg": 16.23
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "MIA",
+          "position": "WR",
+          "ppg": 14.61
+        },
+        {
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "opponent": "IND",
+          "position": "TE",
+          "ppg": 10.79
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "opponent": "ATL",
+          "position": "K",
+          "ppg": 7.13
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "opponent": "ATL",
+          "position": "DEF",
+          "ppg": 7.19
+        },
+        {
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "LAC",
+          "position": "WR",
+          "ppg": 12.09
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
           "opponent": "NYJ",
           "position": "RB",
-          "ppg": 13.14
+          "ppg": 12.03
+        }
+      ]
+    },
+    "13": {
+      "complete": true,
+      "missing_projection": [
+        "Garrett Wilson",
+        "Zay Flowers"
+      ],
+      "ppg": 119.57,
+      "starters": [
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "LA",
+          "position": "QB",
+          "ppg": 17.02
         },
         {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "DET",
+          "position": "RB",
+          "ppg": 22.07
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "KC",
+          "position": "RB",
+          "ppg": 16.43
+        },
+        {
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "BUF",
+          "position": "WR",
+          "ppg": 11.49
+        },
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
           "opponent": "TEN",
           "position": "WR",
-          "ppg": 19.35
+          "ppg": 6.51
         },
         {
-          "id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "opponent": "NYG",
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "opponent": "SF",
+          "position": "TE",
+          "ppg": 10.0
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "opponent": "CAR",
+          "position": "K",
+          "ppg": 7.13
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "opponent": "CAR",
+          "position": "DEF",
+          "ppg": 7.19
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "DEN",
+          "position": "RB",
+          "ppg": 12.03
+        },
+        {
+          "id": "9753",
+          "name": "Zach Charbonnet",
+          "opponent": "DAL",
+          "position": "RB",
+          "ppg": 9.7
+        }
+      ]
+    },
+    "14": {
+      "complete": true,
+      "missing_projection": [],
+      "ppg": 131.31,
+      "starters": [
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "CIN",
+          "position": "QB",
+          "ppg": 19.5
+        },
+        {
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "CLE",
+          "position": "RB",
+          "ppg": 19.19
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "SF",
+          "position": "RB",
+          "ppg": 16.09
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "TB",
           "position": "WR",
-          "ppg": 18.7
+          "ppg": 16.57
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "DEN",
+          "position": "WR",
+          "ppg": 11.61
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "SEA",
           "position": "TE",
-          "ppg": 9.28
+          "ppg": 9.84
         },
         {
           "id": "11792",
           "name": "Will Reichard",
           "opponent": "NE",
           "position": "K",
-          "ppg": 6.8
+          "ppg": 7.13
         },
         {
           "id": "MIN",
           "name": "Minnesota Vikings",
           "opponent": "NE",
           "position": "DEF",
-          "ppg": 7.24
+          "ppg": 7.19
         },
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "opponent": "NYJ",
-          "position": "WR",
-          "ppg": 8.27
-        },
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "opponent": "KC",
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "CHI",
           "position": "RB",
-          "ppg": 8.25
+          "ppg": 13.43
+        },
+        {
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "MIN",
+          "position": "WR",
+          "ppg": 10.76
         }
       ]
     },
     "15": {
       "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
-      "ppg": 131.73,
+      "missing_projection": [],
+      "ppg": 136.06,
       "starters": [
         {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "opponent": "JAX",
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "NE",
           "position": "QB",
-          "ppg": 17.75
+          "ppg": 18.55
         },
         {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "opponent": "LAC",
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "WAS",
           "position": "RB",
-          "ppg": 19.29
+          "ppg": 20.17
         },
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "opponent": "LV",
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "DAL",
           "position": "RB",
-          "ppg": 13.69
+          "ppg": 18.76
         },
         {
-          "id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "opponent": "PHI",
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "PIT",
           "position": "WR",
-          "ppg": 20.85
+          "ppg": 16.47
         },
         {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "opponent": "MIN",
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "ARI",
           "position": "WR",
-          "ppg": 14.85
+          "ppg": 14.26
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "CLE",
           "position": "TE",
-          "ppg": 11.19
+          "ppg": 10.11
         },
         {
           "id": "11792",
           "name": "Will Reichard",
           "opponent": "DET",
           "position": "K",
-          "ppg": 7.5
+          "ppg": 7.64
         },
         {
           "id": "MIN",
           "name": "Minnesota Vikings",
           "opponent": "DET",
           "position": "DEF",
-          "ppg": 6.84
+          "ppg": 6.66
         },
         {
-          "id": "9224",
-          "name": "Chase Brown",
-          "opponent": "CAR",
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "GB",
           "position": "RB",
-          "ppg": 10.82
+          "ppg": 12.35
         },
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "opponent": "LV",
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "KC",
           "position": "WR",
-          "ppg": 8.95
+          "ppg": 11.09
         }
       ]
     },
     "16": {
       "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
-      "ppg": 134.16,
+      "missing_projection": [],
+      "ppg": 131.65,
       "starters": [
         {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "opponent": "PHI",
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "SF",
           "position": "QB",
-          "ppg": 18.06
+          "ppg": 18.35
         },
         {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "opponent": "KC",
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "TB",
           "position": "RB",
-          "ppg": 17.66
+          "ppg": 18.7
         },
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "opponent": "BUF",
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "SEA",
           "position": "RB",
-          "ppg": 12.39
+          "ppg": 15.55
         },
         {
-          "id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "opponent": "LA",
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "CLE",
           "position": "WR",
-          "ppg": 20.07
+          "ppg": 15.54
         },
         {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "opponent": "NYG",
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "NE",
           "position": "WR",
-          "ppg": 16.56
+          "ppg": 12.26
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "DET",
           "position": "TE",
-          "ppg": 12.04
+          "ppg": 11.69
         },
         {
           "id": "11792",
@@ -240,69 +553,67 @@
           "ppg": 7.5
         },
         {
-          "id": "9224",
-          "name": "Chase Brown",
-          "opponent": "IND",
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "LAC",
           "position": "RB",
-          "ppg": 11.61
+          "ppg": 12.38
         },
         {
-          "id": "13296",
-          "name": "Caleb Douglas",
-          "opponent": "LAC",
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "NYJ",
           "position": "WR",
-          "ppg": 10.6
+          "ppg": 12.01
         }
       ]
     },
     "17": {
       "complete": true,
-      "missing_projection": [
-        "Brandon Aiyuk"
-      ],
-      "ppg": 132.75,
+      "missing_projection": [],
+      "ppg": 133.82,
       "starters": [
         {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "opponent": "GB",
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "LAC",
           "position": "QB",
-          "ppg": 16.87
+          "ppg": 18.95
         },
         {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "opponent": "PHI",
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "NO",
           "position": "RB",
-          "ppg": 19.12
+          "ppg": 21.05
         },
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "opponent": "NE",
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "TB",
           "position": "RB",
-          "ppg": 13.51
+          "ppg": 16.24
         },
         {
-          "id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "opponent": "CAR",
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "CIN",
           "position": "WR",
-          "ppg": 20.81
+          "ppg": 16.74
         },
         {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "opponent": "CHI",
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "MIN",
           "position": "WR",
-          "ppg": 17.28
+          "ppg": 11.65
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "DAL",
           "position": "TE",
-          "ppg": 12.59
+          "ppg": 11.74
         },
         {
           "id": "11792",
@@ -316,21 +627,180 @@
           "name": "Minnesota Vikings",
           "opponent": "NYJ",
           "position": "DEF",
-          "ppg": 7.24
+          "ppg": 7.77
         },
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "opponent": "NE",
-          "position": "WR",
-          "ppg": 9.34
-        },
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "opponent": "BAL",
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "BUF",
           "position": "RB",
-          "ppg": 9.18
+          "ppg": 12.08
+        },
+        {
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "DEN",
+          "position": "WR",
+          "ppg": 10.79
+        }
+      ]
+    },
+    "8": {
+      "complete": true,
+      "missing_projection": [
+        "Kaelon Black",
+        "Christian Kirk",
+        "Isaiah Likely",
+        "C.J. Stroud"
+      ],
+      "ppg": 127.16,
+      "starters": [
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "DEN",
+          "position": "QB",
+          "ppg": 16.62
+        },
+        {
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "TB",
+          "position": "RB",
+          "ppg": 19.34
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "LAC",
+          "position": "RB",
+          "ppg": 18.25
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "BUF",
+          "position": "WR",
+          "ppg": 15.27
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "LV",
+          "position": "WR",
+          "ppg": 13.47
+        },
+        {
+          "id": "8210",
+          "name": "Chig Okonkwo",
+          "opponent": "PHI",
+          "position": "TE",
+          "ppg": 5.75
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "opponent": "DET",
+          "position": "K",
+          "ppg": 7.33
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "opponent": "DET",
+          "position": "DEF",
+          "ppg": 6.28
+        },
+        {
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "MIA",
+          "position": "WR",
+          "ppg": 12.7
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "NE",
+          "position": "RB",
+          "ppg": 12.15
+        }
+      ]
+    },
+    "9": {
+      "complete": true,
+      "missing_projection": [],
+      "ppg": 137.07,
+      "starters": [
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "opponent": "NYJ",
+          "position": "QB",
+          "ppg": 20.02
+        },
+        {
+          "id": "9509",
+          "name": "Bijan Robinson",
+          "opponent": "CIN",
+          "position": "RB",
+          "ppg": 22.21
+        },
+        {
+          "id": "8150",
+          "name": "Kyren Williams",
+          "opponent": "WAS",
+          "position": "RB",
+          "ppg": 17.6
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "opponent": "JAX",
+          "position": "WR",
+          "ppg": 15.75
+        },
+        {
+          "id": "5859",
+          "name": "A.J. Brown",
+          "opponent": "GB",
+          "position": "WR",
+          "ppg": 12.02
+        },
+        {
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "opponent": "PHI",
+          "position": "TE",
+          "ppg": 10.04
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "opponent": "BUF",
+          "position": "K",
+          "ppg": 7.49
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "opponent": "BUF",
+          "position": "DEF",
+          "ppg": 6.47
+        },
+        {
+          "id": "12495",
+          "name": "Ollie Gordon II",
+          "opponent": "DET",
+          "position": "RB",
+          "ppg": 13.48
+        },
+        {
+          "id": "8146",
+          "name": "Garrett Wilson",
+          "opponent": "KC",
+          "position": "WR",
+          "ppg": 11.99
         }
       ]
     }

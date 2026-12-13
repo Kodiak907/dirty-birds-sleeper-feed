@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-13T17:26:29.087421+00:00
-Sleeper snapshot: 2026-12-13T17:26:23.954334+00:00
+Generated: 2026-10-27T23:33:50.055938+00:00
+Sleeper snapshot: 2026-10-27T23:33:43.928823+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- Victorious Secret: added Atlanta Falcons; dropped Green Bay Packers
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 

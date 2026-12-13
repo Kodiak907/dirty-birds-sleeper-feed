@@ -7,6 +7,7 @@ This is *not* a verified official NFL inactive importer. All others unverified.
 import json,datetime as dt
 from pathlib import Path
 from lineup_impact import build_lineup
+from availability_reconciliation import reconcile
 D=Path(__file__).resolve().parent/"data"
 def read(n):return json.loads((D/n).read_text(encoding="utf-8"))
 def main():
@@ -14,12 +15,13 @@ def main():
  metadata=read("player_metadata.json")
  projections=read("ros_projections.json")["players"]
  availability=read("AVAILABILITY_INTELLIGENCE.json")
+ official_actions=read("VERIFIED_NFL_ROSTER_ACTIONS.json") if (D/"VERIFIED_NFL_ROSTER_ACTIONS.json").exists() else {"actions":[]}
  evidence_path=D/"GAME_INACTIVES_EVIDENCE.json"
  evidence=json.loads(evidence_path.read_text()) if evidence_path.exists() else {"explicit_inactives":{},"status":"unavailable"}
- reported=evidence.get("explicit_inactives") or {}
+ reported=(evidence.get("explicit_inactives") or {}) if int(evidence.get("week") or -1)==int(snap["nfl_state"]["week"]) else {}
  official_path=D/"OFFICIAL_INACTIVE_VERIFICATION.json"
  official=json.loads(official_path.read_text()) if official_path.exists() else {"confirmed_official_inactives":{},"status":"unavailable"}
- verified=official.get("confirmed_official_inactives") or {}
+ verified=(official.get("confirmed_official_inactives") or {}) if int(official.get("week") or -1)==int(snap["nfl_state"]["week"]) else {}
  team=next(r for r in snap["rosters"] if r["roster_id"]==1)
  week=int(snap["nfl_state"]["week"])
  roster=[str(x) for x in team.get("players") or []]
@@ -37,17 +39,32 @@ def main():
  for pid in roster:
   p=metadata.get(pid,{})
   status=str(p.get("injury_status") or "").lower()
+  person={**p,"name":names.get(pid,{}).get("name",pid)}
+  observation=(availability.get("dirty_birds_watch") or [])
+  matched=next((x for x in observation if str(x.get("id"))==pid),{})
+  reconciliation=reconcile(pid,person,official_actions,current_week=week,
+      latest_snap_week=matched.get("latest_snap_week"),fantasy_reserve=pid in reserve)
   item={"id":pid,"name":names.get(pid,{}).get("name",pid),
    "sleeper_injury_status":p.get("injury_status"),
    "fantasy_reserve":pid in reserve,
    "status_source":"Sleeper metadata, not official gameday inactive list",
+   "nfl_roster_status_assessment":reconciliation["classification"],
+   "verified_nfl_transaction":reconciliation["verified_transaction_code"],
+   "nfl_transaction_source":reconciliation["verified_transaction_source_url"],
+   "historical_metadata_conflict":reconciliation["metadata_conflict"],
+   "availability_warning":reconciliation["warning"],
    "availability_verified":False}
   if pid in verified:
    excluded.add(pid);item["model_handling"]="exclude_manual_verified_official_inactive";item["official_inactive_evidence"]=verified[pid];item["availability_verified"]=True
   elif pid in reported:
    excluded.add(pid);item["model_handling"]="exclude_espn_reported_game_inactive";item["third_party_game_inactive"]=reported[pid]
-  elif status in hard:excluded.add(pid);item["model_handling"]="exclude_explicit_unavailable_tag"
-  elif status in watch:risk.append(item["name"]);item["model_handling"]="unverified_availability_review"
+  elif status in hard and not reconciliation["metadata_conflict"]:
+   # Sleeper says Out/IR but this is NOT independently official; strict
+   # provisional what-if, NOT a confirmed FFL penalty or game-day inactive.
+   excluded.add(pid);item["model_handling"]="provisional_exclude_unverified_sleeper_tag"
+  elif status in hard or status in watch:
+   risk.append(item["name"])
+   item["model_handling"]="review_conflicting_or_unverified_sleeper_tag"
   else:item["model_handling"]="unverified_no_hard_exclusion"
   detail.append(item)
  after=build_lineup(roster,names,projected,excluded=excluded)
@@ -63,7 +80,10 @@ def main():
   "reported_inactives_on_roster":[names.get(pid,{}).get("name",pid) for pid in roster if pid in reported],
   "sleeper_discrepancies":[{"player":names.get(pid,{}).get("name",pid),"sleeper_injury_tag":metadata.get(pid,{}).get("injury_status"),"espn_reported":"inactive"} for pid in roster if pid in reported and str(metadata.get(pid,{}).get("injury_status") or "").lower() not in hard],
   "official_actives_verified":False,
-  "model_status":"provisional_sleeper_and_espn_reported_inactives",
+  "model_status":"provisional_unverified_sleeper_vs_official_transaction_evidence",
+  "stale_metadata_conflicts":[{"player":x["name"],"id":x["id"],
+    "raw_tag":x["sleeper_injury_status"],"source":x.get("nfl_transaction_source"),
+    "handling":x["model_handling"]} for x in detail if x.get("historical_metadata_conflict")],
   "source_availability_generated_at_utc":availability.get("generated_at_utc"),
   "baseline_fantasy_reserve_excluded":pre,
   "hard_status_excluded":after,
@@ -74,6 +94,8 @@ def main():
   "warnings":["This is a conditional simulation, not an official starting lineup or verified inactive list.",
   "ESPN game-status reports are third-party, not verified official NFL team submissions.",
   "Official submissions require human source review; automated link checks do not prove the source content.",
+  "Older Sleeper unavailable tags contradicted by an official later activation or recent play cannot be interpreted as current IR or justify a definitive FFL penalty.",
+  "A historical NFL activation is NOT a current game-day clearance; official inactive lists and Sleeper fantasy reserve must be checked near kickoff.",
   "Sleeper injury flags can be delayed; a blank tag is not confirmation that a player is active.",
   "NFL IR and fantasy reserve are distinct.",
   "Doubtful/questionable cases remain modeled but demand manual review.",
@@ -83,7 +105,7 @@ def main():
  (D/"GAMEDAY_DECISION.json").write_text(json.dumps(result,indent=2,ensure_ascii=False,sort_keys=True)+"\n")
  lines=["# Dirty Birds — Gameday Availability Decision Board","",
   f"Week {week} | Snapshot: {snap.get('fetched_at_utc')}","",
-  "**PROVISIONAL: Sleeper injury tags plus explicit ESPN-reported inactives. NOT verified official NFL submissions.**",
+  "**PROVISIONAL: reconciled historical NFL activations and Sleeper injury tags; ESPN reports are not official submissions.**",
   "ESPN event status: "+str(evidence.get("status"))+". Confirm any report with the NFL/team inactive release.",
   "Manually verified official-release submissions: "+str(len(verified))+"; "+str(official.get("status"))+".",
   "This report is a read-only scenario showing the impact of explicit unavailable tags.","",
