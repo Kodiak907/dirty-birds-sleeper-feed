@@ -1,6 +1,6 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-14T05:52:33.860253+00:00 | Forecast as of: 2026-12-13T18:39:13.141753+00:00
+Generated: 2026-12-14T07:43:36.349144+00:00 | Forecast as of: 2026-12-14T07:43:32.893192+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
@@ -23,28 +23,28 @@ Generated: 2026-12-14T05:52:33.860253+00:00 | Forecast as of: 2026-12-13T18:39:1
 
 ## Week 15 (playoffs)
 
-**Projected optimal score:** 131.56
+**Projected optimal score:** 132.61
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | JAX | 17.75 |
-| Christian McCaffrey | RB | LAC | 19.29 |
-| Jonah Coleman | RB | LV | 13.69 |
-| Jaxon Smith-Njigba | WR | PHI | 20.81 |
-| Amon-Ra St. Brown | WR | MIN | 14.85 |
-| Isaiah Likely | TE | CLE | 11.06 |
-| Will Reichard | K | DET | 7.50 |
-| Minnesota Vikings | DEF | DET | 6.84 |
-| Chase Brown | RB | CAR | 10.82 |
-| Pat Bryant | WR | LV | 8.95 |
+| Bryce Young | QB | CIN | 18.26 |
+| Christian McCaffrey | RB | LAC | 19.28 |
+| Jonah Coleman | RB | LV | 13.94 |
+| Jaxon Smith-Njigba | WR | PHI | 20.71 |
+| Amon-Ra St. Brown | WR | MIN | 14.88 |
+| Isaiah Likely | TE | CLE | 10.96 |
+| Will Reichard | K | DET | 7.65 |
+| Minnesota Vikings | DEF | DET | 6.94 |
+| Chase Brown | RB | CAR | 10.98 |
+| Pat Bryant | WR | LV | 9.01 |
 
 ## Week 16 (playoffs)
 
-**Projected optimal score:** 134.16
+**Projected optimal score:** 134.14
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | PHI | 18.06 |
+| C.J. Stroud | QB | PHI | 18.04 |
 | Christian McCaffrey | RB | KC | 17.66 |
 | Jonah Coleman | RB | BUF | 12.39 |
 | Jaxon Smith-Njigba | WR | LA | 20.07 |
