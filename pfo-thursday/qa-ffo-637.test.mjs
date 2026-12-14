@@ -132,3 +132,17 @@ test('no model, provider, production, Sleeper actual or commissioner update call
  assert.doesNotMatch(src,/\bfetch\s*\(|process\.env|api\.sleeper\.|sleeper\.app|writeLeagueScore|updateCommissioner|wrangler|secret/i);
  assert.match(src,/restored_ffl_rule_version_required/);
 });
+
+test('forecast provenance flags must explicitly exclude hindsight and Sleeper scores',()=>{
+ for(const field of ['afterGameKnowledge','fromSleeperActual']){
+  const f=pred();delete f[field];assert.equal(run({forecasts:[f]}).measuredPlayerGames,0);
+ }
+});
+test('accuracy groups model versions separately and excludes source data newer than capture',()=>{
+ const a=pred(),b={...pred('P2'),modelVersion:'pfo-6.43'};
+ const report=run({forecasts:[a,b],certificates:[proof(),proof('P2')]});
+ assert.equal(report.byModelVersion['pfo-6.36'].n,1);
+ assert.equal(report.byModelVersion['pfo-6.43'].n,1);
+ assert.equal(run({forecasts:[{...a,sourceAsOf:'2026-11-22T19:00:00Z'}]}).measuredPlayerGames,0);
+ assert.equal(run({forecasts:[{...a,capturedAt:'2026-11-22T18:00:00'}]}).measuredPlayerGames,0);
+});

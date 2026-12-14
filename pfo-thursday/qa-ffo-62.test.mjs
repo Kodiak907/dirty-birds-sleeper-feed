@@ -55,3 +55,66 @@ test('New brief has no hardcoded trade block or legacy third-party scoreboard',(
  assert.match(text,/Model coverage/);
  assert.match(text,/Data freshness & limitations/);
 });
+
+test('verified ledger matches exact identity and does not certify current game status or erase new injuries',()=>{
+ const actions=JSON.parse(read('../data/VERIFIED_NFL_ROSTER_ACTIONS.json'));
+ ctx.window.ffoAvailability62.setVerifiedLedger(actions);
+ const proof=ctx.window.ffoAvailability62.verifiedReserveEvidence;
+ const clock=Date.parse('2026-12-13T18:00:00Z');
+ for(const [id,name] of [['13345','Jonah Coleman'],['12492','Pat Bryant']]){
+  const p={id,name,team:'DEN',injury_status:'IR',status:'Inactive'};
+  assert.equal(proof(p,clock).superseded,true);
+  assert.equal(proof(p,clock).gameDayActiveVerified,false);
+  assert.equal(classify(p,[],clock).standardEligible,true);
+  assert.equal(proof({...p,team:'KC'},clock).superseded,false);
+  assert.equal(proof({...p,injury_status:'Out'},clock).superseded,false);
+  assert.equal(proof({...p,injury_status_updated_at:'2026-12-12T00:00:00Z'},clock).superseded,false);
+  assert.equal(proof(p,Date.parse('2026-10-01T00:00:00Z')).superseded,false);
+ }
+});
+
+test('return windows cannot erase a later reserve tag or a current hard game warning',()=>{
+ const p={id:'601',name:'Reserve RB',position:'RB',team:'GB',injury_status:'IR'};
+ const a={player_id:'601',name:p.name,team:'GB',date:'2026-10-30',action_code:'PRACTICE_WINDOW_OPEN',source_url:'https://www.nfl.com/news/practice-window'};
+ assert.equal(classify(p,[a],now).practiceWindowOpen,true);
+ assert.equal(classify({...p,injury_status_updated_at:'2026-11-03T00:00:00Z'},[a],now).standardEligible,false);
+ for(const tag of ['Out','Doubtful','Suspended']){
+  const r=classify({...p,injury_status:tag},[a],now);
+  assert.equal(r.standardEligible,false);assert.equal(r.practiceWindowOpen,false);assert.equal(r.gameDayActiveVerified,false);
+ }
+ for(const wrong of [{...a,team:'CHI'},{...a,player_id:'602'},{...a,name:'Other RB'}])
+  assert.equal(classify(p,[wrong],now).standardEligible,false);
+});
+test('verified ledger revision changes on new evidence, not reordering or stale replacement',()=>{
+ const vm=createContext({window:{}});new Script(script).runInContext(vm);
+ const api=vm.window.ffoAvailability62,ledger=JSON.parse(read('../data/VERIFIED_NFL_ROSTER_ACTIONS.json'));
+ assert.equal(api.setVerifiedLedger(ledger),true);const rev=api.ledgerVersion();
+ assert.equal(api.setVerifiedLedger({...ledger,actions:[...ledger.actions].reverse()}),true);
+ assert.equal(api.ledgerVersion(),rev);
+ assert.equal(api.setVerifiedLedger({...ledger,evidence_reviewed_at_utc:'2026-10-01T00:00:00Z'}),false);
+ assert.equal(api.ledgerVersion(),rev);
+ assert.equal(api.setVerifiedLedger({...ledger,actions:[...ledger.actions,{...ledger.actions[0],action_code:'PLACED_ON_IR',published_at_utc:'2026-12-12T00:00:00Z'}]}),true);
+ assert.equal(api.ledgerVersion(),rev+1);
+ const p={id:'13345',name:'Jonah Coleman',team:'DEN',injury_status:'IR',status:'Inactive'};
+ assert.equal(api.classify(p,[],Date.parse('2026-12-13T18:00:00Z')).standardEligible,false);
+});
+test('actual market directory retains historical inactive records but eligibility depends on reconciled evidence',()=>{
+ const source=read('./ffo-pfo-59.js');
+ const part=(a,b)=>{const i=source.indexOf(a),j=source.indexOf(b,i+a.length);assert.ok(i>=0&&j>i);return source.slice(i,j)};
+ const ledger=JSON.parse(read('../data/VERIFIED_NFL_ROSTER_ACTIONS.json'));
+ const vm=createContext({window:{ffoWaiverMeta597:{}},state:{names:{},actions:null},posList:['ALL','RB','WR']});
+ new Script(script).runInContext(vm);
+ vm.window.ffoAvailability62.setVerifiedLedger(ledger);
+ new Script(part(' function waiverDirectoryRecord(',' async function broadenWaiverDirectory(')+part(' function availabilityFor(',' function leaderBoardView(')+'\nthis.record=waiverDirectoryRecord;this.eligibility=availabilityFor;').runInContext(vm);
+ for(const [id,name,position] of [['13345','Jonah Coleman','RB'],['12492','Pat Bryant','WR']]){
+  const p={id,name,position,team:'DEN',injury_status:'IR',status:'Inactive',active:false};
+  assert.ok(vm.record(p));
+  assert.equal(vm.eligibility(id,p).standardEligible,true);
+  assert.equal(vm.eligibility(id,{...p,injury_status_updated_at:'2026-12-12T00:00:00Z'}).standardEligible,false);
+  assert.equal(vm.eligibility(id,{...p,injury_status:'Out'}).standardEligible,false);
+ }
+ assert.equal(vm.eligibility('x',{name:'Unknown RB',position:'RB',team:'GB',active:false,status:'Inactive'}).standardEligible,false);
+ vm.window.ffoWaiverMeta597.x={injury_status:'IR',status:'Inactive'};
+ vm.state.names.x={name:'New RB',team:'GB',position:'RB',injury_status:null,status:'Active',active:true};
+ assert.equal(vm.eligibility('x').standardEligible,true);
+});

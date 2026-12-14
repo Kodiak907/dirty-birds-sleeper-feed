@@ -30,7 +30,7 @@
    const v=ctx.names[id];if(!v)continue;
    const ppg=ctx.estimate(id);
    players[id]={name:v.name||'Unknown player',position:v.position||'UNKNOWN',
-    team:v.team||'',ppg:Number.isFinite(ppg)&&ppg>=0?ppg:null,
+    team:v.team||'',ppg:Number.isFinite(ppg)?ppg:null,
     injury:v.injury_status||v.status||null};
   }
   return players;
@@ -98,7 +98,7 @@
    roster('theirs',ctx.managerName||'Trade partner')+'</div>'+
    '<small>Lineup optimization is conditional research, not a submitted lineup or a certified future prediction. Trade and bench movements are distinguished by Sleeper roster ownership.</small></details>';
  }
- function makeReport(ctx,r){
+ function makeReport(ctx,r,indexed){
   const tile=(label,value,desc)=>'<div class="pfo60-kpi"><span>'+esc(label)+'</span>'+
    '<b>'+esc(value)+'</b><small>'+esc(desc)+'</small></div>';
   const delta=(prev,next)=>['QB','RB','WR','TE','K','DEF'].map(p=>{
@@ -109,7 +109,7 @@
   const health=r.health.map(x=>'<div>• '+esc(x.name)+' — '+esc(x.status)+' (verify official report)</div>');
   const missingPlayers=(r.coverage?.missing||[]).map(id=>ctx.names?.[id]?.name||id);
   const asset=(id,side)=>{
-   const p=ctx.names?.[id]||null,reference=pool(ctx)[id];
+   const p=ctx.names?.[id]||null,reference=indexed[id];
    return '<div class="pfo60-asset"><small>'+esc(side)+'</small><b>'+esc(p?.name||reference?.name||id)+'</b>'+
     '<span>'+esc(reference?.position||'—')+' · '+esc(reference?.team||'—')+
     ' · '+(reference?.ppg===null||reference?.ppg===undefined?'PPG unverified':reference.ppg.toFixed(1)+' modeled PPG')+'</span></div>';
@@ -213,7 +213,7 @@
    last={ctx,result:outcome};
    const expanded=!!root.querySelector('[data-pfo60-faab]')?.open,
     evidence=!!root.querySelector('[data-pfo60-evidence]')?.open;
-   root.innerHTML=makeReport(ctx,outcome);
+   root.innerHTML=makeReport(ctx,outcome,indexed);
    if(expanded)root.querySelector('[data-pfo60-faab]').open=true;
    if(evidence)root.querySelector('[data-pfo60-evidence]').open=true;
   }catch(error){

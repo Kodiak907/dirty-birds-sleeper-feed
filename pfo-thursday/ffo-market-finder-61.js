@@ -157,16 +157,24 @@
   content+='<p class="pfo61-disclosure">These are covered-data suggestions, not guaranteed upgrades. Roster ownership, waiver claim eligibility, injury availability, FAAB and the final roster decision require your verification. IR stays a separate research view.</p>';
   box.innerHTML=content;
  }
+ // Research results belong to the exact projection generation and user controls.
+ function researchStamp(context,type){
+  const s=state[type];
+  const common=[context.snapshotAt,context.modelVersion,context.projectionGeneration,
+   context.rulesReady,context.actionsVersion,state.protectedMine];
+  return JSON.stringify(type==='trade'?[...common,s.partner,s.objective,s.mode,s.shape,
+   s.fairOnly,s.preferUneven,state.protectedOthers]:[...common,context.waiverRosterId,s.position]);
+ }
  async function refreshTrade(force=false){
   mount();let context=ctx();if(!context)return;
   loadPrefs(context);
-  const s=state.trade,stamp=[context.snapshotAt,context.modelVersion,context.rulesReady,s.partner,s.objective,
-   s.mode,s.shape,s.fairOnly,s.preferUneven,state.protectedMine.join(','),JSON.stringify(state.protectedOthers)].join('|');
+  const s=state.trade,stamp=researchStamp(context,'trade');
   if(!force&&s.stamp===stamp){if(!host('trade')?.querySelector('.pfo61-head'))tradeRender();return;}
   if(s.pending)return;
-  s.pending=true;s.error='';tradeRender();
+  s.pending=true;s.error='';s.rows=[];s.diagnostics=null;s.stamp='';tradeRender();
   try{
-   const model=await getEngine();context=ctx();
+   const model=await getEngine();context=ctx();if(!context)throw Error('missing_research_context');
+   const evaluatedStamp=researchStamp(context,'trade');
    const {results,diagnostics}=model.screenTradePackages({rosters:context.rosters,names:context.names,
     estimate:context.estimate,ownerRosterId:context.ownerRosterId,excludedRosterIds:context.excludedRosterIds,
     starterSlots:context.slots,snapshotAt:context.snapshotAt,rulesReady:context.rulesReady,
@@ -174,7 +182,7 @@
     mode:s.mode,shapeFilter:s.shape,fairOnly:s.fairOnly,preferUneven:s.preferUneven,availability:context.availability,
     protectedMine:state.protectedMine,
     protectedByManager:state.protectedOthers,maxResults:12});
-   s.rows=results;s.diagnostics=diagnostics;s.stamp=stamp;
+   s.rows=results;s.diagnostics=diagnostics;s.stamp=evaluatedStamp;
   }catch(err){s.error='Screened Trade Finder unavailable; existing manual Trade Analyzer is unaffected.';
    console.warn('FFO screened finder',err);
   }finally{s.pending=false;tradeRender();}
@@ -182,19 +190,19 @@
  async function refreshWaiver(force=false){
   mount();let context=ctx();if(!context)return;
   loadPrefs(context);
-  const s=state.waiver,stamp=[context.snapshotAt,context.modelVersion,context.rulesReady,
-   context.waiverRosterId,context.actionsVersion,s.position,state.protectedMine.join(',')].join('|');
+  const s=state.waiver,stamp=researchStamp(context,'waiver');
   if(!force&&s.stamp===stamp){if(!host('waiver')?.querySelector('.pfo61-head'))waiverRender();return;}
   if(s.pending)return;
-  s.pending=true;s.error='';waiverRender();
+  s.pending=true;s.error='';s.rows=[];s.reason='';s.stamp='';waiverRender();
   try{
-   const model=await getEngine();context=ctx(true);
+   const model=await getEngine();context=ctx(true);if(!context)throw Error('missing_research_context');
+   const evaluatedStamp=researchStamp(context,'waiver');
    const roster=context.rosters.find(r=>String(r.roster_id)===String(context.waiverRosterId));
    const {results,reason}=model.recommendWaiverPairs({roster,names:context.names,unrostered:context.unrostered,
     estimate:context.estimate,starterSlots:context.slots,snapshotAt:context.snapshotAt,
     rulesReady:context.rulesReady,availability:context.availability,position:s.position,
     protectedMine:state.protectedMine,maxResults:8});
-   s.rows=results;s.reason=reason;s.stamp=stamp;
+   s.rows=results;s.reason=reason;s.stamp=evaluatedStamp;
   }catch(err){s.error='Automatic add/drop research unavailable; manual Waiver Market remains available.';
    console.warn('FFO Waiver Pair research',err);
   }finally{s.pending=false;waiverRender();}

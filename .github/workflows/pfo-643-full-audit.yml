@@ -1,0 +1,54 @@
+name: PFO 6.43 expanded audit (NO DEPLOY)
+on:
+  push:
+    branches: [pfo-643-unified-production-upgrade-20261106]
+    paths: ['.github/workflows/pfo-643-full-audit.yml','availability_reconciliation.py','test_availability_reconciliation_643.py','pfo-thursday/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Python availability, trade, kickoff and championship tests
+        run: python -m unittest -v test_availability_reconciliation_643 test_phase_vii test_trade_simulator test_championship_simulator
+      - name: Browser runtime syntax and official scoring contract
+        run: |
+          node --check pfo-thursday/ffo-pfo-core.js
+          node --check pfo-thursday/ffo-availability-62.js
+          node --check pfo-thursday/ffo-projection-authority-643.js
+          node --check pfo-thursday/ffo-gamecast.js
+          node --check pfo-thursday/ffo-gamecast-weeks.mjs
+          test "$(git hash-object pfo-thursday/FFO_FFL_SCORING_V1.json)" = 0e61cbe05f83419834c5d6619edd5ffbac5b2013
+      - name: Expanded source, roster, injury, cache and clinching tests
+        run: |
+          node --test pfo-thursday/qa-pfo-643-player-identity.test.mjs pfo-thursday/qa-ffo-637.test.mjs pfo-thursday/qa-ffo-638-642.test.mjs pfo-thursday/qa-pfo-643-gamecast-reconciliation.test.mjs pfo-thursday/qa-msf-gamecast-week-selector.test.mjs pfo-thursday/qa-pfo-643-ingestion-health.test.mjs pfo-thursday/qa-pfo-643-projection-authority.test.mjs pfo-thursday/qa-ffo-62.test.mjs pfo-thursday/qa-ffo-66.test.mjs pfo-thursday/qa-ffo-layout-64.test.mjs pfo-thursday/qa-ffo-market-finder-61.test.mjs pfo-thursday/qa-ffo-market-quality-63.test.mjs pfo-thursday/qa-ffo-trade-decision-60.test.mjs pfo-thursday/qa-pfo-643-lineup.test.mjs pfo-thursday/qa-pfo-643-live-lineup-score.test.mjs pfo-thursday/qa-pfo-643-startsit-cache.test.mjs pfo-thursday/qa-pfo-643-startsit-week.test.mjs pfo-thursday/qa-pfo-643-playoff-clinch.test.mjs pfo-thursday/qa-pfo-643-championship-integration.test.mjs pfo-thursday/qa-pfo-643-release-gate.test.mjs
+      - name: Verify all six legacy main publishers are branch guarded
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          for name in ['projections-refresh','sleeper-sync','fast-sleeper-sync','championship-simulation','pregame-window','trade-discovery']:
+              s=Path('.github/workflows/'+name+'.yml').read_text()
+              assert "if: github.ref == 'refs/heads/main'" in s, name
+              assert 'test "$GITHUB_REF" = "refs/heads/main"' in s, name
+              assert 'persist-credentials:' in s, name
+          PY
+      - name: Install local browser test runtime
+        run: |
+          npm install --no-save playwright@1.55.1
+          npx playwright install --with-deps chromium
+      - name: Timed mobile and browser regression (local fixtures only)
+        run: |
+          time node --test pfo-thursday/qa-pfo-643-championship-browser.test.mjs pfo-thursday/qa-ffo-66-browser.test.mjs pfo-thursday/qa-ffo-layout-64-browser.test.mjs pfo-thursday/qa-ffo-trade-mobile.test.mjs pfo-thursday/qa-msf-gamecast-weeks-browser.test.mjs pfo-thursday/qa-ffo-market-finder-mobile.test.mjs
+      - name: Explicit certification boundary
+        run: echo "Offline tests only. No live MSF parity, production latency, real iPhone Safari, D1 writes, merge, or deployment."

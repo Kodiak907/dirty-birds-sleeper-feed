@@ -6,7 +6,7 @@
 import {compareWaiverSwap} from './ffo-market-finder-61.mjs';
 const id=x=>String(x??'');
 const pos=x=>String(x||'').toUpperCase().replace('D/ST','DEF').replace('DST','DEF');
-const finite=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0&&x<=200;
+const finite=x=>typeof x==='number'&&Number.isFinite(x);
 const round=x=>Math.round(x*10)/10;
 const fresh=x=>{const t=Date.parse(x||'');return Number.isFinite(t)&&Date.now()-t>=-3600000&&Date.now()-t<=86400000};
 const gamePositions=new Set(['QB','RB','WR','TE','K','DEF']);
@@ -248,12 +248,14 @@ export function recommendWaiverPairs({
   const ir=clearance?.irTabEligible===true||
    (!clearance&&/^(IR|PUP|NFI|INJURED RESERVE)$/i.test(String(info.injury_status||'')));
   if(/^(OUT|DOUBTFUL)$/i.test(String(info.injury_status||''))&&position!=='IR')return false;
-  return position==='IR'?ir:!ir;
+  return position==='IR'?ir:clearance?clearance.standardEligible===true:!ir;
  }).slice(0,250);
  const results=[];
  for(const candidate of pool){
   const pid=id(candidate.id||candidate.player_id),p=names[pid]||candidate,
-   role=pos(p.position),raw=estimate(pid),score=finite(raw)?raw:finite(candidate.modelPPG)?candidate.modelPPG:null;
+   role=pos(p.position),raw=estimate(pid),score=finite(raw)?raw:null;
+  // A missing current forecast cannot be replaced with a cached pool value.
+  if(score===null)continue;
   const need=Math.max(0,target[role]-have[role]);
   const options=[];
   for(const dropId of mine){

@@ -101,3 +101,22 @@ test('Conservative reserve-only waiver gate includes IR research but not ordinar
  assert.equal(ir[0].reserved,true);
  assert.equal(compareWaiverSwap({...context,addId:'w5',dropId:'r3'}).delta,null);
 });
+
+test('market research cache is tied to projection generation, health actions and controls',async()=>{
+ const {createContext,Script}=await import('node:vm');
+ const {readFileSync:read}=await import('node:fs');
+ const source=read(new URL('./ffo-market-finder-61.js',import.meta.url),'utf8');
+ const start=source.indexOf(' function researchStamp('),end=source.indexOf(' async function refreshTrade',start);
+ assert.ok(start>=0&&end>start);
+ const state={trade:{partner:'5',objective:'QB'},waiver:{position:'WR'},protectedMine:[],protectedOthers:{}};
+ const vm=createContext({state});
+ new Script(source.slice(start,end)+'\nthis.stamp=researchStamp;').runInContext(vm);
+ const context={snapshotAt:'same',modelVersion:'same',projectionGeneration:1,rulesReady:true,actionsVersion:'a',waiverRosterId:'1'};
+ for(const type of ['trade','waiver']){
+  const stamp=vm.stamp(context,type);
+  assert.notEqual(vm.stamp({...context,projectionGeneration:2},type),stamp);
+  assert.notEqual(vm.stamp({...context,actionsVersion:'b'},type),stamp);
+ }
+ assert.match(source,/s\.pending=true;s\.error='';s\.rows=\[\]/);
+ assert.match(source,/s\.stamp=evaluatedStamp/);
+});

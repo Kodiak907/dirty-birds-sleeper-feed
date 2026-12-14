@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: ${{ github.ref == 'refs/heads/main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -29,10 +31,25 @@ jobs:
         env:
           SLEEPER_SEASON: '2026'
         run: python fetch_projections.py
-      - name: Smoke-test requested Kyren-for-Bowers hypothetical (no trade action)
-        run: python trade_simulator.py --give 'Kyren Williams' --receive 'Brock Bowers' --projections data/ros_projections.json
-      - name: Commit sourced data only after validated fetch
+      - name: Run roster-independent deterministic trade simulator tests
         run: |
+          set -euo pipefail
+          python -m unittest -v test_trade_simulator
+      - name: Validate source and freshness of provisional projection artifact
+        run: |
+          python - <<'PY'
+          import datetime as dt,json
+          from pathlib import Path
+          x=json.loads(Path("data/ros_projections.json").read_text())
+          date=dt.datetime.fromisoformat(x["as_of"].replace("Z","+00:00"))
+          assert date.tzinfo and (dt.datetime.now(dt.timezone.utc)-date).total_seconds()<3600
+          assert len(x.get("players") or {})>=25
+          print("Sourced projection coverage and freshness confirmed for legacy research input; NOT 6.43 FFO-model certification")
+          PY
+      - name: Commit sourced data only after validated fetch
+        if: github.ref == 'refs/heads/main'
+        run: |
+          test "$GITHUB_REF" = "refs/heads/main"
           git config user.name "Dirty Birds Data Bot"
           git config user.email "dirty-birds-data-bot@users.noreply.github.com"
           git add data/ros_projections.json
@@ -41,3 +58,6 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      - name: Confirm isolated QA does not publish
+        if: github.ref != 'refs/heads/main'
+        run: echo "Validated provisional data locally; no git commit, push or deployment from isolated branch."

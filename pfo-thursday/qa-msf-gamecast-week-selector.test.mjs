@@ -111,3 +111,36 @@ test('Other live games rotate at least 60s apart, with selected and final games 
  assert.deepEqual(choices.map(g=>g.id),['e']);
  assert.deepEqual(backgroundPlayCandidates(games,'a',{b:now-61000,e:now-61000},now,60000).map(g=>g.id),['b','e']);
 });
+
+test('overtime final and active game cannot regress to an older status',()=>{
+ const prior={id:'a',home:'GB',away:'CHI',homePoints:21,awayPoints:20,status:'FINAL_OT'};
+ const update={...prior,status:'LIVE'};
+ assert.equal(mergeVerifiedWeekScore(prior,update).reason,'final_status_downgrade');
+ assert.equal(mergeVerifiedWeekScore({...prior,status:'LIVE'},{...update,status:'UNPLAYED'}).reason,'live_status_downgrade');
+});
+test('boxscore and weekboard use the same timestamp arbitration',()=>{
+ const prior={id:'a',home:'GB',away:'CHI',homePoints:21,awayPoints:20,status:'LIVE',scoreSource:'MySportsFeeds weekly games',scoreProviderUpdatedAt:'2026-11-01T18:01:00Z'};
+ const older={...prior,homePoints:14};const source='MySportsFeeds game boxscore';
+ assert.equal(mergeVerifiedWeekScore(prior,older,{source,providerUpdatedAt:'2026-11-01T18:00:00Z'}).reason,'older_provider_update');
+ assert.equal(mergeVerifiedWeekScore(prior,older,{source,providerUpdatedAt:prior.scoreProviderUpdatedAt}).reason,'conflicting_score_same_provider_timestamp');
+ assert.equal(mergeVerifiedWeekScore(prior,older,{source}).accepted,false);
+ const correction=mergeVerifiedWeekScore(prior,older,{source,providerUpdatedAt:'2026-11-01T18:02:00Z'});
+ assert.equal(correction.accepted,true);assert.equal(correction.game.homePoints,14);assert.equal(correction.game.scoreSource,source);
+});
+
+test('only complete finalized historical weeks qualify for reduced polling',async()=>{
+ const {canReuseFinalWeek}=await import('./ffo-gamecast-weeks.mjs');
+ const now=1000000,games=[{id:'g',status:'FINAL_OT'}],cache={at:now-1000,complete:true,games:[{}]};
+ assert.equal(canReuseFinalWeek(cache,games,now),true);
+ assert.equal(canReuseFinalWeek({...cache,complete:false},games,now),false);
+ assert.equal(canReuseFinalWeek(cache,[{id:'g',status:'LIVE'}],now),false);
+ assert.equal(canReuseFinalWeek(cache,[],now),false);
+ assert.equal(canReuseFinalWeek({...cache,at:now-600001},games,now),false);
+});
+test('empty or contradictory schedule cannot replace last known evidence',async()=>{
+ const {validScheduleSnapshot}=await import('./ffo-gamecast-weeks.mjs');
+ const g={id:'g',home:'GB',away:'CHI',start:'2026-11-08T18:00:00Z'};
+ assert.equal(validScheduleSnapshot([g]),true);
+ for(const rows of [[],[g,g],[{...g,away:'GB'}],[{...g,start:null}],[{...g,home:'?'}]])
+  assert.equal(validScheduleSnapshot(rows),false);
+});

@@ -33,15 +33,15 @@
  const feedCache=new Map(),feedPending=new Map();
  // Authenticated MSF scoreboard snapshots for previously visited weeks.
  // Display provider-sourced data immediately; revalidate without inventing plays.
- const weekboardHistory=new Map();
+ const weekboardHistory=new Map(),verifiedGameScores=new Map();
  let playerFeedPending=null,gamePending=null,overviewPending=null,historyAuditStarted=false,statAuditRunning=false;
- let scoringResearch=null;
+ let scoringResearch=null,manualWeek=false,selectionRevision=0;
  let weekboardPending=null,backgroundPlayPending=null,lastWeekboardPoll=0,lastWeekboardSuccess=0,lastBackgroundDispatch=0;
  let weekboardFailures=0,weekboardError='',weekboardProviderUpdatedAt=null,weekboardGameCount=0;
  const backgroundPlayCheckedAt={},backgroundPlayEvidence=new Map();
  const SCOREBOARD_MS=5000,BACKGROUND_PLAY_MIN_MS=60000;
  let lastStadiumPlayId=null,lastStadiumGameId=null,priorVerifiedBallX=null;
- let lastSuccessfulGamePollAt=0,lastNewPlayAt=0,lastPlayCount=0,lastScorePollAt=0,lastProviderUpdateAt=0,finalObservedAt=0;
+ let lastSuccessfulGamePollAt=0,lastNewPlayAt=0,lastPlayCount=0,lastScorePollAt=0,lastProviderUpdateAt=0,lastPlayProviderAt=0,finalObservedAt=0;
  const LIVE_PLAY_MS=5000,LIVE_BOX_MS=5000,IDLE_PLAY_MS=120000;
  let consecutivePlayFailures=0;
  const sectionActive=id=>!!document.querySelector('nav button[data-page="'+id+'"].active');
@@ -128,7 +128,7 @@
   const gameId=z.id??x.id??z.gameId??x.gameId??'';
    const weekNum=Number(z.week??x.week??z.weekNumber??x.weekNumber);
   const score=x.score||x.scoring||x.scores||x.gameScore||z.score||z.scoring||{};
-  const n=v=>v===null||v===undefined||v===''?null:(Number.isFinite(Number(v))?Number(v):null);
+  const n=v=>(typeof v==='number'||typeof v==='string'&&/^\d+$/.test(v.trim()))&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=300?Number(v):null;
   return {id:String(gameId),home:name(home),away:name(away),week:Number.isInteger(weekNum)&&weekNum>=1&&weekNum<=18?weekNum:null,
    homePoints:n(score.homeScoreTotal??score.homeScore??z.homeScoreTotal??x.homeScoreTotal??x.homeScore),
    awayPoints:n(score.awayScoreTotal??score.awayScore??z.awayScoreTotal??x.awayScoreTotal??x.awayScore),
@@ -153,7 +153,8 @@
   const previous=new Map(s.games.map(g=>[g.id,g]));
   s.games=weekNav.scheduleForWeek(s.archiveGames,s.selectedWeek,seasonYear)
    .map(g=>{
-    const prior=previous.get(g.id);
+    const remembered=verifiedGameScores.get(g.id);
+    const prior=remembered&&remembered.home===g.home&&remembered.away===g.away?remembered:previous.get(g.id);
     if(!prior)return g;
     const merged=model.mergeScheduledGame(prior,g);
     // When the MSF per-game boxscore is newer than the slower full-season
@@ -264,19 +265,14 @@
    const r=model.resolvePlayer(s.player,s.playerRows);s.playerMatch=r.status;s.msfPlayer=r.player;
  }
  function fmt(x){return x===null||x===undefined?'—':Number.isFinite(Number(x))?Number(x).toLocaleString(undefined,{maximumFractionDigits:2}):String(x)}
- function gameLivePlayer(){if(!s.liveBox||!s.player)return null;
-   const data=s.liveBox.data||{};
-   const groups=[data.playerStats,data.boxscore?.playerStats,data.boxscore?.playerStatsTotals,data.gameboxscore?.playerStats,data.gameboxscore?.playerStatsTotals,data.playerStatsTotals,data.boxscore?.players];
-   for(const list of groups){const rows=model.playerRows({playerStats:Array.isArray(list)?list:[]});const match=model.resolvePlayer(s.player,rows);if(match.player)return match.player;}
-   return null;
- }
+ function gameLivePlayer(){return model.selectedGamePlayer(s.liveBox,s.games.find(g=>g.id===s.game),s.player);}
  function getRules(){return s.ownedRules}
  async function loadFfoRules(){
   if(s.ownedRules)return s.ownedRules;
   const r=await fetch('/FFO_FFL_SCORING_V1.json',{credentials:'same-origin',cache:'no-store'});
   if(!r.ok)throw Error('FFO scoring definition HTTP '+r.status);
   const x=await r.json();
-  if(x?.schema!=='FFO_SCORING_RULES_V1'||x.league!=='FFL'||x.season!==2026||!x.scoring||Object.keys(x.scoring).length<100)
+  if(x?.schema!=='FFO_SCORING_RULES_V1'||x.league!=='FFL'||x.season!==2026||x.version!=='2026-11-05-ffl-screen-recording-verified-v4'||!x.scoring||Object.keys(x.scoring).length<100)
    throw Error('FFO scoring file integrity check failed');
   s.ownedRules=x.scoring;s.rulesVersion=x.version;s.rulesError=null;
   return s.ownedRules;
@@ -311,7 +307,7 @@
   // weekly model cannot independently certify the selected player's value.
   const week=typeof pfo52Cur==='function'?pfo52Cur():Number(window.dbNflWeek||0);
   const weeklyModel=typeof pfo52Points==='function'&&week>0?pfo52Points(pfoPlayerId(),week):null;
-  const forecastScore=typeof pfo52Points==='function'?weeklyModel?.points:proj?.points;
+  const forecastScore=weeklyModel?.points??null;
   const livePoints=scoring?.points!=null?fmt(scoring.points)+'*':'—',
    projPoints=typeof forecastScore==='number'&&Number.isFinite(forecastScore)?fmt(forecastScore)+'*':'—';
   const matchNote=hasProviderSeason?'MySportsFeeds seasonal NFL statistics; verified game-level splits may be missing.':
@@ -320,12 +316,12 @@
  'Season totals unavailable. Check the provider connection.';
   const official=inj?.official?.official?String(inj.official.official.game_status||'Official designation present'):'No verified current official designation linked. Absence of report is not clearance.';
   const html=`<div class="ffo-gc-intro"><div><span class="ffo-gc-pill">GAMECAST · ${s.enabled?'PROVIDER CONNECTED':'NOT LIVE VERIFIED'}</span><h3>${safe(p.name)}</h3><p>${safe(p.position||'')} · ${safe(p.team||'Team unverified')}</p></div><button type="button" class="button" data-ffo-player-refresh="1">↻</button></div>
-  <div class="ffo-gc-statgrid"><div><b>${livePoints}</b><span>FFO MSF score*</span></div><div><b>${projPoints}</b><span>FFO forecast research</span></div>${seasonTags.slice(0,4).join('')||'<div><b>—</b><span>Season stats pending</span></div>'}</div>
+  <div class="ffo-gc-statgrid"><div><b>${livePoints}</b><span>MSF game subtotal*</span></div><div><b>${projPoints}</b><span>Week ${safe(week||'—')} FFL forecast*</span></div>${seasonTags.slice(0,4).join('')||'<div><b>—</b><span>Season stats pending</span></div>'}</div>
   <p class="ffo-gc-note">${safe(matchNote)}</p>
   <div class="ffo-gc-section"><h3>Current game player stats</h3><div class="ffo-gc-rawstats">${liveTags.length?liveTags.join(''):'<div>Game-specific player box score not verified yet.</div>'}</div></div>
   <div class="ffo-gc-section"><h3>Most recent published NFL game</h3><div class="ffo-gc-rawstats">${latestTags.length?latestTags.join(''):'<div>Independent game statistics not yet loaded.</div>'}</div></div>
    <div class="ffo-gc-section"><h3>2026 NFL season totals</h3><div class="ffo-gc-rawstats">${seasonTags.length?seasonTags.join(''):'<div>Awaiting verifiable published player season totals.</div>'}</div></div>
-  <div class="ffo-gc-evidence"><b>FFL scoring audit</b><p class="ffo-gc-note">${rules?'FFO-owned 2026 FFL rules '+safe(s.rulesVersion||'v1')+'; stats from MySportsFeeds.':'FFO own scoring rules not loaded: '+safe(s.rulesError||'pending')+'.'} ${scoring?.points!=null?'Reconstructed '+fmt(scoring.points)+' from '+scoring.covered.length+' stat categories.':'No certified player box-score reconstruction.'} ${scoring&&!scoring.complete?'Missing / unverified scoring categories: '+safe(scoring.missing.slice(0,10).join(', '))+'.':''} ${proj&&!proj.complete?'Projection uses incomplete stat categories and must NOT overwrite trade/waiver valuation.':''}</p><p class="ffo-gc-note">Official injury cross-check: ${safe(official)} <a href="https://www.nfl.com/injuries/" target="_blank" rel="noopener noreferrer">Official NFL injuries</a></p></div>
+  <div class="ffo-gc-evidence"><b>FFL scoring audit</b><p class="ffo-gc-note">${rules?'FFO-owned 2026 FFL rules '+safe(s.rulesVersion||'v1')+'; stats from MySportsFeeds.':'FFO own scoring rules not loaded: '+safe(s.rulesError||'pending')+'.'} ${scoring?.points!=null?'Reconstructed '+fmt(scoring.points)+' from '+scoring.covered.length+' stat categories.':'No certified player box-score reconstruction.'} ${scoring&&!scoring.complete?'Missing / unverified scoring categories: '+safe(scoring.missing.slice(0,10).join(', '))+'.':''} ${weeklyModel?.partial?'Shared PFO weekly forecast is provisional; missing evidence stays unknown.':''}</p><p class="ffo-gc-note">Official injury cross-check: ${safe(official)} <a href="https://www.nfl.com/injuries/" target="_blank" rel="noopener noreferrer">Official NFL injuries</a></p></div>
   <p class="ffo-gc-note">* Game points and projections are experimental when category coverage is incomplete. FFO game fantasy scoring is independent of Sleeper; incomplete MSF stat/event coverage is explicitly provisional. Sleeper comparison is a validation check only. Latest source check: ${safe(s.latestCheck||'not connected')}. No 15–20-second SLA proven.</p>
   <div class="ffo-gc-actionrow"><button type="button" data-ffo-goto="1">Full GameCast</button><button type="button" data-ffo-player-refresh="1">Refresh player feeds</button></div>${id==='ffo-gc-profile-embed'?'<details open><summary style="font-weight:800;font-size:12px;color:#f2c67c;margin:10px 0">Game field · player-linked plays</summary><div id="ffo-gc-player-field"></div></details>':''}`;
   el.innerHTML=html;
@@ -1223,8 +1219,10 @@
   if(!target)return;
   const sourceWeek=weekNav.gameWeek(target,Number(s.season.slice(0,4))).week;
   if(sourceWeek&&sourceWeek!==s.selectedWeek)s.selectedWeek=sourceWeek;
+  const revision=++selectionRevision;
   if(gamePending)await gamePending;
-  s.game=targetId;s.followLatest=true;s.visiblePlays=60;s.playCache=[];s.portraitRows=[];s.playSource=null;s.activePlay=-1;s.liveBox=null;lastPlayCount=0;lastNewPlayAt=0;lastProviderUpdateAt=0;consecutivePlayFailures=0;s.lastGamePoll=0;s.lastBoxPoll=0;finalObservedAt=0;lastStadiumPlayId=null;lastStadiumGameId=null;priorVerifiedBallX=null;drawGames();drawPlays();void ensurePortraits(s.game);await refreshGame()}
+  if(revision!==selectionRevision)return;
+  s.game=targetId;s.followLatest=true;s.visiblePlays=60;s.playCache=[];s.portraitRows=[];s.playSource=null;s.activePlay=-1;s.liveBox=null;lastPlayCount=0;lastNewPlayAt=0;lastProviderUpdateAt=0;lastPlayProviderAt=0;lastSuccessfulGamePollAt=0;lastScorePollAt=0;s.lastError='';consecutivePlayFailures=0;s.lastGamePoll=0;s.lastBoxPoll=0;finalObservedAt=0;lastStadiumPlayId=null;lastStadiumGameId=null;priorVerifiedBallX=null;drawGames();drawPlays();void ensurePortraits(s.game);await refreshGame()}
  async function refreshGame(){if(!s.enabled||!s.game||gamePending)return gamePending;
   gamePending=(async()=>{
   const selectedGameId=s.game,selected=s.games.find(g=>g.id===selectedGameId);
@@ -1242,9 +1240,18 @@
       boxDue?feed('boxscore',{season:s.season,game_id:selectedGameId}):Promise.resolve(null)
     ]);
     if(s.game!==selectedGameId)return;
+    const evidenceErrors=[];
+    let acceptedPlay=false;
     if(pb.status==='fulfilled'&&!pb.value.notModified){
-      consecutivePlayFailures=0;
-      const ps=model.plays(pb.value.data);
+      const payload=pb.value.data||{},body=payload.gameplaybyplay||payload.gamePlayByPlay||payload;
+      const responseId=String(body.game?.id??body.game?.gameId??body.gameId??pb.value.game_id??'');
+      const incomingAt=Date.parse(pb.value.provider_updated_at||'');
+      const ps=model.plays(payload);
+      if(responseId&&responseId!==selectedGameId)evidenceErrors.push('Play feed game identity mismatch');
+      else if(lastPlayProviderAt&&(!Number.isFinite(incomingAt)||incomingAt<lastPlayProviderAt))evidenceErrors.push('Older or undated PBP response; retaining previous evidence');
+      else if(!ps.length)evidenceErrors.push('Latest PBP response contains no published plays; retaining previous evidence');
+      else {
+      acceptedPlay=true;consecutivePlayFailures=0;
       s.playCache=model.mergePlayTimeline(s.playCache,ps);
       if(lastPlayCount>0&&s.playCache.length>lastPlayCount)lastNewPlayAt=Date.now();
       lastPlayCount=s.playCache.length;
@@ -1253,45 +1260,48 @@
       if(s.followLatest||s.activePlay<0)s.activePlay=Math.max(0,s.playCache.length-1);
       else s.activePlay=Math.min(s.activePlay,Math.max(0,s.playCache.length-1));
       s.latestCheck=pb.value.checked_at;
-      if(pb.value.provider_updated_at&&Number.isFinite(Date.parse(pb.value.provider_updated_at)))lastProviderUpdateAt=Date.parse(pb.value.provider_updated_at);
+      if(Number.isFinite(incomingAt)){lastPlayProviderAt=incomingAt;lastProviderUpdateAt=Math.max(lastProviderUpdateAt,incomingAt);}
+      }
     }
     if(pb.status==='fulfilled'&&pb.value.notModified){
-      consecutivePlayFailures=0;lastSuccessfulGamePollAt=Date.now();
+      if(s.playCache.length){acceptedPlay=true;consecutivePlayFailures=0;lastSuccessfulGamePollAt=Date.now();}
+      else evidenceErrors.push('Not-modified PBP response without prior published plays');
     }
-    if(pb.status==='rejected')consecutivePlayFailures=Math.min(3,consecutivePlayFailures+1);
+    if(!acceptedPlay)consecutivePlayFailures=Math.min(3,consecutivePlayFailures+1);
     if(bs.status==='fulfilled'&&bs.value&&!bs.value.notModified){
-      s.liveBox=bs.value;s.latestCheck=bs.value.checked_at;
-      if(bs.value.provider_updated_at&&Number.isFinite(Date.parse(bs.value.provider_updated_at)))lastProviderUpdateAt=Math.max(lastProviderUpdateAt,Date.parse(bs.value.provider_updated_at));
+      const fixture=s.games.find(g=>g.id===selectedGameId);
+      const identity=model.boxGameIdentity(bs.value,fixture);
+      const priorAt=Date.parse(s.liveBox?.provider_updated_at||''),incomingAt=Date.parse(bs.value.provider_updated_at||'');
+      if(!identity.accepted){evidenceErrors.push(identity.reason);}
+      else if(bs.value.provider_updated_at!=null&&!Number.isFinite(incomingAt)){evidenceErrors.push('Invalid boxscore provider timestamp');}
+      else if(Number.isFinite(priorAt)&&(!Number.isFinite(incomingAt)||incomingAt<priorAt)){evidenceErrors.push('Older or undated boxscore; retaining previous evidence');}
+      else {
+      s.liveBox=bs.value;
+      s.latestCheck=bs.value.checked_at||s.latestCheck;
+      if(Number.isFinite(incomingAt))lastProviderUpdateAt=Math.max(lastProviderUpdateAt,incomingAt);
       const idx=s.games.findIndex(g=>g.id===s.game);
       if(idx>=0){
-       const previous=s.games[idx],enriched=model.gameScoreUpdate(previous,bs.value);
-       if(enriched.scoreSource==='MySportsFeeds game boxscore'){
-        enriched.scoreProviderUpdatedAt=bs.value.provider_updated_at||null;
-        enriched.scoreCheckedAt=bs.value.checked_at||new Date().toISOString();
-       }
-       s.games[idx]=enriched;
-       if(model.gamePhase(enriched.status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
-       if(enriched.scoreSource)lastScorePollAt=Date.now();
+       const previous=s.games[idx],parsed=model.gameScoreUpdate({...previous,homePoints:null,awayPoints:null,scoreSource:null},bs.value);
+       const merged=weekNav.mergeVerifiedWeekScore(previous,parsed,{
+        providerUpdatedAt:bs.value.provider_updated_at||null,checkedAt:bs.value.checked_at||null,
+        source:'MySportsFeeds game boxscore'});
+       if(merged.accepted){s.games[idx]=merged.game;verifiedGameScores.set(merged.game.id,merged.game);lastScorePollAt=Date.now();}
+       else evidenceErrors.push('Boxscore totals withheld: '+merged.reason);
+       if(model.gamePhase(s.games[idx].status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
        drawGames();
       }
-    }
-    // Some licensed play-by-play records also include explicit verified score totals.
-    // Do not infer a score from scoring-play descriptions.
-    if(pb.status==='fulfilled'&&s.playCache.length){
-      const last=s.playCache[s.playCache.length-1];
-      const idx=s.games.findIndex(g=>g.id===s.game);
-      const st=last?.raw?.playStatus||{};
-      if(idx>=0&&(st.homeScoreTotal!=null||st.awayScoreTotal!=null)){
-       const scored=model.gameScoreUpdate(s.games[idx],{gameboxscore:{scoring:st}});
-       if(scored.scoreSource){s.games[idx]=scored;drawGames()}
       }
     }
+    // A play event is historical evidence, not the current scoreboard.
+    // Do not overwrite a weekly or box-score total with an earlier play.
+
     // MySportsFeeds-only live evaluation: never substitute ESPN play timelines.
     // An unauthorized MSF play feed is shown as a genuine entitlement gap.
     const supplemental=pb.status==='fulfilled'&&pb.value.coverage==='scoring_only'
       ?' · MySportsFeeds scoring plays only: full PBP entitlement not confirmed'
       :'';
-    const errs=[pb,bs].filter(x=>x.status==='rejected').map(x=>String(x.reason.message||x.reason));
+    const errs=[...evidenceErrors,...[pb,bs].filter(x=>x.status==='rejected').map(x=>String(x.reason.message||x.reason))];
+    s.lastError=errs.join('; ');
     const age=lastNewPlayAt?Math.round((Date.now()-lastNewPlayAt)/1000):null;
     const current=s.games.find(g=>g.id===s.game);
      if(model.gamePhase(current?.status)==='final'&&!finalObservedAt)finalObservedAt=Date.now();
@@ -1311,12 +1321,13 @@
   const data=weekboardHistory.get(Number(week));
   if(!data||!Array.isArray(data.games))return false;
   let count=0;
-  for(const raw of data.games){
-   const update=friendlyGame(raw),index=s.games.findIndex(g=>g.id===update.id);
+  for(const update of data.games){
+   const index=s.games.findIndex(g=>g.id===update.id);
    if(index<0)continue;
    const merged=weekNav.mergeVerifiedWeekScore(s.games[index],update,{
-    providerUpdatedAt:data.providerUpdatedAt||null,checkedAt:data.checkedAt||null});
-   if(merged.accepted){s.games[index]=merged.game;count++}
+    providerUpdatedAt:update.scoreProviderUpdatedAt||null,checkedAt:update.scoreCheckedAt||null,
+    source:update.scoreSource||'MySportsFeeds weekly games'});
+   if(merged.accepted){s.games[index]=merged.game;verifiedGameScores.set(update.id,merged.game);count++}
   }
   if(count){lastWeekboardSuccess=data.at;weekboardGameCount=count;drawGames()}
   return !!count;
@@ -1328,18 +1339,15 @@
   const cached=weekboardHistory.get(requestedWeek),current=
    weekNav.currentCalendarWeek(new Date(),Number(s.season.slice(0,4)))||Number(window.dbNflWeek||0);
   // Finalized past weeks do not need a fresh provider HTTP request every 5s.
-  if(requestedWeek<current&&cached&&Date.now()-cached.at<10*60*1000)return;
+  if(requestedWeek<current&&weekNav.canReuseFinalWeek(cached,s.games,Date.now()))return;
   lastWeekboardPoll=Date.now();
   weekboardPending=(async()=>{
    try{
     const res=await feed('weekboard',{season:s.season,week:requestedWeek},true);
     if(s.selectedWeek!==requestedWeek)return;
-    if(res.notModified){lastWeekboardSuccess=Date.now();weekboardError='';weekboardFailures=0;drawGames();return}
+    if(res.notModified){if(!cached)throw Error('Not-modified response without prior scoreboard');lastWeekboardSuccess=Date.now();weekboardError='';weekboardFailures=0;drawGames();return}
     if(!Array.isArray(res.data?.games))throw Error('MSF weekly scoreboard schema not verified');
-    weekboardHistory.set(requestedWeek,{at:Date.now(),games:res.data.games,
-     providerUpdatedAt:res.provider_updated_at||null,
-     checkedAt:res.checked_at||new Date().toISOString()});
-    const seen=new Set();let changed=0;
+    const seen=new Set(),acceptedRows=new Map((cached?.games||[]).map(g=>[g.id,g]));let changed=0;
     for(const raw of res.data.games){
      const update=friendlyGame(raw),index=s.games.findIndex(g=>g.id===update.id);
      if(index<0||seen.has(update.id))continue;
@@ -1347,9 +1355,15 @@
      const verified=weekNav.mergeVerifiedWeekScore(s.games[index],update,{
       providerUpdatedAt:res.provider_updated_at||null,checkedAt:res.checked_at||new Date().toISOString()});
      if(!verified.accepted)continue;
-     s.games[index]=verified.game;changed++;
+     s.games[index]=verified.game;verifiedGameScores.set(update.id,verified.game);acceptedRows.set(update.id,verified.game);changed++;
     }
-    weekboardGameCount=seen.size;lastWeekboardSuccess=Date.now();
+    if(!changed)throw Error('No verified weekly scoreboard scores accepted; retaining prior evidence');
+    // Store per-game evidence, not a batch timestamp applied to older retained rows.
+    const retained=s.games.map(g=>verifiedGameScores.get(g.id)||acceptedRows.get(g.id)).filter(Boolean);
+    weekboardHistory.set(requestedWeek,{at:Date.now(),games:retained,
+     providerUpdatedAt:res.provider_updated_at||null,checkedAt:res.checked_at||null,
+     complete:retained.length===s.games.length&&retained.every(g=>model.gamePhase(g.status)==='final')});
+    weekboardGameCount=changed;lastWeekboardSuccess=Date.now();
     weekboardProviderUpdatedAt=res.provider_updated_at||null;
     weekboardError='';weekboardFailures=0;drawGames();
     if(s.game&&changed)drawField();
@@ -1373,8 +1387,13 @@
    try{
     const res=await feed('plays',{season:s.season,game_id:target.id},true);
     if(s.selectedWeek!==week)return;
+    if(res.notModified){
+     if(!backgroundPlayEvidence.has(target.id))throw Error('Not-modified response without prior play evidence');
+     return;
+    }
     const published=model.plays(res.data);
-    const last=published.length?published[published.length-1]:null;
+    if(!published.length)throw Error('No published plays in latest response');
+    const last=published[published.length-1];
     backgroundPlayEvidence.set(target.id,{checkedAt:Date.now(),count:published.length,
      message:'Other-game MSF PBP: '+published.length+' plays checked'+
       (res.coverage==='scoring_only'?' · scoring only':'')+
@@ -1389,16 +1408,19 @@
  }
  async function refreshOverview(force=false){
   const calendar=weekNav.currentCalendarWeek(new Date(),Number(s.season.slice(0,4)))||Number(window.dbNflWeek||0);
+  if(!manualWeek&&calendar&&s.selectedWeek!==null&&s.selectedWeek!==calendar)setWeek(calendar);
   if(!force&&s.enabled&&s.archiveGames.length&&s.selectedWeek<calendar){
    drawGames();restoreWeekboard(s.selectedWeek);return;
   }
   if(overviewPending)return overviewPending;
   overviewPending=(async()=>{try{
     const health=await feed('health',{},force);s.enabled=!!health.ready;
-    if(!s.enabled){status('GameCast staging: configure encrypted MSF_API_KEY and enable Worker flag. No live data yet.');drawSignals();return}
+    if(!s.enabled){status('GameCast runtime health unavailable · retained evidence is not current; live refresh paused.');drawSignals();return}
     const sched=await feed('schedule',{season:s.season},force);
     const src=sched.data?.games||sched.data?.gameSchedule||sched.data?.schedule?.games||[];
+    if(sched.notModified){if(!s.archiveGames.length)throw Error('Not-modified schedule without prior evidence');drawGames();drawPlayer();return;}
     const allGames=Array.isArray(src)?src.map(friendlyGame).filter(x=>x.id):[];
+    if(!weekNav.validScheduleSnapshot(allGames))throw Error('Empty, duplicate or invalid schedule response; retaining previous evidence');
     s.archiveGames=allGames;
     // Authenticated complete season schedule; week selection is not a rolling
     // calendar viewport that silently drops Sunday games.
@@ -1416,7 +1438,7 @@
      const live=s.games.find(x=>['live','overtime'].includes(model.gamePhase(x.status)));
      if(live)void selectGame(live.id);
     }else if(s.game)drawField();
-  }catch(error){s.enabled=false;status('GameCast not connected: '+String(error.message||error));drawGames();drawPlayer()}})();
+  }catch(error){s.enabled=false;s.lastError=String(error.message||error);status('GameCast refresh failed · retained data is not fresh: '+s.lastError);drawGames();drawPlayer()}})();
   try{return await overviewPending}finally{overviewPending=null}
  }
  function clearPlayer(){
@@ -1438,7 +1460,8 @@
  function setWeek(week){
   const n=Number(week);
   if(!Number.isInteger(n)||n<1||n>18||n===s.selectedWeek)return;
-  s.selectedWeek=n;s.game=null;s.playCache=[];s.liveBox=null;s.playSource=null;
+  selectionRevision++;s.selectedWeek=n;s.game=null;s.playCache=[];s.liveBox=null;s.playSource=null;
+  lastSuccessfulGamePollAt=0;lastScorePollAt=0;lastProviderUpdateAt=0;lastPlayProviderAt=0;lastNewPlayAt=0;lastPlayCount=0;finalObservedAt=0;consecutivePlayFailures=0;s.lastError='';
   s.activePlay=-1;s.lastGamePoll=0;s.lastBoxPoll=0;lastWeekboardPoll=0;
   lastWeekboardSuccess=0;weekboardGameCount=0;weekboardError='';
   lastStadiumGameId=null;
@@ -1449,10 +1472,10 @@
    if(s.selectedWeek===n&&!weekboardHistory.has(n))return refreshWeekboard();
   });
  }
- $('ffo-gc-week')?.addEventListener('change',e=>setWeek(e.currentTarget.value));
+ $('ffo-gc-week')?.addEventListener('change',e=>{manualWeek=true;setWeek(e.currentTarget.value)});
  $('ffo-gc-week-today')?.addEventListener('click',()=>{
   const current=weekNav.currentCalendarWeek(new Date(),Number(s.season.slice(0,4)));
-  if(current)setWeek(current);
+  manualWeek=false;if(current)setWeek(current);
  });
  document.querySelectorAll('#ffo-gc-filters [data-ffo-filter]').forEach(b=>b.addEventListener('click',()=>{s.playFilter=b.dataset.ffoFilter;document.querySelectorAll('#ffo-gc-filters [data-ffo-filter]').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));drawPlays()}));
  $('ffo-gc-refresh')?.addEventListener('click',async()=>{
@@ -1519,7 +1542,7 @@
     if(s.game){s.lastGamePoll=Date.now();void refreshGame()}
    }
  });
- setInterval(()=>{if(document.visibilityState==='visible'&&gameActive()&&s.enabled)refreshOverview()},60000);
+ setInterval(()=>{if(document.visibilityState==='visible'&&gameActive())refreshOverview()},60000);
  window.ffoGameCast={selectPlayer:setPlayer,clearPlayer,refresh:refreshOverview,refreshWeekboard,setWeek,getStatus:()=>({enabled:s.enabled,season:s.season,game:s.game,player:s.player?.name||null,latestCheck:s.latestCheck,playCount:s.playCache.length,playSource:s.playSource||null,selectedWeek:s.selectedWeek,visibleGames:s.games.length,
   scheduledToday:s.coverage?.uniqueMatchups??null,expectedToday:s.coverage?.expectedGames??null,
   missingToday:s.coverage?.missing||[],dailySlateVerified:s.coverage?.slateVerified===true,

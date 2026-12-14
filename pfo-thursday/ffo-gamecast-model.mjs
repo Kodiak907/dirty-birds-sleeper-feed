@@ -6,6 +6,42 @@ export function resolvePlayer(sleeper,msfRows){
  const matches=msfRows.filter(r=>normalizeName(r.name)===n&&(!tm||String(r.team||'').toUpperCase()===tm));
  return matches.length===1?{player:matches[0],status:'unique_name_team_match'}:{player:null,status:matches.length?'ambiguous_player_identity':'not_mapped'};
 }
+/** Require a provider game identifier and reject any contradictory team evidence.
+ * Some licensed boxscore shapes omit team fields; ID-only matching is not
+ * independent team-pair certification. Never infer a missing provider ID.
+ */
+export function boxGameIdentity(boxResponse,game){
+ const data=boxResponse?.data||boxResponse||{},body=data.gameboxscore||data.gameBoxscore||data.boxscore||data;
+ const info=body.game||body.schedule||data.game||{};
+ const ids=[info.id,info.gameId,body.gameId,boxResponse?.game_id].filter(x=>x!=null&&String(x).trim()!=='').map(String);
+ if(!game?.id||!ids.length||ids.some(id=>id!==String(game.id)))return {accepted:false,reason:'box_game_id_mismatch_or_missing'};
+ const norm=x=>{const t=String(typeof x==='object'?(x?.abbreviation||x?.abbr||''):x||'').toUpperCase();return ({GBP:'GB',GNB:'GB',JAC:'JAX',WAS:'WSH',LA:'LAR',KAN:'KC',KCC:'KC'})[t]||t};
+ const home=[info.homeTeam,info.homeTeamAbbreviation,body.homeTeam,body.homeTeamAbbreviation].map(norm).filter(Boolean);
+ const away=[info.awayTeam,info.awayTeamAbbreviation,body.awayTeam,body.awayTeamAbbreviation].map(norm).filter(Boolean);
+ if(!norm(game.home)||!norm(game.away)||norm(game.home)===norm(game.away)||home.some(t=>t!==norm(game.home))||away.some(t=>t!==norm(game.away)))return {accepted:false,reason:'box_team_identity_mismatch'};
+ return {accepted:true,teamPairVerified:home.length>0&&away.length>0};
+}
+/** Game-specific stats must never leak from a different selected fixture. */
+export function selectedGamePlayer(boxResponse,game,player){
+ if(!boxResponse||!game?.id||!player?.name||!player?.team||!boxGameIdentity(boxResponse,game).accepted)return null;
+ const data=boxResponse.data||boxResponse;
+ const body=data.gameboxscore||data.gameBoxscore||data.boxscore||data;
+ const info=body.game||body.schedule||data.game||{};
+ const id=String(info.id??info.gameId??body.gameId??boxResponse.game_id??'');
+ if(!id||id!==String(game.id))return null;
+ const alias=t=>({GBP:'GB',GNB:'GB',JAC:'JAX',WAS:'WSH',LA:'LAR',KAN:'KC'}[String(t||'').toUpperCase()]||String(t||'').toUpperCase());
+ const team=alias(player.team);
+ if(![alias(game.home),alias(game.away)].includes(team))return null;
+ const lists=[body.playerStats,body.playerStatsTotals,body.players,data.playerStats,data.playerStatsTotals];
+ for(const list of lists){
+  if(!Array.isArray(list))continue;
+  const rows=playerRows({playerStats:list}).filter(r=>alias(r.team)===team);
+  const match=resolvePlayer({...player,team:''},rows);
+  if(match.player&&(!player.position||!match.player.position||String(player.position).toUpperCase()===match.player.position))return match.player;
+  if(match.status==='ambiguous_player_identity')return null;
+ }
+ return null;
+}
 export function playerRows(payload){
  const candidates=[
  ['playerStatsTotals',payload?.playerStatsTotals],
@@ -252,6 +288,7 @@ const PATHS={
  // Bonus and D/ST points require explicitly provided, independently verified
  // event-category counts. Never infer 40+ TDs from total yards or derive a
  // defense's points-allowed bucket from an unadjusted NFL scoreboard.
+ pass_int_td:['pass_int_td'],
  pass_td_40p:['pass_td_40p'],pass_td_50p:['pass_td_50p'],
  pass_cmp_40p:['pass_cmp_40p'],
  rush_40p:['rush_40p'],rush_td_40p:['rush_td_40p'],rush_td_50p:['rush_td_50p'],
@@ -260,7 +297,8 @@ const PATHS={
  sack:['sack','defense.sacks'],int:['int','defense.interceptions'],
  safe:['safe','defense.safeties'],blk_kick:['blk_kick'],
  def_td:['def_td'],def_st_td:['def_st_td'],def_st_ff:['def_st_ff'],
- def_st_fum_rec:['def_st_fum_rec'],fum_rec:['fum_rec'],
+ def_st_fum_rec:['def_st_fum_rec'],fum_rec:['fum_rec'],fum_rec_td:['fum_rec_td'],
+ ff:['ff'],st_ff:['st_ff'],st_fum_rec:['st_fum_rec'],st_td:['st_td'],
  pts_allow_0:['pts_allow_0'],pts_allow_1_6:['pts_allow_1_6'],
  pts_allow_7_13:['pts_allow_7_13'],pts_allow_14_20:['pts_allow_14_20'],
  pts_allow_21_27:['pts_allow_21_27'],pts_allow_28_34:['pts_allow_28_34'],
@@ -298,7 +336,7 @@ const FILTERS={
  WR:k=>/^(pass_|rush_|rec|rec_|fum_|bonus_pass|bonus_rush|bonus_rec)/.test(k),
  TE:k=>/^(pass_|rush_|rec|rec_|fum_|bonus_pass|bonus_rush|bonus_rec)/.test(k),
  K:k=>/^(fg|xp|bonus_fg|bonus_xp)/.test(k),
- DEF:k=>/^(def_|dst_|sack|int|fum_rec|pts_allow|yds_allow|blk_kick|safe|td)/.test(k)
+ DEF:k=>/^(def_|dst_|sack|int|fum_rec|pts_allow|yds_allow|blk_kick|safe|td|ff$|st_)/.test(k)
 };
 const CORE_SCORING_GROUPS={
  QB:['pass_yd','pass_td','pass_int','rush_yd','rush_td','fum_lost'],
@@ -314,7 +352,8 @@ const CORE_SCORING_GROUPS={
  */
 export function fflScore(raw,settings,position=''){
  if(!raw||!settings||typeof settings!=='object')return {points:null,complete:false,missing:['scoring_rules_or_stats_missing'],covered:[],source:'FFL Scoring Model'};
- const stats=normalizeStats(raw),pos=String(position||'').toUpperCase(),filter=FILTERS[pos]||(()=>true);
+ const stats=normalizeStats(raw),pos=String(position||'').toUpperCase().replace(/^(?:D\/ST|DST)$/,'DEF'),filter=FILTERS[pos];
+ if(!filter)return {points:null,complete:false,missing:['unverified_position'],covered:[],source:'FFL Scoring Model'};
  const tiers=['fgm_0_19','fgm_20_29','fgm_30_39','fgm_40_49','fgm_50_59','fgm_60p'];
  if(pos==='K'&&stats.fgm==null){
   const known=tiers.map(k=>stats[k]).filter(x=>x!=null&&Number.isInteger(x)&&x>=0);
@@ -1117,7 +1156,8 @@ export function mergePlayTimeline(previous=[],incoming=[]){
   const k=key(p),before=old.get(k),changed=before&&canon(before)!==canon(p);
   dedup.set(k,{...p,update:!before?'new':changed?'corrected':'unchanged'});
  }
- const full=incoming.length>=previous.length&&previous.every(p=>incoming.some(n=>key(n)===key(p)));
+ const incomingIds=new Set(incoming.filter(p=>p?.text).map(key));
+ const full=incoming.length>=previous.length&&previous.every(p=>incomingIds.has(key(p)));
  const ordered=full?[...new Map(incoming.filter(p=>p?.text).map(p=>[key(p),dedup.get(key(p))])).values()]:
   [...dedup.values()];
  return ordered.slice(-360);
@@ -1146,18 +1186,16 @@ export function gameScoreUpdate(game,boxResponse){
   const v=path.split('.').reduce((a,k)=>a?.[k],o);
   if(v!==null&&v!==undefined&&v!=='')return v;
  }return null;};
- const n=v=>v===null||v===undefined||v===''||typeof v==='object'?null:
-  Number.isFinite(Number(v))&&Number(v)>=0&&Number(v)<=300?Number(v):null;
- const id=String(info.id??info.gameId??body.gameId??'');
- if(id&&String(game?.id||'')&&id!==String(game.id))return {...game};
+ const n=v=>(typeof v==='number'||typeof v==='string'&&/^\d+$/.test(v.trim()))&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<=300?Number(v):null;
+ if(!boxGameIdentity(boxResponse,game).accepted)return {...game,homePoints:null,awayPoints:null,scoreSource:null};
  const home=n(get(score,['homeScoreTotal','homeScore','homeTotal','home.score','home.scoreTotal','homeTeamScore','homeTeam.score','homeTeam.scoreTotal','homeTeam.totalScore'])??
    get(body,['homeScoreTotal','homeScore','homeTeamScore','homeTeam.score','homeTeam.scoreTotal'])??get(info,['homeScoreTotal','homeScore','homeTeamScore','homeTeam.score']));
  const away=n(get(score,['awayScoreTotal','awayScore','awayTotal','away.score','away.scoreTotal','awayTeamScore','awayTeam.score','awayTeam.scoreTotal','awayTeam.totalScore'])??
    get(body,['awayScoreTotal','awayScore','awayTeamScore','awayTeam.score','awayTeam.scoreTotal'])??get(info,['awayScoreTotal','awayScore','awayTeamScore','awayTeam.score']));
  const state=get(info,['playedStatus','gameStatus','status'])??get(body,['playedStatus','gameStatus','status']);
  return {...game,
-  homePoints:home===null?game?.homePoints??null:home,
-  awayPoints:away===null?game?.awayPoints??null:away,
-  status:state?(gamePhase(game?.status)==='final'&&gamePhase(state)!=='final'?game.status:String(state)):game?.status||'Unverified',
-  scoreSource:home!==null||away!==null?'MySportsFeeds game boxscore':game?.scoreSource||null};
+  homePoints:home,
+  awayPoints:away,
+  status:state?String(state):'Unverified game status',
+  scoreSource:home!==null&&away!==null?'MySportsFeeds game boxscore':null};
 }

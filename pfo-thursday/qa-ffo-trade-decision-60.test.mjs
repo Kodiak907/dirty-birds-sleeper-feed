@@ -118,3 +118,25 @@ test('Engine never reads Sleeper scoring endpoints, private FAAB balances or wri
  const text=readFileSync(new URL('./ffo-trade-decision-60.mjs',import.meta.url),'utf8');
  assert.doesNotMatch(text,/fetch\s*\(|sleeper\.app|writeOffer|submitTrade|postTrade/);
 });
+
+test('finite negative and zero FFL projections survive package and lineup calculations',()=>{
+ const p=base();
+ p.playerIndex={...playerIndex,d1:{...playerIndex.d1,ppg:-3},d2:{...playerIndex.d2,ppg:0}};
+ p.give=['d1'];p.take=['d2'];
+ const r=evaluateFFLTrade(p);
+ assert.equal(r.outgoingPPG,-3);assert.equal(r.incomingPPG,0);
+ assert.equal(r.packageNetPPG,3);assert.equal(r.coverage.present,2);
+ assert.equal(r.starterDelta.ours,3);assert.equal(r.starterDelta.theirs,-3);
+ assert.equal(r.before.ours.starters.find(x=>x.slot==='DEF').ppg,-3);
+});
+test('duplicate roster identities cannot occupy two starter slots',()=>{
+ const r=lineupFromFFLResearch([...ours,'r1'],slots,playerIndex);
+ assert.equal(r.points,null);assert.equal(r.reason,'duplicate_roster_identity');
+});
+test('trade report renders the same indexed model inputs without rebuilding its pool',()=>{
+ const src=readFileSync(new URL('./ffo-trade-60.js',import.meta.url),'utf8');
+ assert.match(src,/ppg:Number\.isFinite\(ppg\)\?ppg:null/);
+ assert.match(src,/makeReport\(ctx,outcome,indexed\)/);
+ assert.match(src,/reference=indexed\[id\]/);
+ assert.doesNotMatch(src,/reference=pool\(ctx\)/);
+});

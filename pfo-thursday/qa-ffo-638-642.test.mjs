@@ -128,7 +128,7 @@ test('6.38 first accepted player/game projection preserved on repeated saves',as
 test('6.38 batch captures verified fixture only with trusted PFO forecast adapter',async()=>{
  const {db,calls}=fakeDb();
  const other={...fixture,gameId:'163700',id:'163700',verified:false};
- const out=await runPregameCapture({db,serverNow:now,
+ const out=await runPregameCapture({db,serverNow:new Date('2026-11-22T21:00:00Z'),
   gameFeed:async()=>[fixture,other],
   forecastFeed:async(game)=>[{...forecast,gameId:game.gameId}]
  });
@@ -224,7 +224,7 @@ test('6.40 no dedicated database and corrupt data fail closed, without a mislead
 
 const synthRow=(position,week,i,actualDelta)=>({
  playerId:position+i,gameId:'G'+week+position+i,position,week,
- projected:10,actual:10+actualDelta
+ projected:10,actual:10+actualDelta,modelVersion:'pfo-636-baseline'
 });
 const makeCalibrationRows=()=>{
  const out=[];
@@ -326,5 +326,13 @@ test('6.38–6.42 implementation never loads Sleeper fantasy points or Commissio
  for(const file of files){
   const raw=readFileSync(new URL('./'+file,import.meta.url),'utf8');
   assert.doesNotMatch(raw,/COMMISSIONER_DB|api\.sleeper\.app|\/league\/.*\/matchups\/|updateCommissioner|wrangler pages deploy/i);
+ }
+});
+
+test('6.41 cannot calibrate mixed or unattributed model versions as one baseline',()=>{
+ const rows=makeCalibrationRows();
+ for(const modelVersion of [undefined,'different-model']){
+  const report={rulesVersion:FFL_RULES_VERSION,status:'research_metrics_only',independentMSFTruthOnly:true,analysisRows:[{...rows[0],modelVersion},...rows.slice(1)]};
+  assert.equal(evaluateFFLCalibration({auditReport:report}).reason,'single_attested_model_version_required');
  }
 });
