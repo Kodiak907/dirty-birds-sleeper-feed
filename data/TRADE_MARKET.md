@@ -1,7 +1,7 @@
 # Dirty Birds — Trade Market Intelligence
 
-Generated: 2026-12-13T18:39:11.619361+00:00
-Sleeper snapshot: 2026-12-13T18:39:07.215181+00:00
+Generated: 2026-12-14T05:52:29.174229+00:00
+Sleeper snapshot: 2026-12-14T05:52:20.801455+00:00
 
 **Research only. No active offers inferred; no transaction actions performed.**
 
