@@ -14076,5 +14076,42 @@
       "waiver_budget": []
     },
     "transaction_id": "1436330560732561420"
+  },
+  {
+    "added": [
+      "13394"
+    ],
+    "detected_at_utc": "2026-12-15T04:57:20.303268+00:00",
+    "dropped": [],
+    "kind": "roster_change",
+    "roster_id": 12
+  },
+  {
+    "detected_at_utc": "2026-12-15T04:57:20.303268+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": {
+        "13394": 12
+      },
+      "consenter_ids": [
+        12
+      ],
+      "created": 1797272088143,
+      "creator": "1400281937381240832",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 14,
+      "metadata": null,
+      "roster_ids": [
+        12
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1797272088143,
+      "transaction_id": "1438267018175336448",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1438267018175336448"
   }
 ]

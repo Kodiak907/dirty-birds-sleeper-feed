@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-14T14:49:48.872123+00:00
-Sleeper snapshot: 2026-12-14T14:49:41.529304+00:00
+Generated: 2026-12-15T04:57:25.776285+00:00
+Sleeper snapshot: 2026-12-15T04:57:20.303268+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1438267018175336448` · FREE_AGENT · COMPLETE · Cokerthestroker (#12) | Added: Josh Cameron → Cokerthestroker (#12)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-15T04:57:25.776285+00:00 · new_transaction · FREE_AGENT · COMPLETE · Cokerthestroker (#12) | Added: Josh Cameron → Cokerthestroker (#12)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Brandon Aiyuk → Shameless Shoebills (#1) | Dropped: Seth McGowan → Shameless Shoebills (#1)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Drew Lock → CREAM MACHINE  (#2) | Dropped: Elijah Mitchell → CREAM MACHINE  (#2)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Drew Stevens → DeeboSix0 (#8) | Dropped: Matt Gay → DeeboSix0 (#8)
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · TRADE · COMPLETE · Shameless Shoebills (#1),     Victorious Secret (#5) | Added: Kirk Cousins → Shameless Shoebills (#1), Patrick Mahomes →     Victorious Secret (#5), Jacksonville Jaguars → Shameless Shoebills (#1), Minnesota Vikings →     Victorious Secret (#5) | Dropped: Kirk Cousins →     Victorious Secret (#5), Patrick Mahomes → Shameless Shoebills (#1), Jacksonville Jaguars →     Victorious Secret (#5), Minnesota Vikings → Shameless Shoebills (#1)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: New Orleans Saints → Shameless Shoebills (#1) | Dropped: Christian Kirk → Shameless Shoebills (#1)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Makai Lemon → JA’MARRTRIX (#7) | FAAB bid: $0
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · WAIVER · COMPLETE · DeeboSix0 (#8) | Added: Kyle Monangai → DeeboSix0 (#8) | Dropped: Roschon Johnson → DeeboSix0 (#8) | FAAB bid: $15
 
 ## Important limits
 

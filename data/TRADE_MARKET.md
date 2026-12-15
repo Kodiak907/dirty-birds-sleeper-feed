@@ -1,7 +1,7 @@
 # Dirty Birds — Trade Market Intelligence
 
-Generated: 2026-12-14T14:49:48.904346+00:00
-Sleeper snapshot: 2026-12-14T14:49:41.529304+00:00
+Generated: 2026-12-15T04:57:25.809179+00:00
+Sleeper snapshot: 2026-12-15T04:57:20.303268+00:00
 
 **Research only. No active offers inferred; no transaction actions performed.**
 
@@ -18,7 +18,7 @@ Sleeper snapshot: 2026-12-14T14:49:41.529304+00:00
 | To Infinity and Bijan | 6-7 | 3 / 3 / 6 / 2 | 6 | 100 |
 | EmanAndYoMomma | 3-10 | 2 / 4 / 4 / 2 | 0 | 0 |
 | suck my dickerson | 10-3 | 3 / 5 / 4 / 2 | 1 | 0 |
-| Cokerthestroker | 9-4 | 2 / 5 / 7 / 2 | 5 | 188 |
+| Cokerthestroker | 9-4 | 2 / 5 / 8 / 2 | 5 | 188 |
 
 ## Reading this board
 

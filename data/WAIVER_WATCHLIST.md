@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-14T14:49:49.011326+00:00
-Sleeper snapshot: 2026-12-14T14:49:41.529304+00:00
+Generated: 2026-12-15T04:57:25.916020+00:00
+Sleeper snapshot: 2026-12-15T04:57:20.303268+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -9,7 +9,7 @@ Sleeper snapshot: 2026-12-14T14:49:41.529304+00:00
 |---|---:|
 | QB | 325 |
 | RB | 622 |
-| WR | 1295 |
+| WR | 1294 |
 | TE | 618 |
 | K | 138 |
 | DEF | 13 |
@@ -49,14 +49,14 @@ Sleeper snapshot: 2026-12-14T14:49:41.529304+00:00
 | 2 | Malachi Fields | NYG | 6.56 | 100% | 84.3% | Not flagged |
 | 3 | Konata Mumpfield | LAR | 6.09 | 100% | — | Not flagged |
 | 4 | Mack Hollins | NE | 5.89 | 100% | 78.7% | IR |
-| 5 | Josh Cameron | JAX | 5.80 | 100% | 67.0% | Not flagged |
-| 6 | Michael Pittman Jr. | PIT | 5.53 | 100% | 45.3% | IR |
-| 7 | Quentin Johnston | LAC | 5.46 | 100% | 72.3% | Not flagged |
-| 8 | Makai Lemon | PHI | 5.38 | 100% | 89.3% | Not flagged |
-| 9 | Kalif Raymond | CHI | 5.32 | 100% | 49.7% | Not flagged |
-| 10 | Chris Bell | MIA | 4.78 | 100% | 76.7% | Not flagged |
-| 11 | Rashid Shaheed | SEA | 4.56 | 100% | 60.7% | Not flagged |
-| 12 | Rashod Bateman | BAL | 4.19 | 75% | 83.7% | Not flagged |
+| 5 | Michael Pittman Jr. | PIT | 5.53 | 100% | 45.3% | IR |
+| 6 | Quentin Johnston | LAC | 5.46 | 100% | 72.3% | Not flagged |
+| 7 | Makai Lemon | PHI | 5.38 | 100% | 89.3% | Not flagged |
+| 8 | Kalif Raymond | CHI | 5.32 | 100% | 49.7% | Not flagged |
+| 9 | Chris Bell | MIA | 4.78 | 100% | 76.7% | Not flagged |
+| 10 | Rashid Shaheed | SEA | 4.56 | 100% | 60.7% | Not flagged |
+| 11 | Rashod Bateman | BAL | 4.19 | 75% | 83.7% | Not flagged |
+| 12 | Tre' Harris | LAC | 4.04 | 75% | 64.3% | Out |
 
 ### TE
 
@@ -115,7 +115,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Tyrone Tracy Jr. | RB | NYG | 6.81 | 32.7% |
 | Malachi Fields | WR | NYG | 6.56 | 84.3% |
 | Mack Hollins | WR | NE | 5.89 | 78.7% |
-| Josh Cameron | WR | JAX | 5.80 | 67.0% |
 | Michael Pittman Jr. | WR | PIT | 5.53 | 45.3% |
 | Quentin Johnston | WR | LAC | 5.46 | 72.3% |
 | David Njoku | TE | LAC | 5.43 | 46.7% |
@@ -127,11 +126,12 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Keaton Mitchell | RB | LAC | 4.79 | 15.7% |
 | Chris Bell | WR | MIA | 4.78 | 76.7% |
 | Rashid Shaheed | WR | SEA | 4.56 | 60.7% |
+| Darnell Washington | TE | PIT | 4.50 | 67.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **45**
+Candidates with independently sourced projections AND usage data: **44**
 
 ## Coverage and rules
 

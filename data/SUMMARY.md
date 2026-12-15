@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-14T14:49:41.529304+00:00
+Updated: 2026-12-15T04:57:20.303268+00:00
 League: 1399157532559192064
 NFL week: 14
 
@@ -19,7 +19,8 @@ NFL week: 14
 - Roster 12: Cokerthestroker | 9-4 | FAAB used: 188
 
 ## Changes detected in this run
-No changes versus previous captured snapshot.
+- Roster 12: added Josh Cameron; dropped none
+- Transaction 1438267018175336448: free_agent / complete / rosters [12] / adds {'13394': 12} / drops None / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-14T14:49:48.904346+00:00
-Sleeper snapshot: 2026-12-14T14:49:41.529304+00:00
+Generated: 2026-12-15T04:57:25.809179+00:00
+Sleeper snapshot: 2026-12-15T04:57:20.303268+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- Cokerthestroker: added Josh Cameron; dropped none
 
 ## Limits
 

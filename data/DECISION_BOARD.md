@@ -38,14 +38,14 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 2 | Malachi Fields | 6.56 | +0.72 | 84.3% | Tgt 6.3 | No modeled flags (not medically cleared) |
 | 3 | Konata Mumpfield | 6.09 | +0.25 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 4 | Mack Hollins | 5.89 | +0.04 | 78.7% | Tgt 5.7 | sleeper_injury_ir |
-| 5 | Josh Cameron | 5.80 | -0.04 | 67.0% | Tgt 6.3 | No modeled flags (not medically cleared) |
-| 6 | Michael Pittman Jr. | 5.53 | -0.31 | 45.3% | — | sleeper_injury_ir, targets_missing |
-| 7 | Quentin Johnston | 5.46 | -0.38 | 72.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
-| 8 | Makai Lemon | 5.38 | -0.46 | 89.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
-| 9 | Kalif Raymond | 5.32 | -0.52 | 49.7% | Tgt 5.3 | No modeled flags (not medically cleared) |
-| 10 | Chris Bell | 4.78 | -1.06 | 76.7% | Tgt 5.3 | No modeled flags (not medically cleared) |
-| 11 | Rashid Shaheed | 4.56 | -1.28 | 60.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 12 | Rashod Bateman | 4.19 | -1.66 | 83.7% | Tgt 4.0 | projection_weeks_partial, injury_report_observation_review |
+| 5 | Michael Pittman Jr. | 5.53 | -0.31 | 45.3% | — | sleeper_injury_ir, targets_missing |
+| 6 | Quentin Johnston | 5.46 | -0.38 | 72.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
+| 7 | Makai Lemon | 5.38 | -0.46 | 89.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
+| 8 | Kalif Raymond | 5.32 | -0.52 | 49.7% | Tgt 5.3 | No modeled flags (not medically cleared) |
+| 9 | Chris Bell | 4.78 | -1.06 | 76.7% | Tgt 5.3 | No modeled flags (not medically cleared) |
+| 10 | Rashid Shaheed | 4.56 | -1.28 | 60.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 11 | Rashod Bateman | 4.19 | -1.66 | 83.7% | Tgt 4.0 | projection_weeks_partial, injury_report_observation_review |
+| 12 | Tre' Harris | 4.04 | -1.81 | 64.3% | Tgt 4.3 | sleeper_injury_out, projection_weeks_partial, injury_report_observation_review |
 
 ## TE — reference: Michael Mayer (5.27 PPG)
 

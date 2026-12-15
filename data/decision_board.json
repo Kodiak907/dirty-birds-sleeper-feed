@@ -25,7 +25,7 @@
       "ppg": 5.843
     }
   },
-  "generated_at_utc": "2026-12-14T14:49:49.140751+00:00",
+  "generated_at_utc": "2026-12-15T04:57:26.047427+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -1162,28 +1162,6 @@
       },
       {
         "audit": {
-          "carries_per_game": 0.0,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 67.0,
-          "snap_trend_3_appearances_pp": 55.0,
-          "targets_per_game": 6.33
-        },
-        "name": "Josh Cameron",
-        "ppg": 5.8,
-        "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.843
-        },
-        "same_position_uplift_ppg": -0.04,
-        "screen_only": true,
-        "sleeper_id": "13394",
-        "team": "JAX"
-      },
-      {
-        "audit": {
           "carries_per_game": null,
           "flags": [
             "sleeper_injury_ir",
@@ -1626,5 +1604,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-14T14:49:41.529304+00:00"
+  "snapshot_utc": "2026-12-15T04:57:20.303268+00:00"
 }

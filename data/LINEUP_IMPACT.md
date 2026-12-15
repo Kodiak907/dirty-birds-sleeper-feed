@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-14T14:49:49.241152+00:00
+Generated: 2026-12-15T04:57:26.148159+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **130.91**. Weeks with partial projections and injury status require manual verification.
@@ -38,14 +38,14 @@ Baseline illustrative optimal PPG: **130.91**. Weeks with partial projections an
 | 2 | Malachi Fields | 6.56 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.71 | No flagged data gap; review still required |
 | 3 | Konata Mumpfield | 6.09 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.25 | No sourced usage; Limited snap sample |
 | 4 | Mack Hollins | 5.89 | Bench-depth scenario: Emanuel Wilson | +0.00 | +1.04 | Availability status: ir |
-| 5 | Josh Cameron | 5.80 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.95 | No flagged data gap; review still required |
-| 6 | Michael Pittman Jr. | 5.53 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.68 | Availability status: ir |
-| 7 | Quentin Johnston | 5.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.61 | No flagged data gap; review still required |
-| 8 | Makai Lemon | 5.38 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.54 | No flagged data gap; review still required |
-| 9 | Kalif Raymond | 5.32 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.47 | No flagged data gap; review still required |
-| 10 | Chris Bell | 4.78 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.07 | No flagged data gap; review still required |
-| 11 | Rashid Shaheed | 4.56 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.29 | No flagged data gap; review still required |
-| 12 | Rashod Bateman | 4.19 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.66 | Partial projection coverage |
+| 5 | Michael Pittman Jr. | 5.53 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.68 | Availability status: ir |
+| 6 | Quentin Johnston | 5.46 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.61 | No flagged data gap; review still required |
+| 7 | Makai Lemon | 5.38 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.54 | No flagged data gap; review still required |
+| 8 | Kalif Raymond | 5.32 | Bench-depth scenario: Emanuel Wilson | +0.00 | +0.47 | No flagged data gap; review still required |
+| 9 | Chris Bell | 4.78 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.07 | No flagged data gap; review still required |
+| 10 | Rashid Shaheed | 4.56 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.29 | No flagged data gap; review still required |
+| 11 | Rashod Bateman | 4.19 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.66 | Partial projection coverage |
+| 12 | Tre' Harris | 4.04 | Bench-depth scenario: Emanuel Wilson | +0.00 | -0.81 | Availability status: out; Partial projection coverage |
 
 ## TE
 
