@@ -1,18 +1,18 @@
 # Dirty Birds — Phase VIII Conditional Championship Simulator
 
-Generated: 2026-12-14T05:51:34.209506+00:00 | Live league week: 14
+Generated: 2026-12-15T12:10:34.795283+00:00 | Live league week: 14
 
 **Not actual playoff qualification odds.** This assumes the league's current top six teams become the playoff seeds.
 It also assumes a 6-team Week 15–17 bracket, two byes, and weekly score volatility of 22% (minimum 8 points).
 
 | Seed | Team | Current record | Week 15 forecast | Week 16 | Week 17 | Conditional title chance |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | suck my dickerson (roster 11) | 10-3 | 124.6 | 124.6 | 119.8 | 19.9% |
-| 2 | DeeboSix0 (roster 8) | 10-3 | 118.9 | 118.3 | 119.1 | 17.0% |
-| 3 | Cokerthestroker (roster 12) | 9-4 | 111.6 | 116.7 | 118.8 | 6.5% |
-| 4 | kfsn (roster 6) | 8-5 | 124.0 | 132.1 | 130.3 | 14.3% |
-| 5 | Shameless Shoebills (roster 1) | 7-6 | 131.6 | 134.2 | 132.8 | 21.7% |
-| 6 | JA’MARRTRIX (roster 7) | 6-7 | 127.5 | 129.9 | 134.9 | 20.6% |
+| 1 | suck my dickerson (roster 11) | 10-3 | 120.9 | 122.9 | 117.3 | 17.7% |
+| 2 | DeeboSix0 (roster 8) | 10-3 | 119.7 | 118.3 | 119.3 | 17.0% |
+| 3 | Cokerthestroker (roster 12) | 9-4 | 111.3 | 116.5 | 118.8 | 6.0% |
+| 4 | kfsn (roster 6) | 8-5 | 124.4 | 134.0 | 131.4 | 14.8% |
+| 5 | Shameless Shoebills (roster 1) | 7-6 | 133.3 | 134.2 | 132.6 | 22.5% |
+| 6 | JA’MARRTRIX (roster 7) | 6-7 | 129.8 | 129.7 | 134.9 | 21.9% |
 
 ## Method and limitations
 
