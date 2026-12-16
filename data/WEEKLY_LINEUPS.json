@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-16T12:17:47.598242+00:00",
+  "generated_at_utc": "2026-12-16T21:39:54.929872+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-16T01:02:58.153881+00:00",
+  "projection_as_of": "2026-12-16T21:39:51.352020+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-16T12:17:34.155772+00:00",
+  "snapshot_utc": "2026-12-16T21:39:45.473805+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -20,210 +20,204 @@
   "weeks": {
     "15": {
       "complete": true,
-      "missing_projection": [
-        "Sean Tucker"
-      ],
-      "ppg": 134.1,
+      "missing_projection": [],
+      "ppg": 138.93,
       "starters": [
         {
           "id": "9228",
           "name": "Bryce Young",
           "opponent": "CIN",
           "position": "QB",
-          "ppg": 18.86
+          "ppg": 19.27
         },
         {
           "id": "4034",
           "name": "Christian McCaffrey",
           "opponent": "LAC",
           "position": "RB",
-          "ppg": 19.32
+          "ppg": 19.29
         },
         {
           "id": "13345",
           "name": "Jonah Coleman",
           "opponent": "LV",
           "position": "RB",
-          "ppg": 14.43
+          "ppg": 14.3
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "PHI",
           "position": "WR",
-          "ppg": 21.23
+          "ppg": 21.73
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "MIN",
           "position": "WR",
-          "ppg": 14.6
+          "ppg": 14.23
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "CLE",
           "position": "TE",
-          "ppg": 10.98
+          "ppg": 11.07
         },
         {
           "id": "11792",
           "name": "Will Reichard",
           "opponent": "DET",
           "position": "K",
-          "ppg": 7.56
+          "ppg": 7.5
         },
         {
           "id": "MIN",
           "name": "Minnesota Vikings",
           "opponent": "DET",
           "position": "DEF",
-          "ppg": 6.81
+          "ppg": 6.76
         },
         {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "CAR",
           "position": "RB",
-          "ppg": 11.41
+          "ppg": 12.46
         },
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "opponent": "LV",
-          "position": "WR",
-          "ppg": 8.9
+          "id": "9506",
+          "name": "Sean Tucker",
+          "opponent": "NO",
+          "position": "RB",
+          "ppg": 12.32
         }
       ]
     },
     "16": {
       "complete": true,
-      "missing_projection": [
-        "Sean Tucker"
-      ],
-      "ppg": 132.28,
+      "missing_projection": [],
+      "ppg": 133.49,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "PHI",
           "position": "QB",
-          "ppg": 18.53
+          "ppg": 18.58
         },
         {
           "id": "4034",
           "name": "Christian McCaffrey",
           "opponent": "KC",
           "position": "RB",
-          "ppg": 16.81
-        },
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "opponent": "BUF",
-          "position": "RB",
-          "ppg": 12.29
-        },
-        {
-          "id": "9488",
-          "name": "Jaxon Smith-Njigba",
-          "opponent": "LA",
-          "position": "WR",
-          "ppg": 19.85
-        },
-        {
-          "id": "7547",
-          "name": "Amon-Ra St. Brown",
-          "opponent": "NYG",
-          "position": "WR",
-          "ppg": 16.05
-        },
-        {
-          "id": "8131",
-          "name": "Isaiah Likely",
-          "opponent": "DET",
-          "position": "TE",
-          "ppg": 11.7
-        },
-        {
-          "id": "11792",
-          "name": "Will Reichard",
-          "opponent": "WAS",
-          "position": "K",
-          "ppg": 7.93
-        },
-        {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "opponent": "WAS",
-          "position": "DEF",
-          "ppg": 7.79
+          "ppg": 16.95
         },
         {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "IND",
           "position": "RB",
-          "ppg": 11.39
+          "ppg": 12.23
+        },
+        {
+          "id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "opponent": "LA",
+          "position": "WR",
+          "ppg": 20.67
+        },
+        {
+          "id": "7547",
+          "name": "Amon-Ra St. Brown",
+          "opponent": "NYG",
+          "position": "WR",
+          "ppg": 16.07
+        },
+        {
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "opponent": "DET",
+          "position": "TE",
+          "ppg": 11.65
+        },
+        {
+          "id": "11792",
+          "name": "Will Reichard",
+          "opponent": "WAS",
+          "position": "K",
+          "ppg": 7.91
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "opponent": "WAS",
+          "position": "DEF",
+          "ppg": 7.77
+        },
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "opponent": "BUF",
+          "position": "RB",
+          "ppg": 12.04
         },
         {
           "id": "13296",
           "name": "Caleb Douglas",
           "opponent": "LAC",
           "position": "WR",
-          "ppg": 9.94
+          "ppg": 9.62
         }
       ]
     },
     "17": {
       "complete": true,
-      "missing_projection": [
-        "Sean Tucker"
-      ],
-      "ppg": 132.6,
+      "missing_projection": [],
+      "ppg": 133.48,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "GB",
           "position": "QB",
-          "ppg": 16.87
+          "ppg": 16.49
         },
         {
           "id": "4034",
           "name": "Christian McCaffrey",
           "opponent": "PHI",
           "position": "RB",
-          "ppg": 19.12
+          "ppg": 19.17
         },
         {
           "id": "13345",
           "name": "Jonah Coleman",
           "opponent": "NE",
           "position": "RB",
-          "ppg": 13.51
+          "ppg": 13.16
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "CAR",
           "position": "WR",
-          "ppg": 20.81
+          "ppg": 21.58
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "CHI",
           "position": "WR",
-          "ppg": 17.28
+          "ppg": 17.17
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "DAL",
           "position": "TE",
-          "ppg": 12.59
+          "ppg": 12.66
         },
         {
           "id": "11792",
@@ -240,18 +234,18 @@
           "ppg": 7.09
         },
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "opponent": "NE",
-          "position": "WR",
-          "ppg": 9.34
-        },
-        {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "BAL",
           "position": "RB",
-          "ppg": 9.18
+          "ppg": 9.73
+        },
+        {
+          "id": "12492",
+          "name": "Pat Bryant",
+          "opponent": "NE",
+          "position": "WR",
+          "ppg": 9.62
         }
       ]
     }

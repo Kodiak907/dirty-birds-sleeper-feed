@@ -1,13 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-16T12:17:43.908057+00:00
-Sleeper snapshot: 2026-12-16T12:17:34.155772+00:00
+Generated: 2026-12-16T21:39:50.356513+00:00
+Sleeper snapshot: 2026-12-16T21:39:45.473805+00:00
 
-Roster change entries: 3. New completed trade entries: 0.
-
-- Shameless Shoebills: added Sean Tucker, Quentin Johnston; dropped Brandon Aiyuk, Tank Dell
-- JA’MARRTRIX: added Ted Hurst III, Cade Otton; dropped Audric Estime
-- Cokerthestroker: added Justin Herbert, Isiah Pacheco; dropped Joe Milton, Tucker Kraft
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
