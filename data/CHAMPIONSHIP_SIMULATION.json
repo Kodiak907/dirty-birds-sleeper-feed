@@ -1,9 +1,9 @@
 {
   "bracket_assumption": "Six entrants, seeds 1 and 2 receive Week 15 byes; higher seed faces lower surviving seed Week 16.",
-  "forecast_source_as_of": "2026-12-15T04:57:27.237234+00:00",
-  "generated_at_utc": "2026-12-15T12:10:34.795283+00:00",
+  "forecast_source_as_of": "2026-12-16T01:02:58.153881+00:00",
+  "generated_at_utc": "2026-12-16T07:26:48.517851+00:00",
   "key_disclaimer": "These championship probabilities are CONDITIONAL on today's six seeds reaching the playoffs, not estimates of actual season-end playoff or title probabilities.",
-  "league_week": 14,
+  "league_week": 15,
   "not_modeled": [
     "remaining regular-season FFL schedule",
     "real end-of-season qualification probability",
@@ -14,99 +14,99 @@
   ],
   "random_seed": 2607,
   "ranking_assumption": "Current wins, losses, then scored points. Official Sleeper tiebreaks not reconstructed.",
-  "roster_snapshot_as_of": "2026-12-15T04:57:20.303268+00:00",
+  "roster_snapshot_as_of": "2026-12-16T01:02:52.290670+00:00",
   "seeded_rosters": [
     11,
     8,
     12,
-    6,
     1,
+    6,
     7
   ],
   "simulations": 10000,
   "status": "completed_conditional_current_seed_bracket",
   "teams": [
     {
-      "conditional_championship_probability": 0.1773,
-      "conditional_final_probability": 0.4261,
+      "conditional_championship_probability": 0.1835,
+      "conditional_final_probability": 0.4477,
       "conditional_semifinal_probability": 1.0,
       "name": "suck my dickerson",
       "playoff_lineup_forecasts": {
-        "15": 120.92,
-        "16": 122.92,
-        "17": 117.28
+        "15": 118.57,
+        "16": 124.58,
+        "17": 116.46
       },
-      "record": "10-3",
+      "record": "11-3",
       "roster_id": 11,
       "seed": 1
     },
     {
-      "conditional_championship_probability": 0.1701,
-      "conditional_final_probability": 0.3965,
+      "conditional_championship_probability": 0.1749,
+      "conditional_final_probability": 0.3959,
       "conditional_semifinal_probability": 1.0,
       "name": "DeeboSix0",
       "playoff_lineup_forecasts": {
-        "15": 119.74,
-        "16": 118.26,
+        "15": 120.52,
+        "16": 116.33,
         "17": 119.32
       },
-      "record": "10-3",
+      "record": "11-3",
       "roster_id": 8,
       "seed": 2
     },
     {
-      "conditional_championship_probability": 0.0599,
-      "conditional_final_probability": 0.1458,
-      "conditional_semifinal_probability": 0.3043,
+      "conditional_championship_probability": 0.0711,
+      "conditional_final_probability": 0.1675,
+      "conditional_semifinal_probability": 0.3334,
       "name": "Cokerthestroker",
       "playoff_lineup_forecasts": {
-        "15": 111.28,
-        "16": 116.49,
+        "15": 113.01,
+        "16": 116.64,
         "17": 118.77
       },
-      "record": "9-4",
+      "record": "9-5",
       "roster_id": 12,
       "seed": 3
     },
     {
-      "conditional_championship_probability": 0.1485,
-      "conditional_final_probability": 0.2627,
-      "conditional_semifinal_probability": 0.4116,
-      "name": "kfsn",
+      "conditional_championship_probability": 0.2243,
+      "conditional_final_probability": 0.3876,
+      "conditional_semifinal_probability": 0.6135,
+      "name": "Shameless Shoebills",
       "playoff_lineup_forecasts": {
-        "15": 124.41,
-        "16": 134.0,
-        "17": 131.45
+        "15": 134.1,
+        "16": 132.28,
+        "17": 132.6
       },
-      "record": "8-5",
-      "roster_id": 6,
+      "record": "8-6",
+      "roster_id": 1,
       "seed": 4
     },
     {
-      "conditional_championship_probability": 0.2247,
-      "conditional_final_probability": 0.3822,
-      "conditional_semifinal_probability": 0.5884,
-      "name": "Shameless Shoebills",
+      "conditional_championship_probability": 0.1398,
+      "conditional_final_probability": 0.2422,
+      "conditional_semifinal_probability": 0.3865,
+      "name": "kfsn",
       "playoff_lineup_forecasts": {
-        "15": 133.26,
-        "16": 134.18,
-        "17": 132.6
+        "15": 121.64,
+        "16": 130.55,
+        "17": 131.45
       },
-      "record": "7-6",
-      "roster_id": 1,
+      "record": "8-6",
+      "roster_id": 6,
       "seed": 5
     },
     {
-      "conditional_championship_probability": 0.2195,
-      "conditional_final_probability": 0.3867,
-      "conditional_semifinal_probability": 0.6957,
+      "conditional_championship_probability": 0.2064,
+      "conditional_final_probability": 0.3591,
+      "conditional_semifinal_probability": 0.6666,
       "name": "JA’MARRTRIX",
       "playoff_lineup_forecasts": {
-        "15": 129.82,
-        "16": 129.73,
-        "17": 134.91
+        "15": 128.59,
+        "16": 129.68,
+        "17": 135.49
       },
-      "record": "6-7",
+      "record": "7-7",
       "roster_id": 7,
       "seed": 6
     }
