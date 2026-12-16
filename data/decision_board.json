@@ -2,30 +2,30 @@
   "current_roster_reference": {
     "DEF": {
       "name": "Minnesota Vikings",
-      "ppg": 7.192
+      "ppg": 7.23
     },
     "K": {
       "name": "Will Reichard",
-      "ppg": 7.21
+      "ppg": 7.433
     },
     "QB": {
       "name": "Bryce Young",
-      "ppg": 17.168
+      "ppg": 16.753
     },
     "RB": {
       "name": "Kaelon Black",
-      "ppg": 4.272
+      "ppg": 4.357
     },
     "TE": {
       "name": "Michael Mayer",
-      "ppg": 5.275
+      "ppg": 5.38
     },
     "WR": {
-      "name": "Tank Dell",
-      "ppg": 5.383
+      "name": "Marvin Harrison Jr.",
+      "ppg": 5.763
     }
   },
-  "generated_at_utc": "2026-12-16T01:02:57.456905+00:00",
+  "generated_at_utc": "2026-12-16T12:17:44.187468+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -41,12 +41,12 @@
           "targets_per_game": null
         },
         "name": "Green Bay Packers",
-        "ppg": 6.85,
+        "ppg": 6.92,
         "replacement_reference": {
           "name": "Minnesota Vikings",
-          "ppg": 7.192
+          "ppg": 7.23
         },
-        "same_position_uplift_ppg": -0.34,
+        "same_position_uplift_ppg": -0.31,
         "screen_only": true,
         "sleeper_id": "GB",
         "team": "GB"
@@ -63,12 +63,12 @@
           "targets_per_game": null
         },
         "name": "Tampa Bay Buccaneers",
-        "ppg": 6.7,
+        "ppg": 6.79,
         "replacement_reference": {
           "name": "Minnesota Vikings",
-          "ppg": 7.192
+          "ppg": 7.23
         },
-        "same_position_uplift_ppg": -0.49,
+        "same_position_uplift_ppg": -0.44,
         "screen_only": true,
         "sleeper_id": "TB",
         "team": "TB"
@@ -84,35 +84,13 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Baltimore Ravens",
+        "name": "New York Jets",
         "ppg": 6.23,
         "replacement_reference": {
           "name": "Minnesota Vikings",
-          "ppg": 7.192
+          "ppg": 7.23
         },
-        "same_position_uplift_ppg": -0.96,
-        "screen_only": true,
-        "sleeper_id": "BAL",
-        "team": "BAL"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "New York Jets",
-        "ppg": 6.18,
-        "replacement_reference": {
-          "name": "Minnesota Vikings",
-          "ppg": 7.192
-        },
-        "same_position_uplift_ppg": -1.01,
+        "same_position_uplift_ppg": -1.0,
         "screen_only": true,
         "sleeper_id": "NYJ",
         "team": "NYJ"
@@ -128,79 +106,13 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "New Orleans Saints",
-        "ppg": 6.06,
-        "replacement_reference": {
-          "name": "Minnesota Vikings",
-          "ppg": 7.192
-        },
-        "same_position_uplift_ppg": -1.13,
-        "screen_only": true,
-        "sleeper_id": "NO",
-        "team": "NO"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "New England Patriots",
-        "ppg": 5.88,
-        "replacement_reference": {
-          "name": "Minnesota Vikings",
-          "ppg": 7.192
-        },
-        "same_position_uplift_ppg": -1.32,
-        "screen_only": true,
-        "sleeper_id": "NE",
-        "team": "NE"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "Indianapolis Colts",
-        "ppg": 5.77,
-        "replacement_reference": {
-          "name": "Minnesota Vikings",
-          "ppg": 7.192
-        },
-        "same_position_uplift_ppg": -1.42,
-        "screen_only": true,
-        "sleeper_id": "IND",
-        "team": "IND"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
         "name": "Tennessee Titans",
-        "ppg": 5.78,
+        "ppg": 6.22,
         "replacement_reference": {
           "name": "Minnesota Vikings",
-          "ppg": 7.192
+          "ppg": 7.23
         },
-        "same_position_uplift_ppg": -1.42,
+        "same_position_uplift_ppg": -1.01,
         "screen_only": true,
         "sleeper_id": "TEN",
         "team": "TEN"
@@ -216,13 +128,79 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Washington Commanders",
-        "ppg": 5.68,
+        "name": "New Orleans Saints",
+        "ppg": 6.21,
         "replacement_reference": {
           "name": "Minnesota Vikings",
-          "ppg": 7.192
+          "ppg": 7.23
         },
-        "same_position_uplift_ppg": -1.51,
+        "same_position_uplift_ppg": -1.02,
+        "screen_only": true,
+        "sleeper_id": "NO",
+        "team": "NO"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Baltimore Ravens",
+        "ppg": 6.12,
+        "replacement_reference": {
+          "name": "Minnesota Vikings",
+          "ppg": 7.23
+        },
+        "same_position_uplift_ppg": -1.11,
+        "screen_only": true,
+        "sleeper_id": "BAL",
+        "team": "BAL"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "New England Patriots",
+        "ppg": 5.81,
+        "replacement_reference": {
+          "name": "Minnesota Vikings",
+          "ppg": 7.23
+        },
+        "same_position_uplift_ppg": -1.42,
+        "screen_only": true,
+        "sleeper_id": "NE",
+        "team": "NE"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Washington Commanders",
+        "ppg": 5.63,
+        "replacement_reference": {
+          "name": "Minnesota Vikings",
+          "ppg": 7.23
+        },
+        "same_position_uplift_ppg": -1.6,
         "screen_only": true,
         "sleeper_id": "WAS",
         "team": "WAS"
@@ -239,10 +217,10 @@
           "targets_per_game": null
         },
         "name": "New York Giants",
-        "ppg": 5.51,
+        "ppg": 5.55,
         "replacement_reference": {
           "name": "Minnesota Vikings",
-          "ppg": 7.192
+          "ppg": 7.23
         },
         "same_position_uplift_ppg": -1.68,
         "screen_only": true,
@@ -260,13 +238,35 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Los Angeles Chargers",
-        "ppg": 5.28,
+        "name": "Indianapolis Colts",
+        "ppg": 5.45,
         "replacement_reference": {
           "name": "Minnesota Vikings",
-          "ppg": 7.192
+          "ppg": 7.23
         },
-        "same_position_uplift_ppg": -1.92,
+        "same_position_uplift_ppg": -1.78,
+        "screen_only": true,
+        "sleeper_id": "IND",
+        "team": "IND"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Los Angeles Chargers",
+        "ppg": 5.17,
+        "replacement_reference": {
+          "name": "Minnesota Vikings",
+          "ppg": 7.23
+        },
+        "same_position_uplift_ppg": -2.06,
         "screen_only": true,
         "sleeper_id": "LAC",
         "team": "LAC"
@@ -285,12 +285,12 @@
           "targets_per_game": null
         },
         "name": "Justin Tucker",
-        "ppg": 7.12,
+        "ppg": 7.09,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.21
+          "ppg": 7.433
         },
-        "same_position_uplift_ppg": -0.09,
+        "same_position_uplift_ppg": -0.34,
         "screen_only": true,
         "sleeper_id": "1264",
         "team": null
@@ -306,13 +306,35 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Trey Smack",
-        "ppg": 6.79,
+        "name": "Brandon Aubrey",
+        "ppg": 6.89,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.21
+          "ppg": 7.433
         },
-        "same_position_uplift_ppg": -0.42,
+        "same_position_uplift_ppg": -0.55,
+        "screen_only": true,
+        "sleeper_id": "11533",
+        "team": "DAL"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Trey Smack",
+        "ppg": 6.76,
+        "replacement_reference": {
+          "name": "Will Reichard",
+          "ppg": 7.433
+        },
+        "same_position_uplift_ppg": -0.68,
         "screen_only": true,
         "sleeper_id": "13545",
         "team": "GB"
@@ -328,13 +350,57 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Cameron Dicker",
-        "ppg": 6.09,
+        "name": "Chris Boswell",
+        "ppg": 6.19,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.21
+          "ppg": 7.433
         },
-        "same_position_uplift_ppg": -1.12,
+        "same_position_uplift_ppg": -1.24,
+        "screen_only": true,
+        "sleeper_id": "1945",
+        "team": "PIT"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Tyler Loop",
+        "ppg": 6.14,
+        "replacement_reference": {
+          "name": "Will Reichard",
+          "ppg": 7.433
+        },
+        "same_position_uplift_ppg": -1.29,
+        "screen_only": true,
+        "sleeper_id": "12711",
+        "team": "BAL"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Cameron Dicker",
+        "ppg": 6.14,
+        "replacement_reference": {
+          "name": "Will Reichard",
+          "ppg": 7.433
+        },
+        "same_position_uplift_ppg": -1.3,
         "screen_only": true,
         "sleeper_id": "8259",
         "team": "LAC"
@@ -351,85 +417,15 @@
           "targets_per_game": null
         },
         "name": "Wil Lutz",
-        "ppg": 6.0,
+        "ppg": 6.08,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.21
+          "ppg": 7.433
         },
-        "same_position_uplift_ppg": -1.21,
+        "same_position_uplift_ppg": -1.36,
         "screen_only": true,
         "sleeper_id": "3678",
         "team": "DEN"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "Chris Boswell",
-        "ppg": 5.93,
-        "replacement_reference": {
-          "name": "Will Reichard",
-          "ppg": 7.21
-        },
-        "same_position_uplift_ppg": -1.28,
-        "screen_only": true,
-        "sleeper_id": "1945",
-        "team": "PIT"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [
-            "projection_weeks_partial"
-          ],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "Brandon Aubrey",
-        "ppg": 5.06,
-        "replacement_reference": {
-          "name": "Will Reichard",
-          "ppg": 7.21
-        },
-        "same_position_uplift_ppg": -2.15,
-        "screen_only": true,
-        "sleeper_id": "11533",
-        "team": "DAL"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [
-            "projection_weeks_partial"
-          ],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "Tyler Loop",
-        "ppg": 4.64,
-        "replacement_reference": {
-          "name": "Will Reichard",
-          "ppg": 7.21
-        },
-        "same_position_uplift_ppg": -2.57,
-        "screen_only": true,
-        "sleeper_id": "12711",
-        "team": "BAL"
       }
     ],
     "QB": [
@@ -448,44 +444,15 @@
           "targets_per_game": 0.0
         },
         "name": "J.J. McCarthy",
-        "ppg": 14.44,
+        "ppg": 15.37,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 17.168
+          "ppg": 16.753
         },
-        "same_position_uplift_ppg": -2.73,
+        "same_position_uplift_ppg": -1.38,
         "screen_only": true,
         "sleeper_id": "11565",
         "team": "NYG"
-      },
-      {
-        "audit": {
-          "carries_per_game": 6.67,
-          "flags": [
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "report_primary_injury": "Concussion",
-            "report_status": "Questionable",
-            "week": "13"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 100.0,
-          "snap_trend_3_appearances_pp": 0.0,
-          "targets_per_game": 0.0
-        },
-        "name": "Justin Herbert",
-        "ppg": 14.09,
-        "replacement_reference": {
-          "name": "Bryce Young",
-          "ppg": 17.168
-        },
-        "same_position_uplift_ppg": -3.08,
-        "screen_only": true,
-        "sleeper_id": "6797",
-        "team": "LAC"
       },
       {
         "audit": {
@@ -502,15 +469,37 @@
           "targets_per_game": 0.0
         },
         "name": "Jacoby Brissett",
-        "ppg": 12.04,
+        "ppg": 12.0,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 17.168
+          "ppg": 16.753
         },
-        "same_position_uplift_ppg": -5.12,
+        "same_position_uplift_ppg": -4.76,
         "screen_only": true,
         "sleeper_id": "3257",
         "team": "ARI"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 100.0,
+          "snap_trend_3_appearances_pp": 0.0,
+          "targets_per_game": null
+        },
+        "name": "Joe Milton",
+        "ppg": 10.81,
+        "replacement_reference": {
+          "name": "Bryce Young",
+          "ppg": 16.753
+        },
+        "same_position_uplift_ppg": -5.94,
+        "screen_only": true,
+        "sleeper_id": "11557",
+        "team": "PHI"
       }
     ],
     "RB": [
@@ -529,15 +518,66 @@
           "targets_per_game": 1.67
         },
         "name": "Tyrone Tracy Jr.",
-        "ppg": 6.92,
+        "ppg": 8.18,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": 2.65,
+        "same_position_uplift_ppg": 3.83,
         "screen_only": true,
         "sleeper_id": "11655",
         "team": "NYG"
+      },
+      {
+        "audit": {
+          "carries_per_game": 7.0,
+          "flags": [
+            "injury_report_observation_review"
+          ],
+          "injury_report_observation": {
+            "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Hamstring",
+            "report_status": "Questionable",
+            "week": "14"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 26.0,
+          "snap_trend_3_appearances_pp": -13.0,
+          "targets_per_game": 0.67
+        },
+        "name": "Seth McGowan",
+        "ppg": 5.56,
+        "replacement_reference": {
+          "name": "Kaelon Black",
+          "ppg": 4.357
+        },
+        "same_position_uplift_ppg": 1.2,
+        "screen_only": true,
+        "sleeper_id": "13424",
+        "team": "IND"
+      },
+      {
+        "audit": {
+          "carries_per_game": 9.0,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 30.0,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": 0.0
+        },
+        "name": "Audric Estime",
+        "ppg": 5.48,
+        "replacement_reference": {
+          "name": "Kaelon Black",
+          "ppg": 4.357
+        },
+        "same_position_uplift_ppg": 1.13,
+        "screen_only": true,
+        "sleeper_id": "11579",
+        "team": "CLE"
       },
       {
         "audit": {
@@ -560,44 +600,15 @@
           "targets_per_game": 0.33
         },
         "name": "Mike Washington Jr.",
-        "ppg": 5.16,
+        "ppg": 5.29,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": 0.89,
+        "same_position_uplift_ppg": 0.93,
         "screen_only": true,
         "sleeper_id": "13305",
         "team": "LV"
-      },
-      {
-        "audit": {
-          "carries_per_game": 7.33,
-          "flags": [
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
-            "report_primary_injury": "Ankle",
-            "report_status": "Questionable",
-            "week": "11"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 35.0,
-          "snap_trend_3_appearances_pp": 17.0,
-          "targets_per_game": 2.0
-        },
-        "name": "Sione Vaki",
-        "ppg": 4.91,
-        "replacement_reference": {
-          "name": "Kaelon Black",
-          "ppg": 4.272
-        },
-        "same_position_uplift_ppg": 0.63,
-        "screen_only": true,
-        "sleeper_id": "11729",
-        "team": "DET"
       },
       {
         "audit": {
@@ -614,101 +625,44 @@
           "targets_per_game": 1.67
         },
         "name": "Keaton Mitchell",
-        "ppg": 4.8,
+        "ppg": 2.96,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": 0.53,
+        "same_position_uplift_ppg": -1.39,
         "screen_only": true,
         "sleeper_id": "9511",
         "team": "LAC"
       },
       {
         "audit": {
-          "carries_per_game": 7.0,
+          "carries_per_game": 4.67,
           "flags": [
-            "projection_weeks_partial",
             "injury_report_observation_review"
           ],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Hamstring",
-            "report_status": "Questionable",
-            "week": "14"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 26.0,
-          "snap_trend_3_appearances_pp": -13.0,
-          "targets_per_game": 0.67
-        },
-        "name": "Seth McGowan",
-        "ppg": 4.11,
-        "replacement_reference": {
-          "name": "Kaelon Black",
-          "ppg": 4.272
-        },
-        "same_position_uplift_ppg": -0.17,
-        "screen_only": true,
-        "sleeper_id": "13424",
-        "team": "IND"
-      },
-      {
-        "audit": {
-          "carries_per_game": 15.0,
-          "flags": [
-            "sleeper_injury_ir",
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "report_primary_injury": "Back",
-            "report_status": "Questionable",
-            "week": "14"
+            "report_primary_injury": "Illness",
+            "report_status": "Out",
+            "week": "10"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": 42.0,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": 1.0
+          "recent_snap_pct": 21.3,
+          "snap_trend_3_appearances_pp": 8.0,
+          "targets_per_game": 1.33
         },
-        "name": "Isiah Pacheco",
-        "ppg": 3.79,
+        "name": "TreVeyon Henderson",
+        "ppg": 2.82,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": -0.48,
+        "same_position_uplift_ppg": -1.53,
         "screen_only": true,
-        "sleeper_id": "8205",
-        "team": "DET"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [
-            "sleeper_injury_out",
-            "projection_weeks_partial",
-            "carries_missing"
-          ],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 27.3,
-          "snap_trend_3_appearances_pp": -24.0,
-          "targets_per_game": null
-        },
-        "name": "Brian Robinson Jr.",
-        "ppg": 3.38,
-        "replacement_reference": {
-          "name": "Kaelon Black",
-          "ppg": 4.272
-        },
-        "same_position_uplift_ppg": -0.9,
-        "screen_only": true,
-        "sleeper_id": "8154",
-        "team": "ATL"
+        "sleeper_id": "12529",
+        "team": "NE"
       },
       {
         "audit": {
@@ -730,94 +684,90 @@
           "targets_per_game": 0.67
         },
         "name": "Tank Bigsby",
-        "ppg": 3.06,
+        "ppg": 2.64,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": -1.21,
+        "same_position_uplift_ppg": -1.72,
         "screen_only": true,
         "sleeper_id": "9225",
         "team": "PHI"
       },
       {
         "audit": {
-          "carries_per_game": 4.67,
-          "flags": [
-            "projection_weeks_partial",
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Illness",
-            "report_status": "Out",
-            "week": "10"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 21.3,
-          "snap_trend_3_appearances_pp": 8.0,
-          "targets_per_game": 1.33
-        },
-        "name": "TreVeyon Henderson",
-        "ppg": 2.39,
-        "replacement_reference": {
-          "name": "Kaelon Black",
-          "ppg": 4.272
-        },
-        "same_position_uplift_ppg": -1.88,
-        "screen_only": true,
-        "sleeper_id": "12529",
-        "team": "NE"
-      },
-      {
-        "audit": {
           "carries_per_game": null,
           "flags": [
-            "projection_weeks_partial",
             "carries_missing"
           ],
           "injury_report_observation": null,
           "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
+          "projection_coverage": 1.0,
           "recent_snap_pct": 39.7,
           "snap_trend_3_appearances_pp": -35.0,
           "targets_per_game": null
         },
         "name": "Zonovan Knight",
-        "ppg": 1.88,
+        "ppg": 2.51,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": -2.39,
+        "same_position_uplift_ppg": -1.84,
         "screen_only": true,
         "sleeper_id": "8122",
         "team": "ARI"
       },
       {
         "audit": {
-          "carries_per_game": 12.67,
+          "carries_per_game": 7.33,
           "flags": [
-            "projection_weeks_partial"
+            "injury_report_observation_review"
           ],
+          "injury_report_observation": {
+            "practice_status": "Limited Participation in Practice",
+            "report_primary_injury": "Ankle",
+            "report_status": "Questionable",
+            "week": "11"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 35.0,
+          "snap_trend_3_appearances_pp": 17.0,
+          "targets_per_game": 2.0
+        },
+        "name": "Sione Vaki",
+        "ppg": 2.12,
+        "replacement_reference": {
+          "name": "Kaelon Black",
+          "ppg": 4.357
+        },
+        "same_position_uplift_ppg": -2.23,
+        "screen_only": true,
+        "sleeper_id": "11729",
+        "team": "DET"
+      },
+      {
+        "audit": {
+          "carries_per_game": 12.67,
+          "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
             "week": "3"
           },
           "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
+          "projection_coverage": 1.0,
           "recent_snap_pct": 38.0,
           "snap_trend_3_appearances_pp": 8.0,
           "targets_per_game": 2.33
         },
         "name": "Kendre Miller",
-        "ppg": 0.44,
+        "ppg": 1.18,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": -3.83,
+        "same_position_uplift_ppg": -3.18,
         "screen_only": true,
         "sleeper_id": "9757",
         "team": "NO"
@@ -825,23 +775,21 @@
       {
         "audit": {
           "carries_per_game": 3.0,
-          "flags": [
-            "projection_weeks_partial"
-          ],
+          "flags": [],
           "injury_report_observation": null,
           "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
+          "projection_coverage": 1.0,
           "recent_snap_pct": 1.3,
           "snap_trend_3_appearances_pp": 1.0,
           "targets_per_game": 1.67
         },
         "name": "Jaleel McLaughlin",
-        "ppg": 0.36,
+        "ppg": 0.54,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": -3.91,
+        "same_position_uplift_ppg": -3.82,
         "screen_only": true,
         "sleeper_id": "11439",
         "team": "CLE"
@@ -852,23 +800,22 @@
           "flags": [
             "snap_data_missing",
             "usage_sample_missing",
-            "projection_weeks_partial",
             "carries_missing"
           ],
           "injury_report_observation": null,
           "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
+          "projection_coverage": 1.0,
           "recent_snap_pct": null,
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
         "name": "Robert Henry Jr.",
-        "ppg": 0.08,
+        "ppg": 0.1,
         "replacement_reference": {
           "name": "Kaelon Black",
-          "ppg": 4.272
+          "ppg": 4.357
         },
-        "same_position_uplift_ppg": -4.2,
+        "same_position_uplift_ppg": -4.25,
         "screen_only": true,
         "sleeper_id": "13418",
         "team": "SEA"
@@ -890,12 +837,12 @@
           "targets_per_game": 6.33
         },
         "name": "Chig Okonkwo",
-        "ppg": 7.22,
+        "ppg": 7.05,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": 1.95,
+        "same_position_uplift_ppg": 1.67,
         "screen_only": true,
         "sleeper_id": "8210",
         "team": "WAS"
@@ -904,28 +851,30 @@
         "audit": {
           "carries_per_game": 0.0,
           "flags": [
-            "sleeper_injury_ir"
+            "injury_report_observation_review"
           ],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Knee",
+            "report_status": "Questionable",
             "week": "14"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": 46.7,
-          "snap_trend_3_appearances_pp": 10.0,
-          "targets_per_game": 3.33
+          "recent_snap_pct": 52.3,
+          "snap_trend_3_appearances_pp": 14.0,
+          "targets_per_game": 3.0
         },
-        "name": "David Njoku",
-        "ppg": 5.45,
+        "name": "Darren Waller",
+        "ppg": 6.65,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": 0.17,
+        "same_position_uplift_ppg": 1.27,
         "screen_only": true,
-        "sleeper_id": "4033",
-        "team": "LAC"
+        "sleeper_id": "2505",
+        "team": "CAR"
       },
       {
         "audit": {
@@ -943,12 +892,12 @@
           "targets_per_game": null
         },
         "name": "Colby Parkinson",
-        "ppg": 5.38,
+        "ppg": 5.08,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": 0.1,
+        "same_position_uplift_ppg": -0.3,
         "screen_only": true,
         "sleeper_id": "6865",
         "team": "LAR"
@@ -957,56 +906,28 @@
         "audit": {
           "carries_per_game": 0.0,
           "flags": [
-            "projection_weeks_partial",
-            "injury_report_observation_review"
+            "sleeper_injury_ir"
           ],
           "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Knee",
-            "report_status": "Questionable",
-            "week": "14"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 52.3,
-          "snap_trend_3_appearances_pp": 14.0,
-          "targets_per_game": 3.0
-        },
-        "name": "Darren Waller",
-        "ppg": 5.19,
-        "replacement_reference": {
-          "name": "Michael Mayer",
-          "ppg": 5.275
-        },
-        "same_position_uplift_ppg": -0.09,
-        "screen_only": true,
-        "sleeper_id": "2505",
-        "team": "CAR"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [],
-          "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "14"
+            "practice_status": "Limited Participation in Practice",
+            "week": "15"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": 88.0,
-          "snap_trend_3_appearances_pp": 7.0,
-          "targets_per_game": 7.0
+          "recent_snap_pct": 46.7,
+          "snap_trend_3_appearances_pp": 10.0,
+          "targets_per_game": 3.33
         },
-        "name": "Cade Otton",
-        "ppg": 5.05,
+        "name": "David Njoku",
+        "ppg": 4.89,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": -0.22,
+        "same_position_uplift_ppg": -0.49,
         "screen_only": true,
-        "sleeper_id": "8111",
-        "team": "TB"
+        "sleeper_id": "4033",
+        "team": "LAC"
       },
       {
         "audit": {
@@ -1023,12 +944,12 @@
           "targets_per_game": 2.33
         },
         "name": "Darnell Washington",
-        "ppg": 4.49,
+        "ppg": 4.6,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": -0.79,
+        "same_position_uplift_ppg": -0.78,
         "screen_only": true,
         "sleeper_id": "9479",
         "team": "PIT"
@@ -1048,12 +969,12 @@
           "targets_per_game": 2.67
         },
         "name": "Noah Fant",
-        "ppg": 3.04,
+        "ppg": 3.06,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": -2.24,
+        "same_position_uplift_ppg": -2.32,
         "screen_only": true,
         "sleeper_id": "5857",
         "team": "NO"
@@ -1070,12 +991,12 @@
           "targets_per_game": 2.67
         },
         "name": "Zach Ertz",
-        "ppg": 1.62,
+        "ppg": 0.9,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": -3.66,
+        "same_position_uplift_ppg": -4.48,
         "screen_only": true,
         "sleeper_id": "1339",
         "team": "PHI"
@@ -1083,26 +1004,24 @@
       {
         "audit": {
           "carries_per_game": 0.33,
-          "flags": [
-            "projection_weeks_partial"
-          ],
+          "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
             "week": "10"
           },
           "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
+          "projection_coverage": 1.0,
           "recent_snap_pct": 73.0,
           "snap_trend_3_appearances_pp": 9.0,
           "targets_per_game": 2.0
         },
         "name": "Brevyn Spann-Ford",
-        "ppg": 0.66,
+        "ppg": 0.89,
         "replacement_reference": {
           "name": "Michael Mayer",
-          "ppg": 5.275
+          "ppg": 5.38
         },
-        "same_position_uplift_ppg": -4.61,
+        "same_position_uplift_ppg": -4.49,
         "screen_only": true,
         "sleeper_id": "11593",
         "team": "DAL"
@@ -1128,12 +1047,12 @@
           "targets_per_game": 4.33
         },
         "name": "Adonai Mitchell",
-        "ppg": 7.29,
+        "ppg": 7.25,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": 1.91,
+        "same_position_uplift_ppg": 1.48,
         "screen_only": true,
         "sleeper_id": "11625",
         "team": "NYJ"
@@ -1150,41 +1069,15 @@
           "targets_per_game": 6.33
         },
         "name": "Malachi Fields",
-        "ppg": 6.56,
+        "ppg": 6.88,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": 1.18,
+        "same_position_uplift_ppg": 1.12,
         "screen_only": true,
         "sleeper_id": "13285",
         "team": "NYG"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [
-            "snap_data_missing",
-            "usage_sample_missing",
-            "targets_missing"
-          ],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
-        "name": "Konata Mumpfield",
-        "ppg": 6.11,
-        "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
-        },
-        "same_position_uplift_ppg": 0.73,
-        "screen_only": true,
-        "sleeper_id": "12718",
-        "team": "LAR"
       },
       {
         "audit": {
@@ -1203,15 +1096,44 @@
           "targets_per_game": 5.67
         },
         "name": "Mack Hollins",
-        "ppg": 5.91,
+        "ppg": 6.04,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": 0.53,
+        "same_position_uplift_ppg": 0.28,
         "screen_only": true,
         "sleeper_id": "4177",
         "team": "NE"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [
+            "injury_report_observation_review"
+          ],
+          "injury_report_observation": {
+            "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Knee",
+            "report_status": "Out",
+            "week": "14"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 80.0,
+          "snap_trend_3_appearances_pp": -16.0,
+          "targets_per_game": 5.67
+        },
+        "name": "Antonio Williams",
+        "ppg": 5.71,
+        "replacement_reference": {
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
+        },
+        "same_position_uplift_ppg": -0.06,
+        "screen_only": true,
+        "sleeper_id": "13301",
+        "team": "WAS"
       },
       {
         "audit": {
@@ -1228,12 +1150,12 @@
           "targets_per_game": null
         },
         "name": "Michael Pittman Jr.",
-        "ppg": 5.51,
+        "ppg": 5.67,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": 0.13,
+        "same_position_uplift_ppg": -0.09,
         "screen_only": true,
         "sleeper_id": "6819",
         "team": "PIT"
@@ -1241,27 +1163,57 @@
       {
         "audit": {
           "carries_per_game": 0.0,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "6"
+            "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Illness",
+            "report_status": "Doubtful",
+            "week": "14"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": 72.3,
-          "snap_trend_3_appearances_pp": -1.0,
-          "targets_per_game": 5.0
+          "recent_snap_pct": 83.7,
+          "snap_trend_3_appearances_pp": -22.0,
+          "targets_per_game": 4.0
         },
-        "name": "Quentin Johnston",
-        "ppg": 5.48,
+        "name": "Rashod Bateman",
+        "ppg": 5.57,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": 0.1,
+        "same_position_uplift_ppg": -0.19,
         "screen_only": true,
-        "sleeper_id": "9754",
-        "team": "LAC"
+        "sleeper_id": "7571",
+        "team": "BAL"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [
+            "snap_data_missing",
+            "usage_sample_missing",
+            "targets_missing"
+          ],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Konata Mumpfield",
+        "ppg": 5.4,
+        "replacement_reference": {
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
+        },
+        "same_position_uplift_ppg": -0.37,
+        "screen_only": true,
+        "sleeper_id": "12718",
+        "team": "LAR"
       },
       {
         "audit": {
@@ -1278,15 +1230,42 @@
           "targets_per_game": 5.0
         },
         "name": "Makai Lemon",
-        "ppg": 5.42,
+        "ppg": 5.25,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": 0.04,
+        "same_position_uplift_ppg": -0.51,
         "screen_only": true,
         "sleeper_id": "13294",
         "team": "PHI"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [
+            "sleeper_injury_out"
+          ],
+          "injury_report_observation": {
+            "practice_status": "Limited Participation in Practice",
+            "week": "15"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 64.3,
+          "snap_trend_3_appearances_pp": -9.0,
+          "targets_per_game": 4.33
+        },
+        "name": "Tre' Harris",
+        "ppg": 5.15,
+        "replacement_reference": {
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
+        },
+        "same_position_uplift_ppg": -0.61,
+        "screen_only": true,
+        "sleeper_id": "12509",
+        "team": "LAC"
       },
       {
         "audit": {
@@ -1300,15 +1279,45 @@
           "targets_per_game": 5.33
         },
         "name": "Kalif Raymond",
-        "ppg": 4.92,
+        "ppg": 5.15,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -0.46,
+        "same_position_uplift_ppg": -0.62,
         "screen_only": true,
         "sleeper_id": "3634",
         "team": "CHI"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.33,
+          "flags": [
+            "sleeper_injury_ir",
+            "injury_report_observation_review"
+          ],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "report_primary_injury": "Shoulder",
+            "report_status": "Questionable",
+            "week": "14"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 39.7,
+          "snap_trend_3_appearances_pp": -13.0,
+          "targets_per_game": 4.67
+        },
+        "name": "Tank Dell",
+        "ppg": 4.97,
+        "replacement_reference": {
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
+        },
+        "same_position_uplift_ppg": -0.79,
+        "screen_only": true,
+        "sleeper_id": "9502",
+        "team": "HOU"
       },
       {
         "audit": {
@@ -1325,12 +1334,12 @@
           "targets_per_game": 5.33
         },
         "name": "Chris Bell",
-        "ppg": 4.78,
+        "ppg": 4.91,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -0.6,
+        "same_position_uplift_ppg": -0.86,
         "screen_only": true,
         "sleeper_id": "13311",
         "team": "MIA"
@@ -1350,76 +1359,15 @@
           "targets_per_game": 2.0
         },
         "name": "Rashid Shaheed",
-        "ppg": 4.56,
+        "ppg": 4.63,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -0.82,
+        "same_position_uplift_ppg": -1.13,
         "screen_only": true,
         "sleeper_id": "8676",
         "team": "SEA"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [
-            "projection_weeks_partial",
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Illness",
-            "report_status": "Doubtful",
-            "week": "14"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 83.7,
-          "snap_trend_3_appearances_pp": -22.0,
-          "targets_per_game": 4.0
-        },
-        "name": "Rashod Bateman",
-        "ppg": 4.19,
-        "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
-        },
-        "same_position_uplift_ppg": -1.2,
-        "screen_only": true,
-        "sleeper_id": "7571",
-        "team": "BAL"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [
-            "sleeper_injury_out",
-            "projection_weeks_partial",
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Back",
-            "report_status": "Questionable",
-            "week": "14"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 64.3,
-          "snap_trend_3_appearances_pp": -9.0,
-          "targets_per_game": 4.33
-        },
-        "name": "Tre' Harris",
-        "ppg": 4.04,
-        "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
-        },
-        "same_position_uplift_ppg": -1.35,
-        "screen_only": true,
-        "sleeper_id": "12509",
-        "team": "LAC"
       },
       {
         "audit": {
@@ -1440,45 +1388,15 @@
           "targets_per_game": 5.0
         },
         "name": "Ja'Kobi Lane",
-        "ppg": 3.74,
+        "ppg": 3.4,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -1.64,
+        "same_position_uplift_ppg": -2.36,
         "screen_only": true,
         "sleeper_id": "13293",
         "team": "BAL"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [
-            "projection_weeks_partial",
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Hamstring",
-            "report_status": "Out",
-            "week": "12"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 71.3,
-          "snap_trend_3_appearances_pp": -29.0,
-          "targets_per_game": 7.33
-        },
-        "name": "A.J. Brown",
-        "ppg": 3.6,
-        "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
-        },
-        "same_position_uplift_ppg": -1.78,
-        "screen_only": true,
-        "sleeper_id": "5859",
-        "team": "NE"
       },
       {
         "audit": {
@@ -1495,12 +1413,12 @@
           "targets_per_game": 2.67
         },
         "name": "Cyrus Allen",
-        "ppg": 2.27,
+        "ppg": 2.34,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -3.11,
+        "same_position_uplift_ppg": -3.42,
         "screen_only": true,
         "sleeper_id": "13413",
         "team": "KC"
@@ -1520,12 +1438,12 @@
           "targets_per_game": 3.33
         },
         "name": "Zachariah Branch",
-        "ppg": 2.13,
+        "ppg": 2.28,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -3.25,
+        "same_position_uplift_ppg": -3.49,
         "screen_only": true,
         "sleeper_id": "13320",
         "team": "ATL"
@@ -1542,15 +1460,41 @@
           "targets_per_game": 1.0
         },
         "name": "Dohnte Meyers",
-        "ppg": 1.73,
+        "ppg": 1.98,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -3.66,
+        "same_position_uplift_ppg": -3.78,
         "screen_only": true,
         "sleeper_id": "13264",
         "team": "CIN"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [
+            "snap_data_missing",
+            "usage_sample_missing",
+            "targets_missing"
+          ],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Tutu Atwell",
+        "ppg": 1.57,
+        "replacement_reference": {
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
+        },
+        "same_position_uplift_ppg": -4.19,
+        "screen_only": true,
+        "sleeper_id": "7562",
+        "team": "LAR"
       },
       {
         "audit": {
@@ -1572,41 +1516,37 @@
           "targets_per_game": 1.0
         },
         "name": "Roman Wilson",
-        "ppg": 1.38,
+        "ppg": 1.44,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -4.01,
+        "same_position_uplift_ppg": -4.33,
         "screen_only": true,
         "sleeper_id": "11630",
         "team": "PIT"
       },
       {
         "audit": {
-          "carries_per_game": null,
-          "flags": [
-            "snap_data_missing",
-            "usage_sample_missing",
-            "targets_missing"
-          ],
+          "carries_per_game": 0.0,
+          "flags": [],
           "injury_report_observation": null,
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
+          "recent_snap_pct": 54.7,
+          "snap_trend_3_appearances_pp": -8.0,
+          "targets_per_game": 2.33
         },
-        "name": "Tutu Atwell",
-        "ppg": 1.31,
+        "name": "Brandin Cooks",
+        "ppg": 1.0,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -4.07,
+        "same_position_uplift_ppg": -4.77,
         "screen_only": true,
-        "sleeper_id": "7562",
-        "team": "LAR"
+        "sleeper_id": "2197",
+        "team": "SF"
       },
       {
         "audit": {
@@ -1620,42 +1560,18 @@
           "targets_per_game": 2.33
         },
         "name": "Efton Chism III",
-        "ppg": 1.18,
+        "ppg": 1.0,
         "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
+          "name": "Marvin Harrison Jr.",
+          "ppg": 5.763
         },
-        "same_position_uplift_ppg": -4.2,
+        "same_position_uplift_ppg": -4.77,
         "screen_only": true,
         "sleeper_id": "12542",
         "team": "NE"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [
-            "projection_weeks_partial"
-          ],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 0.75,
-          "recent_snap_pct": 54.7,
-          "snap_trend_3_appearances_pp": -8.0,
-          "targets_per_game": 2.33
-        },
-        "name": "Brandin Cooks",
-        "ppg": 0.76,
-        "replacement_reference": {
-          "name": "Tank Dell",
-          "ppg": 5.383
-        },
-        "same_position_uplift_ppg": -4.62,
-        "screen_only": true,
-        "sleeper_id": "2197",
-        "team": "SF"
       }
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-16T01:02:52.290670+00:00"
+  "snapshot_utc": "2026-12-16T12:17:34.155772+00:00"
 }

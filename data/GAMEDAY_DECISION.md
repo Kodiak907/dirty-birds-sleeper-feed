@@ -1,6 +1,6 @@
 # Dirty Birds — Gameday Availability Decision Board
 
-Week 15 | Snapshot: 2026-12-16T01:02:52.290670+00:00
+Week 15 | Snapshot: 2026-12-16T12:17:34.155772+00:00
 
 **PROVISIONAL: reconciled historical NFL activations and Sleeper injury tags; ESPN reports are not official submissions.**
 ESPN event status: espn_no_explicit_inactive_names_available. Confirm any report with the NFL/team inactive release.
@@ -23,7 +23,6 @@ No reported discrepancy; NOT a confirmed active list.
 
 - Pat Bryant
 - Jonah Coleman
-- Tank Dell
 
 ## Proposed conditional substitutions
 

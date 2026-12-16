@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-16T01:02:57.298883+00:00
-Sleeper snapshot: 2026-12-16T01:02:52.290670+00:00
+Generated: 2026-12-16T12:17:43.983005+00:00
+Sleeper snapshot: 2026-12-16T12:17:34.155772+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -29,8 +29,8 @@ The points below average actual fantasy scoring over completed Weeks 1–14, wit
 | Pat Bryant | WR | 54.30 | 3.88 | 4/14 |
 | Michael Mayer | TE | 47.00 | 3.36 | 8/14 |
 | Marvin Harrison Jr. | WR | 45.10 | 3.22 | 8/14 |
-| Tank Dell | WR | 30.20 | 2.16 | 6/14 |
-| Brandon Aiyuk | WR | 0.00 | 0.00 | 0/14 |
+| Quentin Johnston | WR | 21.50 | 1.54 | 4/14 |
+| Sean Tucker | RB | 0.00 | 0.00 | 0/14 |
 
 ## Opponent historical lineup signal
 Illustrative lineup using best season-to-date averages, not an achievable or recommended lineup.

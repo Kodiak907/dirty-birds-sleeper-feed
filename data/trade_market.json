@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-16T01:02:57.090468+00:00",
+  "generated_at_utc": "2026-12-16T12:17:43.908057+00:00",
   "note": "Research-only; counts/imbalances are not valuations, offers, or intentions.",
   "profiles": [
     {
-      "faab_used": 220,
+      "faab_used": 250,
       "id": 1,
       "manager": "Kodiak907",
       "points_for": 1693.76,
@@ -23,7 +23,8 @@
           "Christian McCaffrey",
           "Emanuel Wilson",
           "Jonah Coleman",
-          "Kaelon Black"
+          "Kaelon Black",
+          "Sean Tucker"
         ],
         "TE": [
           "Isaiah Likely",
@@ -31,12 +32,11 @@
         ],
         "WR": [
           "Amon-Ra St. Brown",
-          "Brandon Aiyuk",
           "Caleb Douglas",
           "Jaxon Smith-Njigba",
           "Marvin Harrison Jr.",
           "Pat Bryant",
-          "Tank Dell"
+          "Quentin Johnston"
         ]
       },
       "record": "8-6",
@@ -60,6 +60,14 @@
         {
           "bid": 13,
           "player": "Marvin Harrison Jr."
+        },
+        {
+          "bid": 7,
+          "player": "Quentin Johnston"
+        },
+        {
+          "bid": 23,
+          "player": "Sean Tucker"
         },
         {
           "bid": 27,
@@ -404,7 +412,7 @@
       "trades_completed": 2
     },
     {
-      "faab_used": 225,
+      "faab_used": 230,
       "id": 7,
       "manager": "kingslayer1o4",
       "points_for": 1642.38,
@@ -421,7 +429,6 @@
           "Jayden Daniels"
         ],
         "RB": [
-          "Audric Estime",
           "Cam Skattebo",
           "Emmett Johnson",
           "Jeremiyah Love",
@@ -430,14 +437,16 @@
           "Zach Charbonnet"
         ],
         "TE": [
-          "Brock Bowers"
+          "Brock Bowers",
+          "Cade Otton"
         ],
         "WR": [
           "Chris Olave",
           "Denzel Boston",
           "Ja'Marr Chase",
           "Jordyn Tyson",
-          "Michael Wilson"
+          "Michael Wilson",
+          "Ted Hurst III"
         ]
       },
       "record": "7-7",
@@ -449,6 +458,10 @@
         {
           "bid": 15,
           "player": "Baker Mayfield"
+        },
+        {
+          "bid": 5,
+          "player": "Cade Otton"
         },
         {
           "bid": 30,
@@ -699,19 +712,19 @@
           "Tyler Bass"
         ],
         "QB": [
-          "Joe Milton",
+          "Justin Herbert",
           "Kirk Cousins"
         ],
         "RB": [
           "Aaron Jones Sr.",
           "Braelon Allen",
+          "Isiah Pacheco",
           "Jadarian Price",
           "Javonte Williams",
           "Jaylen Warren"
         ],
         "TE": [
-          "Harold Fannin Jr.",
-          "Tucker Kraft"
+          "Harold Fannin Jr."
         ],
         "WR": [
           "CeeDee Lamb",
@@ -760,5 +773,5 @@
       "trades_completed": 5
     }
   ],
-  "source_snapshot_utc": "2026-12-16T01:02:52.290670+00:00"
+  "source_snapshot_utc": "2026-12-16T12:17:34.155772+00:00"
 }

@@ -1,17 +1,32 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-16T01:02:57.062631+00:00
-Sleeper snapshot: 2026-12-16T01:02:52.290670+00:00
+Generated: 2026-12-16T12:17:43.871187+00:00
+Sleeper snapshot: 2026-12-16T12:17:34.155772+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+**8 transaction changes:** 7 completed, 0 pending/processing, 1 failed.
 
-- **NEW** · transaction `1438475251343167488` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Sione Vaki → JA’MARRTRIX (#7)
+- **NEW** · transaction `1438781871302397952` · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Quentin Johnston → Shameless Shoebills (#1) | Dropped: Tank Dell → Shameless Shoebills (#1) | FAAB bid: $7
+- **NEW** · transaction `1438781732219256832` · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Sean Tucker → Shameless Shoebills (#1) | Dropped: Brandon Aiyuk → Shameless Shoebills (#1) | FAAB bid: $23
+- **NEW** · transaction `1438475393890807808` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Cade Otton → JA’MARRTRIX (#7) | FAAB bid: $5
+- **NEW** · transaction `1438266775279001600` · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Isiah Pacheco → Cokerthestroker (#12) | Dropped: Tucker Kraft → Cokerthestroker (#12) | FAAB bid: $0
+- **NEW** · transaction `1438053742426476544` · WAIVER · FAILED · Cokerthestroker (#12) | Added: Raheim Sanders → Cokerthestroker (#12) | FAAB bid: $0
+- **NEW** · transaction `1438051953228644352` · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Justin Herbert → Cokerthestroker (#12) | Dropped: Joe Milton → Cokerthestroker (#12) | FAAB bid: $0
+- **NEW** · transaction `1438856904175521792` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Audric Estime → JA’MARRTRIX (#7)
+- **NEW** · transaction `1438854716925673472` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Ted Hurst III → JA’MARRTRIX (#7)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Ted Hurst III → JA’MARRTRIX (#7)
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Audric Estime → JA’MARRTRIX (#7)
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Justin Herbert → Cokerthestroker (#12) | Dropped: Joe Milton → Cokerthestroker (#12) | FAAB bid: $0
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · FAILED · Cokerthestroker (#12) | Added: Raheim Sanders → Cokerthestroker (#12) | FAAB bid: $0
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Isiah Pacheco → Cokerthestroker (#12) | Dropped: Tucker Kraft → Cokerthestroker (#12) | FAAB bid: $0
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Cade Otton → JA’MARRTRIX (#7) | FAAB bid: $5
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Sean Tucker → Shameless Shoebills (#1) | Dropped: Brandon Aiyuk → Shameless Shoebills (#1) | FAAB bid: $23
+- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Quentin Johnston → Shameless Shoebills (#1) | Dropped: Tank Dell → Shameless Shoebills (#1) | FAAB bid: $7
 - 2026-12-16T01:02:57.062631+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Sione Vaki → JA’MARRTRIX (#7)
 - 2026-12-15T04:57:25.776285+00:00 · new_transaction · FREE_AGENT · COMPLETE · Cokerthestroker (#12) | Added: Josh Cameron → Cokerthestroker (#12)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Brandon Aiyuk → Shameless Shoebills (#1) | Dropped: Seth McGowan → Shameless Shoebills (#1)
@@ -29,14 +44,6 @@ League: 1399157532559192064
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Makai Lemon → JA’MARRTRIX (#7)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · WAIVER · FAILED · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1) | FAAB bid: $7
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Christian Kirk → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Chris Rodriguez Jr. → JA’MARRTRIX (#7) | Dropped: Kyle Monangai → JA’MARRTRIX (#7)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Chris Rodriguez Jr. → JA’MARRTRIX (#7)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Pat Bryant → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Michael Mayer → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1) | Dropped: Buffalo Bills → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · WAIVER · FAILED · To Infinity and Bijan (#9) | Added: Kyle Monangai → To Infinity and Bijan (#9) | FAAB bid: $0
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · TRADE · COMPLETE · Shameless Shoebills (#1),     Victorious Secret (#5) | Added: Kirk Cousins → Shameless Shoebills (#1), Patrick Mahomes →     Victorious Secret (#5), Jacksonville Jaguars → Shameless Shoebills (#1), Minnesota Vikings →     Victorious Secret (#5) | Dropped: Kirk Cousins →     Victorious Secret (#5), Patrick Mahomes → Shameless Shoebills (#1), Jacksonville Jaguars →     Victorious Secret (#5), Minnesota Vikings → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: New Orleans Saints → Shameless Shoebills (#1) | Dropped: Christian Kirk → Shameless Shoebills (#1)
 
 ## Important limits
 

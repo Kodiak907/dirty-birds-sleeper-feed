@@ -1,8 +1,8 @@
 # Pregame forecast locks and calibration
 
-Updated: 2026-12-16T01:03:02.061280+00:00
+Updated: 2026-12-16T12:17:47.655456+00:00
 
-**Current Week 15:** 17 locked player forecasts; 17 newly locked.
+**Current Week 15:** 18 locked player forecasts; 1 newly locked.
 **Completed-week backtest sample:** 117 actual player outcomes.
 
 | Completed week | Players | MAE | Mean bias |

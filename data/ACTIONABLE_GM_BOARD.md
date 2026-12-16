@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-16T01:02:57.607241+00:00
+Generated: 2026-12-16T12:17:44.379624+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,7 @@ Generated: 2026-12-16T01:02:57.607241+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Tyrone Tracy Jr. | RB | +0.00 | 2.07 | Emanuel Wilson | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 3.39 | Emanuel Wilson | depth candidate |
 
 ## Trade proposals
 
@@ -18,8 +18,7 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- Chase Brown for Brock Purdy: Too little projected starter benefit for roster disruption
-- Chase Brown for Brock Purdy, Jahan Dotson: Too little projected starter benefit for roster disruption; Requires further outgoing roster action
+- C.J. Stroud, Isaiah Likely for Trey McBride: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
 
 ## Required checks
 

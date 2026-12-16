@@ -3,7 +3,7 @@
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
     "missing_projection": [
-      "Brandon Aiyuk"
+      "Sean Tucker"
     ],
     "ppg": 134.1,
     "starters": [
@@ -71,11 +71,11 @@
   },
   "difference_ppg": 0.0,
   "explicit_excluded_ids": [],
-  "generated_at_utc": "2026-12-16T01:03:04.812056+00:00",
+  "generated_at_utc": "2026-12-16T12:17:50.720556+00:00",
   "hard_status_excluded": {
     "complete": true,
     "missing_projection": [
-      "Brandon Aiyuk"
+      "Sean Tucker"
     ],
     "ppg": 134.1,
     "starters": [
@@ -264,20 +264,6 @@
       "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
       "historical_metadata_conflict": false,
-      "id": "6803",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Brandon Aiyuk",
-      "nfl_roster_status_assessment": "no_verified_current_game_status",
-      "nfl_transaction_source": null,
-      "sleeper_injury_status": "DNR",
-      "status_source": "Sleeper metadata, not official gameday inactive list",
-      "verified_nfl_transaction": null
-    },
-    {
-      "availability_verified": false,
-      "availability_warning": "No official active/inactive certification from the current NFL game week.",
-      "fantasy_reserve": false,
-      "historical_metadata_conflict": false,
       "id": "7547",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Amon-Ra St. Brown",
@@ -359,15 +345,29 @@
     },
     {
       "availability_verified": false,
-      "availability_warning": "Recent on-field work conflicts with an unverified Sleeper unavailable tag; verify current NFL and fantasy designations before lineup decisions.",
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
-      "historical_metadata_conflict": true,
-      "id": "9502",
-      "model_handling": "review_conflicting_or_unverified_sleeper_tag",
-      "name": "Tank Dell",
-      "nfl_roster_status_assessment": "unresolved_historical_metadata_vs_recent_play",
+      "historical_metadata_conflict": false,
+      "id": "9506",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Sean Tucker",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
       "nfl_transaction_source": null,
-      "sleeper_injury_status": "IR",
+      "sleeper_injury_status": null,
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
+      "id": "9754",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Quentin Johnston",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": null,
       "status_source": "Sleeper metadata, not official gameday inactive list",
       "verified_nfl_transaction": null
     },
@@ -402,14 +402,13 @@
   ],
   "players_needing_review": [
     "Pat Bryant",
-    "Jonah Coleman",
-    "Tank Dell"
+    "Jonah Coleman"
   ],
   "removed_starters": [],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-12-16T01:02:52.290670+00:00",
-  "source_availability_generated_at_utc": "2026-12-16T01:03:02.482589+00:00",
+  "snapshot_utc": "2026-12-16T12:17:34.155772+00:00",
+  "source_availability_generated_at_utc": "2026-12-16T12:17:48.120148+00:00",
   "stale_metadata_conflicts": [
     {
       "handling": "review_conflicting_or_unverified_sleeper_tag",
@@ -424,13 +423,6 @@
       "player": "Jonah Coleman",
       "raw_tag": "IR",
       "source": "https://www.denverbroncos.com/news/broncos-activate-rb-jonah-coleman-and-olb-jonathon-cooper-place-rb-tyler-badie-and-olb-jonah-elliss-on-ir"
-    },
-    {
-      "handling": "review_conflicting_or_unverified_sleeper_tag",
-      "id": "9502",
-      "player": "Tank Dell",
-      "raw_tag": "IR",
-      "source": null
     }
   ],
   "third_party_inactive_source_status": "espn_no_explicit_inactive_names_available",
