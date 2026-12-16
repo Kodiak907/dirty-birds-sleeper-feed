@@ -1,11 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-15T04:57:25.809179+00:00
-Sleeper snapshot: 2026-12-15T04:57:20.303268+00:00
+Generated: 2026-12-16T01:02:57.090468+00:00
+Sleeper snapshot: 2026-12-16T01:02:52.290670+00:00
 
 Roster change entries: 1. New completed trade entries: 0.
 
-- Cokerthestroker: added Josh Cameron; dropped none
+- JA’MARRTRIX: added none; dropped Sione Vaki
 
 ## Limits
 

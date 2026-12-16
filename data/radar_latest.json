@@ -1,29 +1,29 @@
 {
   "changes": [
     {
-      "id": "1438267018175336448",
+      "id": "1438475251343167488",
       "kind": "new_transaction",
       "status": "complete",
       "transaction": {
-        "adds": {
-          "13394": 12
-        },
+        "adds": null,
         "consenter_ids": [
-          12
+          7
         ],
-        "created": 1797272088143,
-        "creator": "1400281937381240832",
+        "created": 1797321734800,
+        "creator": "1399626237600624640",
         "draft_picks": [],
-        "drops": null,
+        "drops": {
+          "11729": 7
+        },
         "leg": 14,
         "metadata": null,
         "roster_ids": [
-          12
+          7
         ],
         "settings": null,
         "status": "complete",
-        "status_updated": 1797272088143,
-        "transaction_id": "1438267018175336448",
+        "status_updated": 1797321734800,
+        "transaction_id": "1438475251343167488",
         "type": "free_agent",
         "waiver_budget": []
       }
@@ -32,10 +32,10 @@
   "changes_count": 1,
   "completed_count": 1,
   "failed_count": 0,
-  "generated_at_utc": "2026-12-15T04:57:25.776285+00:00",
+  "generated_at_utc": "2026-12-16T01:02:57.062631+00:00",
   "is_initial_baseline": false,
   "league_id": "1399157532559192064",
   "pending_count": 0,
-  "sleeper_snapshot_at_utc": "2026-12-15T04:57:20.303268+00:00",
-  "transactions_indexed": 419
+  "sleeper_snapshot_at_utc": "2026-12-16T01:02:52.290670+00:00",
+  "transactions_indexed": 420
 }
