@@ -1,6 +1,6 @@
 {
-  "all_reviewed": 23,
-  "generated_at_utc": "2026-12-16T22:13:45.300387+00:00",
+  "all_reviewed": 19,
+  "generated_at_utc": "2026-12-17T19:03:35.401585+00:00",
   "limitations": [
     "Acceptance odds unavailable. Never convert score to a probability.",
     "Position depth heuristic is a rough proxy for roster needs, not manager preference.",
@@ -9,14 +9,14 @@
   ],
   "market_truth": "No independently verified ADP, expert trade chart or league negotiation behavior has been sourced. Position-relative projected PPG is NOT fair market value.",
   "screen_formula": "1.5*our line-up gain + 0.9*min(their gain,5) + 0.35*mean valid weeks 15-17 gain - 2*percentile imbalance - 2*redundant outgoing - 1 if playoff weeks incomplete",
-  "source_projections_as_of": "2026-12-16T21:39:51.352020+00:00",
-  "source_rosters_as_of": "2026-12-16T21:39:45.473805+00:00",
+  "source_projections_as_of": "2026-12-17T16:28:06.438568+00:00",
+  "source_rosters_as_of": "2026-12-17T16:27:57.775792+00:00",
   "top_five": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 137.8,
-      "dirty_birds_before": 133.08,
-      "dirty_birds_delta_ppg": 4.72,
+      "dirty_birds_after": 137.366,
+      "dirty_birds_before": 132.973,
+      "dirty_birds_delta_ppg": 4.39,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)"
@@ -30,29 +30,29 @@
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 4.745,
-      "negotiation_rationale": "Opponent projected starters improve +0.73 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 8.158,
-      "opponent_after": 98.901,
-      "opponent_before": 98.17,
-      "opponent_delta_ppg": 0.73,
+      "mutual_benefit_screen_score": 4.433,
+      "negotiation_rationale": "Opponent projected starters improve +0.70 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 7.618,
+      "opponent_after": 98.89,
+      "opponent_before": 98.187,
+      "opponent_delta_ppg": 0.7,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 10,
       "playoff_week_gains_ppg": {
-        "15": 3.04,
-        "16": 1.36,
+        "15": 2.98,
+        "16": 1.27,
         "17": 7.16
       },
       "position_relative_percentile_sum_received": 0.96,
       "position_relative_percentile_sum_sent": 0.515,
-      "projected_ppg_received": 22.25,
+      "projected_ppg_received": 22.23,
       "projected_ppg_sent": 9.14,
       "receive": [
         {
           "id": "4984",
           "name": "Josh Allen",
           "pos": "QB",
-          "projected_ppg": 22.25
+          "projected_ppg": 22.23
         }
       ],
       "redundant_outgoing_package": false,
@@ -62,9 +62,9 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 137.8,
-      "dirty_birds_before": 133.08,
-      "dirty_birds_delta_ppg": 4.72,
+      "dirty_birds_after": 137.366,
+      "dirty_birds_before": 132.973,
+      "dirty_birds_delta_ppg": 4.39,
       "dirty_birds_drop_to_fit": "Emanuel Wilson",
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)"
@@ -78,29 +78,29 @@
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 4.745,
-      "negotiation_rationale": "Opponent projected starters improve +0.73 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 7.928,
-      "opponent_after": 98.901,
-      "opponent_before": 98.17,
-      "opponent_delta_ppg": 0.73,
+      "mutual_benefit_screen_score": 4.433,
+      "negotiation_rationale": "Opponent projected starters improve +0.70 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 7.388,
+      "opponent_after": 98.89,
+      "opponent_before": 98.187,
+      "opponent_delta_ppg": 0.7,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 10,
       "playoff_week_gains_ppg": {
-        "15": 3.04,
-        "16": 1.36,
+        "15": 2.98,
+        "16": 1.27,
         "17": 7.16
       },
       "position_relative_percentile_sum_received": 1.223,
       "position_relative_percentile_sum_sent": 0.515,
-      "projected_ppg_received": 28.34,
+      "projected_ppg_received": 28.32,
       "projected_ppg_sent": 9.14,
       "receive": [
         {
           "id": "4984",
           "name": "Josh Allen",
           "pos": "QB",
-          "projected_ppg": 22.25
+          "projected_ppg": 22.23
         },
         {
           "id": "DET",
@@ -116,9 +116,9 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.631,
-      "dirty_birds_before": 133.08,
-      "dirty_birds_delta_ppg": 1.55,
+      "dirty_birds_after": 134.253,
+      "dirty_birds_before": 132.973,
+      "dirty_birds_delta_ppg": 1.28,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
         "Negative playoff-week modeled effect"
@@ -132,41 +132,41 @@
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 5.641,
-      "negotiation_rationale": "Opponent projected starters improve +5.87 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 6.538,
-      "opponent_after": 99.056,
-      "opponent_before": 93.187,
-      "opponent_delta_ppg": 5.87,
+      "mutual_benefit_screen_score": 5.307,
+      "negotiation_rationale": "Opponent projected starters improve +5.83 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 6.098,
+      "opponent_after": 99.022,
+      "opponent_before": 93.189,
+      "opponent_delta_ppg": 5.83,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 4,
       "playoff_week_gains_ppg": {
         "15": -0.27,
-        "16": -3.47,
+        "16": -3.45,
         "17": 5.79
       },
       "position_relative_percentile_sum_received": 0.92,
-      "position_relative_percentile_sum_sent": 0.678,
-      "projected_ppg_received": 21.42,
+      "position_relative_percentile_sum_sent": 0.661,
+      "projected_ppg_received": 21.45,
       "projected_ppg_sent": 11.47,
       "receive": [
         {
           "id": "8183",
           "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 21.42
+          "projected_ppg": 21.45
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.263,
+      "surrogate_balance_gap_fraction": 0.282,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.631,
-      "dirty_birds_before": 133.08,
-      "dirty_birds_delta_ppg": 1.55,
+      "dirty_birds_after": 134.253,
+      "dirty_birds_before": 132.973,
+      "dirty_birds_delta_ppg": 1.28,
       "dirty_birds_drop_to_fit": "Emanuel Wilson",
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
@@ -181,47 +181,47 @@
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 5.641,
-      "negotiation_rationale": "Opponent projected starters improve +5.87 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 6.208,
-      "opponent_after": 99.056,
-      "opponent_before": 93.187,
-      "opponent_delta_ppg": 5.87,
+      "mutual_benefit_screen_score": 5.307,
+      "negotiation_rationale": "Opponent projected starters improve +5.83 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 5.777,
+      "opponent_after": 99.022,
+      "opponent_before": 93.189,
+      "opponent_delta_ppg": 5.83,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 4,
       "playoff_week_gains_ppg": {
         "15": -0.27,
-        "16": -3.47,
+        "16": -3.45,
         "17": 5.79
       },
       "position_relative_percentile_sum_received": 1.185,
-      "position_relative_percentile_sum_sent": 0.678,
-      "projected_ppg_received": 27.9,
+      "position_relative_percentile_sum_sent": 0.661,
+      "projected_ppg_received": 27.92,
       "projected_ppg_sent": 11.47,
       "receive": [
         {
           "id": "8183",
           "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 21.42
+          "projected_ppg": 21.45
         },
         {
           "id": "8119",
           "name": "Jahan Dotson",
           "pos": "WR",
-          "projected_ppg": 6.48
+          "projected_ppg": 6.47
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.428,
+      "surrogate_balance_gap_fraction": 0.442,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.717,
-      "dirty_birds_before": 133.08,
-      "dirty_birds_delta_ppg": 1.64,
+      "dirty_birds_after": 134.47,
+      "dirty_birds_before": 132.973,
+      "dirty_birds_delta_ppg": 1.5,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
         "Travis Etienne Jr.: snap coverage absent"
@@ -231,27 +231,27 @@
           "id": "9758",
           "name": "C.J. Stroud",
           "pos": "QB",
-          "projected_ppg": 17.27
+          "projected_ppg": 17.3
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 2.097,
-      "negotiation_rationale": "Opponent projected starters improve +0.73 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 2.995,
-      "opponent_after": 120.734,
-      "opponent_before": 120.004,
-      "opponent_delta_ppg": 0.73,
+      "mutual_benefit_screen_score": 2.014,
+      "negotiation_rationale": "Opponent projected starters improve +0.77 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 2.87,
+      "opponent_after": 121.517,
+      "opponent_before": 120.744,
+      "opponent_delta_ppg": 0.77,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 3,
       "playoff_week_gains_ppg": {
         "15": 0.0,
-        "16": 0.13,
+        "16": 0.55,
         "17": 0.66
       },
       "position_relative_percentile_sum_received": 0.627,
       "position_relative_percentile_sum_sent": 0.56,
       "projected_ppg_received": 10.97,
-      "projected_ppg_sent": 17.27,
+      "projected_ppg_sent": 17.3,
       "receive": [
         {
           "id": "7543",
