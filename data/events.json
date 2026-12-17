@@ -14603,5 +14603,136 @@
       "waiver_budget": []
     },
     "transaction_id": "1439324840518488064"
+  },
+  {
+    "added": [
+      "11261",
+      "TB"
+    ],
+    "detected_at_utc": "2026-12-17T21:08:19.362322+00:00",
+    "dropped": [
+      "11435",
+      "9482"
+    ],
+    "kind": "roster_change",
+    "roster_id": 1
+  },
+  {
+    "detected_at_utc": "2026-12-17T21:08:19.362322+00:00",
+    "kind": "lineup_change",
+    "new": [
+      "9228",
+      "4034",
+      "13345",
+      "9488",
+      "7547",
+      "8131",
+      "9224",
+      "9506",
+      "11261",
+      "TB"
+    ],
+    "old": [
+      "9228",
+      "4034",
+      "13345",
+      "9488",
+      "7547",
+      "8131",
+      "9224",
+      "9506",
+      "11792",
+      "MIN"
+    ],
+    "roster_id": 1
+  },
+  {
+    "detected_at_utc": "2026-12-17T21:08:19.362322+00:00",
+    "kind": "lineup_change",
+    "new": [
+      "1166",
+      "7588",
+      "8228",
+      "6786",
+      "5872",
+      "12506",
+      "11620",
+      "11646",
+      "7042",
+      "DEN"
+    ],
+    "old": [
+      "1166",
+      "11576",
+      "8228",
+      "11646",
+      "11834",
+      "12506",
+      "11620",
+      "4199",
+      "7042",
+      "DEN"
+    ],
+    "roster_id": 12
+  },
+  {
+    "detected_at_utc": "2026-12-17T21:08:19.362322+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": {
+        "11261": 1
+      },
+      "consenter_ids": [
+        1
+      ],
+      "created": 1797530223979,
+      "creator": "1399093464662073344",
+      "draft_picks": [],
+      "drops": {
+        "9482": 1
+      },
+      "leg": 15,
+      "metadata": null,
+      "roster_ids": [
+        1
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1797530223979,
+      "transaction_id": "1439349718340603904",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1439349718340603904"
+  },
+  {
+    "detected_at_utc": "2026-12-17T21:08:19.362322+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": {
+        "TB": 1
+      },
+      "consenter_ids": [
+        1
+      ],
+      "created": 1797530026852,
+      "creator": "1399093464662073344",
+      "draft_picks": [],
+      "drops": {
+        "11435": 1
+      },
+      "leg": 15,
+      "metadata": null,
+      "roster_ids": [
+        1
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1797530026852,
+      "transaction_id": "1439348891534254080",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1439348891534254080"
   }
 ]

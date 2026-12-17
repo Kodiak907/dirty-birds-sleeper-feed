@@ -2,8 +2,10 @@
   "added_starters": [],
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
-    "missing_projection": [],
-    "ppg": 138.83,
+    "missing_projection": [
+      "Andre Szmyt"
+    ],
+    "ppg": 139.51,
     "starters": [
       {
         "id": "9228",
@@ -48,10 +50,10 @@
         "ppg": 7.5
       },
       {
-        "id": "MIN",
-        "name": "Minnesota Vikings",
+        "id": "TB",
+        "name": "Tampa Bay Buccaneers",
         "position": "DEF",
-        "ppg": 6.76
+        "ppg": 7.44
       },
       {
         "id": "9224",
@@ -69,11 +71,13 @@
   },
   "difference_ppg": 0.0,
   "explicit_excluded_ids": [],
-  "generated_at_utc": "2026-12-17T16:28:11.985470+00:00",
+  "generated_at_utc": "2026-12-17T21:08:34.793149+00:00",
   "hard_status_excluded": {
     "complete": true,
-    "missing_projection": [],
-    "ppg": 138.83,
+    "missing_projection": [
+      "Andre Szmyt"
+    ],
+    "ppg": 139.51,
     "starters": [
       {
         "id": "9228",
@@ -118,10 +122,10 @@
         "ppg": 7.5
       },
       {
-        "id": "MIN",
-        "name": "Minnesota Vikings",
+        "id": "TB",
+        "name": "Tampa Bay Buccaneers",
         "position": "DEF",
-        "ppg": 6.76
+        "ppg": 7.44
       },
       {
         "id": "9224",
@@ -148,9 +152,9 @@
       "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
       "historical_metadata_conflict": false,
-      "id": "11435",
+      "id": "11261",
       "model_handling": "unverified_no_hard_exclusion",
-      "name": "Emanuel Wilson",
+      "name": "Andre Szmyt",
       "nfl_roster_status_assessment": "no_verified_current_game_status",
       "nfl_transaction_source": null,
       "sleeper_injury_status": null,
@@ -316,20 +320,6 @@
       "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
       "historical_metadata_conflict": false,
-      "id": "9482",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Michael Mayer",
-      "nfl_roster_status_assessment": "no_verified_current_game_status",
-      "nfl_transaction_source": null,
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list",
-      "verified_nfl_transaction": null
-    },
-    {
-      "availability_verified": false,
-      "availability_warning": "No official active/inactive certification from the current NFL game week.",
-      "fantasy_reserve": false,
-      "historical_metadata_conflict": false,
       "id": "9488",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Jaxon Smith-Njigba",
@@ -394,6 +384,20 @@
       "sleeper_injury_status": null,
       "status_source": "Sleeper metadata, not official gameday inactive list",
       "verified_nfl_transaction": null
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
+      "id": "TB",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Tampa Bay Buccaneers",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": null,
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
     }
   ],
   "players_needing_review": [
@@ -403,8 +407,8 @@
   "removed_starters": [],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-12-17T16:27:57.775792+00:00",
-  "source_availability_generated_at_utc": "2026-12-17T16:28:10.233647+00:00",
+  "snapshot_utc": "2026-12-17T21:08:19.362322+00:00",
+  "source_availability_generated_at_utc": "2026-12-17T21:08:31.156238+00:00",
   "stale_metadata_conflicts": [
     {
       "handling": "review_conflicting_or_unverified_sleeper_tag",

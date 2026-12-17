@@ -1,8 +1,8 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-17T16:28:10.233647+00:00
-Sleeper snapshot: 2026-12-17T16:27:57.775792+00:00
-nflverse observations: 2026-12-17T16:28:04.767831+00:00; injury feed loaded: True
+Generated: 2026-12-17T21:08:31.156238+00:00
+Sleeper snapshot: 2026-12-17T21:08:19.362322+00:00
+nflverse observations: 2026-12-17T21:08:25.491789+00:00; injury feed loaded: True
 
 **New observed changes:** 0. Initial baseline: False.
 
@@ -10,7 +10,7 @@ nflverse observations: 2026-12-17T16:28:04.767831+00:00; injury feed loaded: Tru
 
 | Player | Sleeper injury tag | Official report observation | Snap % (last 3 appearances) | Notes |
 |---|---|---|---:|---|
-| Emanuel Wilson | No tag | Week 14 observation: Full Participation in Practice | 19.7% | Verify current status before kickoff |
+| Andre Szmyt | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 | Marvin Harrison Jr. | No tag | Week 13 observation: Questionable, Full Participation in Practice, Hamstring | 65.7% | Verify current status before kickoff |
 | Will Reichard | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 | Pat Bryant | Raw tag IR (superseded by verified activation) | Week 12 observation: Full Participation in Practice | 66.0% | Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified. |
@@ -22,12 +22,12 @@ nflverse observations: 2026-12-17T16:28:04.767831+00:00; injury feed loaded: Tru
 | Isaiah Likely | No tag | Week 15 observation: Full Participation in Practice | 80.0% | Verify current status before kickoff |
 | Chase Brown | No tag | No matched report (not clearance) | 68.3% | Verify current status before kickoff |
 | Bryce Young | No tag | Week 15 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
-| Michael Mayer | No tag | Week 12 observation: Full Participation in Practice | 72.7% | Verify current status before kickoff |
 | Jaxon Smith-Njigba | No tag | Week 15 observation: Full Participation in Practice | 78.0% | Verify current status before kickoff |
 | Sean Tucker | No tag | Week 7 observation: Full Participation in Practice | 6.7% | Verify current status before kickoff |
 | Quentin Johnston | No tag | Week 6 observation: Full Participation in Practice | 72.3% | Verify current status before kickoff |
 | C.J. Stroud | No tag | Week 13 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
 | Minnesota Vikings | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
+| Tampa Bay Buccaneers | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 
 ## Changes since last published snapshot
 

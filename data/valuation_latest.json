@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-17T16:28:05.267723+00:00",
+  "generated_at_utc": "2026-12-17T21:08:26.059580+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -37,7 +37,7 @@
     {
       "completed_trade_count": 15,
       "note": "Observed average lineup is a retrospective heuristic, NOT a projection or feasible past lineup.",
-      "observed_optimal_average": 123.14,
+      "observed_optimal_average": 122.3,
       "observed_optimal_lineup": [
         {
           "avg": 15.27,
@@ -85,36 +85,36 @@
           "position": "RB"
         },
         {
-          "avg": 5.73,
-          "name": "Emanuel Wilson",
+          "avg": 4.89,
+          "name": "Kaelon Black",
           "position": "RB"
         }
       ],
       "players": [
         {
-          "actual_points_total": 80.2,
-          "actual_points_weekly_avg": 5.73,
-          "id": "11435",
+          "actual_points_total": 0.0,
+          "actual_points_weekly_avg": 0.0,
+          "id": "11261",
           "n_weeks": 14,
-          "name": "Emanuel Wilson",
-          "nonzero_weeks": 7,
+          "name": "Andre Szmyt",
+          "nonzero_weeks": 0,
           "on_fantasy_reserve": false,
-          "position": "RB",
+          "position": "K",
           "weekly_points": [
             0.0,
             0.0,
-            1.4,
-            25.5,
-            12.2,
-            5.2,
-            18.0,
             0.0,
             0.0,
             0.0,
             0.0,
             0.0,
-            10.7,
-            7.2
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
           ]
         },
         {
@@ -404,32 +404,6 @@
           ]
         },
         {
-          "actual_points_total": 47.0,
-          "actual_points_weekly_avg": 3.36,
-          "id": "9482",
-          "n_weeks": 14,
-          "name": "Michael Mayer",
-          "nonzero_weeks": 8,
-          "on_fantasy_reserve": false,
-          "position": "TE",
-          "weekly_points": [
-            6.2,
-            3.8,
-            10.7,
-            0.0,
-            0.7,
-            0.0,
-            4.7,
-            0.0,
-            0.0,
-            0.0,
-            0.9,
-            15.8,
-            0.0,
-            4.2
-          ]
-        },
-        {
           "actual_points_total": 303.76,
           "actual_points_weekly_avg": 21.7,
           "id": "9488",
@@ -558,6 +532,32 @@
             4.0,
             11.0
           ]
+        },
+        {
+          "actual_points_total": 11.0,
+          "actual_points_weekly_avg": 0.79,
+          "id": "TB",
+          "n_weeks": 14,
+          "name": "Tampa Bay Buccaneers",
+          "nonzero_weeks": 2,
+          "on_fantasy_reserve": false,
+          "position": "DEF",
+          "weekly_points": [
+            9.0,
+            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
         }
       ],
       "positions": {
@@ -587,6 +587,32 @@
               4.0,
               11.0
             ]
+          },
+          {
+            "actual_points_total": 11.0,
+            "actual_points_weekly_avg": 0.79,
+            "id": "TB",
+            "n_weeks": 14,
+            "name": "Tampa Bay Buccaneers",
+            "nonzero_weeks": 2,
+            "on_fantasy_reserve": false,
+            "position": "DEF",
+            "weekly_points": [
+              9.0,
+              2.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
           }
         ],
         "K": [
@@ -614,6 +640,32 @@
               4.0,
               13.0,
               6.0
+            ]
+          },
+          {
+            "actual_points_total": 0.0,
+            "actual_points_weekly_avg": 0.0,
+            "id": "11261",
+            "n_weeks": 14,
+            "name": "Andre Szmyt",
+            "nonzero_weeks": 0,
+            "on_fantasy_reserve": false,
+            "position": "K",
+            "weekly_points": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
@@ -751,32 +803,6 @@
             ]
           },
           {
-            "actual_points_total": 80.2,
-            "actual_points_weekly_avg": 5.73,
-            "id": "11435",
-            "n_weeks": 14,
-            "name": "Emanuel Wilson",
-            "nonzero_weeks": 7,
-            "on_fantasy_reserve": false,
-            "position": "RB",
-            "weekly_points": [
-              0.0,
-              0.0,
-              1.4,
-              25.5,
-              12.2,
-              5.2,
-              18.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              10.7,
-              7.2
-            ]
-          },
-          {
             "actual_points_total": 68.5,
             "actual_points_weekly_avg": 4.89,
             "id": "13414",
@@ -854,32 +880,6 @@
               3.5,
               15.2,
               16.1
-            ]
-          },
-          {
-            "actual_points_total": 47.0,
-            "actual_points_weekly_avg": 3.36,
-            "id": "9482",
-            "n_weeks": 14,
-            "name": "Michael Mayer",
-            "nonzero_weeks": 8,
-            "on_fantasy_reserve": false,
-            "position": "TE",
-            "weekly_points": [
-              6.2,
-              3.8,
-              10.7,
-              0.0,
-              0.7,
-              0.0,
-              4.7,
-              0.0,
-              0.0,
-              0.0,
-              0.9,
-              15.8,
-              0.0,
-              4.2
             ]
           }
         ],
@@ -12517,6 +12517,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-17T16:27:57.775792+00:00",
+  "snapshot_utc": "2026-12-17T21:08:19.362322+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-14"
 }

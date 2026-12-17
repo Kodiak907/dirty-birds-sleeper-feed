@@ -1,41 +1,73 @@
 {
   "changes": [
     {
-      "id": "1439324840518488064",
+      "id": "1439349718340603904",
       "kind": "new_transaction",
       "status": "complete",
       "transaction": {
-        "adds": null,
+        "adds": {
+          "11261": 1
+        },
         "consenter_ids": [
-          6
+          1
         ],
-        "created": 1797524292643,
-        "creator": "1399508620072202240",
+        "created": 1797530223979,
+        "creator": "1399093464662073344",
         "draft_picks": [],
         "drops": {
-          "6650": 6
+          "9482": 1
         },
         "leg": 15,
         "metadata": null,
         "roster_ids": [
-          6
+          1
         ],
         "settings": null,
         "status": "complete",
-        "status_updated": 1797524292643,
-        "transaction_id": "1439324840518488064",
+        "status_updated": 1797530223979,
+        "transaction_id": "1439349718340603904",
+        "type": "free_agent",
+        "waiver_budget": []
+      }
+    },
+    {
+      "id": "1439348891534254080",
+      "kind": "new_transaction",
+      "status": "complete",
+      "transaction": {
+        "adds": {
+          "TB": 1
+        },
+        "consenter_ids": [
+          1
+        ],
+        "created": 1797530026852,
+        "creator": "1399093464662073344",
+        "draft_picks": [],
+        "drops": {
+          "11435": 1
+        },
+        "leg": 15,
+        "metadata": null,
+        "roster_ids": [
+          1
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1797530026852,
+        "transaction_id": "1439348891534254080",
         "type": "free_agent",
         "waiver_budget": []
       }
     }
   ],
-  "changes_count": 1,
-  "completed_count": 1,
+  "changes_count": 2,
+  "completed_count": 2,
   "failed_count": 0,
-  "generated_at_utc": "2026-12-17T16:28:05.162484+00:00",
+  "generated_at_utc": "2026-12-17T21:08:25.945852+00:00",
   "is_initial_baseline": false,
   "league_id": "1399157532559192064",
   "pending_count": 0,
-  "sleeper_snapshot_at_utc": "2026-12-17T16:27:57.775792+00:00",
-  "transactions_indexed": 429
+  "sleeper_snapshot_at_utc": "2026-12-17T21:08:19.362322+00:00",
+  "transactions_indexed": 431
 }

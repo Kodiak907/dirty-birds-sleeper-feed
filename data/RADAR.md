@@ -1,17 +1,20 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-17T16:28:05.162484+00:00
-Sleeper snapshot: 2026-12-17T16:27:57.775792+00:00
+Generated: 2026-12-17T21:08:25.945852+00:00
+Sleeper snapshot: 2026-12-17T21:08:19.362322+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+**2 transaction changes:** 2 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1439324840518488064` · FREE_AGENT · COMPLETE · kfsn (#6) | Dropped: Chase McLaughlin → kfsn (#6)
+- **NEW** · transaction `1439349718340603904` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Andre Szmyt → Shameless Shoebills (#1) | Dropped: Michael Mayer → Shameless Shoebills (#1)
+- **NEW** · transaction `1439348891534254080` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tampa Bay Buccaneers → Shameless Shoebills (#1) | Dropped: Emanuel Wilson → Shameless Shoebills (#1)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-17T21:08:25.945852+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tampa Bay Buccaneers → Shameless Shoebills (#1) | Dropped: Emanuel Wilson → Shameless Shoebills (#1)
+- 2026-12-17T21:08:25.945852+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Andre Szmyt → Shameless Shoebills (#1) | Dropped: Michael Mayer → Shameless Shoebills (#1)
 - 2026-12-17T16:28:05.162484+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Dropped: Chase McLaughlin → kfsn (#6)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Ted Hurst III → JA’MARRTRIX (#7)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Audric Estime → JA’MARRTRIX (#7)
@@ -35,8 +38,6 @@ League: 1399157532559192064
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Dylan Sampson → CREAM MACHINE  (#2) | Dropped: Darren Waller → CREAM MACHINE  (#2)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Buffalo Bills → Shameless Shoebills (#1) | Dropped: Christian Kirk → Shameless Shoebills (#1)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · TRADE · COMPLETE · Shameless Shoebills (#1), JA’MARRTRIX (#7) | Added: Ollie Gordon II → JA’MARRTRIX (#7), Christian McCaffrey → Shameless Shoebills (#1), Chris Olave → JA’MARRTRIX (#7), Zach Charbonnet → JA’MARRTRIX (#7) | Dropped: Ollie Gordon II → Shameless Shoebills (#1), Christian McCaffrey → JA’MARRTRIX (#7), Chris Olave → Shameless Shoebills (#1), Zach Charbonnet → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Makai Lemon → JA’MARRTRIX (#7)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · WAIVER · FAILED · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1) | FAAB bid: $7
 
 ## Important limits
 

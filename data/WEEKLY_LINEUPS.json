@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-17T16:28:09.692723+00:00",
+  "generated_at_utc": "2026-12-17T21:08:30.381451+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
   "projection_as_of": "2026-12-17T16:28:06.438568+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-17T16:27:57.775792+00:00",
+  "snapshot_utc": "2026-12-17T21:08:19.362322+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -20,8 +20,10 @@
   "weeks": {
     "15": {
       "complete": true,
-      "missing_projection": [],
-      "ppg": 138.83,
+      "missing_projection": [
+        "Andre Szmyt"
+      ],
+      "ppg": 139.51,
       "starters": [
         {
           "id": "9228",
@@ -73,11 +75,11 @@
           "ppg": 7.5
         },
         {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "opponent": "DET",
+          "id": "TB",
+          "name": "Tampa Bay Buccaneers",
+          "opponent": "NO",
           "position": "DEF",
-          "ppg": 6.76
+          "ppg": 7.44
         },
         {
           "id": "9224",
@@ -97,7 +99,9 @@
     },
     "16": {
       "complete": true,
-      "missing_projection": [],
+      "missing_projection": [
+        "Andre Szmyt"
+      ],
       "ppg": 132.43,
       "starters": [
         {
@@ -174,7 +178,9 @@
     },
     "17": {
       "complete": true,
-      "missing_projection": [],
+      "missing_projection": [
+        "Andre Szmyt"
+      ],
       "ppg": 133.48,
       "starters": [
         {

@@ -1,12 +1,12 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-17T16:28:09.692723+00:00 | Forecast as of: 2026-12-17T16:28:06.438568+00:00
+Generated: 2026-12-17T21:08:30.381451+00:00 | Forecast as of: 2026-12-17T16:28:06.438568+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 15 (playoffs)
 
-**Projected optimal score:** 138.83
+**Projected optimal score:** 139.51
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
@@ -17,7 +17,7 @@ Generated: 2026-12-17T16:28:09.692723+00:00 | Forecast as of: 2026-12-17T16:28:0
 | Amon-Ra St. Brown | WR | MIN | 14.23 |
 | Isaiah Likely | TE | CLE | 11.07 |
 | Will Reichard | K | DET | 7.50 |
-| Minnesota Vikings | DEF | DET | 6.76 |
+| Tampa Bay Buccaneers | DEF | NO | 7.44 |
 | Chase Brown | RB | CAR | 12.46 |
 | Sean Tucker | RB | NO | 12.32 |
 

@@ -1,13 +1,13 @@
 # Dirty Birds — Trade Market Intelligence
 
-Generated: 2026-12-17T16:28:05.196682+00:00
-Sleeper snapshot: 2026-12-17T16:27:57.775792+00:00
+Generated: 2026-12-17T21:08:25.977797+00:00
+Sleeper snapshot: 2026-12-17T21:08:19.362322+00:00
 
 **Research only. No active offers inferred; no transaction actions performed.**
 
 | Team | Record | QB / RB / WR / TE | Completed trades | FAAB used |
 |---|---|---|---:|---:|
-| Shameless Shoebills | 8-6 | 2 / 6 / 6 / 2 | 15 | 250 |
+| Shameless Shoebills | 8-6 | 2 / 5 / 6 / 1 | 15 | 250 |
 | CREAM MACHINE | 5-9 | 4 / 5 / 7 / 3 | 0 | 68 |
 | BigOlBoyle | 5-9 | 3 / 8 / 3 / 1 | 1 | 0 |
 | DANGER CLOSE | 4-10 | 2 / 4 / 9 / 3 | 1 | 125 |
