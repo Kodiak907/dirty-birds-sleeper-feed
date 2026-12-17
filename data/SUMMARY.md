@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-16T21:39:45.473805+00:00
+Updated: 2026-12-17T02:15:43.723448+00:00
 League: 1399157532559192064
 NFL week: 15
 
@@ -19,7 +19,7 @@ NFL week: 15
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 1
+No changes versus previous captured snapshot.
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

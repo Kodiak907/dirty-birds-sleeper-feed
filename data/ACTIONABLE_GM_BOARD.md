@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-16T21:39:50.796473+00:00
+Generated: 2026-12-17T02:15:53.330561+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -18,7 +18,9 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- C.J. Stroud, Isaiah Likely for Trey McBride: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- Chase Brown for Brock Purdy, Jahan Dotson: Requires further outgoing roster action
+- Chase Brown, Caleb Douglas for Carnell Tate: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- C.J. Stroud, Jonah Coleman for Tony Pollard: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
 
 ## Required checks
 

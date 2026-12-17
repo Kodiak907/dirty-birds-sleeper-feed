@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-16T21:39:50.545367+00:00
-Sleeper snapshot: 2026-12-16T21:39:45.473805+00:00
+Generated: 2026-12-17T02:15:53.018739+00:00
+Sleeper snapshot: 2026-12-17T02:15:43.723448+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -20,66 +20,66 @@ Sleeper snapshot: 2026-12-16T21:39:45.473805+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | J.J. McCarthy | NYG | 15.37 | 100% | 95.7% | Not flagged |
-| 2 | Jacoby Brissett | ARI | 12.00 | 100% | 86.0% | Not flagged |
-| 3 | Joe Milton | PHI | 10.81 | 100% | 100.0% | Not flagged |
+| 1 | J.J. McCarthy | NYG | 15.78 | 100% | 95.7% | Not flagged |
+| 2 | Jacoby Brissett | ARI | 12.27 | 100% | 86.0% | Not flagged |
+| 3 | Joe Milton | PHI | 10.25 | 100% | 100.0% | Not flagged |
 
 ### RB
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Tyrone Tracy Jr. | NYG | 8.18 | 100% | 32.7% | Not flagged |
-| 2 | Seth McGowan | IND | 5.56 | 100% | 26.0% | Not flagged |
-| 3 | Audric Estime | CLE | 5.48 | 100% | 30.0% | Not flagged |
-| 4 | Mike Washington Jr. | LV | 5.29 | 100% | 25.0% | Questionable |
-| 5 | Keaton Mitchell | LAC | 2.96 | 100% | 15.7% | Not flagged |
-| 6 | TreVeyon Henderson | NE | 2.82 | 100% | 21.3% | Not flagged |
-| 7 | Tank Bigsby | PHI | 2.64 | 100% | 25.3% | IR |
-| 8 | Zonovan Knight | ARI | 2.51 | 100% | 39.7% | Not flagged |
-| 9 | Sione Vaki | DET | 2.12 | 100% | 35.0% | Not flagged |
-| 10 | Kendre Miller | NO | 1.18 | 100% | 38.0% | Not flagged |
-| 11 | Jaleel McLaughlin | CLE | 0.54 | 100% | 1.3% | Not flagged |
-| 12 | Robert Henry Jr. | SEA | 0.10 | 100% | — | Not flagged |
+| 1 | Tyrone Tracy Jr. | NYG | 8.11 | 100% | 32.7% | Not flagged |
+| 2 | Seth McGowan | IND | 5.60 | 100% | 26.0% | Not flagged |
+| 3 | Audric Estime | CLE | 5.42 | 100% | 30.0% | Not flagged |
+| 4 | Mike Washington Jr. | LV | 5.27 | 100% | 25.0% | Questionable |
+| 5 | Raheim Sanders | CLE | 4.00 | 100% | 19.3% | IR |
+| 6 | Brian Robinson Jr. | ATL | 3.98 | 100% | 27.3% | Out |
+| 7 | Keaton Mitchell | LAC | 2.92 | 100% | 15.7% | Not flagged |
+| 8 | TreVeyon Henderson | NE | 2.85 | 100% | 21.3% | Not flagged |
+| 9 | Tank Bigsby | PHI | 2.60 | 100% | 25.3% | IR |
+| 10 | Zonovan Knight | ARI | 2.48 | 100% | 39.7% | Not flagged |
+| 11 | Sione Vaki | DET | 2.05 | 100% | 35.0% | Not flagged |
+| 12 | Kendre Miller | NO | 1.16 | 100% | 38.0% | Not flagged |
 
 ### WR
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Adonai Mitchell | NYJ | 7.25 | 100% | 70.3% | Not flagged |
-| 2 | Malachi Fields | NYG | 6.88 | 100% | 84.3% | Not flagged |
-| 3 | Mack Hollins | NE | 6.04 | 100% | 78.7% | IR |
-| 4 | Antonio Williams | WAS | 5.71 | 100% | 80.0% | Not flagged |
-| 5 | Michael Pittman Jr. | PIT | 5.67 | 100% | 38.3% | IR |
-| 6 | Rashod Bateman | BAL | 5.57 | 100% | 83.7% | Not flagged |
-| 7 | Konata Mumpfield | LAR | 5.40 | 100% | — | Not flagged |
-| 8 | Makai Lemon | PHI | 5.25 | 100% | 89.3% | Not flagged |
-| 9 | Tre' Harris | LAC | 5.15 | 100% | 64.3% | Out |
-| 10 | Kalif Raymond | CHI | 5.15 | 100% | 49.7% | Not flagged |
-| 11 | Tank Dell | HOU | 4.97 | 100% | 39.7% | IR |
-| 12 | Chris Bell | MIA | 4.91 | 100% | 76.7% | Not flagged |
+| 1 | Adonai Mitchell | NYJ | 7.21 | 100% | 70.3% | Not flagged |
+| 2 | Malachi Fields | NYG | 6.78 | 100% | 84.3% | Not flagged |
+| 3 | Konata Mumpfield | LAR | 6.24 | 100% | — | Not flagged |
+| 4 | Michael Pittman Jr. | PIT | 5.88 | 100% | 38.3% | IR |
+| 5 | Mack Hollins | NE | 5.69 | 100% | 78.7% | IR |
+| 6 | Antonio Williams | WAS | 5.68 | 100% | 80.0% | Not flagged |
+| 7 | Rashod Bateman | BAL | 5.59 | 100% | 83.7% | Not flagged |
+| 8 | Makai Lemon | PHI | 5.21 | 100% | 89.3% | Not flagged |
+| 9 | Kalif Raymond | CHI | 5.18 | 100% | 49.7% | Not flagged |
+| 10 | Tank Dell | HOU | 5.10 | 100% | 39.7% | IR |
+| 11 | Tre' Harris | LAC | 5.05 | 100% | 64.3% | Out |
+| 12 | Chris Bell | MIA | 4.83 | 100% | 76.7% | Not flagged |
 
 ### TE
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Chig Okonkwo | WAS | 7.05 | 100% | 70.7% | Not flagged |
-| 2 | Darren Waller | CAR | 6.65 | 100% | 52.3% | Not flagged |
-| 3 | Colby Parkinson | LAR | 5.08 | 100% | — | Not flagged |
-| 4 | David Njoku | LAC | 4.89 | 100% | 46.7% | IR |
-| 5 | Darnell Washington | PIT | 4.60 | 100% | 65.7% | Not flagged |
-| 6 | Noah Fant | NO | 3.06 | 100% | 56.7% | Not flagged |
-| 7 | Zach Ertz | PHI | 0.90 | 100% | 32.7% | Not flagged |
-| 8 | Brevyn Spann-Ford | DAL | 0.89 | 100% | 73.0% | Not flagged |
+| 1 | Chig Okonkwo | WAS | 7.01 | 100% | 70.7% | Not flagged |
+| 2 | Darren Waller | CAR | 6.69 | 100% | 52.3% | Not flagged |
+| 3 | Colby Parkinson | LAR | 5.22 | 100% | — | Not flagged |
+| 4 | David Njoku | LAC | 4.77 | 100% | 46.7% | IR |
+| 5 | Darnell Washington | PIT | 4.75 | 100% | 65.7% | Not flagged |
+| 6 | Noah Fant | NO | 3.10 | 100% | 56.7% | Not flagged |
+| 7 | Brevyn Spann-Ford | DAL | 0.90 | 100% | 73.0% | Not flagged |
+| 8 | Zach Ertz | PHI | 0.89 | 100% | 32.7% | Not flagged |
 
 ### K
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Justin Tucker | - | 7.09 | 100% | — | Not flagged |
-| 2 | Brandon Aubrey | DAL | 6.89 | 100% | — | Not flagged |
+| 2 | Brandon Aubrey | DAL | 6.90 | 100% | — | Not flagged |
 | 3 | Trey Smack | GB | 6.76 | 100% | — | Not flagged |
-| 4 | Chris Boswell | PIT | 6.19 | 100% | — | Not flagged |
-| 5 | Tyler Loop | BAL | 6.14 | 100% | — | Not flagged |
+| 4 | Chris Boswell | PIT | 6.22 | 100% | — | Not flagged |
+| 5 | Tyler Loop | BAL | 6.15 | 100% | — | Not flagged |
 | 6 | Cameron Dicker | LAC | 6.14 | 100% | — | Not flagged |
 | 7 | Wil Lutz | DEN | 6.08 | 100% | — | Not flagged |
 
@@ -92,10 +92,10 @@ Sleeper snapshot: 2026-12-16T21:39:45.473805+00:00
 | 3 | New York Jets | NYJ | 6.23 | 100% | — | Not flagged |
 | 4 | Tennessee Titans | TEN | 6.22 | 100% | — | Not flagged |
 | 5 | New Orleans Saints | NO | 6.21 | 100% | — | Not flagged |
-| 6 | Baltimore Ravens | BAL | 6.12 | 100% | — | Not flagged |
-| 7 | New England Patriots | NE | 5.81 | 100% | — | Not flagged |
-| 8 | Washington Commanders | WAS | 5.63 | 100% | — | Not flagged |
-| 9 | New York Giants | NYG | 5.55 | 100% | — | Not flagged |
+| 6 | Baltimore Ravens | BAL | 6.13 | 100% | — | Not flagged |
+| 7 | New England Patriots | NE | 5.80 | 100% | — | Not flagged |
+| 8 | Washington Commanders | WAS | 5.62 | 100% | — | Not flagged |
+| 9 | New York Giants | NYG | 5.57 | 100% | — | Not flagged |
 | 10 | Indianapolis Colts | IND | 5.45 | 100% | — | Not flagged |
 | 11 | Los Angeles Chargers | LAC | 5.17 | 100% | — | Not flagged |
 
@@ -107,31 +107,31 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 
 | Player | Pos | Team | ROS PPG* | Recent 3-appearance snap share |
 |---|---|---|---:|---:|
-| J.J. McCarthy | QB | NYG | 15.37 | 95.7% |
-| Jacoby Brissett | QB | ARI | 12.00 | 86.0% |
-| Joe Milton | QB | PHI | 10.81 | 100.0% |
-| Tyrone Tracy Jr. | RB | NYG | 8.18 | 32.7% |
-| Adonai Mitchell | WR | NYJ | 7.25 | 70.3% |
-| Chig Okonkwo | TE | WAS | 7.05 | 70.7% |
-| Malachi Fields | WR | NYG | 6.88 | 84.3% |
-| Darren Waller | TE | CAR | 6.65 | 52.3% |
-| Mack Hollins | WR | NE | 6.04 | 78.7% |
-| Antonio Williams | WR | WAS | 5.71 | 80.0% |
-| Michael Pittman Jr. | WR | PIT | 5.67 | 38.3% |
-| Rashod Bateman | WR | BAL | 5.57 | 83.7% |
-| Seth McGowan | RB | IND | 5.56 | 26.0% |
-| Mike Washington Jr. | RB | LV | 5.29 | 25.0% |
-| Makai Lemon | WR | PHI | 5.25 | 89.3% |
-| Tre' Harris | WR | LAC | 5.15 | 64.3% |
-| Kalif Raymond | WR | CHI | 5.15 | 49.7% |
-| Tank Dell | WR | HOU | 4.97 | 39.7% |
-| Chris Bell | WR | MIA | 4.91 | 76.7% |
-| David Njoku | TE | LAC | 4.89 | 46.7% |
+| J.J. McCarthy | QB | NYG | 15.78 | 95.7% |
+| Jacoby Brissett | QB | ARI | 12.27 | 86.0% |
+| Joe Milton | QB | PHI | 10.25 | 100.0% |
+| Tyrone Tracy Jr. | RB | NYG | 8.11 | 32.7% |
+| Adonai Mitchell | WR | NYJ | 7.21 | 70.3% |
+| Chig Okonkwo | TE | WAS | 7.01 | 70.7% |
+| Malachi Fields | WR | NYG | 6.78 | 84.3% |
+| Darren Waller | TE | CAR | 6.69 | 52.3% |
+| Michael Pittman Jr. | WR | PIT | 5.88 | 38.3% |
+| Mack Hollins | WR | NE | 5.69 | 78.7% |
+| Antonio Williams | WR | WAS | 5.68 | 80.0% |
+| Seth McGowan | RB | IND | 5.60 | 26.0% |
+| Rashod Bateman | WR | BAL | 5.59 | 83.7% |
+| Mike Washington Jr. | RB | LV | 5.27 | 25.0% |
+| Makai Lemon | WR | PHI | 5.21 | 89.3% |
+| Kalif Raymond | WR | CHI | 5.18 | 49.7% |
+| Tank Dell | WR | HOU | 5.10 | 39.7% |
+| Tre' Harris | WR | LAC | 5.05 | 64.3% |
+| Chris Bell | WR | MIA | 4.83 | 76.7% |
+| David Njoku | TE | LAC | 4.77 | 46.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **42**
+Candidates with independently sourced projections AND usage data: **43**
 
 ## Coverage and rules
 

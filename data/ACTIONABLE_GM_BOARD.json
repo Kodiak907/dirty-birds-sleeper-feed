@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-16T21:39:50.796473+00:00",
-  "roster_snapshot_utc": "2026-12-16T21:39:45.473805+00:00",
+  "generated_at_utc": "2026-12-17T02:15:53.330561+00:00",
+  "roster_snapshot_utc": "2026-12-17T02:15:43.723448+00:00",
   "trade_qualified_for_negotiation_review": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 133.854,
-      "dirty_birds_before": 132.164,
-      "dirty_birds_delta_ppg": 1.69,
+      "dirty_birds_after": 134.631,
+      "dirty_birds_before": 133.08,
+      "dirty_birds_delta_ppg": 1.55,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "9224",
           "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 10.66
+          "projected_ppg": 11.47
         }
       ],
       "market_quote": {
@@ -24,78 +24,26 @@
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 5.669,
+      "mutual_benefit_screen_score": 5.641,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 102.527,
-      "opponent_before": 96.86,
-      "opponent_delta_ppg": 5.67,
+      "opponent_after": 99.056,
+      "opponent_before": 93.187,
+      "opponent_delta_ppg": 5.87,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 4,
-      "projected_ppg_received": 21.14,
-      "projected_ppg_sent": 10.66,
+      "projected_ppg_received": 21.42,
+      "projected_ppg_sent": 11.47,
       "receive": [
         {
           "id": "8183",
           "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 21.14
+          "projected_ppg": 21.42
         }
       ],
       "starter_benefit": {
-        "them": 5.67,
-        "us": 1.69
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 135.074,
-      "dirty_birds_before": 132.164,
-      "dirty_birds_delta_ppg": 2.91,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 17.58
-        },
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB",
-          "projected_ppg": 10.66
-        }
-      ],
-      "market_quote": {
-        "paid": 6574,
-        "paid_to_received_ratio": 0.927,
-        "received": 7094,
-        "relative_value_difference_pct": -7.3
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 4.524,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 99.867,
-      "opponent_before": 97.718,
-      "opponent_delta_ppg": 2.15,
-      "opponent_drop_to_fit": "Keenan Allen",
-      "opponent_roster_id": 10,
-      "projected_ppg_received": 22.36,
-      "projected_ppg_sent": 28.24,
-      "receive": [
-        {
-          "id": "4984",
-          "name": "Josh Allen",
-          "pos": "QB",
-          "projected_ppg": 22.36
-        }
-      ],
-      "starter_benefit": {
-        "them": 2.15,
-        "us": 2.91
+        "them": 5.87,
+        "us": 1.55
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
@@ -104,8 +52,20 @@
   "trade_rejected": [
     {
       "give": [
-        "C.J. Stroud",
-        "Isaiah Likely"
+        "Chase Brown"
+      ],
+      "reasons": [
+        "Requires further outgoing roster action"
+      ],
+      "receive": [
+        "Brock Purdy",
+        "Jahan Dotson"
+      ]
+    },
+    {
+      "give": [
+        "Chase Brown",
+        "Caleb Douglas"
       ],
       "reasons": [
         "Too little projected starter benefit for roster disruption",
@@ -113,7 +73,21 @@
         "Overpays in outgoing assets for a marginal gain"
       ],
       "receive": [
-        "Trey McBride"
+        "Carnell Tate"
+      ]
+    },
+    {
+      "give": [
+        "C.J. Stroud",
+        "Jonah Coleman"
+      ],
+      "reasons": [
+        "Too little projected starter benefit for roster disruption",
+        "Opponent has insufficient demonstrated benefit",
+        "Overpays in outgoing assets for a marginal gain"
+      ],
+      "receive": [
+        "Tony Pollard"
       ]
     }
   ],
