@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-17T09:38:12.538616+00:00
-Sleeper snapshot: 2026-12-17T09:38:05.208571+00:00
+Generated: 2026-12-17T16:28:05.196682+00:00
+Sleeper snapshot: 2026-12-17T16:27:57.775792+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- kfsn: added none; dropped Chase McLaughlin
 
 ## Limits
 

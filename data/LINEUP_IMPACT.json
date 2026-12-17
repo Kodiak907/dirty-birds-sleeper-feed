@@ -1541,6 +1541,111 @@
         ]
       },
       {
+        "bench_depth_delta_ppg": 1.956,
+        "best_candidate_drop": {
+          "added_starters": [],
+          "after_ppg": 133.08,
+          "before_ppg": 133.08,
+          "displaced_starters": [],
+          "drop": "Emanuel Wilson",
+          "drop_id": "11435",
+          "drop_is_fantasy_reserve": false,
+          "projected_lineup_gain_ppg": 0.0
+        },
+        "candidate": "Chase McLaughlin",
+        "candidate_drop_options": [
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Emanuel Wilson",
+            "drop_id": "11435",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Marvin Harrison Jr.",
+            "drop_id": "11628",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Caleb Douglas",
+            "drop_id": "13296",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Kaelon Black",
+            "drop_id": "13414",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Bryce Young",
+            "drop_id": "9228",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Michael Mayer",
+            "drop_id": "9482",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Sean Tucker",
+            "drop_id": "9506",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 133.08,
+            "before_ppg": 133.08,
+            "displaced_starters": [],
+            "drop": "Quentin Johnston",
+            "drop_id": "9754",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          }
+        ],
+        "candidate_id": "6650",
+        "improves_projected_starters": false,
+        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
+        "position": "K",
+        "projection_ppg": 6.683,
+        "team": "TB",
+        "warnings": [
+          "No sourced usage"
+        ]
+      },
+      {
         "bench_depth_delta_ppg": 1.49,
         "best_candidate_drop": {
           "added_starters": [],
@@ -6639,7 +6744,7 @@
       }
     ]
   },
-  "generated_at_utc": "2026-12-17T09:38:13.082065+00:00",
+  "generated_at_utc": "2026-12-17T16:28:05.565183+00:00",
   "limitations": [
     "Averages over explicitly projected weeks, not week-specific starting projections.",
     "Drop comparison is hypothetical; do not cut injured stashes or IR players on this model alone.",
@@ -6647,6 +6752,6 @@
     "Cumulative two-FLEX impact is recalculated but future schedules and injuries are not weighted."
   ],
   "model": "Exact 1QB/2RB/2WR/1TE/2FLEX/K/DEF lineup; swap one acquired candidate for one currently owned player.",
-  "sleeper_snapshot_utc": "2026-12-17T09:38:05.208571+00:00",
+  "sleeper_snapshot_utc": "2026-12-17T16:27:57.775792+00:00",
   "source_projection_date": "2026-12-16T21:39:51.352020+00:00"
 }

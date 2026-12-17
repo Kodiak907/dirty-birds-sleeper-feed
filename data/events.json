@@ -14566,5 +14566,42 @@
       "PHI"
     ],
     "roster_id": 9
+  },
+  {
+    "added": [],
+    "detected_at_utc": "2026-12-17T16:27:57.775792+00:00",
+    "dropped": [
+      "6650"
+    ],
+    "kind": "roster_change",
+    "roster_id": 6
+  },
+  {
+    "detected_at_utc": "2026-12-17T16:27:57.775792+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": null,
+      "consenter_ids": [
+        6
+      ],
+      "created": 1797524292643,
+      "creator": "1399508620072202240",
+      "draft_picks": [],
+      "drops": {
+        "6650": 6
+      },
+      "leg": 15,
+      "metadata": null,
+      "roster_ids": [
+        6
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1797524292643,
+      "transaction_id": "1439324840518488064",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1439324840518488064"
   }
 ]

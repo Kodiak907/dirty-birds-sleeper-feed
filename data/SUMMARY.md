@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-17T09:38:05.208571+00:00
+Updated: 2026-12-17T16:27:57.775792+00:00
 League: 1399157532559192064
 NFL week: 15
 
@@ -19,7 +19,8 @@ NFL week: 15
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 9
+- Roster 6: added none; dropped Chase McLaughlin
+- Transaction 1439324840518488064: free_agent / complete / rosters [6] / adds None / drops {'6650': 6} / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

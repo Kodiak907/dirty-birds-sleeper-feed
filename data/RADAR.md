@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-17T09:38:12.503953+00:00
-Sleeper snapshot: 2026-12-17T09:38:05.208571+00:00
+Generated: 2026-12-17T16:28:05.162484+00:00
+Sleeper snapshot: 2026-12-17T16:27:57.775792+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1439324840518488064` · FREE_AGENT · COMPLETE · kfsn (#6) | Dropped: Chase McLaughlin → kfsn (#6)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-17T16:28:05.162484+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Dropped: Chase McLaughlin → kfsn (#6)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Ted Hurst III → JA’MARRTRIX (#7)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Audric Estime → JA’MARRTRIX (#7)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Justin Herbert → Cokerthestroker (#12) | Dropped: Joe Milton → Cokerthestroker (#12) | FAAB bid: $0
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · TRADE · COMPLETE · Shameless Shoebills (#1), JA’MARRTRIX (#7) | Added: Ollie Gordon II → JA’MARRTRIX (#7), Christian McCaffrey → Shameless Shoebills (#1), Chris Olave → JA’MARRTRIX (#7), Zach Charbonnet → JA’MARRTRIX (#7) | Dropped: Ollie Gordon II → Shameless Shoebills (#1), Christian McCaffrey → JA’MARRTRIX (#7), Chris Olave → Shameless Shoebills (#1), Zach Charbonnet → Shameless Shoebills (#1)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Makai Lemon → JA’MARRTRIX (#7)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · WAIVER · FAILED · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1) | FAAB bid: $7
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Christian Kirk → Shameless Shoebills (#1)
 
 ## Important limits
 

@@ -67,10 +67,11 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 1 | Justin Tucker | 7.09 | -0.32 | — | — | No modeled flags (not medically cleared) |
 | 2 | Brandon Aubrey | 6.90 | -0.51 | — | — | No modeled flags (not medically cleared) |
 | 3 | Trey Smack | 6.76 | -0.65 | — | — | No modeled flags (not medically cleared) |
-| 4 | Chris Boswell | 6.22 | -1.19 | — | — | No modeled flags (not medically cleared) |
-| 5 | Tyler Loop | 6.15 | -1.26 | — | — | No modeled flags (not medically cleared) |
-| 6 | Cameron Dicker | 6.14 | -1.27 | — | — | No modeled flags (not medically cleared) |
-| 7 | Wil Lutz | 6.08 | -1.32 | — | — | No modeled flags (not medically cleared) |
+| 4 | Chase McLaughlin | 6.68 | -0.72 | — | — | No modeled flags (not medically cleared) |
+| 5 | Chris Boswell | 6.22 | -1.19 | — | — | No modeled flags (not medically cleared) |
+| 6 | Tyler Loop | 6.15 | -1.26 | — | — | No modeled flags (not medically cleared) |
+| 7 | Cameron Dicker | 6.14 | -1.27 | — | — | No modeled flags (not medically cleared) |
+| 8 | Wil Lutz | 6.08 | -1.32 | — | — | No modeled flags (not medically cleared) |
 
 ## DEF — reference: Minnesota Vikings (7.21 PPG)
 

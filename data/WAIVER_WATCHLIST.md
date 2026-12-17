@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-17T09:38:12.847370+00:00
-Sleeper snapshot: 2026-12-17T09:38:05.208571+00:00
+Generated: 2026-12-17T16:28:05.325562+00:00
+Sleeper snapshot: 2026-12-17T16:27:57.775792+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -11,7 +11,7 @@ Sleeper snapshot: 2026-12-17T09:38:05.208571+00:00
 | RB | 622 |
 | WR | 1294 |
 | TE | 618 |
-| K | 138 |
+| K | 139 |
 | DEF | 13 |
 
 ## Position-specific projection rankings (screening only)
@@ -78,10 +78,11 @@ Sleeper snapshot: 2026-12-17T09:38:05.208571+00:00
 | 1 | Justin Tucker | - | 7.09 | 100% | — | Not flagged |
 | 2 | Brandon Aubrey | DAL | 6.90 | 100% | — | Not flagged |
 | 3 | Trey Smack | GB | 6.76 | 100% | — | Not flagged |
-| 4 | Chris Boswell | PIT | 6.22 | 100% | — | Not flagged |
-| 5 | Tyler Loop | BAL | 6.15 | 100% | — | Not flagged |
-| 6 | Cameron Dicker | LAC | 6.14 | 100% | — | Not flagged |
-| 7 | Wil Lutz | DEN | 6.08 | 100% | — | Not flagged |
+| 4 | Chase McLaughlin | TB | 6.68 | 100% | — | Not flagged |
+| 5 | Chris Boswell | PIT | 6.22 | 100% | — | Not flagged |
+| 6 | Tyler Loop | BAL | 6.15 | 100% | — | Not flagged |
+| 7 | Cameron Dicker | LAC | 6.14 | 100% | — | Not flagged |
+| 8 | Wil Lutz | DEN | 6.08 | 100% | — | Not flagged |
 
 ### DEF
 
