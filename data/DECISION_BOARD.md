@@ -18,7 +18,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Tyrone Tracy Jr. | 8.11 | +3.60 | 32.7% | Carries 5.3 | No modeled flags (not medically cleared) |
-| 2 | Seth McGowan | 5.60 | +1.08 | 26.0% | Carries 7.0 | injury_report_observation_review |
+| 2 | Seth McGowan | 5.60 | +1.08 | 26.0% | Carries 7.0 | No modeled flags (not medically cleared) |
 | 3 | Audric Estime | 5.42 | +0.91 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
 | 4 | Mike Washington Jr. | 5.27 | +0.76 | 25.0% | Carries 8.7 | sleeper_injury_questionable, injury_report_observation_review |
 | 5 | Raheim Sanders | 4.00 | -0.52 | 19.3% | Carries 9.3 | sleeper_injury_ir |
@@ -27,24 +27,24 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 8 | TreVeyon Henderson | 2.85 | -1.67 | 21.3% | Carries 4.7 | injury_report_observation_review |
 | 9 | Tank Bigsby | 2.60 | -1.92 | 25.3% | Carries 5.3 | sleeper_injury_ir, injury_report_observation_review |
 | 10 | Zonovan Knight | 2.48 | -2.04 | 39.7% | — | carries_missing |
-| 11 | Sione Vaki | 2.05 | -2.46 | 35.0% | Carries 7.3 | injury_report_observation_review |
+| 11 | Sione Vaki | 2.05 | -2.46 | 35.0% | Carries 7.3 | No modeled flags (not medically cleared) |
 | 12 | Kendre Miller | 1.16 | -3.36 | 38.0% | Carries 12.7 | No modeled flags (not medically cleared) |
 
 ## WR — reference: Marvin Harrison Jr. (5.79 PPG)
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Adonai Mitchell | 7.21 | +1.42 | 70.3% | Tgt 4.3 | injury_report_observation_review |
+| 1 | Adonai Mitchell | 7.21 | +1.42 | 70.3% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 2 | Malachi Fields | 6.78 | +0.99 | 84.3% | Tgt 6.3 | No modeled flags (not medically cleared) |
 | 3 | Konata Mumpfield | 6.24 | +0.45 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 4 | Michael Pittman Jr. | 5.88 | +0.10 | 38.3% | — | sleeper_injury_ir, targets_missing |
 | 5 | Mack Hollins | 5.69 | -0.09 | 78.7% | Tgt 5.7 | sleeper_injury_ir |
-| 6 | Antonio Williams | 5.68 | -0.11 | 80.0% | Tgt 5.7 | injury_report_observation_review |
-| 7 | Rashod Bateman | 5.59 | -0.19 | 83.7% | Tgt 4.0 | injury_report_observation_review |
+| 6 | Antonio Williams | 5.68 | -0.11 | 80.0% | Tgt 5.7 | No modeled flags (not medically cleared) |
+| 7 | Rashod Bateman | 5.59 | -0.19 | 83.7% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 8 | Makai Lemon | 5.21 | -0.57 | 89.3% | Tgt 5.0 | No modeled flags (not medically cleared) |
 | 9 | Kalif Raymond | 5.18 | -0.60 | 49.7% | Tgt 5.3 | No modeled flags (not medically cleared) |
-| 10 | Tank Dell | 5.10 | -0.68 | 39.7% | Tgt 4.7 | sleeper_injury_ir, injury_report_observation_review |
-| 11 | Tre' Harris | 5.05 | -0.74 | 64.3% | Tgt 4.3 | sleeper_injury_out |
+| 10 | Tank Dell | 5.10 | -0.68 | 39.7% | Tgt 4.7 | sleeper_injury_ir |
+| 11 | Tre' Harris | 5.05 | -0.74 | 64.3% | Tgt 4.3 | sleeper_injury_out, injury_report_observation_review |
 | 12 | Chris Bell | 4.83 | -0.95 | 76.7% | Tgt 5.3 | No modeled flags (not medically cleared) |
 
 ## TE — reference: Michael Mayer (5.32 PPG)
@@ -52,7 +52,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Chig Okonkwo | 7.01 | +1.69 | 70.7% | Tgt 6.3 | No modeled flags (not medically cleared) |
-| 2 | Darren Waller | 6.69 | +1.37 | 52.3% | Tgt 3.0 | injury_report_observation_review |
+| 2 | Darren Waller | 6.69 | +1.37 | 52.3% | Tgt 3.0 | No modeled flags (not medically cleared) |
 | 3 | Colby Parkinson | 5.22 | -0.10 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 4 | David Njoku | 4.77 | -0.55 | 46.7% | Tgt 3.3 | sleeper_injury_ir |
 | 5 | Darnell Washington | 4.75 | -0.57 | 65.7% | Tgt 2.3 | No modeled flags (not medically cleared) |
