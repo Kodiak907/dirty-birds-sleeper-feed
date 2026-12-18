@@ -1,13 +1,13 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-18T19:41:26.966120+00:00
-Sleeper snapshot: 2026-12-18T19:41:21.712341+00:00
+Generated: 2026-12-18T23:36:00.882840+00:00
+Sleeper snapshot: 2026-12-18T23:35:52.046310+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
-| QB | 325 |
+| QB | 324 |
 | RB | 623 |
 | WR | 1296 |
 | TE | 618 |

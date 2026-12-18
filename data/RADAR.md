@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-18T19:41:26.789714+00:00
-Sleeper snapshot: 2026-12-18T19:41:21.712341+00:00
+Generated: 2026-12-18T23:36:00.744354+00:00
+Sleeper snapshot: 2026-12-18T23:35:52.046310+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1439780166329970688` · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Quinn Ewers → kfsn (#6)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-18T23:36:00.744354+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Quinn Ewers → kfsn (#6)
 - 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Marvin Harrison Jr. → Shameless Shoebills (#1)
 - 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Andre Szmyt → Shameless Shoebills (#1)
 - 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Caleb Douglas → Shameless Shoebills (#1)
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Brandon Aiyuk → Shameless Shoebills (#1)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Jordan Watkins → DANGER CLOSE  (#4) | Dropped: Keon Coleman → DANGER CLOSE  (#4)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Brian Thomas Jr. → DANGER CLOSE  (#4) | Dropped: New England Patriots → DANGER CLOSE  (#4)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Christian Kirk → Shameless Shoebills (#1)
 
 ## Important limits
 
