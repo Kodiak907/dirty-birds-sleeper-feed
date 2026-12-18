@@ -1,17 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-18T08:03:19.882111+00:00
-Sleeper snapshot: 2026-12-18T08:03:11.408925+00:00
+Generated: 2026-12-18T14:56:19.747454+00:00
+Sleeper snapshot: 2026-12-18T14:56:13.553504+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**4 transaction changes:** 4 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1439504243978428416` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tommy Tremble → Shameless Shoebills (#1)
-- **NEW** · transaction `1439503114565595136` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Caleb Douglas → Shameless Shoebills (#1)
-- **NEW** · transaction `1439502753444401152` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Andre Szmyt → Shameless Shoebills (#1)
-- **NEW** · transaction `1439502166778732544` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Marvin Harrison Jr. → Shameless Shoebills (#1)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

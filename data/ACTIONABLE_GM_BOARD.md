@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-18T08:03:20.427093+00:00
+Generated: 2026-12-18T14:56:20.190113+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,7 @@ Generated: 2026-12-18T08:03:20.427093+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Tyrone Tracy Jr. | RB | +0.00 | 3.61 | Kaelon Black | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 3.59 | Kaelon Black | depth candidate |
 
 ## Trade proposals
 

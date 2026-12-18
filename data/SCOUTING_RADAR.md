@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-18T08:03:19.920929+00:00
-Sleeper snapshot: 2026-12-18T08:03:11.408925+00:00
+Generated: 2026-12-18T14:56:19.779337+00:00
+Sleeper snapshot: 2026-12-18T14:56:13.553504+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- Shameless Shoebills: added Tommy Tremble; dropped Andre Szmyt, Marvin Harrison Jr., Caleb Douglas
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
