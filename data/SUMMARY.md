@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-17T21:08:19.362322+00:00
+Updated: 2026-12-18T01:25:39.922583+00:00
 League: 1399157532559192064
 NFL week: 15
 
@@ -19,11 +19,7 @@ NFL week: 15
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-- Roster 1: added Andre Szmyt, Tampa Bay Buccaneers; dropped Emanuel Wilson, Michael Mayer
 - lineup_change â roster/transaction 1
-- lineup_change â roster/transaction 12
-- Transaction 1439349718340603904: free_agent / complete / rosters [1] / adds {'11261': 1} / drops {'9482': 1} / FAAB bid None
-- Transaction 1439348891534254080: free_agent / complete / rosters [1] / adds {'TB': 1} / drops {'11435': 1} / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

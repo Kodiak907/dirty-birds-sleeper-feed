@@ -1,15 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-17T21:08:25.945852+00:00
-Sleeper snapshot: 2026-12-17T21:08:19.362322+00:00
+Generated: 2026-12-18T01:25:44.383331+00:00
+Sleeper snapshot: 2026-12-18T01:25:39.922583+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**2 transaction changes:** 2 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1439349718340603904` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Andre Szmyt → Shameless Shoebills (#1) | Dropped: Michael Mayer → Shameless Shoebills (#1)
-- **NEW** · transaction `1439348891534254080` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tampa Bay Buccaneers → Shameless Shoebills (#1) | Dropped: Emanuel Wilson → Shameless Shoebills (#1)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

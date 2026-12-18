@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-17T21:08:25.977797+00:00
-Sleeper snapshot: 2026-12-17T21:08:19.362322+00:00
+Generated: 2026-12-18T01:25:44.410513+00:00
+Sleeper snapshot: 2026-12-18T01:25:39.922583+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- Shameless Shoebills: added Andre Szmyt, Tampa Bay Buccaneers; dropped Emanuel Wilson, Michael Mayer
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
