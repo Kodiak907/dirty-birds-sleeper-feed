@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-18T14:56:20.190113+00:00
+Generated: 2026-12-18T19:41:27.287733+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -12,15 +12,14 @@ Generated: 2026-12-18T14:56:20.190113+00:00
 
 ## Trade proposals
 
-**No defensible opening offers**
+**Ideas require Coach review**
 
 The prior two trades are suppressed because both teams' projected gains were marginal relative to the assets involved.
 
 ## Rejected old offers
 
-- Chase Brown for Brock Purdy: Too little projected starter benefit for roster disruption
-- Chase Brown for Brock Purdy, Jahan Dotson: Too little projected starter benefit for roster disruption; Requires further outgoing roster action
-- Chase Brown, Pat Bryant for Carnell Tate: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- Chase Brown, Quentin Johnston for George Kittle: Too little projected starter benefit for roster disruption; Overpays in outgoing assets for a marginal gain
+- Jonah Coleman, Minnesota Vikings for Josh Jacobs: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
 
 ## Required checks
 

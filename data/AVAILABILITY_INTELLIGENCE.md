@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-18T14:56:24.673136+00:00
-Sleeper snapshot: 2026-12-18T14:56:13.553504+00:00
-nflverse observations: 2026-12-18T14:56:19.214952+00:00; injury feed loaded: True
+Generated: 2026-12-18T19:41:31.349830+00:00
+Sleeper snapshot: 2026-12-18T19:41:21.712341+00:00
+nflverse observations: 2026-12-18T19:41:26.388403+00:00; injury feed loaded: True
 
-**New observed changes:** 1. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -29,7 +29,8 @@ nflverse observations: 2026-12-18T14:56:19.214952+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Mike Evans** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 
