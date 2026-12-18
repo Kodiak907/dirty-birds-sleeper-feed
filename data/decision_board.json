@@ -21,11 +21,11 @@
       "ppg": 11.793
     },
     "WR": {
-      "name": "Marvin Harrison Jr.",
-      "ppg": 5.797
+      "name": "Quentin Johnston",
+      "ppg": 6.92
     }
   },
-  "generated_at_utc": "2026-12-18T01:25:44.740341+00:00",
+  "generated_at_utc": "2026-12-18T08:03:20.210835+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -533,7 +533,7 @@
           "carries_per_game": 7.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
+            "practice_status": "Full Participation in Practice",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -685,7 +685,7 @@
       },
       {
         "audit": {
-          "carries_per_game": 1.33,
+          "carries_per_game": 1.67,
           "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
@@ -695,7 +695,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 15.7,
           "snap_trend_3_appearances_pp": 2.0,
-          "targets_per_game": 1.67
+          "targets_per_game": 2.0
         },
         "name": "Keaton Mitchell",
         "ppg": 2.89,
@@ -711,14 +711,10 @@
       {
         "audit": {
           "carries_per_game": 4.67,
-          "flags": [
-            "injury_report_observation_review"
-          ],
+          "flags": [],
           "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Illness",
-            "report_status": "Out",
-            "week": "10"
+            "practice_status": "Limited Participation in Practice",
+            "week": "15"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -997,7 +993,7 @@
           "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
+            "practice_status": "Full Participation in Practice",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -1031,7 +1027,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 46.7,
           "snap_trend_3_appearances_pp": 10.0,
-          "targets_per_game": 3.33
+          "targets_per_game": 4.67
         },
         "name": "David Njoku",
         "ppg": 4.63,
@@ -1123,7 +1119,32 @@
           "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Full Participation in Practice",
+            "week": "15"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 69.7,
+          "snap_trend_3_appearances_pp": -33.0,
+          "targets_per_game": 6.33
+        },
+        "name": "Caleb Douglas",
+        "ppg": 8.6,
+        "replacement_reference": {
+          "name": "Quentin Johnston",
+          "ppg": 6.92
+        },
+        "same_position_uplift_ppg": 1.68,
+        "screen_only": true,
+        "sleeper_id": "13296",
+        "team": "MIA"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -1135,10 +1156,10 @@
         "name": "Adonai Mitchell",
         "ppg": 7.19,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": 1.39,
+        "same_position_uplift_ppg": 0.27,
         "screen_only": true,
         "sleeper_id": "11625",
         "team": "NYJ"
@@ -1160,10 +1181,10 @@
         "name": "Malachi Fields",
         "ppg": 6.78,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": 0.98,
+        "same_position_uplift_ppg": -0.14,
         "screen_only": true,
         "sleeper_id": "13285",
         "team": "NYG"
@@ -1186,10 +1207,10 @@
         "name": "Konata Mumpfield",
         "ppg": 6.22,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": 0.42,
+        "same_position_uplift_ppg": -0.7,
         "screen_only": true,
         "sleeper_id": "12718",
         "team": "LAR"
@@ -1211,10 +1232,10 @@
         "name": "Michael Pittman Jr.",
         "ppg": 5.89,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": 0.1,
+        "same_position_uplift_ppg": -1.03,
         "screen_only": true,
         "sleeper_id": "6819",
         "team": "PIT"
@@ -1222,9 +1243,38 @@
       {
         "audit": {
           "carries_per_game": 0.0,
+          "flags": [
+            "injury_report_observation_review"
+          ],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "report_primary_injury": "Hamstring",
+            "report_status": "Questionable",
+            "week": "13"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 65.7,
+          "snap_trend_3_appearances_pp": 9.0,
+          "targets_per_game": 6.0
+        },
+        "name": "Marvin Harrison Jr.",
+        "ppg": 5.8,
+        "replacement_reference": {
+          "name": "Quentin Johnston",
+          "ppg": 6.92
+        },
+        "same_position_uplift_ppg": -1.12,
+        "screen_only": true,
+        "sleeper_id": "11628",
+        "team": "HOU"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Did Not Participate In Practice",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -1236,10 +1286,10 @@
         "name": "Antonio Williams",
         "ppg": 5.67,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -0.12,
+        "same_position_uplift_ppg": -1.25,
         "screen_only": true,
         "sleeper_id": "13301",
         "team": "WAS"
@@ -1263,10 +1313,10 @@
         "name": "Mack Hollins",
         "ppg": 5.67,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -0.13,
+        "same_position_uplift_ppg": -1.25,
         "screen_only": true,
         "sleeper_id": "4177",
         "team": "NE"
@@ -1288,10 +1338,10 @@
         "name": "Rashod Bateman",
         "ppg": 5.62,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -0.17,
+        "same_position_uplift_ppg": -1.3,
         "screen_only": true,
         "sleeper_id": "7571",
         "team": "BAL"
@@ -1313,10 +1363,10 @@
         "name": "Makai Lemon",
         "ppg": 5.22,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -0.57,
+        "same_position_uplift_ppg": -1.7,
         "screen_only": true,
         "sleeper_id": "13294",
         "team": "PHI"
@@ -1335,10 +1385,10 @@
         "name": "Kalif Raymond",
         "ppg": 5.18,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -0.61,
+        "same_position_uplift_ppg": -1.74,
         "screen_only": true,
         "sleeper_id": "3634",
         "team": "CHI"
@@ -1362,10 +1412,10 @@
         "name": "Tank Dell",
         "ppg": 5.12,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -0.68,
+        "same_position_uplift_ppg": -1.8,
         "screen_only": true,
         "sleeper_id": "9502",
         "team": "HOU"
@@ -1392,10 +1442,10 @@
         "name": "Tre' Harris",
         "ppg": 4.88,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -0.92,
+        "same_position_uplift_ppg": -2.04,
         "screen_only": true,
         "sleeper_id": "12509",
         "team": "LAC"
@@ -1417,10 +1467,10 @@
         "name": "Rashid Shaheed",
         "ppg": 4.7,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -1.1,
+        "same_position_uplift_ppg": -2.22,
         "screen_only": true,
         "sleeper_id": "8676",
         "team": "SEA"
@@ -1442,10 +1492,10 @@
         "name": "Chris Bell",
         "ppg": 4.68,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -1.12,
+        "same_position_uplift_ppg": -2.24,
         "screen_only": true,
         "sleeper_id": "13311",
         "team": "MIA"
@@ -1471,10 +1521,10 @@
         "name": "Ja'Kobi Lane",
         "ppg": 3.53,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -2.27,
+        "same_position_uplift_ppg": -3.39,
         "screen_only": true,
         "sleeper_id": "13293",
         "team": "BAL"
@@ -1496,10 +1546,10 @@
         "name": "Cyrus Allen",
         "ppg": 2.31,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -3.49,
+        "same_position_uplift_ppg": -4.61,
         "screen_only": true,
         "sleeper_id": "13413",
         "team": "KC"
@@ -1522,10 +1572,10 @@
         "name": "Tutu Atwell",
         "ppg": 2.19,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -3.6,
+        "same_position_uplift_ppg": -4.73,
         "screen_only": true,
         "sleeper_id": "7562",
         "team": "LAR"
@@ -1535,8 +1585,8 @@
           "carries_per_game": 0.67,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "14"
+            "practice_status": "Limited Participation in Practice",
+            "week": "15"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -1547,10 +1597,10 @@
         "name": "Zachariah Branch",
         "ppg": 2.19,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -3.61,
+        "same_position_uplift_ppg": -4.73,
         "screen_only": true,
         "sleeper_id": "13320",
         "team": "ATL"
@@ -1569,10 +1619,10 @@
         "name": "Dohnte Meyers",
         "ppg": 2.01,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -3.79,
+        "same_position_uplift_ppg": -4.91,
         "screen_only": true,
         "sleeper_id": "13264",
         "team": "CIN"
@@ -1599,10 +1649,10 @@
         "name": "Roman Wilson",
         "ppg": 1.51,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -4.29,
+        "same_position_uplift_ppg": -5.41,
         "screen_only": true,
         "sleeper_id": "11630",
         "team": "PIT"
@@ -1621,10 +1671,10 @@
         "name": "Efton Chism III",
         "ppg": 0.93,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -4.86,
+        "same_position_uplift_ppg": -5.99,
         "screen_only": true,
         "sleeper_id": "12542",
         "team": "NE"
@@ -1643,10 +1693,10 @@
         "name": "Brandin Cooks",
         "ppg": 0.82,
         "replacement_reference": {
-          "name": "Marvin Harrison Jr.",
-          "ppg": 5.797
+          "name": "Quentin Johnston",
+          "ppg": 6.92
         },
-        "same_position_uplift_ppg": -4.98,
+        "same_position_uplift_ppg": -6.1,
         "screen_only": true,
         "sleeper_id": "2197",
         "team": "SF"
@@ -1654,5 +1704,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-18T01:25:39.922583+00:00"
+  "snapshot_utc": "2026-12-18T08:03:11.408925+00:00"
 }

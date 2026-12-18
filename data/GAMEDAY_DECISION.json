@@ -2,22 +2,20 @@
   "added_starters": [],
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
-    "missing_projection": [
-      "Andre Szmyt"
-    ],
-    "ppg": 139.51,
+    "missing_projection": [],
+    "ppg": 139.31,
     "starters": [
       {
         "id": "9228",
         "name": "Bryce Young",
         "position": "QB",
-        "ppg": 19.27
+        "ppg": 19.47
       },
       {
         "id": "4034",
         "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 19.29
+        "ppg": 19.24
       },
       {
         "id": "13345",
@@ -29,7 +27,7 @@
         "id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 21.63
+        "ppg": 21.39
       },
       {
         "id": "7547",
@@ -41,7 +39,7 @@
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 11.07
+        "ppg": 10.96
       },
       {
         "id": "11792",
@@ -71,25 +69,23 @@
   },
   "difference_ppg": 0.0,
   "explicit_excluded_ids": [],
-  "generated_at_utc": "2026-12-18T01:25:50.443979+00:00",
+  "generated_at_utc": "2026-12-18T08:03:28.114094+00:00",
   "hard_status_excluded": {
     "complete": true,
-    "missing_projection": [
-      "Andre Szmyt"
-    ],
-    "ppg": 139.51,
+    "missing_projection": [],
+    "ppg": 139.31,
     "starters": [
       {
         "id": "9228",
         "name": "Bryce Young",
         "position": "QB",
-        "ppg": 19.27
+        "ppg": 19.47
       },
       {
         "id": "4034",
         "name": "Christian McCaffrey",
         "position": "RB",
-        "ppg": 19.29
+        "ppg": 19.24
       },
       {
         "id": "13345",
@@ -101,7 +97,7 @@
         "id": "9488",
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
-        "ppg": 21.63
+        "ppg": 21.39
       },
       {
         "id": "7547",
@@ -113,7 +109,7 @@
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 11.07
+        "ppg": 10.96
       },
       {
         "id": "11792",
@@ -152,34 +148,6 @@
       "availability_warning": "No official active/inactive certification from the current NFL game week.",
       "fantasy_reserve": false,
       "historical_metadata_conflict": false,
-      "id": "11261",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Andre Szmyt",
-      "nfl_roster_status_assessment": "no_verified_current_game_status",
-      "nfl_transaction_source": null,
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list",
-      "verified_nfl_transaction": null
-    },
-    {
-      "availability_verified": false,
-      "availability_warning": "No official active/inactive certification from the current NFL game week.",
-      "fantasy_reserve": false,
-      "historical_metadata_conflict": false,
-      "id": "11628",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Marvin Harrison Jr.",
-      "nfl_roster_status_assessment": "no_verified_current_game_status",
-      "nfl_transaction_source": null,
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list",
-      "verified_nfl_transaction": null
-    },
-    {
-      "availability_verified": false,
-      "availability_warning": "No official active/inactive certification from the current NFL game week.",
-      "fantasy_reserve": false,
-      "historical_metadata_conflict": false,
       "id": "11792",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Will Reichard",
@@ -202,20 +170,6 @@
       "sleeper_injury_status": "IR",
       "status_source": "Sleeper metadata, not official gameday inactive list",
       "verified_nfl_transaction": "ACTIVATED_FROM_IR"
-    },
-    {
-      "availability_verified": false,
-      "availability_warning": "No official active/inactive certification from the current NFL game week.",
-      "fantasy_reserve": false,
-      "historical_metadata_conflict": false,
-      "id": "13296",
-      "model_handling": "unverified_no_hard_exclusion",
-      "name": "Caleb Douglas",
-      "nfl_roster_status_assessment": "no_verified_current_game_status",
-      "nfl_transaction_source": null,
-      "sleeper_injury_status": null,
-      "status_source": "Sleeper metadata, not official gameday inactive list",
-      "verified_nfl_transaction": null
     },
     {
       "availability_verified": false,
@@ -267,6 +221,20 @@
       "id": "7547",
       "model_handling": "unverified_no_hard_exclusion",
       "name": "Amon-Ra St. Brown",
+      "nfl_roster_status_assessment": "no_verified_current_game_status",
+      "nfl_transaction_source": null,
+      "sleeper_injury_status": null,
+      "status_source": "Sleeper metadata, not official gameday inactive list",
+      "verified_nfl_transaction": null
+    },
+    {
+      "availability_verified": false,
+      "availability_warning": "No official active/inactive certification from the current NFL game week.",
+      "fantasy_reserve": false,
+      "historical_metadata_conflict": false,
+      "id": "7694",
+      "model_handling": "unverified_no_hard_exclusion",
+      "name": "Tommy Tremble",
       "nfl_roster_status_assessment": "no_verified_current_game_status",
       "nfl_transaction_source": null,
       "sleeper_injury_status": null,
@@ -407,8 +375,8 @@
   "removed_starters": [],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-12-18T01:25:39.922583+00:00",
-  "source_availability_generated_at_utc": "2026-12-18T01:25:48.865163+00:00",
+  "snapshot_utc": "2026-12-18T08:03:11.408925+00:00",
+  "source_availability_generated_at_utc": "2026-12-18T08:03:25.543740+00:00",
   "stale_metadata_conflicts": [
     {
       "handling": "review_conflicting_or_unverified_sleeper_tag",

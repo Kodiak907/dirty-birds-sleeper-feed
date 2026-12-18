@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-18T01:25:44.634636+00:00
-Sleeper snapshot: 2026-12-18T01:25:39.922583+00:00
+Generated: 2026-12-18T08:03:20.052125+00:00
+Sleeper snapshot: 2026-12-18T08:03:11.408925+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -9,9 +9,9 @@ Sleeper snapshot: 2026-12-18T01:25:39.922583+00:00
 |---|---:|
 | QB | 325 |
 | RB | 623 |
-| WR | 1294 |
-| TE | 619 |
-| K | 138 |
+| WR | 1296 |
+| TE | 618 |
+| K | 139 |
 | DEF | 12 |
 
 ## Position-specific projection rankings (screening only)
@@ -45,18 +45,18 @@ Sleeper snapshot: 2026-12-18T01:25:39.922583+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Adonai Mitchell | NYJ | 7.19 | 100% | 70.3% | Not flagged |
-| 2 | Malachi Fields | NYG | 6.78 | 100% | 84.3% | Not flagged |
-| 3 | Konata Mumpfield | LAR | 6.22 | 100% | — | Not flagged |
-| 4 | Michael Pittman Jr. | PIT | 5.89 | 100% | 38.3% | IR |
-| 5 | Antonio Williams | WAS | 5.67 | 100% | 80.0% | Not flagged |
-| 6 | Mack Hollins | NE | 5.67 | 100% | 78.7% | IR |
-| 7 | Rashod Bateman | BAL | 5.62 | 100% | 83.7% | Not flagged |
-| 8 | Makai Lemon | PHI | 5.22 | 100% | 89.3% | Not flagged |
-| 9 | Kalif Raymond | CHI | 5.18 | 100% | 49.7% | Not flagged |
-| 10 | Tank Dell | HOU | 5.12 | 100% | 39.7% | IR |
-| 11 | Tre' Harris | LAC | 4.88 | 100% | 64.3% | Out |
-| 12 | Rashid Shaheed | SEA | 4.70 | 100% | 60.7% | Not flagged |
+| 1 | Caleb Douglas | MIA | 8.60 | 100% | 69.7% | Not flagged |
+| 2 | Adonai Mitchell | NYJ | 7.19 | 100% | 70.3% | Not flagged |
+| 3 | Malachi Fields | NYG | 6.78 | 100% | 84.3% | Not flagged |
+| 4 | Konata Mumpfield | LAR | 6.22 | 100% | — | Not flagged |
+| 5 | Michael Pittman Jr. | PIT | 5.89 | 100% | 38.3% | IR |
+| 6 | Marvin Harrison Jr. | HOU | 5.80 | 100% | 65.7% | Not flagged |
+| 7 | Antonio Williams | WAS | 5.67 | 100% | 80.0% | Not flagged |
+| 8 | Mack Hollins | NE | 5.67 | 100% | 78.7% | IR |
+| 9 | Rashod Bateman | BAL | 5.62 | 100% | 83.7% | Not flagged |
+| 10 | Makai Lemon | PHI | 5.22 | 100% | 89.3% | Not flagged |
+| 11 | Kalif Raymond | CHI | 5.18 | 100% | 49.7% | Not flagged |
+| 12 | Tank Dell | HOU | 5.12 | 100% | 39.7% | IR |
 
 ### TE
 
@@ -111,12 +111,14 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | J.J. McCarthy | QB | NYG | 15.78 | 95.7% |
 | Jacoby Brissett | QB | ARI | 12.35 | 86.0% |
 | Joe Milton | QB | PHI | 10.27 | 100.0% |
+| Caleb Douglas | WR | MIA | 8.60 | 69.7% |
 | Tyrone Tracy Jr. | RB | NYG | 8.11 | 32.7% |
 | Adonai Mitchell | WR | NYJ | 7.19 | 70.3% |
 | Chig Okonkwo | TE | WAS | 7.00 | 70.7% |
 | Malachi Fields | WR | NYG | 6.78 | 84.3% |
 | Darren Waller | TE | CAR | 6.64 | 52.3% |
 | Michael Pittman Jr. | WR | PIT | 5.89 | 38.3% |
+| Marvin Harrison Jr. | WR | HOU | 5.80 | 65.7% |
 | Antonio Williams | WR | WAS | 5.67 | 80.0% |
 | Mack Hollins | WR | NE | 5.67 | 78.7% |
 | Seth McGowan | RB | IND | 5.67 | 26.0% |
@@ -126,13 +128,11 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Makai Lemon | WR | PHI | 5.22 | 89.3% |
 | Kalif Raymond | WR | CHI | 5.18 | 49.7% |
 | Tank Dell | WR | HOU | 5.12 | 39.7% |
-| Tre' Harris | WR | LAC | 4.88 | 64.3% |
-| Darnell Washington | TE | PIT | 4.77 | 65.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **45**
+Candidates with independently sourced projections AND usage data: **47**
 
 ## Coverage and rules
 

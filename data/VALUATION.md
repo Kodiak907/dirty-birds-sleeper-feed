@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-18T01:25:44.587526+00:00
-Sleeper snapshot: 2026-12-18T01:25:39.922583+00:00
+Generated: 2026-12-18T08:03:19.983575+00:00
+Sleeper snapshot: 2026-12-18T08:03:11.408925+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -24,12 +24,10 @@ The points below average actual fantasy scoring over completed Weeks 1–14, wit
 | Minnesota Vikings | DEF | 115.00 | 8.21 | 10/14 |
 | Will Reichard | K | 94.00 | 6.71 | 9/14 |
 | Kaelon Black | RB | 68.50 | 4.89 | 13/14 |
-| Caleb Douglas | WR | 55.20 | 3.94 | 7/14 |
 | Pat Bryant | WR | 54.30 | 3.88 | 4/14 |
-| Marvin Harrison Jr. | WR | 45.10 | 3.22 | 8/14 |
 | Quentin Johnston | WR | 21.50 | 1.54 | 4/14 |
 | Tampa Bay Buccaneers | DEF | 11.00 | 0.79 | 2/14 |
-| Andre Szmyt | K | 0.00 | 0.00 | 0/14 |
+| Tommy Tremble | TE | 0.00 | 0.00 | 0/14 |
 | Sean Tucker | RB | 0.00 | 0.00 | 0/14 |
 
 ## Opponent historical lineup signal

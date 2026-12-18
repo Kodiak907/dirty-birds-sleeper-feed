@@ -1,15 +1,24 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-18T01:25:44.383331+00:00
-Sleeper snapshot: 2026-12-18T01:25:39.922583+00:00
+Generated: 2026-12-18T08:03:19.882111+00:00
+Sleeper snapshot: 2026-12-18T08:03:11.408925+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**4 transaction changes:** 4 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1439504243978428416` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tommy Tremble → Shameless Shoebills (#1)
+- **NEW** · transaction `1439503114565595136` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Caleb Douglas → Shameless Shoebills (#1)
+- **NEW** · transaction `1439502753444401152` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Andre Szmyt → Shameless Shoebills (#1)
+- **NEW** · transaction `1439502166778732544` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Marvin Harrison Jr. → Shameless Shoebills (#1)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Marvin Harrison Jr. → Shameless Shoebills (#1)
+- 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Andre Szmyt → Shameless Shoebills (#1)
+- 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Caleb Douglas → Shameless Shoebills (#1)
+- 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tommy Tremble → Shameless Shoebills (#1)
 - 2026-12-17T21:08:25.945852+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tampa Bay Buccaneers → Shameless Shoebills (#1) | Dropped: Emanuel Wilson → Shameless Shoebills (#1)
 - 2026-12-17T21:08:25.945852+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Andre Szmyt → Shameless Shoebills (#1) | Dropped: Michael Mayer → Shameless Shoebills (#1)
 - 2026-12-17T16:28:05.162484+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Dropped: Chase McLaughlin → kfsn (#6)
@@ -31,10 +40,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Jordan Watkins → DANGER CLOSE  (#4) | Dropped: Keon Coleman → DANGER CLOSE  (#4)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Brian Thomas Jr. → DANGER CLOSE  (#4) | Dropped: New England Patriots → DANGER CLOSE  (#4)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Christian Kirk → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Jahan Dotson → DANGER CLOSE  (#4)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Dylan Sampson → CREAM MACHINE  (#2) | Dropped: Darren Waller → CREAM MACHINE  (#2)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Buffalo Bills → Shameless Shoebills (#1) | Dropped: Christian Kirk → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · TRADE · COMPLETE · Shameless Shoebills (#1), JA’MARRTRIX (#7) | Added: Ollie Gordon II → JA’MARRTRIX (#7), Christian McCaffrey → Shameless Shoebills (#1), Chris Olave → JA’MARRTRIX (#7), Zach Charbonnet → JA’MARRTRIX (#7) | Dropped: Ollie Gordon II → Shameless Shoebills (#1), Christian McCaffrey → JA’MARRTRIX (#7), Chris Olave → Shameless Shoebills (#1), Zach Charbonnet → Shameless Shoebills (#1)
 
 ## Important limits
 
