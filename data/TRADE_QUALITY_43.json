@@ -1,11 +1,11 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-19T04:57:14.270772+00:00",
+  "generated_at_utc": "2026-12-19T10:39:57.828333+00:00",
   "candidates_evaluated": 47502,
-  "market_matched": 4245,
+  "market_matched": 4224,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-18T18:58:19.267591+00:00",
+  "market_as_of": "2026-12-19T10:39:55.309026+00:00",
   "projection_as_of": "2026-12-18T23:36:01.710398+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
@@ -34,11 +34,11 @@
       ],
       "our_gain": 1.82,
       "their_gain": 3.34,
-      "market_paid_received_ratio": 0.9,
+      "market_paid_received_ratio": 0.858,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": "Chris Rodriguez Jr.",
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.525,
+      "score": 3.398,
       "not_an_approved_offer": true
     },
     {
@@ -70,11 +70,42 @@
       ],
       "our_gain": 1.82,
       "their_gain": 3.34,
-      "market_paid_received_ratio": 0.895,
+      "market_paid_received_ratio": 0.854,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.51,
+      "score": 3.386,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 10,
+      "opponent_name": "EmanAndYoMomma",
+      "give": [
+        {
+          "id": "9754",
+          "name": "Quentin Johnston",
+          "pos": "WR"
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "6804",
+          "name": "Jordan Love",
+          "pos": "QB"
+        }
+      ],
+      "our_gain": 2.27,
+      "their_gain": 1.46,
+      "market_paid_received_ratio": 0.95,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": "Keenan Allen",
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 2.996,
       "not_an_approved_offer": true
     },
     {
@@ -106,42 +137,11 @@
       ],
       "our_gain": 2.27,
       "their_gain": 1.46,
-      "market_paid_received_ratio": 0.993,
+      "market_paid_received_ratio": 0.905,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.126,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 10,
-      "opponent_name": "EmanAndYoMomma",
-      "give": [
-        {
-          "id": "9754",
-          "name": "Quentin Johnston",
-          "pos": "WR"
-        },
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "6804",
-          "name": "Jordan Love",
-          "pos": "QB"
-        }
-      ],
-      "our_gain": 2.27,
-      "their_gain": 1.46,
-      "market_paid_received_ratio": 1.043,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": "Keenan Allen",
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.016,
+      "score": 2.86,
       "not_an_approved_offer": true
     },
     {
@@ -164,15 +164,20 @@
           "id": "5850",
           "name": "Josh Jacobs",
           "pos": "RB"
+        },
+        {
+          "id": "9756",
+          "name": "Jordan Addison",
+          "pos": "WR"
         }
       ],
       "our_gain": 1.7,
       "their_gain": 1.03,
-      "market_paid_received_ratio": 1.02,
+      "market_paid_received_ratio": 0.924,
       "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": "Dalton Kincaid",
+      "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.258,
+      "score": 2.091,
       "not_an_approved_offer": true
     },
     {
@@ -204,11 +209,11 @@
       ],
       "our_gain": 1.7,
       "their_gain": 1.03,
-      "market_paid_received_ratio": 0.882,
+      "market_paid_received_ratio": 0.912,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 1.963,
+      "score": 2.054,
       "not_an_approved_offer": true
     },
     {

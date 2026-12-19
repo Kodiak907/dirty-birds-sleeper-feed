@@ -25,7 +25,7 @@
       "ppg": 7.307
     }
   },
-  "generated_at_utc": "2026-12-19T04:57:11.346010+00:00",
+  "generated_at_utc": "2026-12-19T10:39:54.871240+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -1142,9 +1142,13 @@
       {
         "audit": {
           "carries_per_game": 0.0,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
+            "practice_status": "Full Participation in Practice",
+            "report_primary_injury": "Knee",
+            "report_status": "Questionable",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -1325,7 +1329,7 @@
             "sleeper_injury_ir"
           ],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Full Participation in Practice",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -1509,7 +1513,7 @@
           "carries_per_game": 0.67,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Full Participation in Practice",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -1602,5 +1606,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-19T04:57:05.312356+00:00"
+  "snapshot_utc": "2026-12-19T10:39:49.010017+00:00"
 }

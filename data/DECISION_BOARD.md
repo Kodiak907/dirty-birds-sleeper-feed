@@ -37,7 +37,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 1 | Caleb Douglas | 8.98 | +1.67 | 69.7% | Tgt 6.3 | No modeled flags (not medically cleared) |
 | 2 | Adonai Mitchell | 7.17 | -0.14 | 70.3% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 3 | Malachi Fields | 6.78 | -0.53 | 84.3% | Tgt 6.3 | No modeled flags (not medically cleared) |
-| 4 | Antonio Williams | 6.72 | -0.59 | 80.0% | Tgt 5.7 | No modeled flags (not medically cleared) |
+| 4 | Antonio Williams | 6.72 | -0.59 | 80.0% | Tgt 5.7 | injury_report_observation_review |
 | 5 | Konata Mumpfield | 6.02 | -1.28 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 6 | Marvin Harrison Jr. | 5.73 | -1.58 | 65.7% | Tgt 6.0 | injury_report_observation_review |
 | 7 | Mack Hollins | 5.68 | -1.63 | 78.7% | Tgt 5.7 | sleeper_injury_ir |
