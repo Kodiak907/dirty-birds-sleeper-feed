@@ -2,18 +2,19 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-18T18:58:19.386769+00:00
+Updated: 2026-12-19T18:29:20.144150+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 3. Unpriced candidate packages: 2.
+Fully priced in-range opportunities: 4. Unpriced candidate packages: 2.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-| 1 | 10 | C.J. Stroud, Quentin Johnston | Jordan Love | 1.04× | +2.36 | +1.45 |
-| 2 | 4 | Chase Brown, Quentin Johnston | George Kittle | 1.05× | +0.51 | +5.49 |
-| 3 | 6 | Jonah Coleman, Minnesota Vikings | Josh Jacobs | 0.93× | +0.73 | +0.28 |
+| 1 | 3 | C.J. Stroud, Minnesota Vikings | Bhayshul Tuten | 0.87× | +2.74 | +0.02 |
+| 2 | 6 | C.J. Stroud, Chase Brown | Josh Jacobs | 1.10× | +1.70 | +1.03 |
+| 3 | 6 | C.J. Stroud, Jonah Coleman | Matthew Golden | 0.94× | +1.29 | +1.44 |
+| 4 | 11 | Chase Brown, Quentin Johnston | Ashton Jeanty | 0.97× | +0.86 | +0.83 |
 
 ## Negotiation protocol
 

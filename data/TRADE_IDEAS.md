@@ -1,26 +1,30 @@
 # Dirty Birds — Mutually Beneficial Trade Ideas
 
-Generated: 2026-12-18T18:58:18.412592+00:00
+Generated: 2026-12-19T18:29:19.661103+00:00
 
 **These are statistical conversation starters, NOT predicted acceptances or recommended offers.**
 Only projected starting-lineup gains (not medical-adjusted values) are tested. Ranking deliberately requires both teams to gain.
 
 | # | Opponent roster | We give | We receive | Our gain | Their gain | Extra cut |
 |---:|---:|---|---|---:|---:|---|
-| 1 | 4 | Jonah Coleman | Brock Purdy, George Kittle | +3.11 | +2.04 | Us: Kaelon Black |
-| 2 | 4 | Chase Brown | Brock Purdy, George Kittle | +4.80 | +0.35 | Us: Kaelon Black |
-| 3 | 4 | Chase Brown, Quentin Johnston | George Kittle | +0.51 | +5.49 |  Them: Chris Rodriguez Jr. |
-| 4 | 10 | Pat Bryant, Minnesota Vikings | Josh Allen | +2.83 | +1.60 |  Them: Keenan Allen |
-| 5 | 10 | Quentin Johnston, Minnesota Vikings | Jordan Love | +1.92 | +2.50 |  Them: Keenan Allen |
-| 6 | 4 | Chase Brown | Brock Purdy, Emeka Egbuka | +0.77 | +4.38 | Us: Kaelon Black |
-| 7 | 10 | Quentin Johnston | Jordan Love | +2.36 | +1.45 | None |
-| 8 | 10 | C.J. Stroud, Quentin Johnston | Jordan Love | +2.36 | +1.45 |  Them: Keenan Allen |
-| 9 | 3 | Bryce Young, Minnesota Vikings | Travis Etienne Jr. | +1.39 | +1.37 |  Them: Spencer Rattler |
-| 10 | 3 | C.J. Stroud, Minnesota Vikings | Travis Etienne Jr. | +1.35 | +1.41 |  Them: Spencer Rattler |
-| 11 | 3 | C.J. Stroud, Minnesota Vikings | Omarion Hampton | +1.66 | +1.10 |  Them: Spencer Rattler |
-| 12 | 3 | Bryce Young, Minnesota Vikings | Omarion Hampton | +1.70 | +1.06 |  Them: Spencer Rattler |
-| 13 | 6 | Jonah Coleman, Minnesota Vikings | Josh Jacobs | +0.73 | +0.28 |  Them: Dalton Kincaid |
-| 14 | 9 | Chase Brown, Minnesota Vikings | Tetairoa McMillan | +0.52 | +0.27 |  Them: Tre Tucker |
+| 1 | 4 | Jonah Coleman | Brock Purdy, George Kittle | +2.89 | +1.71 | Us: Kaelon Black |
+| 2 | 4 | Chase Brown | Brock Purdy, George Kittle | +3.97 | +0.63 | Us: Kaelon Black |
+| 3 | 10 | Minnesota Vikings, Quentin Johnston | Jordan Love | +1.88 | +1.47 |  Them: Keenan Allen |
+| 4 | 10 | Pat Bryant, Minnesota Vikings | Josh Allen | +2.32 | +1.03 |  Them: Keenan Allen |
+| 5 | 10 | Minnesota Vikings | Jordan Love | +1.88 | +1.05 | None |
+| 6 | 10 | C.J. Stroud, Minnesota Vikings | Jordan Love | +1.88 | +1.05 |  Them: Austin Ekeler |
+| 7 | 6 | Bryce Young, Jonah Coleman | Matthew Golden | +1.62 | +1.11 |  Them: Dalton Kincaid |
+| 8 | 6 | C.J. Stroud, Chase Brown | Josh Jacobs | +1.70 | +1.03 |  Them: Dalton Kincaid |
+| 9 | 6 | C.J. Stroud, Pat Bryant | Luther Burden III | +1.70 | +1.03 |  Them: Dalton Kincaid |
+| 10 | 6 | C.J. Stroud, Jonah Coleman | Matthew Golden | +1.29 | +1.44 |  Them: Dalton Kincaid |
+| 11 | 3 | Bryce Young, Minnesota Vikings | Omarion Hampton | +1.19 | +1.56 |  Them: Spencer Rattler |
+| 12 | 3 | C.J. Stroud, Minnesota Vikings | Bhayshul Tuten | +2.74 | +0.02 |  Them: Spencer Rattler |
+| 13 | 3 | Bryce Young, Minnesota Vikings | Travis Etienne Jr. | +0.85 | +1.91 |  Them: Spencer Rattler |
+| 14 | 3 | C.J. Stroud, Minnesota Vikings | Omarion Hampton | +0.86 | +1.89 |  Them: Spencer Rattler |
+| 15 | 11 | Chase Brown, Quentin Johnston | Ashton Jeanty | +0.86 | +0.83 |  Them: Xavier Hutchinson |
+| 16 | 11 | Chase Brown, Quentin Johnston | Tony Pollard | +1.56 | +0.13 |  Them: Xavier Hutchinson |
+| 17 | 11 | Isaiah Likely, Quentin Johnston | Trey McBride | +1.66 | +0.03 |  Them: Xavier Hutchinson |
+| 18 | 11 | Chase Brown, Pat Bryant | Justin Jefferson | +0.59 | +1.10 |  Them: Xavier Hutchinson |
 
 ## Due diligence before negotiating
 

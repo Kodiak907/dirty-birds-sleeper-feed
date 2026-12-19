@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T18:58:19.386769+00:00",
+  "generated_at_utc": "2026-12-19T18:29:20.144150+00:00",
   "limitations": [
     "Value ratios are not exchange rates or manager acceptance probabilities.",
     "Full-PPR market baseline differs from FFL half-PPR.",
@@ -11,124 +11,20 @@
   "market_baseline": "12-team 1QB FULL PPR redraft; FFL is HALF PPR",
   "no_automatic_trade_offers": true,
   "not_a_probability": true,
-  "priced_candidates": 3,
+  "priced_candidates": 4,
   "qualified_top_five": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.137,
-      "dirty_birds_before": 132.777,
-      "dirty_birds_delta_ppg": 2.36,
+      "dirty_birds_after": 137.084,
+      "dirty_birds_before": 134.347,
+      "dirty_birds_delta_ppg": 2.74,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "pos": "QB",
-          "projected_ppg": 17.14
-        },
-        {
-          "id": "9754",
-          "name": "Quentin Johnston",
-          "pos": "WR",
-          "projected_ppg": 7.29
-        }
-      ],
-      "market_quote": {
-        "paid": 3256,
-        "paid_to_received_ratio": 1.043,
-        "received": 3121,
-        "relative_value_difference_pct": 4.3
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 3.393,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 99.813,
-      "opponent_before": 98.363,
-      "opponent_delta_ppg": 1.45,
-      "opponent_drop_to_fit": "Keenan Allen",
-      "opponent_roster_id": 10,
-      "projected_ppg_received": 19.5,
-      "projected_ppg_sent": 24.44,
-      "receive": [
-        {
-          "id": "6804",
-          "name": "Jordan Love",
-          "pos": "QB",
-          "projected_ppg": 19.5
-        }
-      ],
-      "starter_benefit": {
-        "them": 1.45,
-        "us": 2.36
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 133.291,
-      "dirty_birds_before": 132.777,
-      "dirty_birds_delta_ppg": 0.51,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB",
-          "projected_ppg": 11.47
-        },
-        {
-          "id": "9754",
-          "name": "Quentin Johnston",
-          "pos": "WR",
-          "projected_ppg": 7.29
-        }
-      ],
-      "market_quote": {
-        "paid": 4869,
-        "paid_to_received_ratio": 1.048,
-        "received": 4647,
-        "relative_value_difference_pct": 4.8
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 4.205,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 98.483,
-      "opponent_before": 92.994,
-      "opponent_delta_ppg": 5.49,
-      "opponent_drop_to_fit": "Chris Rodriguez Jr.",
-      "opponent_roster_id": 4,
-      "projected_ppg_received": 11.99,
-      "projected_ppg_sent": 18.77,
-      "receive": [
-        {
-          "id": "4217",
-          "name": "George Kittle",
-          "pos": "TE",
-          "projected_ppg": 11.99
-        }
-      ],
-      "starter_benefit": {
-        "them": 5.49,
-        "us": 0.51
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 133.503,
-      "dirty_birds_before": 132.777,
-      "dirty_birds_delta_ppg": 0.73,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 13.17
+          "projected_ppg": 17.08
         },
         {
           "id": "MIN",
@@ -138,55 +34,211 @@
         }
       ],
       "market_quote": {
-        "paid": 6097,
-        "paid_to_received_ratio": 0.932,
-        "received": 6540,
-        "relative_value_difference_pct": -6.8
+        "paid": 4227,
+        "paid_to_received_ratio": 0.871,
+        "received": 4853,
+        "relative_value_difference_pct": -12.9
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 0.891,
+      "mutual_benefit_screen_score": 2.375,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 127.401,
-      "opponent_before": 127.124,
-      "opponent_delta_ppg": 0.28,
+      "opponent_after": 119.334,
+      "opponent_before": 119.318,
+      "opponent_delta_ppg": 0.02,
+      "opponent_drop_to_fit": "Spencer Rattler",
+      "opponent_roster_id": 3,
+      "projected_ppg_received": 13.21,
+      "projected_ppg_sent": 24.31,
+      "receive": [
+        {
+          "id": "12490",
+          "name": "Bhayshul Tuten",
+          "pos": "RB",
+          "projected_ppg": 13.21
+        }
+      ],
+      "starter_benefit": {
+        "them": 0.02,
+        "us": 2.74
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 136.05,
+      "dirty_birds_before": 134.347,
+      "dirty_birds_delta_ppg": 1.7,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 17.08
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 12.35
+        }
+      ],
+      "market_quote": {
+        "paid": 6671,
+        "paid_to_received_ratio": 1.098,
+        "received": 6074,
+        "relative_value_difference_pct": 9.8
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 2.43,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 123.544,
+      "opponent_before": 122.517,
+      "opponent_delta_ppg": 1.03,
       "opponent_drop_to_fit": "Dalton Kincaid",
       "opponent_roster_id": 6,
-      "projected_ppg_received": 14.33,
-      "projected_ppg_sent": 20.4,
+      "projected_ppg_received": 14.38,
+      "projected_ppg_sent": 29.43,
       "receive": [
         {
           "id": "5850",
           "name": "Josh Jacobs",
           "pos": "RB",
-          "projected_ppg": 14.33
+          "projected_ppg": 14.38
         }
       ],
       "starter_benefit": {
-        "them": 0.28,
-        "us": 0.73
+        "them": 1.03,
+        "us": 1.7
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 135.634,
+      "dirty_birds_before": 134.347,
+      "dirty_birds_delta_ppg": 1.29,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 17.08
+        },
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "projected_ppg": 13.42
+        }
+      ],
+      "market_quote": {
+        "paid": 6928,
+        "paid_to_received_ratio": 0.945,
+        "received": 7328,
+        "relative_value_difference_pct": -5.5
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 2.421,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 123.96,
+      "opponent_before": 122.517,
+      "opponent_delta_ppg": 1.44,
+      "opponent_drop_to_fit": "Dalton Kincaid",
+      "opponent_roster_id": 6,
+      "projected_ppg_received": 15.04,
+      "projected_ppg_sent": 30.51,
+      "receive": [
+        {
+          "id": "12501",
+          "name": "Matthew Golden",
+          "pos": "WR",
+          "projected_ppg": 15.04
+        }
+      ],
+      "starter_benefit": {
+        "them": 1.44,
+        "us": 1.29
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 135.207,
+      "dirty_birds_before": 134.347,
+      "dirty_birds_delta_ppg": 0.86,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 12.35
+        },
+        {
+          "id": "9754",
+          "name": "Quentin Johnston",
+          "pos": "WR",
+          "projected_ppg": 7.09
+        }
+      ],
+      "market_quote": {
+        "paid": 4843,
+        "paid_to_received_ratio": 0.967,
+        "received": 5007,
+        "relative_value_difference_pct": -3.3
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 1.52,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 117.308,
+      "opponent_before": 116.474,
+      "opponent_delta_ppg": 0.83,
+      "opponent_drop_to_fit": "Xavier Hutchinson",
+      "opponent_roster_id": 11,
+      "projected_ppg_received": 13.21,
+      "projected_ppg_sent": 19.43,
+      "receive": [
+        {
+          "id": "12527",
+          "name": "Ashton Jeanty",
+          "pos": "RB",
+          "projected_ppg": 13.21
+        }
+      ],
+      "starter_benefit": {
+        "them": 0.83,
+        "us": 0.86
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     }
   ],
   "source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "source_as_of": "2026-12-18T18:58:19.267591+00:00",
+  "source_as_of": "2026-12-19T18:29:20.032659+00:00",
   "unpriced_cases": 2,
   "unpriced_examples": [
     {
       "give": [
-        "Bryce Young",
-        "Minnesota Vikings"
+        "C.J. Stroud",
+        "Pat Bryant"
       ],
       "reason": "One or more players has no matched market value",
       "receive": [
-        "Travis Etienne Jr."
+        "Luther Burden III"
       ]
     },
     {
       "give": [
-        "C.J. Stroud",
+        "Bryce Young",
         "Minnesota Vikings"
       ],
       "reason": "One or more players has no matched market value",
