@@ -18,17 +18,17 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Tyrone Tracy Jr. | 8.07 | +3.57 | 32.7% | Carries 5.3 | No modeled flags (not medically cleared) |
-| 2 | Raheim Sanders | 5.99 | +1.49 | 19.3% | Carries 9.3 | sleeper_injury_ir |
-| 3 | Seth McGowan | 5.51 | +1.01 | 26.0% | Carries 7.0 | No modeled flags (not medically cleared) |
-| 4 | Audric Estime | 5.38 | +0.87 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
-| 5 | Emanuel Wilson | 5.05 | +0.55 | 19.7% | Carries 16.0 | No modeled flags (not medically cleared) |
-| 6 | Mike Washington Jr. | 4.82 | +0.32 | 25.0% | Carries 8.7 | sleeper_injury_questionable, injury_report_observation_review |
-| 7 | Brian Robinson Jr. | 3.98 | -0.52 | 27.3% | — | sleeper_injury_out, carries_missing |
-| 8 | Keaton Mitchell | 2.92 | -1.58 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
-| 9 | TreVeyon Henderson | 2.81 | -1.70 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
-| 10 | Zonovan Knight | 2.46 | -2.05 | 39.7% | — | carries_missing |
-| 11 | Tank Bigsby | 2.23 | -2.27 | 25.3% | Carries 5.3 | sleeper_injury_ir, injury_report_observation_review |
-| 12 | Kendre Miller | 1.09 | -3.41 | 38.0% | Carries 12.7 | No modeled flags (not medically cleared) |
+| 2 | Seth McGowan | 5.51 | +1.01 | 26.0% | Carries 7.0 | No modeled flags (not medically cleared) |
+| 3 | Audric Estime | 5.38 | +0.87 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
+| 4 | Emanuel Wilson | 5.05 | +0.55 | 19.7% | Carries 16.0 | No modeled flags (not medically cleared) |
+| 5 | Mike Washington Jr. | 4.82 | +0.32 | 25.0% | Carries 8.7 | sleeper_injury_questionable, injury_report_observation_review |
+| 6 | Brian Robinson Jr. | 3.98 | -0.52 | 27.3% | — | sleeper_injury_out, carries_missing |
+| 7 | Keaton Mitchell | 2.92 | -1.58 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
+| 8 | TreVeyon Henderson | 2.81 | -1.70 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
+| 9 | Zonovan Knight | 2.46 | -2.05 | 39.7% | — | carries_missing |
+| 10 | Tank Bigsby | 2.23 | -2.27 | 25.3% | Carries 5.3 | sleeper_injury_ir, injury_report_observation_review |
+| 11 | Kendre Miller | 1.09 | -3.41 | 38.0% | Carries 12.7 | No modeled flags (not medically cleared) |
+| 12 | Robert Henry Jr. | 0.10 | -4.40 | — | — | snap_data_missing, usage_sample_missing, carries_missing |
 
 ## WR — reference: Quentin Johnston (7.09 PPG)
 

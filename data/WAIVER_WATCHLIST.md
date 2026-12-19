@@ -1,14 +1,14 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-19T19:45:03.553788+00:00
-Sleeper snapshot: 2026-12-19T19:44:58.932042+00:00
+Generated: 2026-12-19T22:57:04.500961+00:00
+Sleeper snapshot: 2026-12-19T22:56:56.815842+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
 | QB | 324 |
-| RB | 623 |
+| RB | 622 |
 | WR | 1296 |
 | TE | 618 |
 | K | 139 |
@@ -29,17 +29,17 @@ Sleeper snapshot: 2026-12-19T19:44:58.932042+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Tyrone Tracy Jr. | NYG | 8.07 | 100% | 32.7% | Not flagged |
-| 2 | Raheim Sanders | CLE | 5.99 | 100% | 19.3% | IR |
-| 3 | Seth McGowan | IND | 5.51 | 100% | 26.0% | Not flagged |
-| 4 | Audric Estime | CLE | 5.38 | 100% | 30.0% | Not flagged |
-| 5 | Emanuel Wilson | SEA | 5.05 | 100% | 19.7% | Not flagged |
-| 6 | Mike Washington Jr. | LV | 4.82 | 100% | 25.0% | Questionable |
-| 7 | Brian Robinson Jr. | ATL | 3.98 | 100% | 27.3% | Out |
-| 8 | Keaton Mitchell | LAC | 2.92 | 100% | 20.7% | Not flagged |
-| 9 | TreVeyon Henderson | NE | 2.81 | 100% | 21.3% | Not flagged |
-| 10 | Zonovan Knight | ARI | 2.46 | 100% | 39.7% | Not flagged |
-| 11 | Tank Bigsby | PHI | 2.23 | 100% | 25.3% | IR |
-| 12 | Kendre Miller | NO | 1.09 | 100% | 38.0% | Not flagged |
+| 2 | Seth McGowan | IND | 5.51 | 100% | 26.0% | Not flagged |
+| 3 | Audric Estime | CLE | 5.38 | 100% | 30.0% | Not flagged |
+| 4 | Emanuel Wilson | SEA | 5.05 | 100% | 19.7% | Not flagged |
+| 5 | Mike Washington Jr. | LV | 4.82 | 100% | 25.0% | Questionable |
+| 6 | Brian Robinson Jr. | ATL | 3.98 | 100% | 27.3% | Out |
+| 7 | Keaton Mitchell | LAC | 2.92 | 100% | 20.7% | Not flagged |
+| 8 | TreVeyon Henderson | NE | 2.81 | 100% | 21.3% | Not flagged |
+| 9 | Zonovan Knight | ARI | 2.46 | 100% | 39.7% | Not flagged |
+| 10 | Tank Bigsby | PHI | 2.23 | 100% | 25.3% | IR |
+| 11 | Kendre Miller | NO | 1.09 | 100% | 38.0% | Not flagged |
+| 12 | Robert Henry Jr. | SEA | 0.10 | 100% | — | Not flagged |
 
 ### WR
 
@@ -118,7 +118,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Malachi Fields | WR | NYG | 6.78 | 84.3% |
 | Antonio Williams | WR | WAS | 6.72 | 80.0% |
 | Mack Hollins | WR | NE | 6.13 | 78.7% |
-| Raheim Sanders | RB | CLE | 5.99 | 19.3% |
 | Marvin Harrison Jr. | WR | HOU | 5.73 | 65.7% |
 | Rashod Bateman | WR | BAL | 5.60 | 83.7% |
 | Seth McGowan | RB | IND | 5.51 | 26.0% |
@@ -128,11 +127,12 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Emanuel Wilson | RB | SEA | 5.05 | 19.7% |
 | Tank Dell | WR | HOU | 5.05 | 39.7% |
 | David Njoku | TE | LAC | 5.00 | 51.3% |
+| Chris Bell | WR | MIA | 4.84 | 76.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **46**
+Candidates with independently sourced projections AND usage data: **45**
 
 ## Coverage and rules
 

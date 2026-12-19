@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-19T19:45:03.423126+00:00
-Sleeper snapshot: 2026-12-19T19:44:58.932042+00:00
+Generated: 2026-12-19T22:57:04.392761+00:00
+Sleeper snapshot: 2026-12-19T22:56:56.815842+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- JA’MARRTRIX: added Raheim Sanders; dropped none
 
 ## Limits
 

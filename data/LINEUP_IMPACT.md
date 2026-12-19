@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-19T19:45:03.823044+00:00
+Generated: 2026-12-19T22:57:04.725114+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **134.35**. Weeks with partial projections and injury status require manual verification.
@@ -18,17 +18,17 @@ Baseline illustrative optimal PPG: **134.35**. Weeks with partial projections an
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
 | 1 | Tyrone Tracy Jr. | 8.07 | Bench-depth scenario: Kaelon Black | +0.00 | +3.57 | No flagged data gap; review still required |
-| 2 | Raheim Sanders | 5.99 | Bench-depth scenario: Kaelon Black | +0.00 | +1.49 | Availability status: ir |
-| 3 | Seth McGowan | 5.51 | Bench-depth scenario: Kaelon Black | +0.00 | +1.01 | No flagged data gap; review still required |
-| 4 | Audric Estime | 5.38 | Bench-depth scenario: Kaelon Black | +0.00 | +0.87 | Limited snap sample |
-| 5 | Emanuel Wilson | 5.05 | Bench-depth scenario: Kaelon Black | +0.00 | +0.55 | No flagged data gap; review still required |
-| 6 | Mike Washington Jr. | 4.82 | Bench-depth scenario: Kaelon Black | +0.00 | +0.32 | Availability status: questionable |
-| 7 | Brian Robinson Jr. | 3.98 | Bench-depth scenario: Kaelon Black | +0.00 | -0.52 | Availability status: out |
-| 8 | Keaton Mitchell | 2.92 | Bench-depth scenario: Kaelon Black | +0.00 | -1.58 | No flagged data gap; review still required |
-| 9 | TreVeyon Henderson | 2.81 | Bench-depth scenario: Kaelon Black | +0.00 | -1.70 | No flagged data gap; review still required |
-| 10 | Zonovan Knight | 2.46 | Bench-depth scenario: Kaelon Black | +0.00 | -2.05 | No flagged data gap; review still required |
-| 11 | Tank Bigsby | 2.23 | Bench-depth scenario: Kaelon Black | +0.00 | -2.27 | Availability status: ir |
-| 12 | Kendre Miller | 1.09 | Bench-depth scenario: Kaelon Black | +0.00 | -3.41 | No flagged data gap; review still required |
+| 2 | Seth McGowan | 5.51 | Bench-depth scenario: Kaelon Black | +0.00 | +1.01 | No flagged data gap; review still required |
+| 3 | Audric Estime | 5.38 | Bench-depth scenario: Kaelon Black | +0.00 | +0.87 | Limited snap sample |
+| 4 | Emanuel Wilson | 5.05 | Bench-depth scenario: Kaelon Black | +0.00 | +0.55 | No flagged data gap; review still required |
+| 5 | Mike Washington Jr. | 4.82 | Bench-depth scenario: Kaelon Black | +0.00 | +0.32 | Availability status: questionable |
+| 6 | Brian Robinson Jr. | 3.98 | Bench-depth scenario: Kaelon Black | +0.00 | -0.52 | Availability status: out |
+| 7 | Keaton Mitchell | 2.92 | Bench-depth scenario: Kaelon Black | +0.00 | -1.58 | No flagged data gap; review still required |
+| 8 | TreVeyon Henderson | 2.81 | Bench-depth scenario: Kaelon Black | +0.00 | -1.70 | No flagged data gap; review still required |
+| 9 | Zonovan Knight | 2.46 | Bench-depth scenario: Kaelon Black | +0.00 | -2.05 | No flagged data gap; review still required |
+| 10 | Tank Bigsby | 2.23 | Bench-depth scenario: Kaelon Black | +0.00 | -2.27 | Availability status: ir |
+| 11 | Kendre Miller | 1.09 | Bench-depth scenario: Kaelon Black | +0.00 | -3.41 | No flagged data gap; review still required |
+| 12 | Robert Henry Jr. | 0.10 | Bench-depth scenario: Kaelon Black | +0.00 | -4.40 | No sourced usage; Limited snap sample |
 
 ## WR
 

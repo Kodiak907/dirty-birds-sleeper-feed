@@ -15070,5 +15070,71 @@
       "MIN"
     ],
     "roster_id": 1
+  },
+  {
+    "added": [
+      "12472"
+    ],
+    "detected_at_utc": "2026-12-19T22:56:56.815842+00:00",
+    "dropped": [],
+    "kind": "roster_change",
+    "roster_id": 7
+  },
+  {
+    "detected_at_utc": "2026-12-19T22:56:56.815842+00:00",
+    "kind": "lineup_change",
+    "new": [
+      "9229",
+      "8151",
+      "9753",
+      "7564",
+      "8144",
+      "11604",
+      "8111",
+      "12472",
+      "6083",
+      "SEA"
+    ],
+    "old": [
+      "9229",
+      "8151",
+      "9753",
+      "7564",
+      "8144",
+      "11604",
+      "8111",
+      "12495",
+      "6083",
+      "SEA"
+    ],
+    "roster_id": 7
+  },
+  {
+    "detected_at_utc": "2026-12-19T22:56:56.815842+00:00",
+    "kind": "new_transaction",
+    "transaction": {
+      "adds": {
+        "12472": 7
+      },
+      "consenter_ids": [
+        7
+      ],
+      "created": 1797712555438,
+      "creator": "1399626237600624640",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 15,
+      "metadata": null,
+      "roster_ids": [
+        7
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1797712555438,
+      "transaction_id": "1440114471912624128",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    "transaction_id": "1440114471912624128"
   }
 ]
