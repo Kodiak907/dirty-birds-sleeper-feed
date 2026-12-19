@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-18T23:36:00.744354+00:00
-Sleeper snapshot: 2026-12-18T23:35:52.046310+00:00
+Generated: 2026-12-19T04:57:10.991004+00:00
+Sleeper snapshot: 2026-12-19T04:57:05.312356+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1439780166329970688` · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Quinn Ewers → kfsn (#6)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

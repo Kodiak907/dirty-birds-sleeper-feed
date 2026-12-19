@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-18T23:36:00.777133+00:00
-Sleeper snapshot: 2026-12-18T23:35:52.046310+00:00
+Generated: 2026-12-19T04:57:11.033369+00:00
+Sleeper snapshot: 2026-12-19T04:57:05.312356+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- kfsn: added Quinn Ewers; dropped none
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
