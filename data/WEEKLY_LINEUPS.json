@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-19T10:39:58.342296+00:00",
+  "generated_at_utc": "2026-12-19T15:50:12.279016+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-18T23:36:01.710398+00:00",
+  "projection_as_of": "2026-12-19T15:50:08.915347+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-19T10:39:49.010017+00:00",
+  "snapshot_utc": "2026-12-19T15:50:00.793202+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -21,7 +21,7 @@
     "15": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 141.83,
+      "ppg": 141.99,
       "starters": [
         {
           "id": "9228",
@@ -49,7 +49,7 @@
           "name": "Jaxon Smith-Njigba",
           "opponent": "PHI",
           "position": "WR",
-          "ppg": 20.41
+          "ppg": 20.57
         },
         {
           "id": "7547",
@@ -98,14 +98,14 @@
     "16": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 132.36,
+      "ppg": 132.99,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "PHI",
           "position": "QB",
-          "ppg": 18.35
+          "ppg": 18.4
         },
         {
           "id": "4034",
@@ -126,21 +126,21 @@
           "name": "Jaxon Smith-Njigba",
           "opponent": "LA",
           "position": "WR",
-          "ppg": 20.4
+          "ppg": 20.43
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "NYG",
           "position": "WR",
-          "ppg": 16.07
+          "ppg": 16.56
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "DET",
           "position": "TE",
-          "ppg": 11.65
+          "ppg": 11.71
         },
         {
           "id": "11792",
