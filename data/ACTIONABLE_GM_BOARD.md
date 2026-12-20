@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-20T14:23:20.497005+00:00
+Generated: 2026-12-20T19:15:23.575746+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -18,9 +18,8 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
+- C.J. Stroud, Minnesota Vikings for Nico Collins: Overpays in outgoing assets for a marginal gain
 - C.J. Stroud, Minnesota Vikings for Bhayshul Tuten: Opponent has insufficient demonstrated benefit
-- C.J. Stroud, Chase Brown for Josh Jacobs: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud, Jonah Coleman for Matthew Golden: Too little projected starter benefit for roster disruption; Overpays in outgoing assets for a marginal gain
 - Chase Brown, Quentin Johnston for Ashton Jeanty: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
 
 ## Required checks

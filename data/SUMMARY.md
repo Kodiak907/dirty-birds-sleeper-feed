@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-20T14:23:12.797115+00:00
+Updated: 2026-12-20T19:15:16.478027+00:00
 League: 1399157532559192064
 NFL week: 15
 
@@ -20,6 +20,7 @@ NFL week: 15
 
 ## Changes detected in this run
 - lineup_change â roster/transaction 7
+- lineup_change â roster/transaction 12
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-20T14:23:24.082574+00:00
-Sleeper snapshot: 2026-12-20T14:23:12.797115+00:00
-nflverse observations: 2026-12-20T14:23:19.742320+00:00; injury feed loaded: True
+Generated: 2026-12-20T19:15:27.744889+00:00
+Sleeper snapshot: 2026-12-20T19:15:16.478027+00:00
+nflverse observations: 2026-12-20T19:15:22.663689+00:00; injury feed loaded: True
 
-**New observed changes:** 12. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -29,18 +29,8 @@ nflverse observations: 2026-12-20T14:23:19.742320+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **AJ Barner** (snap_share_change): Snap share rose 20.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **D'Andre Swift** (snap_share_change): Snap share rose 15.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **DJ Moore** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **DeVonta Smith** (snap_share_change): Snap share rose 19.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Emanuel Wilson** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Khalil Shakir** (snap_share_change): Snap share fell 23.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Kyle Monangai** (snap_share_change): Snap share fell 44.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Sam Darnold** (snap_share_change): Snap share rose 20.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Saquon Barkley** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Will Shipley** (snap_share_change): Snap share rose 30.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Zach Charbonnet** (snap_share_change): Snap share fell 21.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
-- **Zach Ertz** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 
