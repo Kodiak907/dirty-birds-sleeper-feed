@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-20T07:56:19.712844+00:00
+Updated: 2026-12-20T14:23:12.797115+00:00
 League: 1399157532559192064
 NFL week: 15
 
@@ -19,9 +19,7 @@ NFL week: 15
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 1
-- Roster 7: added Caleb Douglas; dropped Ted Hurst III
-- Transaction 1440177839927201792: waiver / complete / rosters [7] / adds {'13296': 7} / drops {'13317': 7} / FAAB bid 0
+- lineup_change â roster/transaction 7
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

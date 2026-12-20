@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-20T07:56:25.388932+00:00
-Sleeper snapshot: 2026-12-20T07:56:19.712844+00:00
+Generated: 2026-12-20T14:23:20.028001+00:00
+Sleeper snapshot: 2026-12-20T14:23:12.797115+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1440177839927201792` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Caleb Douglas → JA’MARRTRIX (#7) | Dropped: Ted Hurst III → JA’MARRTRIX (#7) | FAAB bid: $0
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

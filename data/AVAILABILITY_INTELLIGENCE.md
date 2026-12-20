@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-20T07:56:31.654801+00:00
-Sleeper snapshot: 2026-12-20T07:56:19.712844+00:00
-nflverse observations: 2026-12-20T07:56:24.925025+00:00; injury feed loaded: True
+Generated: 2026-12-20T14:23:24.082574+00:00
+Sleeper snapshot: 2026-12-20T14:23:12.797115+00:00
+nflverse observations: 2026-12-20T14:23:19.742320+00:00; injury feed loaded: True
 
-**New observed changes:** 3. Initial baseline: False.
+**New observed changes:** 12. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -20,7 +20,7 @@ nflverse observations: 2026-12-20T07:56:24.925025+00:00; injury feed loaded: Tru
 | Isaiah Likely | No tag | Week 15 observation: Full Participation in Practice | 80.0% | Verify current status before kickoff |
 | Chase Brown | No tag | No matched report (not clearance) | 68.3% | Verify current status before kickoff |
 | Bryce Young | No tag | Week 15 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
-| Jaxon Smith-Njigba | No tag | Week 15 observation: Full Participation in Practice | 78.0% | Verify current status before kickoff |
+| Jaxon Smith-Njigba | No tag | Week 15 observation: Full Participation in Practice | 72.7% | Verify current status before kickoff |
 | Sean Tucker | No tag | Week 7 observation: Full Participation in Practice | 6.7% | Verify current status before kickoff |
 | Quentin Johnston | No tag | Week 6 observation: Full Participation in Practice | 74.3% | Verify current status before kickoff |
 | C.J. Stroud | No tag | Week 13 observation: Full Participation in Practice | 100.0% | Verify current status before kickoff |
@@ -29,9 +29,18 @@ nflverse observations: 2026-12-20T07:56:24.925025+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **DeMario Douglas** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_secondary_injury': 'Hip', 'report_status': 'Questionable', 'week': '15'}
-- **Rhamondre Stevenson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '15'}
-- **TreVeyon Henderson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Illness', 'report_status': 'Questionable', 'week': '15'}
+- **AJ Barner** (snap_share_change): Snap share rose 20.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **D'Andre Swift** (snap_share_change): Snap share rose 15.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **DJ Moore** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **DeVonta Smith** (snap_share_change): Snap share rose 19.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Emanuel Wilson** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Khalil Shakir** (snap_share_change): Snap share fell 23.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Kyle Monangai** (snap_share_change): Snap share fell 44.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Sam Darnold** (snap_share_change): Snap share rose 20.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Saquon Barkley** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Will Shipley** (snap_share_change): Snap share rose 30.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Zach Charbonnet** (snap_share_change): Snap share fell 21.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
+- **Zach Ertz** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
 
 ## Guardrails
 

@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-20T07:56:25.420794+00:00
-Sleeper snapshot: 2026-12-20T07:56:19.712844+00:00
+Generated: 2026-12-20T14:23:20.055657+00:00
+Sleeper snapshot: 2026-12-20T14:23:12.797115+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- JA’MARRTRIX: added Caleb Douglas; dropped Ted Hurst III
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
