@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-20T01:49:34.942704+00:00
-Sleeper snapshot: 2026-12-20T01:49:29.323835+00:00
+Generated: 2026-12-20T07:56:25.388932+00:00
+Sleeper snapshot: 2026-12-20T07:56:19.712844+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1440177839927201792` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Caleb Douglas → JA’MARRTRIX (#7) | Dropped: Ted Hurst III → JA’MARRTRIX (#7) | FAAB bid: $0
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-20T07:56:25.388932+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Caleb Douglas → JA’MARRTRIX (#7) | Dropped: Ted Hurst III → JA’MARRTRIX (#7) | FAAB bid: $0
 - 2026-12-19T22:57:04.359925+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Raheim Sanders → JA’MARRTRIX (#7)
 - 2026-12-18T23:36:00.744354+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Quinn Ewers → kfsn (#6)
 - 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Marvin Harrison Jr. → Shameless Shoebills (#1)
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Drew Stevens → DeeboSix0 (#8) | Dropped: Matt Gay → DeeboSix0 (#8)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: New York Giants → DeeboSix0 (#8) | Dropped: Cincinnati Bengals → DeeboSix0 (#8)
 - 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Brandon Aiyuk → Shameless Shoebills (#1)
-- 2026-12-13T18:39:11.570197+00:00 · new_transaction · FREE_AGENT · COMPLETE · DANGER CLOSE  (#4) | Added: Jordan Watkins → DANGER CLOSE  (#4) | Dropped: Keon Coleman → DANGER CLOSE  (#4)
 
 ## Important limits
 

@@ -25,7 +25,7 @@
       "ppg": 7.087
     }
   },
-  "generated_at_utc": "2026-12-20T01:49:35.295124+00:00",
+  "generated_at_utc": "2026-12-20T07:56:25.704787+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -599,7 +599,7 @@
       },
       {
         "audit": {
-          "carries_per_game": 16.0,
+          "carries_per_game": 11.0,
           "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
@@ -609,7 +609,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 19.7,
           "snap_trend_3_appearances_pp": 27.0,
-          "targets_per_game": 1.0
+          "targets_per_game": 2.0
         },
         "name": "Emanuel Wilson",
         "ppg": 5.05,
@@ -706,9 +706,13 @@
       {
         "audit": {
           "carries_per_game": 4.67,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Full Participation in Practice",
+            "report_primary_injury": "Illness",
+            "report_status": "Questionable",
             "week": "15"
           },
           "not_an_injury_probability": true,
@@ -754,7 +758,7 @@
       },
       {
         "audit": {
-          "carries_per_game": 5.33,
+          "carries_per_game": 6.67,
           "flags": [
             "sleeper_injury_ir",
             "injury_report_observation_review"
@@ -1047,31 +1051,6 @@
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": 69.7,
-          "snap_trend_3_appearances_pp": -33.0,
-          "targets_per_game": 6.33
-        },
-        "name": "Caleb Douglas",
-        "ppg": 8.89,
-        "replacement_reference": {
-          "name": "Quentin Johnston",
-          "ppg": 7.087
-        },
-        "same_position_uplift_ppg": 1.8,
-        "screen_only": true,
-        "sleeper_id": "13296",
-        "team": "MIA"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [],
-          "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "15"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
           "recent_snap_pct": 70.3,
           "snap_trend_3_appearances_pp": 22.0,
           "targets_per_game": 4.33
@@ -1140,6 +1119,31 @@
         "screen_only": true,
         "sleeper_id": "13301",
         "team": "WAS"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [
+            "snap_data_missing",
+            "usage_sample_missing"
+          ],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": 6.0
+        },
+        "name": "Ted Hurst III",
+        "ppg": 6.69,
+        "replacement_reference": {
+          "name": "Quentin Johnston",
+          "ppg": 7.087
+        },
+        "same_position_uplift_ppg": -0.4,
+        "screen_only": true,
+        "sleeper_id": "13317",
+        "team": "TB"
       },
       {
         "audit": {
@@ -1260,7 +1264,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 89.3,
           "snap_trend_3_appearances_pp": 0.0,
-          "targets_per_game": 5.0
+          "targets_per_game": 4.67
         },
         "name": "Makai Lemon",
         "ppg": 5.2,
@@ -1282,7 +1286,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 49.7,
           "snap_trend_3_appearances_pp": -8.0,
-          "targets_per_game": 5.33
+          "targets_per_game": 5.67
         },
         "name": "Kalif Raymond",
         "ppg": 5.18,
@@ -1349,7 +1353,7 @@
       },
       {
         "audit": {
-          "carries_per_game": 0.0,
+          "carries_per_game": 0.33,
           "flags": [],
           "injury_report_observation": {
             "practice_status": "Full Participation in Practice",
@@ -1359,7 +1363,7 @@
           "projection_coverage": 1.0,
           "recent_snap_pct": 60.7,
           "snap_trend_3_appearances_pp": -8.0,
-          "targets_per_game": 2.0
+          "targets_per_game": 1.67
         },
         "name": "Rashid Shaheed",
         "ppg": 4.63,
@@ -1579,5 +1583,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-20T01:49:29.323835+00:00"
+  "snapshot_utc": "2026-12-20T07:56:19.712844+00:00"
 }

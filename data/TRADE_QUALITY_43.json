@@ -1,12 +1,12 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-20T01:49:38.321064+00:00",
+  "generated_at_utc": "2026-12-20T07:56:30.167850+00:00",
   "candidates_evaluated": 47502,
-  "market_matched": 4305,
+  "market_matched": 4236,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-19T18:29:20.032659+00:00",
-  "projection_as_of": "2026-12-19T15:50:08.915347+00:00",
+  "market_as_of": "2026-12-20T07:56:26.765349+00:00",
+  "projection_as_of": "2026-12-20T07:56:27.215282+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
   "qualified": [
@@ -32,13 +32,13 @@
           "pos": "RB"
         }
       ],
-      "our_gain": 1.79,
-      "their_gain": 3.42,
+      "our_gain": 1.81,
+      "their_gain": 3.38,
       "market_paid_received_ratio": 0.858,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": "Chris Rodriguez Jr.",
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.416,
+      "score": 3.412,
       "not_an_approved_offer": true
     },
     {
@@ -68,13 +68,13 @@
           "pos": "RB"
         }
       ],
-      "our_gain": 1.79,
-      "their_gain": 3.42,
-      "market_paid_received_ratio": 0.854,
+      "our_gain": 1.81,
+      "their_gain": 3.38,
+      "market_paid_received_ratio": 0.853,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.404,
+      "score": 3.398,
       "not_an_approved_offer": true
     },
     {
@@ -82,45 +82,9 @@
       "opponent_name": "kfsn",
       "give": [
         {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB"
-        },
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "5850",
-          "name": "Josh Jacobs",
-          "pos": "RB"
-        },
-        {
-          "id": "9756",
-          "name": "Jordan Addison",
+          "id": "9488",
+          "name": "Jaxon Smith-Njigba",
           "pos": "WR"
-        }
-      ],
-      "our_gain": 1.7,
-      "their_gain": 1.03,
-      "market_paid_received_ratio": 0.924,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.091,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 6,
-      "opponent_name": "kfsn",
-      "give": [
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB"
         },
         {
           "id": "9758",
@@ -130,8 +94,44 @@
       ],
       "receive": [
         {
-          "id": "5850",
-          "name": "Josh Jacobs",
+          "id": "9221",
+          "name": "Jahmyr Gibbs",
+          "pos": "RB"
+        },
+        {
+          "id": "10236",
+          "name": "Dalton Kincaid",
+          "pos": "TE"
+        }
+      ],
+      "our_gain": 2.13,
+      "their_gain": 0.59,
+      "market_paid_received_ratio": 1.016,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 2.436,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 6,
+      "opponent_name": "kfsn",
+      "give": [
+        {
+          "id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR"
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "9221",
+          "name": "Jahmyr Gibbs",
           "pos": "RB"
         },
         {
@@ -140,13 +140,13 @@
           "pos": "RB"
         }
       ],
-      "our_gain": 1.7,
-      "their_gain": 1.03,
-      "market_paid_received_ratio": 0.912,
+      "our_gain": 2.13,
+      "their_gain": 0.59,
+      "market_paid_received_ratio": 1.017,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.054,
+      "score": 2.433,
       "not_an_approved_offer": true
     },
     {
@@ -176,49 +176,13 @@
           "pos": "WR"
         }
       ],
-      "our_gain": 1.77,
-      "their_gain": 0.61,
-      "market_paid_received_ratio": 0.955,
+      "our_gain": 1.64,
+      "their_gain": 0.71,
+      "market_paid_received_ratio": 0.998,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.001,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 3,
-      "opponent_name": "BigOlBoyle",
-      "give": [
-        {
-          "id": "8131",
-          "name": "Isaiah Likely",
-          "pos": "TE"
-        },
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "6813",
-          "name": "Jonathan Taylor",
-          "pos": "RB"
-        },
-        {
-          "id": "4993",
-          "name": "Mike Gesicki",
-          "pos": "TE"
-        }
-      ],
-      "our_gain": 1.58,
-      "their_gain": 0.8,
-      "market_paid_received_ratio": 0.958,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 1.934,
+      "score": 2.059,
       "not_an_approved_offer": true
     },
     {
@@ -248,13 +212,49 @@
           "pos": "QB"
         }
       ],
-      "our_gain": 1.76,
-      "their_gain": 0.56,
-      "market_paid_received_ratio": 0.873,
+      "our_gain": 1.93,
+      "their_gain": 0.6,
+      "market_paid_received_ratio": 0.855,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 1.715,
+      "score": 1.856,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 3,
+      "opponent_name": "BigOlBoyle",
+      "give": [
+        {
+          "id": "7547",
+          "name": "Amon-Ra St. Brown",
+          "pos": "WR"
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "12490",
+          "name": "Bhayshul Tuten",
+          "pos": "RB"
+        },
+        {
+          "id": "6801",
+          "name": "Tee Higgins",
+          "pos": "WR"
+        }
+      ],
+      "our_gain": 1.53,
+      "their_gain": 0.82,
+      "market_paid_received_ratio": 0.93,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 1.812,
       "not_an_approved_offer": true
     }
   ],

@@ -1,5 +1,45 @@
 {
-  "alerts": [],
+  "alerts": [
+    {
+      "fantasy_roster_id": 12,
+      "kind": "injury_report_update",
+      "message": "Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_secondary_injury': 'Hip', 'report_status': 'Questionable', 'week': '15'}",
+      "observed_at_utc": "2026-12-20T07:56:31.654801+00:00",
+      "owned_by_dirty_birds": false,
+      "player": "DeMario Douglas",
+      "player_id": "9501",
+      "position": "WR",
+      "severity": "review",
+      "source_as_of": "2026-12-20T07:56:24.925025+00:00",
+      "team": "NE"
+    },
+    {
+      "fantasy_roster_id": 5,
+      "kind": "injury_report_update",
+      "message": "Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '15'}",
+      "observed_at_utc": "2026-12-20T07:56:31.654801+00:00",
+      "owned_by_dirty_birds": false,
+      "player": "Rhamondre Stevenson",
+      "player_id": "7611",
+      "position": "RB",
+      "severity": "review",
+      "source_as_of": "2026-12-20T07:56:24.925025+00:00",
+      "team": "NE"
+    },
+    {
+      "fantasy_roster_id": null,
+      "kind": "injury_report_update",
+      "message": "Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Illness', 'report_status': 'Questionable', 'week': '15'}",
+      "observed_at_utc": "2026-12-20T07:56:31.654801+00:00",
+      "owned_by_dirty_birds": false,
+      "player": "TreVeyon Henderson",
+      "player_id": "12529",
+      "position": "RB",
+      "severity": "review",
+      "source_as_of": "2026-12-20T07:56:24.925025+00:00",
+      "team": "NE"
+    }
+  ],
   "caveats": [
     "Source injury observations can be delayed and are not official game-day inactives.",
     "NFL IR is separate from fantasy reserve; fantasy reserve membership is not an injury status.",
@@ -29,7 +69,7 @@
       "recent_snap_percentages": [],
       "report_source_as_of": null,
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": null,
       "targets_per_game": null,
@@ -61,9 +101,9 @@
         61.0,
         78.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": null,
       "snap_share_pct": 66.0,
       "standing_availability_flag": "Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified.",
@@ -98,9 +138,9 @@
         55.0,
         46.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": null,
       "snap_share_pct": 55.7,
       "standing_availability_flag": "Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified.",
@@ -133,9 +173,9 @@
         24.0,
         25.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 22.7,
       "targets_per_game": 1.0,
@@ -167,9 +207,9 @@
         74.0,
         65.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 73.3,
       "targets_per_game": 6.33,
@@ -203,9 +243,9 @@
         86.0,
         86.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 86.0,
       "targets_per_game": 10.67,
@@ -237,9 +277,9 @@
         78.0,
         91.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 83.0,
       "targets_per_game": 4.67,
@@ -271,9 +311,9 @@
         79.0,
         82.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 80.0,
       "targets_per_game": 8.33,
@@ -302,9 +342,9 @@
         64.0,
         82.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 68.3,
       "targets_per_game": 4.0,
@@ -336,9 +376,9 @@
         100.0,
         100.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 100.0,
       "targets_per_game": 0.0,
@@ -370,9 +410,9 @@
         62.0,
         73.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 78.0,
       "targets_per_game": 6.67,
@@ -404,9 +444,9 @@
         0.0,
         9.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 6.7,
       "targets_per_game": 0.33,
@@ -438,9 +478,9 @@
         69.0,
         76.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 74.3,
       "targets_per_game": 7.0,
@@ -472,9 +512,9 @@
         100.0,
         100.0
       ],
-      "report_source_as_of": "2026-12-20T01:49:34.624523+00:00",
+      "report_source_as_of": "2026-12-20T07:56:24.925025+00:00",
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": "Active",
       "snap_share_pct": 100.0,
       "targets_per_game": 0.0,
@@ -501,7 +541,7 @@
       "recent_snap_percentages": [],
       "report_source_as_of": null,
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": null,
       "snap_share_pct": null,
       "targets_per_game": null,
@@ -528,7 +568,7 @@
       "recent_snap_percentages": [],
       "report_source_as_of": null,
       "sleeper_injury_status": null,
-      "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+      "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
       "sleeper_status": null,
       "snap_share_pct": null,
       "targets_per_game": null,
@@ -536,7 +576,7 @@
       "verified_nfl_transaction": null
     }
   ],
-  "generated_at_utc": "2026-12-20T01:49:39.511548+00:00",
+  "generated_at_utc": "2026-12-20T07:56:31.654801+00:00",
   "historical_status_conflicts": [
     {
       "player": "Rashee Rice",
@@ -758,6 +798,6 @@
   "initial_baseline": false,
   "injury_feed_loaded": true,
   "official_transaction_ledger_as_of": "2026-12-13T04:42:00Z",
-  "sleeper_snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
-  "source_metrics_as_of": "2026-12-20T01:49:34.624523+00:00"
+  "sleeper_snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
+  "source_metrics_as_of": "2026-12-20T07:56:24.925025+00:00"
 }

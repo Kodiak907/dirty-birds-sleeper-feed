@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-20T01:49:35.393803+00:00
+Generated: 2026-12-20T07:56:25.790783+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **134.35**. Weeks with partial projections and injury status require manual verification.
@@ -34,10 +34,10 @@ Baseline illustrative optimal PPG: **134.35**. Weeks with partial projections an
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Caleb Douglas | 8.89 | Bench-depth scenario: Kaelon Black | +0.00 | +4.38 | No flagged data gap; review still required |
-| 2 | Adonai Mitchell | 7.18 | Bench-depth scenario: Kaelon Black | +0.00 | +2.68 | No flagged data gap; review still required |
-| 3 | Malachi Fields | 6.78 | Bench-depth scenario: Kaelon Black | +0.00 | +2.28 | No flagged data gap; review still required |
-| 4 | Antonio Williams | 6.72 | Bench-depth scenario: Kaelon Black | +0.00 | +2.22 | No flagged data gap; review still required |
+| 1 | Adonai Mitchell | 7.18 | Bench-depth scenario: Kaelon Black | +0.00 | +2.68 | No flagged data gap; review still required |
+| 2 | Malachi Fields | 6.78 | Bench-depth scenario: Kaelon Black | +0.00 | +2.28 | No flagged data gap; review still required |
+| 3 | Antonio Williams | 6.72 | Bench-depth scenario: Kaelon Black | +0.00 | +2.22 | No flagged data gap; review still required |
+| 4 | Ted Hurst III | 6.69 | Bench-depth scenario: Kaelon Black | +0.00 | +2.19 | Limited snap sample |
 | 5 | Mack Hollins | 6.13 | Bench-depth scenario: Kaelon Black | +0.00 | +1.63 | Availability status: ir |
 | 6 | Konata Mumpfield | 6.03 | Bench-depth scenario: Kaelon Black | +0.00 | +1.52 | No sourced usage; Limited snap sample |
 | 7 | Marvin Harrison Jr. | 5.73 | Bench-depth scenario: Kaelon Black | +0.00 | +1.23 | No flagged data gap; review still required |

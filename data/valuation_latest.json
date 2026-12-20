@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-20T01:49:35.094135+00:00",
+  "generated_at_utc": "2026-12-20T07:56:25.522171+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -6710,12 +6710,12 @@
           ]
         },
         {
-          "actual_points_total": 0.0,
-          "actual_points_weekly_avg": 0.0,
-          "id": "13317",
+          "actual_points_total": 55.2,
+          "actual_points_weekly_avg": 3.94,
+          "id": "13296",
           "n_weeks": 14,
-          "name": "Ted Hurst III",
-          "nonzero_weeks": 0,
+          "name": "Caleb Douglas",
+          "nonzero_weeks": 7,
           "on_fantasy_reserve": false,
           "position": "WR",
           "weekly_points": [
@@ -6726,13 +6726,13 @@
             0.0,
             0.0,
             0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
+            6.3,
+            10.0,
+            8.6,
+            4.0,
+            6.4,
+            9.0,
+            10.9
           ]
         },
         {
@@ -7503,6 +7503,32 @@
             ]
           },
           {
+            "actual_points_total": 55.2,
+            "actual_points_weekly_avg": 3.94,
+            "id": "13296",
+            "n_weeks": 14,
+            "name": "Caleb Douglas",
+            "nonzero_weeks": 7,
+            "on_fantasy_reserve": false,
+            "position": "WR",
+            "weekly_points": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              6.3,
+              10.0,
+              8.6,
+              4.0,
+              6.4,
+              9.0,
+              10.9
+            ]
+          },
+          {
             "actual_points_total": 38.2,
             "actual_points_weekly_avg": 2.73,
             "id": "13281",
@@ -7526,32 +7552,6 @@
               5.3,
               4.8,
               10.1
-            ]
-          },
-          {
-            "actual_points_total": 0.0,
-            "actual_points_weekly_avg": 0.0,
-            "id": "13317",
-            "n_weeks": 14,
-            "name": "Ted Hurst III",
-            "nonzero_weeks": 0,
-            "on_fantasy_reserve": false,
-            "position": "WR",
-            "weekly_points": [
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0
             ]
           }
         ]
@@ -12517,6 +12517,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-20T01:49:29.323835+00:00",
+  "snapshot_utc": "2026-12-20T07:56:19.712844+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-14"
 }

@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-20T01:49:35.157063+00:00
-Sleeper snapshot: 2026-12-20T01:49:29.323835+00:00
+Generated: 2026-12-20T07:56:25.576845+00:00
+Sleeper snapshot: 2026-12-20T07:56:19.712844+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -45,10 +45,10 @@ Sleeper snapshot: 2026-12-20T01:49:29.323835+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Caleb Douglas | MIA | 8.89 | 100% | 69.7% | Not flagged |
-| 2 | Adonai Mitchell | NYJ | 7.18 | 100% | 70.3% | Not flagged |
-| 3 | Malachi Fields | NYG | 6.78 | 100% | 84.3% | Not flagged |
-| 4 | Antonio Williams | WAS | 6.72 | 100% | 80.0% | Not flagged |
+| 1 | Adonai Mitchell | NYJ | 7.18 | 100% | 70.3% | Not flagged |
+| 2 | Malachi Fields | NYG | 6.78 | 100% | 84.3% | Not flagged |
+| 3 | Antonio Williams | WAS | 6.72 | 100% | 80.0% | Not flagged |
+| 4 | Ted Hurst III | TB | 6.69 | 100% | — | Not flagged |
 | 5 | Mack Hollins | NE | 6.13 | 100% | 78.7% | IR |
 | 6 | Konata Mumpfield | LAR | 6.03 | 100% | — | Not flagged |
 | 7 | Marvin Harrison Jr. | HOU | 5.73 | 100% | 65.7% | Not flagged |
@@ -111,7 +111,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | J.J. McCarthy | QB | NYG | 15.77 | 95.7% |
 | Jacoby Brissett | QB | ARI | 12.30 | 86.0% |
 | Joe Milton | QB | PHI | 10.72 | 100.0% |
-| Caleb Douglas | WR | MIA | 8.89 | 69.7% |
 | Tyrone Tracy Jr. | RB | NYG | 8.07 | 32.7% |
 | Adonai Mitchell | WR | NYJ | 7.18 | 70.3% |
 | Chig Okonkwo | TE | WAS | 7.09 | 70.7% |
@@ -128,6 +127,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Tank Dell | WR | HOU | 5.05 | 39.7% |
 | David Njoku | TE | LAC | 5.00 | 51.3% |
 | Chris Bell | WR | MIA | 4.84 | 76.7% |
+| Mike Washington Jr. | RB | LV | 4.82 | 25.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
