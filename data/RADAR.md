@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-19T22:57:04.359925+00:00
-Sleeper snapshot: 2026-12-19T22:56:56.815842+00:00
+Generated: 2026-12-20T01:49:34.942704+00:00
+Sleeper snapshot: 2026-12-20T01:49:29.323835+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1440114471912624128` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Raheim Sanders → JA’MARRTRIX (#7)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 
