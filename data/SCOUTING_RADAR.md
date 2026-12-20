@@ -1,7 +1,7 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-20T19:32:54.771858+00:00
-Sleeper snapshot: 2026-12-20T19:32:47.018138+00:00
+Generated: 2026-12-20T22:45:03.904074+00:00
+Sleeper snapshot: 2026-12-20T22:44:59.577021+00:00
 
 No roster changes or newly completed trades detected since previous scouting run.
 
