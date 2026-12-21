@@ -20,7 +20,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 2 | Audric Estime | 5.44 | +0.95 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
 | 3 | Seth McGowan | 5.34 | +0.85 | 26.0% | Carries 6.3 | No modeled flags (not medically cleared) |
 | 4 | Emanuel Wilson | 5.08 | +0.59 | 34.7% | Carries 11.0 | No modeled flags (not medically cleared) |
-| 5 | Mike Washington Jr. | 4.93 | +0.44 | 25.0% | Carries 8.7 | sleeper_injury_questionable, injury_report_observation_review |
+| 5 | Mike Washington Jr. | 4.93 | +0.44 | 25.0% | Carries 9.7 | sleeper_injury_questionable, injury_report_observation_review |
 | 6 | Brian Robinson Jr. | 4.03 | -0.46 | 27.3% | — | sleeper_injury_out, carries_missing |
 | 7 | Zonovan Knight | 3.96 | -0.53 | 39.7% | — | carries_missing |
 | 8 | Keaton Mitchell | 2.92 | -1.56 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
@@ -31,7 +31,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Adonai Mitchell | 7.15 | +0.06 | 70.3% | Tgt 4.3 | No modeled flags (not medically cleared) |
+| 1 | Adonai Mitchell | 7.15 | +0.06 | 70.3% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 2 | Antonio Williams | 6.85 | -0.24 | 80.0% | Tgt 6.7 | injury_report_observation_review |
 | 3 | Ted Hurst III | 6.81 | -0.28 | — | Tgt 6.0 | snap_data_missing, usage_sample_missing |
 | 4 | Malachi Fields | 6.79 | -0.30 | 84.3% | Tgt 4.3 | No modeled flags (not medically cleared) |
@@ -49,7 +49,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Chig Okonkwo | 7.15 | +0.71 | 70.7% | Tgt 4.7 | No modeled flags (not medically cleared) |
-| 2 | Michael Mayer | 5.37 | -1.07 | 72.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
+| 2 | Michael Mayer | 5.37 | -1.07 | 72.7% | Tgt 5.3 | No modeled flags (not medically cleared) |
 | 3 | Colby Parkinson | 5.06 | -1.38 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 4 | David Njoku | 5.01 | -1.43 | 51.3% | Tgt 4.7 | sleeper_injury_ir |
 | 5 | Darnell Washington | 4.67 | -1.77 | 65.7% | Tgt 2.0 | No modeled flags (not medically cleared) |

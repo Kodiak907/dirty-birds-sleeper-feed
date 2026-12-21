@@ -1,8 +1,8 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-20T23:25:21.746689+00:00
-Sleeper snapshot: 2026-12-20T23:25:11.385377+00:00
-nflverse observations: 2026-12-20T23:25:16.649104+00:00; injury feed loaded: True
+Generated: 2026-12-21T02:35:03.081802+00:00
+Sleeper snapshot: 2026-12-21T02:34:51.164344+00:00
+nflverse observations: 2026-12-21T02:34:58.273518+00:00; injury feed loaded: True
 
 **New observed changes:** 0. Initial baseline: False.
 
