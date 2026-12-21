@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-21T14:56:42.302733+00:00
+Generated: 2026-12-21T22:31:03.383893+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,19 +8,20 @@ Generated: 2026-12-21T14:56:42.302733+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Tyrone Tracy Jr. | RB | +0.00 | 3.59 | Kaelon Black | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 3.58 | Kaelon Black | depth candidate |
 
 ## Trade proposals
 
-**No defensible opening offers**
+**Ideas require Coach review**
 
 The prior two trades are suppressed because both teams' projected gains were marginal relative to the assets involved.
 
 ## Rejected old offers
 
-- C.J. Stroud, Minnesota Vikings for Nico Collins: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud, Minnesota Vikings for Bhayshul Tuten: Opponent has insufficient demonstrated benefit
-- Chase Brown, Quentin Johnston for Ashton Jeanty: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- C.J. Stroud, Jonah Coleman for Matthew Golden: Overpays in outgoing assets for a marginal gain
+- C.J. Stroud, Minnesota Vikings for Patrick Mahomes: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- Bryce Young, Chase Brown for Bhayshul Tuten: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- Bryce Young, Pat Bryant for Brock Purdy: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
 
 ## Required checks
 
