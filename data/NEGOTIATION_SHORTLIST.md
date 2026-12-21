@@ -1,33 +1,33 @@
 # Dirty Birds — Negotiation Intelligence Shortlist
 
-Generated: 2026-12-20T18:29:47.165368+00:00
+Generated: 2026-12-21T22:06:27.527264+00:00
 
 **Screened trade ideas only; not market-priced, predicted to be accepted, or authorized offers.**
 
 | # | Opponent roster | Give | Receive | Our gain | Their gain | Playoff weeks 15/16/17 | Warnings |
 |---:|---:|---|---|---:|---:|---|---|
-| 1 | 4 | Chase Brown | Brock Purdy, George Kittle | +3.97 | +0.72 | +0.7/-0.6/+9.6 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 2 | 10 | Minnesota Vikings | Jordan Love | +2.09 | +1.04 | +2.7/-1.1/+2.0 | Negative playoff-week modeled effect |
-| 3 | 10 | Pat Bryant, Minnesota Vikings | Josh Allen | +2.30 | +1.27 | +4.2/-1.0/+3.3 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing); Negative playoff-week modeled effect |
-| 4 | 6 | Bryce Young, Minnesota Vikings | Nico Collins | +2.13 | +1.24 | -2.1/+2.0/+1.9 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing); Negative playoff-week modeled effect |
-| 5 | 3 | C.J. Stroud, Minnesota Vikings | Bhayshul Tuten | +2.70 | +0.02 | +0.0/+2.6/+0.3 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
+| 1 | 4 | Chase Brown | Brock Purdy, George Kittle | +4.04 | +0.89 | +0.6/+0.0/+9.6 | Large sum-of-positional-percentiles imbalance (NOT market pricing) |
+| 2 | 10 | Minnesota Vikings | Jordan Love | +2.56 | +0.99 | +3.6/+0.0/+1.6 | No flagged data gap |
+| 3 | 10 | Pat Bryant, Minnesota Vikings | Josh Allen | +2.28 | +1.71 | +4.1/-0.5/+2.9 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
+| 4 | 5 | Minnesota Vikings | Patrick Mahomes | +1.42 | +0.61 | +0.0/-0.8/+4.0 | No flagged data gap |
+| 5 | 6 | C.J. Stroud, Chase Brown | Josh Jacobs | +2.09 | +1.07 | +1.0/+0.9/+2.4 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
 
 ## What the other manager might gain
 
-**1. Brock Purdy, George Kittle** — Opponent projected starters improve +0.72 PPG; no clear shallow-position signal.
+**1. Brock Purdy, George Kittle** — Opponent projected starters improve +0.89 PPG; no clear shallow-position signal.
 Diagnostic positional-percentile imbalance: 63% (not a trade price).
 
-**2. Jordan Love** — Opponent projected starters improve +1.04 PPG; no clear shallow-position signal.
+**2. Jordan Love** — Opponent projected starters improve +0.99 PPG; no clear shallow-position signal.
 Diagnostic positional-percentile imbalance: 12% (not a trade price).
 
-**3. Josh Allen** — Opponent projected starters improve +1.27 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 39% (not a trade price).
+**3. Josh Allen** — Opponent projected starters improve +1.71 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 38% (not a trade price).
 
-**4. Nico Collins** — Opponent projected starters improve +1.24 PPG; potential shallow position(s): DEF.
-Diagnostic positional-percentile imbalance: 49% (not a trade price).
+**4. Patrick Mahomes** — Opponent projected starters improve +0.61 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 19% (not a trade price).
 
-**5. Bhayshul Tuten** — Opponent projected starters improve +0.02 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 54% (not a trade price).
+**5. Josh Jacobs** — Opponent projected starters improve +1.07 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 30% (not a trade price).
 
 ## Verification before discussions
 

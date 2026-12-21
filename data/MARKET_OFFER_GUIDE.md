@@ -2,18 +2,20 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-20T18:29:47.185323+00:00
+Updated: 2026-12-21T22:06:27.551248+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 3. Unpriced candidate packages: 3.
+Fully priced in-range opportunities: 5. Unpriced candidate packages: 0.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-| 1 | 6 | C.J. Stroud, Minnesota Vikings | Nico Collins | 0.98× | +1.80 | +1.57 |
-| 2 | 3 | C.J. Stroud, Minnesota Vikings | Bhayshul Tuten | 0.82× | +2.70 | +0.02 |
-| 3 | 11 | Chase Brown, Quentin Johnston | Ashton Jeanty | 0.93× | +0.84 | +0.88 |
+| 1 | 6 | C.J. Stroud, Chase Brown | Josh Jacobs | 0.97× | +2.09 | +1.07 |
+| 2 | 6 | C.J. Stroud, Jonah Coleman | Matthew Golden | 0.94× | +1.87 | +1.29 |
+| 3 | 5 | C.J. Stroud, Minnesota Vikings | Patrick Mahomes | 1.01× | +1.42 | +0.61 |
+| 4 | 3 | Bryce Young, Chase Brown | Bhayshul Tuten | 1.02× | +0.88 | +0.66 |
+| 5 | 4 | Bryce Young, Pat Bryant | Brock Purdy | 0.80× | +0.58 | +0.25 |
 
 ## Negotiation protocol
 
