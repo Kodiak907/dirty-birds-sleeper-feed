@@ -1,25 +1,8 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-22T03:51:05.835953+00:00 | Forecast as of: 2026-12-22T03:51:02.502178+00:00
+Generated: 2026-12-22T11:23:48.944981+00:00 | Forecast as of: 2026-12-22T03:51:02.502178+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
-
-## Week 15 (playoffs)
-
-**Projected optimal score:** 142.56
-
-| Starter | Position | Opponent | Projection |
-|---|---|---|---:|
-| Bryce Young | QB | CIN | 18.50 |
-| Christian McCaffrey | RB | LAC | 19.24 |
-| Chase Brown | RB | CAR | 15.23 |
-| Jaxon Smith-Njigba | WR | PHI | 20.76 |
-| Amon-Ra St. Brown | WR | MIN | 15.45 |
-| Isaiah Likely | TE | CLE | 10.76 |
-| Will Reichard | K | DET | 7.25 |
-| Tampa Bay Buccaneers | DEF | NO | 7.46 |
-| Jonah Coleman | RB | LV | 14.90 |
-| Sean Tucker | RB | NO | 13.01 |
 
 ## Week 16 (playoffs)
 

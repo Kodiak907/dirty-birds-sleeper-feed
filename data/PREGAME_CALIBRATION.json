@@ -5,7 +5,7 @@
     "Predictions may still be stale at capture; availability must be verified separately.",
     "Projected points are not adjusted for uncertainty or changing lineups."
   ],
-  "eligible_completed_week_samples": 117,
+  "eligible_completed_week_samples": 133,
   "evaluations": [
     {
       "bias": 1.049,
@@ -54,11 +54,17 @@
       "mae": 7.668,
       "sample": 6,
       "week": 14
+    },
+    {
+      "bias": -0.769,
+      "mae": 6.076,
+      "sample": 16,
+      "week": 15
     }
   ],
-  "locked_this_run": 0,
+  "locked_this_run": 16,
   "nfl_schedule_teams_with_verified_kickoff": 32,
-  "total_locked_week": 21,
-  "updated_at_utc": "2026-12-22T03:51:05.893650+00:00",
-  "week": 15
+  "total_locked_week": 16,
+  "updated_at_utc": "2026-12-22T11:23:48.989807+00:00",
+  "week": 16
 }

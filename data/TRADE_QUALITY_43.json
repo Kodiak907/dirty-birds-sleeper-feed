@@ -1,82 +1,15 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-22T03:51:05.079321+00:00",
+  "generated_at_utc": "2026-12-22T11:23:48.497039+00:00",
   "candidates_evaluated": 52650,
-  "market_matched": 4797,
+  "market_matched": 4756,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-21T22:06:27.458448+00:00",
+  "market_as_of": "2026-12-22T11:23:45.655092+00:00",
   "projection_as_of": "2026-12-22T03:51:02.502178+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
   "qualified": [
-    {
-      "opponent_roster_id": 4,
-      "opponent_name": "DANGER CLOSE ",
-      "give": [
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB"
-        },
-        {
-          "id": "9506",
-          "name": "Sean Tucker",
-          "pos": "RB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "3198",
-          "name": "Derrick Henry",
-          "pos": "RB"
-        }
-      ],
-      "our_gain": 1.66,
-      "their_gain": 3.97,
-      "market_paid_received_ratio": 0.956,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": "Chris Rodriguez Jr.",
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.911,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 4,
-      "opponent_name": "DANGER CLOSE ",
-      "give": [
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB"
-        },
-        {
-          "id": "9506",
-          "name": "Sean Tucker",
-          "pos": "RB"
-        }
-      ],
-      "receive": [
-        {
-          "id": "3198",
-          "name": "Derrick Henry",
-          "pos": "RB"
-        },
-        {
-          "id": "6130",
-          "name": "Devin Singletary",
-          "pos": "RB"
-        }
-      ],
-      "our_gain": 1.66,
-      "their_gain": 3.97,
-      "market_paid_received_ratio": 0.951,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.895,
-      "not_an_approved_offer": true
-    },
     {
       "opponent_roster_id": 10,
       "opponent_name": "EmanAndYoMomma",
@@ -106,11 +39,11 @@
       ],
       "our_gain": 2.41,
       "their_gain": 1.04,
-      "market_paid_received_ratio": 0.97,
+      "market_paid_received_ratio": 0.945,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.944,
+      "score": 2.868,
       "not_an_approved_offer": true
     },
     {
@@ -137,11 +70,11 @@
       ],
       "our_gain": 2.12,
       "their_gain": 1.01,
-      "market_paid_received_ratio": 0.97,
+      "market_paid_received_ratio": 1.003,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": "Dalton Kincaid",
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.637,
+      "score": 2.716,
       "not_an_approved_offer": true
     },
     {
@@ -168,11 +101,11 @@
       ],
       "our_gain": 1.72,
       "their_gain": 1.41,
-      "market_paid_received_ratio": 0.94,
+      "market_paid_received_ratio": 0.883,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": "Dalton Kincaid",
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 2.385,
+      "score": 2.216,
       "not_an_approved_offer": true
     }
   ],

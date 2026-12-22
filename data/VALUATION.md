@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-22T03:51:01.502719+00:00
-Sleeper snapshot: 2026-12-22T03:50:52.491068+00:00
+Generated: 2026-12-22T11:23:45.072547+00:00
+Sleeper snapshot: 2026-12-22T11:23:36.504533+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -9,44 +9,44 @@ League: 12 teams; half-PPR; 1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF.
 Trade deadline week setting: 11
 
 ## Dirty Birds historical production signals
-The points below average actual fantasy scoring over completed Weeks 1–14, with zeroes included. They are NOT future projections.
+The points below average actual fantasy scoring over completed Weeks 1–15, with zeroes included. They are NOT future projections.
 
 | Player | Pos | Total pts | Pts per calendar week | Nonzero weeks |
 |---|---|---:|---:|---:|
-| Jaxon Smith-Njigba | WR | 303.76 | 21.70 | 13/14 |
-| Christian McCaffrey | RB | 263.20 | 18.80 | 13/14 |
-| Bryce Young | QB | 213.74 | 15.27 | 12/14 |
-| Amon-Ra St. Brown | WR | 213.50 | 15.25 | 13/14 |
-| C.J. Stroud | QB | 210.34 | 15.02 | 10/14 |
-| Isaiah Likely | TE | 170.80 | 12.20 | 13/14 |
-| Chase Brown | RB | 143.10 | 10.22 | 13/14 |
-| Jonah Coleman | RB | 126.70 | 9.05 | 8/14 |
-| Minnesota Vikings | DEF | 115.00 | 8.21 | 10/14 |
-| Will Reichard | K | 94.00 | 6.71 | 9/14 |
-| Kaelon Black | RB | 68.50 | 4.89 | 13/14 |
-| Pat Bryant | WR | 54.30 | 3.88 | 4/14 |
-| Quentin Johnston | WR | 21.50 | 1.54 | 4/14 |
-| Tampa Bay Buccaneers | DEF | 11.00 | 0.79 | 2/14 |
-| Tommy Tremble | TE | 0.00 | 0.00 | 0/14 |
-| Sean Tucker | RB | 0.00 | 0.00 | 0/14 |
+| Jaxon Smith-Njigba | WR | 318.76 | 21.25 | 14/15 |
+| Christian McCaffrey | RB | 290.90 | 19.39 | 14/15 |
+| Bryce Young | QB | 247.24 | 16.48 | 13/15 |
+| C.J. Stroud | QB | 219.24 | 14.62 | 11/15 |
+| Amon-Ra St. Brown | WR | 218.40 | 14.56 | 14/15 |
+| Isaiah Likely | TE | 173.80 | 11.59 | 14/15 |
+| Chase Brown | RB | 153.20 | 10.21 | 14/15 |
+| Jonah Coleman | RB | 142.90 | 9.53 | 9/15 |
+| Minnesota Vikings | DEF | 116.00 | 7.73 | 11/15 |
+| Will Reichard | K | 101.00 | 6.73 | 10/15 |
+| Kaelon Black | RB | 77.60 | 5.17 | 14/15 |
+| Pat Bryant | WR | 72.20 | 4.81 | 5/15 |
+| Quentin Johnston | WR | 30.70 | 2.05 | 5/15 |
+| Sean Tucker | RB | 21.30 | 1.42 | 1/15 |
+| Tampa Bay Buccaneers | DEF | 16.00 | 1.07 | 3/15 |
+| Tommy Tremble | TE | 14.00 | 0.93 | 1/15 |
 
 ## Opponent historical lineup signal
 Illustrative lineup using best season-to-date averages, not an achievable or recommended lineup.
 
 | Team | Record | Historical optimal average | Completed trades |
 |---|---|---:|---:|
-| Shameless Shoebills | 8-6 | 122.30 | 15 |
-| Victorious Secret | 6-8 | 108.88 | 5 |
-| suck my dickerson | 11-3 | 107.23 | 1 |
-| Cokerthestroker | 9-5 | 106.64 | 5 |
-| kfsn | 8-6 | 106.50 | 2 |
-| DeeboSix0 | 11-3 | 104.20 | 1 |
-| JA’MARRTRIX | 7-7 | 101.28 | 5 |
-| To Infinity and Bijan | 6-8 | 98.86 | 6 |
-| BigOlBoyle | 5-9 | 92.51 | 1 |
-| EmanAndYoMomma | 4-10 | 91.69 | 0 |
-| DANGER CLOSE | 4-10 | 86.88 | 1 |
-| CREAM MACHINE | 5-9 | 75.95 | 0 |
+| Shameless Shoebills | 8-6 | 122.64 | 15 |
+| suck my dickerson | 11-3 | 107.87 | 1 |
+| Victorious Secret | 6-8 | 107.19 | 5 |
+| DeeboSix0 | 11-3 | 105.88 | 1 |
+| Cokerthestroker | 9-5 | 105.69 | 5 |
+| kfsn | 8-6 | 104.70 | 2 |
+| JA’MARRTRIX | 7-7 | 103.67 | 5 |
+| To Infinity and Bijan | 6-8 | 102.59 | 6 |
+| BigOlBoyle | 5-9 | 93.88 | 1 |
+| EmanAndYoMomma | 4-10 | 93.48 | 0 |
+| DANGER CLOSE | 4-10 | 86.24 | 1 |
+| CREAM MACHINE | 5-9 | 74.68 | 0 |
 
 ## Trade evaluation gate
 

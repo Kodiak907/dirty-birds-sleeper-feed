@@ -1,8 +1,8 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-22T03:50:52.491068+00:00
+Updated: 2026-12-22T11:23:36.504533+00:00
 League: 1399157532559192064
-NFL week: 15
+NFL week: 16
 
 ## All rosters / records
 - Roster 1: Shameless Shoebills | 8-6 | FAAB used: 250
