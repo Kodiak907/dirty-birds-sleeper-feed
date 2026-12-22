@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-21T22:31:07.452537+00:00",
+  "generated_at_utc": "2026-12-22T03:51:05.835953+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-21T14:56:43.190325+00:00",
+  "projection_as_of": "2026-12-22T03:51:02.502178+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-21T22:30:57.285353+00:00",
+  "snapshot_utc": "2026-12-22T03:50:52.491068+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -98,84 +98,84 @@
     "16": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 132.85,
+      "ppg": 133.39,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "PHI",
           "position": "QB",
-          "ppg": 17.39
+          "ppg": 17.23
         },
         {
           "id": "4034",
           "name": "Christian McCaffrey",
           "opponent": "KC",
           "position": "RB",
-          "ppg": 16.58
+          "ppg": 16.52
         },
         {
           "id": "13345",
           "name": "Jonah Coleman",
           "opponent": "BUF",
           "position": "RB",
-          "ppg": 12.61
+          "ppg": 13.09
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "LA",
           "position": "WR",
-          "ppg": 19.67
+          "ppg": 19.6
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "NYG",
           "position": "WR",
-          "ppg": 15.13
+          "ppg": 15.06
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "DET",
           "position": "TE",
-          "ppg": 12.14
+          "ppg": 12.12
         },
         {
           "id": "11792",
           "name": "Will Reichard",
           "opponent": "WAS",
           "position": "K",
-          "ppg": 7.91
+          "ppg": 7.9
         },
         {
           "id": "MIN",
           "name": "Minnesota Vikings",
           "opponent": "WAS",
           "position": "DEF",
-          "ppg": 7.51
+          "ppg": 7.49
         },
         {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "IND",
           "position": "RB",
-          "ppg": 12.46
+          "ppg": 12.45
         },
         {
           "id": "12492",
           "name": "Pat Bryant",
           "opponent": "BUF",
           "position": "WR",
-          "ppg": 11.45
+          "ppg": 11.93
         }
       ]
     },
     "17": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 136.02,
+      "ppg": 135.99,
       "starters": [
         {
           "id": "9758",
@@ -245,7 +245,7 @@
           "name": "Chase Brown",
           "opponent": "BAL",
           "position": "RB",
-          "ppg": 9.76
+          "ppg": 9.73
         }
       ]
     }

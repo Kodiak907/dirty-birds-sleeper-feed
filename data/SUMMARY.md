@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-21T22:30:57.285353+00:00
+Updated: 2026-12-22T03:50:52.491068+00:00
 League: 1399157532559192064
 NFL week: 15
 
