@@ -1,42 +1,42 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-22T11:23:48.944981+00:00 | Forecast as of: 2026-12-22T03:51:02.502178+00:00
+Generated: 2026-12-22T19:11:54.386518+00:00 | Forecast as of: 2026-12-22T19:11:50.767966+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 16 (playoffs)
 
-**Projected optimal score:** 133.39
+**Projected optimal score:** 133.36
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | PHI | 17.23 |
-| Christian McCaffrey | RB | KC | 16.52 |
-| Jonah Coleman | RB | BUF | 13.09 |
-| Jaxon Smith-Njigba | WR | LA | 19.60 |
-| Amon-Ra St. Brown | WR | NYG | 15.06 |
-| Isaiah Likely | TE | DET | 12.12 |
-| Will Reichard | K | WAS | 7.90 |
-| Minnesota Vikings | DEF | WAS | 7.49 |
-| Chase Brown | RB | IND | 12.45 |
-| Pat Bryant | WR | BUF | 11.93 |
+| C.J. Stroud | QB | PHI | 16.85 |
+| Christian McCaffrey | RB | KC | 16.80 |
+| Jonah Coleman | RB | BUF | 12.91 |
+| Jaxon Smith-Njigba | WR | LA | 19.81 |
+| Amon-Ra St. Brown | WR | NYG | 15.31 |
+| Isaiah Likely | TE | DET | 11.79 |
+| Will Reichard | K | WAS | 7.93 |
+| Minnesota Vikings | DEF | WAS | 7.54 |
+| Chase Brown | RB | IND | 12.38 |
+| Pat Bryant | WR | BUF | 12.04 |
 
 ## Week 17 (playoffs)
 
-**Projected optimal score:** 135.99
+**Projected optimal score:** 135.34
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | GB | 16.49 |
-| Christian McCaffrey | RB | PHI | 19.17 |
-| Jonah Coleman | RB | NE | 13.16 |
-| Jaxon Smith-Njigba | WR | CAR | 21.58 |
-| Amon-Ra St. Brown | WR | CHI | 17.17 |
-| Isaiah Likely | TE | DAL | 12.66 |
+| C.J. Stroud | QB | GB | 16.14 |
+| Christian McCaffrey | RB | PHI | 19.12 |
+| Jonah Coleman | RB | NE | 12.99 |
+| Jaxon Smith-Njigba | WR | CAR | 21.92 |
+| Amon-Ra St. Brown | WR | CHI | 17.15 |
+| Isaiah Likely | TE | DAL | 12.24 |
 | Will Reichard | K | NYJ | 6.81 |
 | Minnesota Vikings | DEF | NYJ | 7.09 |
-| Pat Bryant | WR | NE | 12.13 |
-| Chase Brown | RB | BAL | 9.73 |
+| Pat Bryant | WR | NE | 12.22 |
+| Chase Brown | RB | BAL | 9.66 |
 
 ## Prediction tracking and calibration
 

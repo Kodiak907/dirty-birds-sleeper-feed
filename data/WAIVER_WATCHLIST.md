@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-22T11:23:45.123089+00:00
-Sleeper snapshot: 2026-12-22T11:23:36.504533+00:00
+Generated: 2026-12-22T19:11:50.119089+00:00
+Sleeper snapshot: 2026-12-22T19:11:43.621533+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -47,7 +47,7 @@ Sleeper snapshot: 2026-12-22T11:23:36.504533+00:00
 | 3 | Antonio Williams | WAS | 6.81 | 100% | 66.0% | Not flagged |
 | 4 | Ted Hurst III | TB | 6.78 | 100% | — | Not flagged |
 | 5 | Konata Mumpfield | LAR | 6.06 | 100% | — | Not flagged |
-| 6 | Mack Hollins | NE | 5.99 | 100% | 78.7% | IR |
+| 6 | Mack Hollins | NE | 5.99 | 100% | 83.3% | IR |
 | 7 | Marvin Harrison Jr. | HOU | 5.76 | 100% | 60.3% | Not flagged |
 | 8 | Rashod Bateman | BAL | 5.57 | 100% | 73.7% | Not flagged |
 | 9 | Chris Bell | MIA | 5.15 | 100% | 80.7% | Not flagged |
@@ -112,7 +112,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Malachi Fields | WR | NYG | 6.83 | 82.0% |
 | Antonio Williams | WR | WAS | 6.81 | 66.0% |
 | Emanuel Wilson | RB | SEA | 6.03 | 34.7% |
-| Mack Hollins | WR | NE | 5.99 | 78.7% |
+| Mack Hollins | WR | NE | 5.99 | 83.3% |
 | Marvin Harrison Jr. | WR | HOU | 5.76 | 60.3% |
 | Rashod Bateman | WR | BAL | 5.57 | 73.7% |
 | Seth McGowan | RB | IND | 5.38 | 21.0% |

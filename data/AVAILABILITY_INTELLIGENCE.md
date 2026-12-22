@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-22T11:23:49.721024+00:00
-Sleeper snapshot: 2026-12-22T11:23:36.504533+00:00
-nflverse observations: 2026-12-22T11:23:44.520626+00:00; injury feed loaded: True
+Generated: 2026-12-22T19:11:54.984430+00:00
+Sleeper snapshot: 2026-12-22T19:11:43.621533+00:00
+nflverse observations: 2026-12-22T19:11:49.615366+00:00; injury feed loaded: True
 
-**New observed changes:** 0. Initial baseline: False.
+**New observed changes:** 1. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -29,8 +29,7 @@ nflverse observations: 2026-12-22T11:23:44.520626+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
-
+- **Rashee Rice** (snap_share_change): Snap share rose 24.0 percentage points between last two recorded appearances (week 15); confirm role/injury context.
 
 ## Guardrails
 

@@ -36,7 +36,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 3 | Antonio Williams | 6.81 | -0.30 | 66.0% | Tgt 6.7 | injury_report_observation_review |
 | 4 | Ted Hurst III | 6.78 | -0.33 | — | Tgt 6.0 | snap_data_missing, usage_sample_missing |
 | 5 | Konata Mumpfield | 6.06 | -1.06 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 6 | Mack Hollins | 5.99 | -1.13 | 78.7% | Tgt 7.0 | sleeper_injury_ir |
+| 6 | Mack Hollins | 5.99 | -1.13 | 83.3% | Tgt 7.0 | sleeper_injury_ir |
 | 7 | Marvin Harrison Jr. | 5.76 | -1.35 | 60.3% | Tgt 6.3 | injury_report_observation_review |
 | 8 | Rashod Bateman | 5.57 | -1.54 | 73.7% | Tgt 3.0 | No modeled flags (not medically cleared) |
 | 9 | Chris Bell | 5.15 | -1.96 | 80.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
