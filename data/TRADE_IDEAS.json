@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T20:26:47.652820+00:00",
+  "generated_at_utc": "2026-12-23T19:59:10.108947+00:00",
   "league_trade_deadline_week": 11,
   "model": "Screen packages where both clubs can fill legal starting lineups and each gains projected lineup PPG.",
   "not_estimated": [
@@ -10,124 +10,43 @@
     "negotiation history",
     "week-by-week expected wins"
   ],
-  "projections_as_of": "2026-12-22T19:11:50.767966+00:00",
-  "source_snapshot_utc": "2026-12-22T19:11:43.621533+00:00",
+  "projections_as_of": "2026-12-23T15:42:25.490788+00:00",
+  "source_snapshot_utc": "2026-12-23T15:42:17.605659+00:00",
   "suggestions": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 137.21,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 2.86,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "give": [
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 12.95
-        }
-      ],
-      "mutual_benefit_screen_score": 5.045,
-      "opponent_after": 99.27,
-      "opponent_before": 96.515,
-      "opponent_delta_ppg": 2.75,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 4,
-      "projected_ppg_received": 32.3,
-      "projected_ppg_sent": 12.95,
-      "receive": [
-        {
-          "id": "3163",
-          "name": "Jared Goff",
-          "pos": "QB",
-          "projected_ppg": 18.41
-        },
-        {
-          "id": "2133",
-          "name": "Davante Adams",
-          "pos": "WR",
-          "projected_ppg": 13.89
-        }
-      ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": [
-        "Davante Adams: fantasy reserve",
-        "Davante Adams: snap coverage absent"
-      ]
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 137.135,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 2.78,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
+      "dirty_birds_after": 133.31,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 0.94,
+      "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "9224",
           "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 11.02
-        }
-      ],
-      "mutual_benefit_screen_score": 5.037,
-      "opponent_after": 99.345,
-      "opponent_before": 96.515,
-      "opponent_delta_ppg": 2.83,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 4,
-      "projected_ppg_received": 30.3,
-      "projected_ppg_sent": 11.02,
-      "receive": [
-        {
-          "id": "3163",
-          "name": "Jared Goff",
-          "pos": "QB",
-          "projected_ppg": 18.41
+          "projected_ppg": 11.19
         },
         {
-          "id": "4217",
-          "name": "George Kittle",
-          "pos": "TE",
-          "projected_ppg": 11.88
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "projected_ppg": 7.34
         }
       ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 138.305,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 3.96,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "give": [
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 12.95
-        }
-      ],
-      "mutual_benefit_screen_score": 4.966,
-      "opponent_after": 98.175,
-      "opponent_before": 96.515,
-      "opponent_delta_ppg": 1.66,
-      "opponent_drop_to_fit": null,
+      "mutual_benefit_screen_score": 5.362,
+      "opponent_after": 103.06,
+      "opponent_before": 96.555,
+      "opponent_delta_ppg": 6.5,
+      "opponent_drop_to_fit": "Chris Rodriguez Jr.",
       "opponent_roster_id": 4,
-      "projected_ppg_received": 33.4,
-      "projected_ppg_sent": 12.95,
+      "projected_ppg_received": 20.84,
+      "projected_ppg_sent": 18.53,
       "receive": [
         {
           "id": "8183",
           "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 21.52
-        },
-        {
-          "id": "4217",
-          "name": "George Kittle",
-          "pos": "TE",
-          "projected_ppg": 11.88
+          "projected_ppg": 20.84
         }
       ],
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
@@ -135,80 +54,32 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 139.14,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 4.79,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
+      "dirty_birds_after": 133.54,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.17,
+      "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "9224",
           "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 11.02
+          "projected_ppg": 11.19
         }
       ],
-      "mutual_benefit_screen_score": 4.9,
-      "opponent_after": 97.34,
-      "opponent_before": 96.515,
-      "opponent_delta_ppg": 0.83,
+      "mutual_benefit_screen_score": 4.891,
+      "opponent_after": 101.945,
+      "opponent_before": 96.555,
+      "opponent_delta_ppg": 5.39,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 4,
-      "projected_ppg_received": 32.3,
-      "projected_ppg_sent": 11.02,
+      "projected_ppg_received": 20.84,
+      "projected_ppg_sent": 11.19,
       "receive": [
         {
-          "id": "3163",
-          "name": "Jared Goff",
+          "id": "8183",
+          "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 18.41
-        },
-        {
-          "id": "2133",
-          "name": "Davante Adams",
-          "pos": "WR",
-          "projected_ppg": 13.89
-        }
-      ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": [
-        "Davante Adams: fantasy reserve",
-        "Davante Adams: snap coverage absent"
-      ]
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 135.825,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.47,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "pos": "DEF",
-          "projected_ppg": 7.32
-        },
-        {
-          "id": "9754",
-          "name": "Quentin Johnston",
-          "pos": "WR",
-          "projected_ppg": 6.97
-        }
-      ],
-      "mutual_benefit_screen_score": 2.571,
-      "opponent_after": 102.545,
-      "opponent_before": 101.155,
-      "opponent_delta_ppg": 1.39,
-      "opponent_drop_to_fit": "Keenan Allen",
-      "opponent_roster_id": 10,
-      "projected_ppg_received": 18.8,
-      "projected_ppg_sent": 14.29,
-      "receive": [
-        {
-          "id": "6804",
-          "name": "Jordan Love",
-          "pos": "QB",
-          "projected_ppg": 18.8
+          "projected_ppg": 20.84
         }
       ],
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
@@ -216,38 +87,422 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 136.175,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.83,
+      "dirty_birds_after": 133.54,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.17,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 15.82
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 11.19
+        }
+      ],
+      "mutual_benefit_screen_score": 4.891,
+      "opponent_after": 101.945,
+      "opponent_before": 96.555,
+      "opponent_delta_ppg": 5.39,
+      "opponent_drop_to_fit": "Chris Rodriguez Jr.",
+      "opponent_roster_id": 4,
+      "projected_ppg_received": 20.84,
+      "projected_ppg_sent": 27.01,
+      "receive": [
+        {
+          "id": "8183",
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "projected_ppg": 20.84
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 133.54,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.17,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB",
+          "projected_ppg": 15.28
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 11.19
+        }
+      ],
+      "mutual_benefit_screen_score": 4.891,
+      "opponent_after": 101.945,
+      "opponent_before": 96.555,
+      "opponent_delta_ppg": 5.39,
+      "opponent_drop_to_fit": "Chris Rodriguez Jr.",
+      "opponent_roster_id": 4,
+      "projected_ppg_received": 20.84,
+      "projected_ppg_sent": 26.46,
+      "receive": [
+        {
+          "id": "8183",
+          "name": "Brock Purdy",
+          "pos": "QB",
+          "projected_ppg": 20.84
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.445,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 2.08,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "projected_ppg": 7.34
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "projected_ppg": 7.26
+        }
+      ],
+      "mutual_benefit_screen_score": 3.509,
+      "opponent_after": 101.31,
+      "opponent_before": 99.48,
+      "opponent_delta_ppg": 1.83,
+      "opponent_drop_to_fit": "Keenan Allen",
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 18.87,
+      "projected_ppg_sent": 14.61,
+      "receive": [
+        {
+          "id": "6804",
+          "name": "Jordan Love",
+          "pos": "QB",
+          "projected_ppg": 18.87
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.41,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 2.04,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "projected_ppg": 12.48
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "projected_ppg": 7.26
+        }
+      ],
+      "mutual_benefit_screen_score": 3.503,
+      "opponent_after": 101.345,
+      "opponent_before": 99.48,
+      "opponent_delta_ppg": 1.86,
+      "opponent_drop_to_fit": "Keenan Allen",
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 23.97,
+      "projected_ppg_sent": 19.75,
+      "receive": [
+        {
+          "id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "projected_ppg": 23.97
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 135.375,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 3.01,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "projected_ppg": 12.48
+        }
+      ],
+      "mutual_benefit_screen_score": 3.5,
+      "opponent_after": 100.45,
+      "opponent_before": 99.48,
+      "opponent_delta_ppg": 0.97,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 23.97,
+      "projected_ppg_sent": 12.48,
+      "receive": [
+        {
+          "id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "projected_ppg": 23.97
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 135.375,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 3.01,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 15.82
+        },
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "projected_ppg": 12.48
+        }
+      ],
+      "mutual_benefit_screen_score": 3.5,
+      "opponent_after": 100.45,
+      "opponent_before": 99.48,
+      "opponent_delta_ppg": 0.97,
+      "opponent_drop_to_fit": "Keenan Allen",
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 23.97,
+      "projected_ppg_sent": 28.3,
+      "receive": [
+        {
+          "id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "projected_ppg": 23.97
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 133.515,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.15,
+      "dirty_birds_drop_to_fit": "Antonio Williams",
+      "give": [
+        {
+          "id": "9488",
+          "name": "Jaxon Smith-Njigba",
+          "pos": "WR",
+          "projected_ppg": 20.43
+        }
+      ],
+      "mutual_benefit_screen_score": 2.136,
+      "opponent_after": 126.05,
+      "opponent_before": 124.795,
+      "opponent_delta_ppg": 1.25,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 5,
+      "projected_ppg_received": 37.41,
+      "projected_ppg_sent": 20.43,
+      "receive": [
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "projected_ppg": 23.25
+        },
+        {
+          "id": "9997",
+          "name": "Zay Flowers",
+          "pos": "WR",
+          "projected_ppg": 14.15
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.0,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.63,
+      "dirty_birds_drop_to_fit": "Antonio Williams",
+      "give": [
+        {
+          "id": "4034",
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "projected_ppg": 18.23
+        }
+      ],
+      "mutual_benefit_screen_score": 2.126,
+      "opponent_after": 125.565,
+      "opponent_before": 124.795,
+      "opponent_delta_ppg": 0.77,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 5,
+      "projected_ppg_received": 35.7,
+      "projected_ppg_sent": 18.23,
+      "receive": [
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "projected_ppg": 23.25
+        },
+        {
+          "id": "4983",
+          "name": "DJ Moore",
+          "pos": "WR",
+          "projected_ppg": 12.44
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.04,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.67,
+      "dirty_birds_drop_to_fit": "Antonio Williams",
+      "give": [
+        {
+          "id": "4034",
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "projected_ppg": 18.23
+        }
+      ],
+      "mutual_benefit_screen_score": 2.122,
+      "opponent_after": 125.525,
+      "opponent_before": 124.795,
+      "opponent_delta_ppg": 0.73,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 5,
+      "projected_ppg_received": 35.73,
+      "projected_ppg_sent": 18.23,
+      "receive": [
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "projected_ppg": 23.25
+        },
+        {
+          "id": "2216",
+          "name": "Mike Evans",
+          "pos": "WR",
+          "projected_ppg": 12.48
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.61,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 2.25,
+      "dirty_birds_drop_to_fit": "Antonio Williams",
+      "give": [
+        {
+          "id": "4034",
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "projected_ppg": 18.23
+        }
+      ],
+      "mutual_benefit_screen_score": 2.085,
+      "opponent_after": 124.955,
+      "opponent_before": 124.795,
+      "opponent_delta_ppg": 0.16,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 5,
+      "projected_ppg_received": 36.3,
+      "projected_ppg_sent": 18.23,
+      "receive": [
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "projected_ppg": 23.25
+        },
+        {
+          "id": "8112",
+          "name": "Drake London",
+          "pos": "WR",
+          "projected_ppg": 13.05
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 133.175,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 0.81,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "12492",
           "name": "Pat Bryant",
           "pos": "WR",
-          "projected_ppg": 12.13
+          "projected_ppg": 11.52
         },
         {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "pos": "DEF",
-          "projected_ppg": 7.32
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "projected_ppg": 7.34
         }
       ],
-      "mutual_benefit_screen_score": 2.551,
-      "opponent_after": 102.195,
-      "opponent_before": 101.155,
-      "opponent_delta_ppg": 1.04,
-      "opponent_drop_to_fit": "Keenan Allen",
-      "opponent_roster_id": 10,
-      "projected_ppg_received": 24.31,
-      "projected_ppg_sent": 19.45,
+      "mutual_benefit_screen_score": 1.279,
+      "opponent_after": 119.41,
+      "opponent_before": 118.785,
+      "opponent_delta_ppg": 0.62,
+      "opponent_drop_to_fit": "Xavier Hutchinson",
+      "opponent_roster_id": 11,
+      "projected_ppg_received": 12.32,
+      "projected_ppg_sent": 18.86,
       "receive": [
         {
-          "id": "4984",
-          "name": "Josh Allen",
-          "pos": "QB",
-          "projected_ppg": 24.31
+          "id": "6790",
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "projected_ppg": 12.32
         }
       ],
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
@@ -255,266 +510,77 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.355,
-      "dirty_birds_before": 134.35,
+      "dirty_birds_after": 133.26,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 0.89,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "8131",
+          "name": "Isaiah Likely",
+          "pos": "TE",
+          "projected_ppg": 12.37
+        },
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "projected_ppg": 7.34
+        }
+      ],
+      "mutual_benefit_screen_score": 1.273,
+      "opponent_after": 119.325,
+      "opponent_before": 118.785,
+      "opponent_delta_ppg": 0.54,
+      "opponent_drop_to_fit": "Xavier Hutchinson",
+      "opponent_roster_id": 11,
+      "projected_ppg_received": 13.26,
+      "projected_ppg_sent": 19.71,
+      "receive": [
+        {
+          "id": "8130",
+          "name": "Trey McBride",
+          "pos": "TE",
+          "projected_ppg": 13.26
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 133.37,
+      "dirty_birds_before": 132.365,
       "dirty_birds_delta_ppg": 1.0,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 12.95
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 15.82
         },
         {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "pos": "DEF",
-          "projected_ppg": 7.32
-        }
-      ],
-      "mutual_benefit_screen_score": 2.368,
-      "opponent_after": 103.015,
-      "opponent_before": 101.155,
-      "opponent_delta_ppg": 1.86,
-      "opponent_drop_to_fit": "Keenan Allen",
-      "opponent_roster_id": 10,
-      "projected_ppg_received": 24.31,
-      "projected_ppg_sent": 20.27,
-      "receive": [
-        {
-          "id": "4984",
-          "name": "Josh Allen",
-          "pos": "QB",
-          "projected_ppg": 24.31
-        }
-      ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 136.185,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.84,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 12.95
-        }
-      ],
-      "mutual_benefit_screen_score": 2.363,
-      "opponent_after": 101.99,
-      "opponent_before": 101.155,
-      "opponent_delta_ppg": 0.83,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 10,
-      "projected_ppg_received": 24.31,
-      "projected_ppg_sent": 12.95,
-      "receive": [
-        {
-          "id": "4984",
-          "name": "Josh Allen",
-          "pos": "QB",
-          "projected_ppg": 24.31
-        }
-      ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 135.505,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.16,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "give": [
-        {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "pos": "RB",
-          "projected_ppg": 17.96
-        }
-      ],
-      "mutual_benefit_screen_score": 2.079,
-      "opponent_after": 125.07,
-      "opponent_before": 123.92,
-      "opponent_delta_ppg": 1.15,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 5,
-      "projected_ppg_received": 35.61,
-      "projected_ppg_sent": 17.96,
-      "receive": [
-        {
-          "id": "6770",
-          "name": "Joe Burrow",
-          "pos": "QB",
-          "projected_ppg": 22.66
-        },
-        {
-          "id": "8112",
-          "name": "Drake London",
+          "id": "13301",
+          "name": "Antonio Williams",
           "pos": "WR",
-          "projected_ppg": 12.96
+          "projected_ppg": 7.34
         }
       ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 135.475,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.12,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "give": [
-        {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "pos": "RB",
-          "projected_ppg": 17.96
-        }
-      ],
-      "mutual_benefit_screen_score": 2.056,
-      "opponent_after": 125.1,
-      "opponent_before": 123.92,
-      "opponent_delta_ppg": 1.18,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 5,
-      "projected_ppg_received": 35.58,
-      "projected_ppg_sent": 17.96,
-      "receive": [
-        {
-          "id": "6770",
-          "name": "Joe Burrow",
-          "pos": "QB",
-          "projected_ppg": 22.66
-        },
-        {
-          "id": "2216",
-          "name": "Mike Evans",
-          "pos": "WR",
-          "projected_ppg": 12.93
-        }
-      ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 135.96,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.61,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "give": [
-        {
-          "id": "4034",
-          "name": "Christian McCaffrey",
-          "pos": "RB",
-          "projected_ppg": 17.96
-        }
-      ],
-      "mutual_benefit_screen_score": 2.033,
-      "opponent_after": 124.615,
-      "opponent_before": 123.92,
-      "opponent_delta_ppg": 0.69,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 5,
-      "projected_ppg_received": 36.06,
-      "projected_ppg_sent": 17.96,
-      "receive": [
-        {
-          "id": "6770",
-          "name": "Joe Burrow",
-          "pos": "QB",
-          "projected_ppg": 22.66
-        },
-        {
-          "id": "7611",
-          "name": "Rhamondre Stevenson",
-          "pos": "RB",
-          "projected_ppg": 13.41
-        }
-      ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 136.125,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.78,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "give": [
-        {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "pos": "DEF",
-          "projected_ppg": 7.32
-        }
-      ],
-      "mutual_benefit_screen_score": 2.029,
-      "opponent_after": 124.45,
-      "opponent_before": 123.92,
-      "opponent_delta_ppg": 0.53,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 5,
-      "projected_ppg_received": 25.59,
-      "projected_ppg_sent": 7.32,
-      "receive": [
-        {
-          "id": "4046",
-          "name": "Patrick Mahomes",
-          "pos": "QB",
-          "projected_ppg": 18.8
-        },
-        {
-          "id": "CIN",
-          "name": "Cincinnati Bengals",
-          "pos": "DEF",
-          "projected_ppg": 6.79
-        }
-      ],
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 135.01,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 0.66,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 12.95
-        },
-        {
-          "id": "9754",
-          "name": "Quentin Johnston",
-          "pos": "WR",
-          "projected_ppg": 6.97
-        }
-      ],
-      "mutual_benefit_screen_score": 1.009,
-      "opponent_after": 118.745,
-      "opponent_before": 118.275,
-      "opponent_delta_ppg": 0.47,
+      "mutual_benefit_screen_score": 1.264,
+      "opponent_after": 119.215,
+      "opponent_before": 118.785,
+      "opponent_delta_ppg": 0.43,
       "opponent_drop_to_fit": "Xavier Hutchinson",
       "opponent_roster_id": 11,
-      "projected_ppg_received": 13.61,
-      "projected_ppg_sent": 19.92,
+      "projected_ppg_received": 16.83,
+      "projected_ppg_sent": 23.17,
       "receive": [
         {
-          "id": "5967",
-          "name": "Tony Pollard",
-          "pos": "RB",
-          "projected_ppg": 13.61
+          "id": "12522",
+          "name": "Cam Ward",
+          "pos": "QB",
+          "projected_ppg": 16.83
         }
       ],
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
@@ -522,38 +588,38 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.005,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 0.66,
+      "dirty_birds_after": 133.505,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.14,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
+          "id": "9224",
+          "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 12.95
+          "projected_ppg": 11.19
         },
         {
-          "id": "9754",
-          "name": "Quentin Johnston",
+          "id": "13301",
+          "name": "Antonio Williams",
           "pos": "WR",
-          "projected_ppg": 6.97
+          "projected_ppg": 7.34
         }
       ],
-      "mutual_benefit_screen_score": 1.009,
-      "opponent_after": 118.75,
-      "opponent_before": 118.275,
-      "opponent_delta_ppg": 0.47,
+      "mutual_benefit_screen_score": 1.262,
+      "opponent_after": 119.08,
+      "opponent_before": 118.785,
+      "opponent_delta_ppg": 0.3,
       "opponent_drop_to_fit": "Xavier Hutchinson",
       "opponent_roster_id": 11,
-      "projected_ppg_received": 13.61,
-      "projected_ppg_sent": 19.92,
+      "projected_ppg_received": 12.32,
+      "projected_ppg_sent": 18.53,
       "receive": [
         {
-          "id": "9487",
-          "name": "Parker Washington",
-          "pos": "WR",
-          "projected_ppg": 13.61
+          "id": "6790",
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "projected_ppg": 12.32
         }
       ],
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
@@ -561,42 +627,149 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.47,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.12,
+      "dirty_birds_after": 132.87,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 0.5,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 12.95
-        },
-        {
-          "id": "9754",
-          "name": "Quentin Johnston",
-          "pos": "WR",
-          "projected_ppg": 6.97
+          "id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB",
+          "projected_ppg": 15.28
         }
       ],
-      "mutual_benefit_screen_score": 0.973,
-      "opponent_after": 118.285,
-      "opponent_before": 118.275,
-      "opponent_delta_ppg": 0.01,
-      "opponent_drop_to_fit": "Xavier Hutchinson",
-      "opponent_roster_id": 11,
-      "projected_ppg_received": 14.07,
-      "projected_ppg_sent": 19.92,
+      "mutual_benefit_screen_score": 0.43,
+      "opponent_after": 118.065,
+      "opponent_before": 118.065,
+      "opponent_delta_ppg": 0.0,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 3,
+      "projected_ppg_received": 11.69,
+      "projected_ppg_sent": 15.28,
       "receive": [
         {
-          "id": "12527",
-          "name": "Ashton Jeanty",
+          "id": "7543",
+          "name": "Travis Etienne Jr.",
           "pos": "RB",
-          "projected_ppg": 14.07
+          "projected_ppg": 11.69
         }
       ],
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
+      "warnings": [
+        "Travis Etienne Jr.: snap coverage absent"
+      ]
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 132.87,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 0.5,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 11.19
+        }
+      ],
+      "mutual_benefit_screen_score": 0.43,
+      "opponent_after": 118.065,
+      "opponent_before": 118.065,
+      "opponent_delta_ppg": 0.0,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 3,
+      "projected_ppg_received": 11.69,
+      "projected_ppg_sent": 11.19,
+      "receive": [
+        {
+          "id": "7543",
+          "name": "Travis Etienne Jr.",
+          "pos": "RB",
+          "projected_ppg": 11.69
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": [
+        "Travis Etienne Jr.: snap coverage absent"
+      ]
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 132.87,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 0.5,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "projected_ppg": 7.34
+        }
+      ],
+      "mutual_benefit_screen_score": 0.43,
+      "opponent_after": 118.065,
+      "opponent_before": 118.065,
+      "opponent_delta_ppg": 0.0,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 3,
+      "projected_ppg_received": 11.69,
+      "projected_ppg_sent": 7.34,
+      "receive": [
+        {
+          "id": "7543",
+          "name": "Travis Etienne Jr.",
+          "pos": "RB",
+          "projected_ppg": 11.69
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": [
+        "Travis Etienne Jr.: snap coverage absent"
+      ]
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 132.87,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 0.5,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "9228",
+          "name": "Bryce Young",
+          "pos": "QB",
+          "projected_ppg": 15.28
+        },
+        {
+          "id": "9224",
+          "name": "Chase Brown",
+          "pos": "RB",
+          "projected_ppg": 11.19
+        }
+      ],
+      "mutual_benefit_screen_score": 0.43,
+      "opponent_after": 118.065,
+      "opponent_before": 118.065,
+      "opponent_delta_ppg": 0.0,
+      "opponent_drop_to_fit": "Xavier Worthy",
+      "opponent_roster_id": 3,
+      "projected_ppg_received": 11.69,
+      "projected_ppg_sent": 26.46,
+      "receive": [
+        {
+          "id": "7543",
+          "name": "Travis Etienne Jr.",
+          "pos": "RB",
+          "projected_ppg": 11.69
+        }
+      ],
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": [
+        "Travis Etienne Jr.: snap coverage absent"
+      ]
     }
   ],
   "tested_candidate_types": [

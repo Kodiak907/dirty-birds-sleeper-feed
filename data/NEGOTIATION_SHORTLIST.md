@@ -1,33 +1,33 @@
 # Dirty Birds — Negotiation Intelligence Shortlist
 
-Generated: 2026-12-22T20:26:47.982043+00:00
+Generated: 2026-12-23T19:59:10.983932+00:00
 
 **Screened trade ideas only; not market-priced, predicted to be accepted, or authorized offers.**
 
 | # | Opponent roster | Give | Receive | Our gain | Their gain | Playoff weeks 15/16/17 | Warnings |
 |---:|---:|---|---|---:|---:|---|---|
-| 1 | 4 | Chase Brown | Jared Goff, Davante Adams | +4.79 | +0.83 | —/+0.2/+9.3 | Davante Adams: fantasy reserve; Davante Adams: snap coverage absent; Large sum-of-positional-percentiles imbalance (NOT market pricing) |
-| 2 | 4 | Jonah Coleman | Brock Purdy, George Kittle | +3.96 | +1.66 | —/+0.4/+7.5 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
-| 3 | 10 | Jonah Coleman | Josh Allen | +1.84 | +0.83 | —/+0.3/+3.4 | Incomplete fantasy playoff lineup projections |
-| 4 | 5 | Minnesota Vikings | Patrick Mahomes, Cincinnati Bengals | +1.78 | +0.53 | —/-0.8/+4.4 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
-| 5 | 5 | Christian McCaffrey | Joe Burrow, Rhamondre Stevenson | +1.61 | +0.69 | —/+3.1/+0.2 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
+| 1 | 4 | Chase Brown | Brock Purdy | +1.17 | +5.39 | —/-2.5/+4.9 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections; Negative playoff-week modeled effect |
+| 2 | 10 | Jonah Coleman | Josh Allen | +3.01 | +0.97 | —/+0.3/+5.8 | Incomplete fantasy playoff lineup projections |
+| 3 | 5 | Christian McCaffrey | Joe Burrow, Drake London | +2.25 | +0.16 | —/+1.5/+3.0 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
+| 4 | 5 | Christian McCaffrey | Joe Burrow, Mike Evans | +1.67 | +0.73 | —/+1.5/+1.8 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
+| 5 | 10 | Antonio Williams, Minnesota Vikings | Jordan Love | +2.08 | +1.83 | —/+0.6/+3.6 | Unnecessary extra outgoing asset under aggregate PPG model; Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
 
 ## What the other manager might gain
 
-**1. Jared Goff, Davante Adams** — Opponent projected starters improve +0.83 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 60% (not a trade price).
+**1. Brock Purdy** — Opponent projected starters improve +5.39 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 32% (not a trade price).
 
-**2. Brock Purdy, George Kittle** — Opponent projected starters improve +1.66 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 60% (not a trade price).
-
-**3. Josh Allen** — Opponent projected starters improve +0.83 PPG; no clear shallow-position signal.
+**2. Josh Allen** — Opponent projected starters improve +0.97 PPG; no clear shallow-position signal.
 Diagnostic positional-percentile imbalance: 27% (not a trade price).
 
-**4. Patrick Mahomes, Cincinnati Bengals** — Opponent projected starters improve +0.53 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 36% (not a trade price).
+**3. Joe Burrow, Drake London** — Opponent projected starters improve +0.16 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 46% (not a trade price).
 
-**5. Joe Burrow, Rhamondre Stevenson** — Opponent projected starters improve +0.69 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 43% (not a trade price).
+**4. Joe Burrow, Mike Evans** — Opponent projected starters improve +0.73 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 45% (not a trade price).
+
+**5. Jordan Love** — Opponent projected starters improve +1.83 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 40% (not a trade price).
 
 ## Verification before discussions
 

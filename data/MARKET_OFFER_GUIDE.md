@@ -2,20 +2,20 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-22T20:26:48.013480+00:00
+Updated: 2026-12-23T19:59:11.011544+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 6. Unpriced candidate packages: 0.
+Fully priced in-range opportunities: 8. Unpriced candidate packages: 4.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-| 1 | 4 | Jonah Coleman | Jared Goff, Davante Adams | 0.83× | +2.86 | +2.75 |
-| 2 | 10 | Jonah Coleman, Minnesota Vikings | Josh Allen | 0.94× | +1.00 | +1.86 |
-| 3 | 5 | Christian McCaffrey | Joe Burrow, Rhamondre Stevenson | 0.93× | +1.61 | +0.69 |
-| 4 | 5 | Christian McCaffrey | Joe Burrow, Mike Evans | 0.98× | +1.12 | +1.18 |
-| 5 | 11 | Jonah Coleman, Quentin Johnston | Parker Washington | 0.85× | +0.66 | +0.47 |
+| 1 | 10 | C.J. Stroud, Jonah Coleman | Josh Allen | 0.91× | +3.01 | +0.97 |
+| 2 | 4 | Chase Brown | Brock Purdy | 0.90× | +1.17 | +5.39 |
+| 3 | 10 | Antonio Williams, Minnesota Vikings | Jordan Love | 0.81× | +2.08 | +1.83 |
+| 4 | 5 | Christian McCaffrey | Joe Burrow, Mike Evans | 0.84× | +1.67 | +0.73 |
+| 5 | 5 | Christian McCaffrey | Joe Burrow, DJ Moore | 0.82× | +1.63 | +0.77 |
 
 ## Negotiation protocol
 

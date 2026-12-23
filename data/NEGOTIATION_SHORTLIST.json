@@ -1,6 +1,6 @@
 {
-  "all_reviewed": 15,
-  "generated_at_utc": "2026-12-22T20:26:47.982043+00:00",
+  "all_reviewed": 20,
+  "generated_at_utc": "2026-12-23T19:59:10.983932+00:00",
   "limitations": [
     "Acceptance odds unavailable. Never convert score to a probability.",
     "Position depth heuristic is a rough proxy for roster needs, not manager preference.",
@@ -9,129 +9,64 @@
   ],
   "market_truth": "No independently verified ADP, expert trade chart or league negotiation behavior has been sourced. Position-relative projected PPG is NOT fair market value.",
   "screen_formula": "1.5*our line-up gain + 0.9*min(their gain,5) + 0.35*mean valid weeks 15-17 gain - 2*percentile imbalance - 2*redundant outgoing - 1 if playoff weeks incomplete",
-  "source_projections_as_of": "2026-12-22T19:11:50.767966+00:00",
-  "source_rosters_as_of": "2026-12-22T19:11:43.621533+00:00",
+  "source_projections_as_of": "2026-12-23T15:42:25.490788+00:00",
+  "source_rosters_as_of": "2026-12-23T15:42:17.605659+00:00",
   "top_five": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 139.14,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 4.79,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
+      "dirty_birds_after": 133.54,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.17,
+      "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
-        "Davante Adams: fantasy reserve",
-        "Davante Adams: snap coverage absent",
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
-        "Incomplete fantasy playoff lineup projections"
+        "Incomplete fantasy playoff lineup projections",
+        "Negative playoff-week modeled effect"
       ],
       "give": [
         {
           "id": "9224",
           "name": "Chase Brown",
           "pos": "RB",
-          "projected_ppg": 11.02
+          "projected_ppg": 11.19
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 4.9,
-      "negotiation_rationale": "Opponent projected starters improve +0.83 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 7.412,
-      "opponent_after": 97.34,
-      "opponent_before": 96.515,
-      "opponent_delta_ppg": 0.83,
+      "mutual_benefit_screen_score": 4.891,
+      "negotiation_rationale": "Opponent projected starters improve +5.39 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 5.042,
+      "opponent_after": 101.945,
+      "opponent_before": 96.555,
+      "opponent_delta_ppg": 5.39,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 4,
       "playoff_week_gains_ppg": {
         "15": null,
-        "16": 0.25,
-        "17": 9.33
+        "16": -2.5,
+        "17": 4.92
       },
-      "position_relative_percentile_sum_received": 1.519,
-      "position_relative_percentile_sum_sent": 0.61,
-      "projected_ppg_received": 32.3,
-      "projected_ppg_sent": 11.02,
-      "receive": [
-        {
-          "id": "3163",
-          "name": "Jared Goff",
-          "pos": "QB",
-          "projected_ppg": 18.41
-        },
-        {
-          "id": "2133",
-          "name": "Davante Adams",
-          "pos": "WR",
-          "projected_ppg": 13.89
-        }
-      ],
-      "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.598,
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": [
-        "Davante Adams: fantasy reserve",
-        "Davante Adams: snap coverage absent"
-      ]
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 138.305,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 3.96,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "evidence_warnings": [
-        "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
-        "Incomplete fantasy playoff lineup projections"
-      ],
-      "give": [
-        {
-          "id": "13345",
-          "name": "Jonah Coleman",
-          "pos": "RB",
-          "projected_ppg": 12.95
-        }
-      ],
-      "market_value_source": null,
-      "mutual_benefit_screen_score": 4.966,
-      "negotiation_rationale": "Opponent projected starters improve +1.66 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 6.628,
-      "opponent_after": 98.175,
-      "opponent_before": 96.515,
-      "opponent_delta_ppg": 1.66,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 4,
-      "playoff_week_gains_ppg": {
-        "15": null,
-        "16": 0.4,
-        "17": 7.51
-      },
-      "position_relative_percentile_sum_received": 1.8,
-      "position_relative_percentile_sum_sent": 0.729,
-      "projected_ppg_received": 33.4,
-      "projected_ppg_sent": 12.95,
+      "position_relative_percentile_sum_received": 0.92,
+      "position_relative_percentile_sum_sent": 0.627,
+      "projected_ppg_received": 20.84,
+      "projected_ppg_sent": 11.19,
       "receive": [
         {
           "id": "8183",
           "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 21.52
-        },
-        {
-          "id": "4217",
-          "name": "George Kittle",
-          "pos": "TE",
-          "projected_ppg": 11.88
+          "projected_ppg": 20.84
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.595,
+      "surrogate_balance_gap_fraction": 0.318,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 136.185,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.84,
+      "dirty_birds_after": 135.375,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 3.01,
       "dirty_birds_drop_to_fit": null,
       "evidence_warnings": [
         "Incomplete fantasy playoff lineup projections"
@@ -141,33 +76,33 @@
           "id": "13345",
           "name": "Jonah Coleman",
           "pos": "RB",
-          "projected_ppg": 12.95
+          "projected_ppg": 12.48
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 2.363,
-      "negotiation_rationale": "Opponent projected starters improve +0.83 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 2.607,
-      "opponent_after": 101.99,
-      "opponent_before": 101.155,
-      "opponent_delta_ppg": 0.83,
+      "mutual_benefit_screen_score": 3.5,
+      "negotiation_rationale": "Opponent projected starters improve +0.97 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 4.912,
+      "opponent_after": 100.45,
+      "opponent_before": 99.48,
+      "opponent_delta_ppg": 0.97,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 10,
       "playoff_week_gains_ppg": {
         "15": null,
-        "16": 0.29,
-        "17": 3.38
+        "16": 0.27,
+        "17": 5.82
       },
       "position_relative_percentile_sum_received": 1.0,
       "position_relative_percentile_sum_sent": 0.729,
-      "projected_ppg_received": 24.31,
-      "projected_ppg_sent": 12.95,
+      "projected_ppg_received": 23.97,
+      "projected_ppg_sent": 12.48,
       "receive": [
         {
           "id": "4984",
           "name": "Josh Allen",
           "pos": "QB",
-          "projected_ppg": 24.31
+          "projected_ppg": 23.97
         }
       ],
       "redundant_outgoing_package": false,
@@ -177,65 +112,10 @@
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 136.125,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.78,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
-      "evidence_warnings": [
-        "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
-        "Incomplete fantasy playoff lineup projections"
-      ],
-      "give": [
-        {
-          "id": "MIN",
-          "name": "Minnesota Vikings",
-          "pos": "DEF",
-          "projected_ppg": 7.32
-        }
-      ],
-      "market_value_source": null,
-      "mutual_benefit_screen_score": 2.029,
-      "negotiation_rationale": "Opponent projected starters improve +0.53 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 2.058,
-      "opponent_after": 124.45,
-      "opponent_before": 123.92,
-      "opponent_delta_ppg": 0.53,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 5,
-      "playoff_week_gains_ppg": {
-        "15": null,
-        "16": -0.8,
-        "17": 4.44
-      },
-      "position_relative_percentile_sum_received": 1.57,
-      "position_relative_percentile_sum_sent": 1.0,
-      "projected_ppg_received": 25.59,
-      "projected_ppg_sent": 7.32,
-      "receive": [
-        {
-          "id": "4046",
-          "name": "Patrick Mahomes",
-          "pos": "QB",
-          "projected_ppg": 18.8
-        },
-        {
-          "id": "CIN",
-          "name": "Cincinnati Bengals",
-          "pos": "DEF",
-          "projected_ppg": 6.79
-        }
-      ],
-      "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.363,
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 135.96,
-      "dirty_birds_before": 134.35,
-      "dirty_birds_delta_ppg": 1.61,
-      "dirty_birds_drop_to_fit": "Kaelon Black",
+      "dirty_birds_after": 134.61,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 2.25,
+      "dirty_birds_drop_to_fit": "Antonio Williams",
       "evidence_warnings": [
         "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
         "Incomplete fantasy playoff lineup projections"
@@ -245,43 +125,154 @@
           "id": "4034",
           "name": "Christian McCaffrey",
           "pos": "RB",
-          "projected_ppg": 17.96
+          "projected_ppg": 18.23
         }
       ],
       "market_value_source": null,
-      "mutual_benefit_screen_score": 2.033,
-      "negotiation_rationale": "Opponent projected starters improve +0.69 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 1.732,
-      "opponent_after": 124.615,
-      "opponent_before": 123.92,
-      "opponent_delta_ppg": 0.69,
+      "mutual_benefit_screen_score": 2.085,
+      "negotiation_rationale": "Opponent projected starters improve +0.16 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 2.389,
+      "opponent_after": 124.955,
+      "opponent_before": 124.795,
+      "opponent_delta_ppg": 0.16,
       "opponent_drop_to_fit": null,
       "opponent_roster_id": 5,
       "playoff_week_gains_ppg": {
         "15": null,
-        "16": 3.06,
-        "17": 0.16
+        "16": 1.46,
+        "17": 3.03
       },
-      "position_relative_percentile_sum_received": 1.706,
+      "position_relative_percentile_sum_received": 1.781,
       "position_relative_percentile_sum_sent": 0.966,
-      "projected_ppg_received": 36.06,
-      "projected_ppg_sent": 17.96,
+      "projected_ppg_received": 36.3,
+      "projected_ppg_sent": 18.23,
       "receive": [
         {
           "id": "6770",
           "name": "Joe Burrow",
           "pos": "QB",
-          "projected_ppg": 22.66
+          "projected_ppg": 23.25
         },
         {
-          "id": "7611",
-          "name": "Rhamondre Stevenson",
-          "pos": "RB",
-          "projected_ppg": 13.41
+          "id": "8112",
+          "name": "Drake London",
+          "pos": "WR",
+          "projected_ppg": 13.05
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.434,
+      "surrogate_balance_gap_fraction": 0.458,
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.04,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 1.67,
+      "dirty_birds_drop_to_fit": "Antonio Williams",
+      "evidence_warnings": [
+        "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
+        "Incomplete fantasy playoff lineup projections"
+      ],
+      "give": [
+        {
+          "id": "4034",
+          "name": "Christian McCaffrey",
+          "pos": "RB",
+          "projected_ppg": 18.23
+        }
+      ],
+      "market_value_source": null,
+      "mutual_benefit_screen_score": 2.122,
+      "negotiation_rationale": "Opponent projected starters improve +0.73 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 1.852,
+      "opponent_after": 125.525,
+      "opponent_before": 124.795,
+      "opponent_delta_ppg": 0.73,
+      "opponent_drop_to_fit": null,
+      "opponent_roster_id": 5,
+      "playoff_week_gains_ppg": {
+        "15": null,
+        "16": 1.54,
+        "17": 1.81
+      },
+      "position_relative_percentile_sum_received": 1.751,
+      "position_relative_percentile_sum_sent": 0.966,
+      "projected_ppg_received": 35.73,
+      "projected_ppg_sent": 18.23,
+      "receive": [
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "projected_ppg": 23.25
+        },
+        {
+          "id": "2216",
+          "name": "Mike Evans",
+          "pos": "WR",
+          "projected_ppg": 12.48
+        }
+      ],
+      "redundant_outgoing_package": false,
+      "surrogate_balance_gap_fraction": 0.448,
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.445,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 2.08,
+      "dirty_birds_drop_to_fit": null,
+      "evidence_warnings": [
+        "Unnecessary extra outgoing asset under aggregate PPG model",
+        "Large sum-of-positional-percentiles imbalance (NOT market pricing)",
+        "Incomplete fantasy playoff lineup projections"
+      ],
+      "give": [
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "projected_ppg": 7.34
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "projected_ppg": 7.26
+        }
+      ],
+      "market_value_source": null,
+      "mutual_benefit_screen_score": 3.509,
+      "negotiation_rationale": "Opponent projected starters improve +1.83 PPG; no clear shallow-position signal",
+      "negotiation_screen_score": 1.689,
+      "opponent_after": 101.31,
+      "opponent_before": 99.48,
+      "opponent_delta_ppg": 1.83,
+      "opponent_drop_to_fit": "Keenan Allen",
+      "opponent_roster_id": 10,
+      "playoff_week_gains_ppg": {
+        "15": null,
+        "16": 0.58,
+        "17": 3.58
+      },
+      "position_relative_percentile_sum_received": 0.76,
+      "position_relative_percentile_sum_sent": 1.273,
+      "projected_ppg_received": 18.87,
+      "projected_ppg_sent": 14.61,
+      "receive": [
+        {
+          "id": "6804",
+          "name": "Jordan Love",
+          "pos": "QB",
+          "projected_ppg": 18.87
+        }
+      ],
+      "redundant_outgoing_package": true,
+      "surrogate_balance_gap_fraction": 0.403,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     }
