@@ -1,91 +1,64 @@
 {
-  "generated_at_utc": "2026-12-22T19:11:50.431979+00:00",
-  "roster_snapshot_utc": "2026-12-22T19:11:43.621533+00:00",
-  "trade_qualified_for_negotiation_review": [
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 137.294,
-      "dirty_birds_before": 135.204,
-      "dirty_birds_delta_ppg": 2.09,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 16.78
-        },
-        {
-          "id": "9224",
-          "name": "Chase Brown",
-          "pos": "RB",
-          "projected_ppg": 12.48
-        }
-      ],
-      "market_quote": {
-        "paid": 6587,
-        "paid_to_received_ratio": 0.97,
-        "received": 6789,
-        "relative_value_difference_pct": -3.0
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 2.803,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 124.073,
-      "opponent_before": 123.003,
-      "opponent_delta_ppg": 1.07,
-      "opponent_drop_to_fit": "Dalton Kincaid",
-      "opponent_roster_id": 6,
-      "projected_ppg_received": 14.57,
-      "projected_ppg_sent": 29.26,
-      "receive": [
-        {
-          "id": "5850",
-          "name": "Josh Jacobs",
-          "pos": "RB",
-          "projected_ppg": 14.57
-        }
-      ],
-      "starter_benefit": {
-        "them": 1.07,
-        "us": 2.09
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    }
-  ],
+  "generated_at_utc": "2026-12-23T00:22:51.547157+00:00",
+  "roster_snapshot_utc": "2026-12-23T00:22:42.501801+00:00",
+  "trade_qualified_for_negotiation_review": [],
   "trade_rejected": [
     {
       "give": [
-        "C.J. Stroud",
         "Jonah Coleman"
       ],
       "reasons": [
-        "Overpays in outgoing assets for a marginal gain"
+        "Requires further outgoing roster action",
+        "Reserve player valuation unresolved"
       ],
       "receive": [
-        "Matthew Golden"
+        "Jared Goff",
+        "Davante Adams"
       ]
     },
     {
       "give": [
-        "C.J. Stroud",
+        "Jonah Coleman",
         "Minnesota Vikings"
       ],
       "reasons": [
         "Too little projected starter benefit for roster disruption",
-        "Opponent has insufficient demonstrated benefit",
         "Overpays in outgoing assets for a marginal gain"
       ],
       "receive": [
-        "Patrick Mahomes"
+        "Josh Allen"
       ]
     },
     {
       "give": [
-        "Bryce Young",
-        "Chase Brown"
+        "Christian McCaffrey"
+      ],
+      "reasons": [
+        "Opponent has insufficient demonstrated benefit",
+        "Requires further outgoing roster action"
+      ],
+      "receive": [
+        "Joe Burrow",
+        "Rhamondre Stevenson"
+      ]
+    },
+    {
+      "give": [
+        "Christian McCaffrey"
+      ],
+      "reasons": [
+        "Too little projected starter benefit for roster disruption",
+        "Requires further outgoing roster action"
+      ],
+      "receive": [
+        "Joe Burrow",
+        "Mike Evans"
+      ]
+    },
+    {
+      "give": [
+        "Jonah Coleman",
+        "Quentin Johnston"
       ],
       "reasons": [
         "Too little projected starter benefit for roster disruption",
@@ -93,28 +66,14 @@
         "Overpays in outgoing assets for a marginal gain"
       ],
       "receive": [
-        "Bhayshul Tuten"
-      ]
-    },
-    {
-      "give": [
-        "Bryce Young",
-        "Pat Bryant"
-      ],
-      "reasons": [
-        "Too little projected starter benefit for roster disruption",
-        "Opponent has insufficient demonstrated benefit",
-        "Overpays in outgoing assets for a marginal gain"
-      ],
-      "receive": [
-        "Brock Purdy"
+        "Parker Washington"
       ]
     }
   ],
-  "trade_status": "Ideas require Coach review",
+  "trade_status": "No defensible opening offers",
   "waiver_research_shortlist": [
     {
-      "bench_depth_difference_ppg": 3.58,
+      "bench_depth_difference_ppg": 4.17,
       "coach_authorization_required": true,
       "drop_id": "13414",
       "evidence_flags": [
@@ -133,9 +92,51 @@
       "research_tier": "depth candidate",
       "source_player_id": "11655",
       "team": "NYG"
+    },
+    {
+      "bench_depth_difference_ppg": 3.08,
+      "coach_authorization_required": true,
+      "drop_id": "7694",
+      "evidence_flags": [
+        "No listed coverage caveats"
+      ],
+      "hypothetical_drop": "Tommy Tremble",
+      "modeled_starter_gain_ppg": 0.0,
+      "not_yet_verified": [
+        "current waiver lock",
+        "official game availability",
+        "week-by-week role",
+        "reasonable FAAB cost"
+      ],
+      "player": "Colston Loveland",
+      "position": "TE",
+      "research_tier": "depth candidate",
+      "source_player_id": "12517",
+      "team": "CHI"
+    },
+    {
+      "bench_depth_difference_ppg": 2.02,
+      "coach_authorization_required": true,
+      "drop_id": "13414",
+      "evidence_flags": [
+        "Limited snap sample"
+      ],
+      "hypothetical_drop": "Kaelon Black",
+      "modeled_starter_gain_ppg": 0.0,
+      "not_yet_verified": [
+        "current waiver lock",
+        "official game availability",
+        "week-by-week role",
+        "reasonable FAAB cost"
+      ],
+      "player": "Audric Estime",
+      "position": "RB",
+      "research_tier": "depth candidate",
+      "source_player_id": "11579",
+      "team": "CLE"
     }
   ],
-  "waiver_screened_count": 1,
+  "waiver_screened_count": 3,
   "warnings": [
     "Waiver research is NOT a pickup/drop recommendation; all moves need fresh eligibility and role confirmation.",
     "A zero-starter-gain player can still have depth value; this list uses limited projections.",

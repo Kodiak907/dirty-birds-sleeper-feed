@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T19:11:50.884564+00:00",
-  "source_snapshot_utc": "2026-12-22T19:11:43.621533+00:00",
-  "candidate_count": 40,
+  "generated_at_utc": "2026-12-23T00:22:51.959578+00:00",
+  "source_snapshot_utc": "2026-12-23T00:22:42.501801+00:00",
+  "candidate_count": 46,
   "news_queries_attempted": 30,
   "news_query_failures": 0,
   "news_status": "connected",
@@ -19,7 +19,7 @@
       "team": "NYG",
       "position": "RB",
       "snap_share_pct": 33.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -34,19 +34,82 @@
           "published": "2026-12-22",
           "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
+        }
+      ]
+    },
+    {
+      "id": "12517",
+      "name": "Colston Loveland",
+      "team": "CHI",
+      "position": "TE",
+      "snap_share_pct": 63.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
         {
-          "title": "Tyrone Tracy Jr.: Must-Add Waiver Wire Pickup for Week 15 Fantasy Football? - NFL News - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUpqZnZQOE5TcUNWUUV2U3QzSjYwWjhRQnZtOUU0M2NIRVRIdGgxRGlTMlVsZ3NqSlNHVmVTNUt1cUJPWkpvUkkyd2pCVkpiWGFPemlpTHdpSDctWUE4Vk5OalhJT3daemdkbnBfU1pDanozeThLd09DeEk1Rm53RG43b0tYYnNCYUxobnhTTW1ydmk4anBwU284blhCQWxIdDdFRVNXVkhYV3QtTzY0N190cUpjQ3V2MUNDQzhXUUJtTXdqQUE?oc=5",
-          "published": "2026-12-14",
-          "publisher": "RotoBaller",
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Out, Did Not Participate In Practice, Knee. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Colston Loveland returns to practice as limited participant - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmNHTnlnTFFWbk53OVVnTG9CSHYzVFJoNHVVZ0xKRFBrVkp3S0tUdEpvV3pDVlVRa3hqRXJvZG5sUU9jalNseUlCX2VrWDhSaUJSWjI2c0ZVT0JzbEtpTUtoVkpuTTZaV09INjZxeWduWFNFOEJkZFFETDYwSlVHTWtiX1Zld3QtQ2dJS2lKazZ3blo0cmdkTVFDeUUzY1E1R0FPQnJmQWtiZW9leC11aUh2Zks3QWlYd0ItcVFn?oc=5",
+          "published": "2026-12-22",
+          "publisher": "NBC Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Who Should I Start for Week 15? Tyrone Tracy Jr., DeMario Douglas, Chase Brown, Chris Bell, George Pickens, Marvin Harrison Jr., Xavier Restrepo, KC Concepcion Jr., Ryan Flournoy - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPT3NUQU9GTVpwMUdUdW1xNUpPTEZFNTJSc2J4cHpMZmZiWGNsVTFXRGMzT1NrUmJzdXpWZEtUekd6czBrd1VlbmxUclRBcVRheDNZNXZiT0NKUllGeFBZRlBkanY2WFZBWEFEVmRVSkxaS2JyS1pCSEc5TTlJajBjYkJOVkhGV1lNWTQxZ0h0TlhHSmRhN1lMSVVMRFluemVkVzlhVmd4NHRaV0F3RDdtRkQxMkxySUkxaEFQNTVpUjNseVdKNHR5N2doeGtzUXJZM1N4c1F4RFVXSDB3VUtYLVFPa29tVDJfT2pyblhfUVUtTnpDdHJYNGxYZ2NOSzZfT2I0TVN2bWR5d1RXWmt5MnJFb3IyNWxYVVpXU1N6MVhBc2lNc3Y2S0VSSQ?oc=5",
-          "published": "2026-12-18",
-          "publisher": "RotoBaller",
+          "title": "Bears tight end Colston Loveland returns for 1st practice since a knee injury last month - Newsday",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tWFpSdkg2VF96RkVsQ3FDSk44ci1GSm1FU1lfSjFKNmREMlVGWWJrcTBuWGljWm0tb196NjJHRG51Y1ZiRTl2MG1IN05CTkgzVjg1c2NFU0xpQmhnTzFkQWJxOHotTHJ6X3FlNEtmN2tvNGt1TTFjRQ?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Newsday",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Bears tight end Colston Loveland returns for 1st practice since a knee injury last month - Bozeman Daily Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOZ1l1emY5NEJqdXRydlJSaDM3OHk3dmQ2TGhYakhsRWktXzAtUEVldDRybE9jaHVzYm9adS1EUVdGQzJVYjlKdEVzUVNUdTNUdWtCZF8tc1Rwa3JnVlNmUmZwanNwNlNWVV9aRDMxSEpVWWN6M0RfNGpWVEV5QjhZVjRKS2ZUM1BwTE1tdGFERVdnWlNVeWdrUGZQcUh3VlBwUlBtRVJrWnZUU3RJc2NjRTBjYXkwQUxOSUo1a29GUF8xX0hUYlVRQ3RsQ3hpZkxzQ3J6dTZvZHVfV3FCVDI2WmRrOEgtdFJVOVNvZmM3TzcwdnMyc2RBaEh5bENUVy1pdWY0UC1nbWtZc3B5QkVrUjYtb1pRMnM?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Bozeman Daily Chronicle",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGxJWTMyVlVRNXhhTDgxUEtPcS1SMExJSlBEX2FqeTlrQUJYSVgxXzZBX1loN1VZVVpuamZuOGdSdXVaT0Z3VDZPV2pyaGR3RHl1bW0teWo1WGpXelh0Wm9nMFp1VWlLbFA4WUEwcDJoUnJ6VmU0b1ZyOXJiT2RGY0RyUEhWSmZleXh2NXlYSGE?oc=5",
+          "published": "2026-12-22",
+          "publisher": "ESPN",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "team": "CLE",
+      "position": "RB",
+      "snap_share_pct": 30.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [],
+      "news": [
+        {
+          "title": "Is Audric Estime emerging as the Saints' top fantasy RB? - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEFOQndjYkFTenk1M3lGckk1dVhRVTJuMXMxTUhQRWlYbmJpSFlONmlpcDZRdVJjZXlodW9NS3p1UlJxeUFnQUFKdWpzbjRpOGwtVy1oZ0c4UnBYcVFCeDZJSElqc0pXandxSVAtcFpTUENoS04xNmd0a2xkTFpTUjBLUUxyb0FaakZROGRLU2tPcEZNdmJKSUx3OGdIc0FUQkE?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Week 16 Fantasy Football Risers: Are Sean Tucker and Khalil Shakir League Winners? Can We Trust Audric Estime? - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQ0M3YkgzUjRfSTc4OHZKRHBuX2F4SVRoS3ZYZkk1UUFqOEtFR2x3dVk4SWROSzRUSDg0QkZsTGk5b1RtWEx3VDFvZ2dFaVNQd3g2WmNPb3NlQlFzRFpPNUJZRnFBdzFYUFZrTEhfOVNCTVJrT0xjTEFSX3BxZTlLWWpmX1hJRzZ5a3Z6WmJteW81YVRmblozUXNISG9nRVY5SDRYbGlZQ29MRWZvMkVDZzYwRkNQdzBQT2NxenI4Mkd2SUVhelNlU3JvT2xuMG5kU2huSXp1OFhCV0E?oc=5",
+          "published": "2026-12-21",
+          "publisher": "Sports Illustrated",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Can't-Miss Play: Audric Estime burns Bucs on 46-yard TD dash in Tampa Bay - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdHdHckF4YUFsMFk4anZDZFdhYzRqa0lRbkxUanBRRndLeHRZNUhTQ2JtSnZkd2dRV0ZvVFhZVmF3aURMMzlPdmNmUnhyZC00XzJFNjlfRzlYbXlCNFVlVmhvZ0k4aG5Vc3dPWjMzbE40S2pvWFpHdlhPeVE1YXR1SlRabGw5QXlzTkdn?oc=5",
+          "published": "2026-12-20",
+          "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -57,7 +120,7 @@
       "team": "NYG",
       "position": "QB",
       "snap_share_pct": 96.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -86,7 +149,7 @@
       "team": "ARI",
       "position": "QB",
       "snap_share_pct": 86.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -110,39 +173,156 @@
       ]
     },
     {
-      "id": "8210",
-      "name": "Chig Okonkwo",
-      "team": "WAS",
-      "position": "TE",
-      "snap_share_pct": 67.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "id": "9230",
+      "name": "Tanner McKee",
+      "team": "PHI",
+      "position": "QB",
+      "snap_share_pct": 45.7,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 13, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "description": "nflverse injury observation: 14, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Report: Eagles' Joe Milton (high ankle sprain) likely out rest of season; Tanner McKee in line to start - NFL.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUWhPb1EzTjJ3SEtjNklUTm8zSGpiN1Z4NnFEUUhza1BEQy1ObFpTZC1JWDctOWxOZVBjTGcyaWp1UVdBV2xaMGF0MHc5bVQ2YXBKUUExRWZESVlKNVV5RzNtLUtTQm40ZmpEa0padEhhMmZBdHdnVzZOYVdGUmZmY05SLTlKcjZqX3lIcDdlVTZ4aERuZ3NZ?oc=5",
+          "published": "2026-12-20",
+          "publisher": "NFL.com",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Tanner McKee Named Eagles' QB1 vs. Texans for NFL Week 16 Amid Joe Milton's Ankle Injury - Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVVWTUVOSTFvYkZlS2VlYzRSeW1UVFdmRm5ielk5NlRmeFdRaG5pcFFKa2RDYnJHcXZrQll6WDM2b3RtOGxBNHVBYzZmSVdwWF9lMGphN0RLdjVfckxINWVsMy1JQ2trWGVvSzdrV2hZYUxuT3V3cHliVkM5aHY1bTdpYzhNc1RJWW1qNXFleGhva0xiRFRJa0REZGJrY0NYRWtZbVFFVDgtWExvNjZLdUFmTjBWLV9mdmwwNEFYUDdGWXRY?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Bleacher Report",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Tanner McKee to start for Eagles in Week 16 with Joe Milton dealing with high ankle sprain - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0pYNldyakY3RlpJLUVhc21TMnNNODJJYUtDZFV6enRucjZKWDRZaDVWVW9FWHVnT1BraTBSTWFZbS1EWnZoUGVnaldDQmpXNWhDM2JZa2VDS0J2YW5NRGdNekdwNVBQSXRqSkhZMldOdE83UWRTbC1icFc1d0JNcTYwUFZiNTMxSkdZNXJocUswcDZZZzhBa3FTbTFxd3BQTUxWOE1aYTExS282N240bmxLblo1NkZvOVBQbkc3WlJfLTBNc1ZISWNtc1BZX0duTmFYZkl1TEFUUQ?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Eagles to start McKee at QB vs. Texans with Milton injured - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSG4wS1JaSHJTMjladWlrQ1dldUJhUWJFeHNoRm5XZVJxM295VlhmSUNEZnduQUMzdEhXUmFidXNWLVNvRFFZeGhHNkY3MzZLNVZoakNhYWpkV3FFY3dhRkg3RWFKdDJCVUttS1ktdWpfRFVKZkJ5MVVVaTBzVWFiaXdZUlljd0F3dVN4Y01hb3pCdzJmMkE?oc=5",
+          "published": "2026-12-22",
+          "publisher": "ESPN",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "13285",
+      "name": "Malachi Fields",
+      "team": "NYG",
+      "position": "WR",
+      "snap_share_pct": 82.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        },
+        {
+          "type": "High recent participation",
+          "description": "Snap share 82.0%; targets, touches and route trends still need verification.",
           "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
         }
       ],
       "news": [
         {
-          "title": "Chig Okonkwo is Barely Involved in Week 15 - NFL News | Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZE91MEczS3QtemQtMXUxRDBKaWFMMGt1MFNtZXBXTzZhckhLQkVkS05JRWJ4X3hPVUdBb3lVVnpJQUlMWXJkSnhzSWFhYlA3ZkpocWxpMmIyMnlDQWoyY0pIOFJqVDVWRVNCcEJualU0d09UTGV5TWs2OVMxMVBGNXc0R0w0TlVnY3prYkNnanBadFU?oc=5",
-          "published": "2026-12-21",
-          "publisher": "RotoBaller",
+          "title": "Malachi Fields fully takes part in practice - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUw5cWJpbzFxWERpZkZiVGlPZ3d1RmJHUWx2MjI5TjUtSUJsM2dBdmkxUlpEcnhmU0JuOEoyNkhhNC05VkxESWlCaHJwTVBtRVlqRVBOeWVJSjlBRkU2cy1TWDRiaVdmRjhabGFiNWY1YnZZYkZicGdWZlBzUm9fNTVmcTNDbXJVMHU4QQ?oc=5",
+          "published": "2026-12-17",
+          "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Chig Okonkwo Fantasy Football News, Rankings, Projections | Washington Commanders - FantasyPros",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RnVkWWEzNU1FVjBscnd4SFdlZFBZejBDc0pKN3kzUEwzbVJ1NzJobmRGd01OSkNMWWk2dExpVFplNkc4RUZiYXViazZUTklyaHV3NnRJLVNxMmdONTV2YmxWTFJiWmhkSGIxWHoxdGlPZFg2QjZnOExZSFdtZw?oc=5",
-          "published": "2026-12-19",
+          "title": "Malachi Fields catches just one ball vs. Browns - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX1NaTFJHcUhsU0VlRVNCZktOQWpXclV1M2tFSFRDdnVjNGU5ZEdSQUkzNnNRa3Vodlhpa05hTFlBeWloMS0yWmFQRDNwaUIxd3N5QXdFT0t3TER6VWYwdlpmNm5XbjVRbGpRd0hpZTdlTmdlUXV4QndLeEUxOXJqUFlHamhBeU03SThzR0U0R3hOekxZYjVheU9KM1QyMmJZWHlYUG16eE1WdUZiUVZRTWlB?oc=5",
+          "published": "2026-12-20",
+          "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Malachi Fields (quad) off injury report for Week 15 - FantasyPros",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUko3Yy1DbXk3YXlxNm1EcWVpaW54Qnk0cDBHSlo3SDJLUmFLSG5SeEdmLTRzci05U2dMZU9KeDZ4c3U4RWRza1MyeTB5amptcGlSYWpfSDZUUjdFcWRXb2tGUUFocDJlQk9ScUFUT0NqMWgxcjhDdlFabXJ3c3pIY2dtbEZLcmtEOUpKdTh3RVVRN2RrclN1a9IBngFBVV95cUxQd21pVXJob3lrVTU4T2tBeHZqc0Jsc1RZZEp1cWtaUl8yX3BRLVlxMDdsZmtjU0pXRmlpemg0a3pJUzNxNE5CSW9jZ2VWVHUydTBqWXZCMUhjZk1oQ0VQMEgtWlotTjV5aGllZGk3Sm9rLTRTWnNkaDZudTI0WkZ0a285YXFFalY2dzVCclZkTnlaSS0wWmxQVkdPM09rZw?oc=5",
+          "published": "2026-12-18",
           "publisher": "FantasyPros",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Should I Drop Chig Okonkwo for Fantasy Football Week 15? (2026) - NFL News - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOei1yTzRkZjJxWGpuNzNKNzA5WndUU1UzMjRXbUFBV3ZzQnF2T0ZTQ09Gd2U2cWhFOG9mRkc5OEdLVDFLVGEzSWlMSHZJZzZIdHJkZk5Yb2JkelVFemtOdGtyaEJ1YUNfMldhckczZGprUFRLcFFoUXQ2NWEzdFl3ZUtOQlctRVJCaW9BMVNxVU11bHBYcmRWU2tuZWd6NHFo?oc=5",
-          "published": "2026-12-15",
+          "title": "Who Should I Start for Week 16? Fernando Mendoza, Makai Lemon, Malachi Fields, Eli Raridon, Germie Bernard, Kaelon Black, Josh Cameron, Omar Cooper Jr., Reggie Virgil - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOWYycHQ4aXlwaDcwdkpYdjBIbFJDcE1RSG9zSjNKUVEtZU5lQk9qYklVeTY3ZGNJMHVVRVA0LUl3MVRpUmZRemxZMzl5OWo1cTZHbkdla2hyWXpUQ2F2SkdrMGg3bDR5dUFtcEJIQTcxdG1qTGloSGJzc2t2NHJDMW44T0dyVzVOMWRMd2NIZjRjWVFUTmdjT3NNRHhFMFhmYVpFZ01FTUJXWDhiRkRFMWY5X2ZnZUpvODktZ2pvMks4V3RoZ3QyRU9aSTBBTS1xMzB3cTBXXzBtbUQxb3VyaHVXeGdoWElnSmJtdXZ0WHh6Q3gtYTRVYlJQWkdUMndDQ1NLbG5DSXVBZFNDWnBvTV9ab1NtcnY5R2Fv?oc=5",
+          "published": "2026-12-22",
           "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "13301",
+      "name": "Antonio Williams",
+      "team": "WAS",
+      "position": "WR",
+      "snap_share_pct": 66.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Teammate depth opportunity — provider-tag only",
+          "description": "WAS WR teammates listed ahead in Sleeper: Terry McLaurin (OUT). Verify official injury and role before assuming more work.",
+          "source_url": "https://www.nfl.com/injuries/"
+        },
+        {
+          "type": "Recent target volume",
+          "description": "6.7 targets per appearance in the source's recent sample; check trend and role.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        },
+        {
+          "type": "Recent reception volume",
+          "description": "5.7 receptions per appearance in the source's recent sample; check trend and role.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        },
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Questionable, Full Participation in Practice, Knee. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Antonio Williams Could see snaps pick up in Week 16 - Fantasy Footballers Podcast",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdDYtNFJHUVFLdVp6ejZLbkwwbGxmRmo0dmlmVGcxWW1wZnU4REl1dEFDeTJVWGVpUXF1bWdCNDkxd0ZiNzVvQzR1Q2pmaXUyQ1V0NGFCRVJYSFg0ZlhCR01EY2phZlB0alZMb1JHMm1zU3VqcGFDekQ2b3dsRm53ZmFFSHRwcFNWRldNOTNXUWZXc2ZGSXcyS2FUMkdzNldmUS1kMUs2aw?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Fantasy Footballers Podcast",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Game Status | Sam Cosmi, Antonio Williams questionable for Sunday vs. Falcons - Washington Commanders",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLS3FkLV8xS3p5dUYzNzQ3RkJvNmNrZXducFpGS1RkV09nMXdtXzRDSFFkMllpNUZkQkUyZnEyMXBpMURlX2FoNlRrRXYtbmpxMEcxTEgzVzRJdXFGa0d2a1cyaThobE94UGxuTDhkWlZabXprVWxxUjRB?oc=5",
+          "published": "2026-12-18",
+          "publisher": "Washington Commanders",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Commanders-Vikings Injury Report Points to a Bigger Role for Antonio Williams - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2U2UU04WVBwbkExcHNiWGlvZVMzckI5aGdwcFhORmRQN1BBUFRPWjN4RlBSTy1DZWg5SXlRS1FRVG5QYmxIUVl3TzM0X1habFF5YWtfY1NqSUFycGhRbzEwQ0RLRjlDRDIxQkNLRkVBYWFkUXNIcG56cnBReEdCTEVfakJoUmZPUTVKTEtyQnY?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Sports Illustrated",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Commanders' Antonio Williams: Could see snaps pick up in Week 16 - CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjJWM21LX0FaSlRnX2VESDk2ZkpadTFndFZrZzNIbDlJdmllUkh1eTVaNGptSjF5Q0hoVGczc0cwZ290ZU9XWjdrS09RV2twLXhMUGJOXzBUR3FvZ0hpQVAyZE1wNlVFT1ZYUU1USGpqUjZnMU9Hb09MdTdQMU5La1FnMWN1bXhROUZWT2d5czd3T3dub2lMSlduaHZRWnlkZzFod2lEY2ZZNnE1VVExdQ?oc=5",
+          "published": "2026-12-22",
+          "publisher": "CBS Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -153,7 +333,7 @@
       "team": "NYJ",
       "position": "WR",
       "snap_share_pct": 67.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -193,167 +373,12 @@
       ]
     },
     {
-      "id": "13285",
-      "name": "Malachi Fields",
-      "team": "NYG",
-      "position": "WR",
-      "snap_share_pct": 82.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 15, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        },
-        {
-          "type": "High recent participation",
-          "description": "Snap share 82.0%; targets, touches and route trends still need verification.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Malachi Fields fully takes part in practice - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUw5cWJpbzFxWERpZkZiVGlPZ3d1RmJHUWx2MjI5TjUtSUJsM2dBdmkxUlpEcnhmU0JuOEoyNkhhNC05VkxESWlCaHJwTVBtRVlqRVBOeWVJSjlBRkU2cy1TWDRiaVdmRjhabGFiNWY1YnZZYkZicGdWZlBzUm9fNTVmcTNDbXJVMHU4QQ?oc=5",
-          "published": "2026-12-17",
-          "publisher": "Yahoo Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Malachi Fields catches just one ball vs. Browns - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX1NaTFJHcUhsU0VlRVNCZktOQWpXclV1M2tFSFRDdnVjNGU5ZEdSQUkzNnNRa3Vodlhpa05hTFlBeWloMS0yWmFQRDNwaUIxd3N5QXdFT0t3TER6VWYwdlpmNm5XbjVRbGpRd0hpZTdlTmdlUXV4QndLeEUxOXJqUFlHamhBeU03SThzR0U0R3hOekxZYjVheU9KM1QyMmJZWHlYUG16eE1WdUZiUVZRTWlB?oc=5",
-          "published": "2026-12-21",
-          "publisher": "NBC Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Malachi Fields (quad) off injury report for Week 15 - FantasyPros",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUko3Yy1DbXk3YXlxNm1EcWVpaW54Qnk0cDBHSlo3SDJLUmFLSG5SeEdmLTRzci05U2dMZU9KeDZ4c3U4RWRza1MyeTB5amptcGlSYWpfSDZUUjdFcWRXb2tGUUFocDJlQk9ScUFUT0NqMWgxcjhDdlFabXJ3c3pIY2dtbEZLcmtEOUpKdTh3RVVRN2RrclN1a9IBngFBVV95cUxQd21pVXJob3lrVTU4T2tBeHZqc0Jsc1RZZEp1cWtaUl8yX3BRLVlxMDdsZmtjU0pXRmlpemg0a3pJUzNxNE5CSW9jZ2VWVHUydTBqWXZCMUhjZk1oQ0VQMEgtWlotTjV5aGllZGk3Sm9rLTRTWnNkaDZudTI0WkZ0a285YXFFalY2dzVCclZkTnlaSS0wWmxQVkdPM09rZw?oc=5",
-          "published": "2026-12-18",
-          "publisher": "FantasyPros",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Josh Cameron or Malachi Fields: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWs2eXRxNVlJZktUUDRsckNocHN5QUJ6Zi1tb2FFUW5RN0M0RE9KcnFFSE1DOWZxbUVldE9VRDgzWW1DUmh5TlZZY0dQcjFmbmd4Y21UamlraGpKTGpiLXVwelItVWFxZ0VSa09CTUxVWlBDZ3ZOSHZSbTdlTDJ1QUUyaFdyQzdrMTRoZWNUWk5ZUzJEYmJIdkxKTk1JdlJnMFphYTRieS05YkJkWXFWQ19BV1M?oc=5",
-          "published": "2026-12-20",
-          "publisher": "RotoBaller",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "13301",
-      "name": "Antonio Williams",
-      "team": "WAS",
-      "position": "WR",
-      "snap_share_pct": 66.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Teammate depth opportunity — provider-tag only",
-          "description": "WAS WR teammates listed ahead in Sleeper: Terry McLaurin (OUT). Verify official injury and role before assuming more work.",
-          "source_url": "https://www.nfl.com/injuries/"
-        },
-        {
-          "type": "Recent target volume",
-          "description": "6.7 targets per appearance in the source's recent sample; check trend and role.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        },
-        {
-          "type": "Recent reception volume",
-          "description": "5.7 receptions per appearance in the source's recent sample; check trend and role.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        },
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 15, Questionable, Full Participation in Practice, Knee. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Game Status | Sam Cosmi, Antonio Williams questionable for Sunday vs. Falcons - Washington Commanders",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLS3FkLV8xS3p5dUYzNzQ3RkJvNmNrZXducFpGS1RkV09nMXdtXzRDSFFkMllpNUZkQkUyZnEyMXBpMURlX2FoNlRrRXYtbmpxMEcxTEgzVzRJdXFGa0d2a1cyaThobE94UGxuTDhkWlZabXprVWxxUjRB?oc=5",
-          "published": "2026-12-18",
-          "publisher": "Washington Commanders",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Antonio Williams Seen at practice Friday - Fantasy Footballers Podcast",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcV9hNVl6SUdrd1FvYWlwaEVTQmFxREtYdGNNM1ljdTdvRnNRSDRmQkJuT3pUSUFUcmZlaGFvZW5kQTJBYTllN3FIVGdncWpHTVU0RjBmS25nZDNEMEt6dmFCcEZuY2JSZXlsYXBpeERsNERrLTZ5WkVlRWNhTWxRemVKYUdkSVg4aGlQSFVaWF9ZeXphM0haNQ?oc=5",
-          "published": "2026-12-18",
-          "publisher": "Fantasy Footballers Podcast",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Antonio Williams scores in return from injury - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQk5WLUpnSzBlZXBTWFJ6Q2kzUzJQQUtlZWxEQ1AwVVZQTFJ0RjNNZ2k0NmpBdExvT2NGaHFVbld3anZkakxrZXhud3QyOTBnQUxuQ3BrUmN3M3BkazJIQU9ZYnpTYmc5NTVGeGIybGhoRUdQal8xRmZ6S1lRN0dwOEZCYjE0dmZ4ajI0MDFZVVJ6ZDlMREo1YTB3ZEp5SThMMXJFV1FhZktSelBlZHY0Xw?oc=5",
-          "published": "2026-12-21",
-          "publisher": "NBC Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Antonio Williams injury update addresses Commanders WR’s Week 15 status vs. Falcons - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajFzbVFKN3o3SlUxcW96UWZJTmd3U3gza0pPMjlMNFFMd0pXX1NTbC1TOWUwei0wZlN1Y2U0YjVHcUJ4ZzJ5dmhjcUJSa3FJcWFfOEw5OHFNa2FWRlU0N1BpZ3U3Y0d1R19qb191N3JudFMydVJlbWNkN0pva2V0S2dNUzFGZEdJelVtdTZNZTA1ZXdTbkU0c0I1TXA1Zw?oc=5",
-          "published": "2026-12-20",
-          "publisher": "Yahoo Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "11435",
-      "name": "Emanuel Wilson",
-      "team": "SEA",
-      "position": "RB",
-      "snap_share_pct": 34.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 14, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Week 16 Fantasy Football Waiver Wire: Emanuel Wilson, Harrison Wallace III lead semifinal pickups - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdXN4dmpTNlRVeHRNemxWaVB6R3ZyVGlMTHZiMkY4Z0NmamtJblF1UE1raDNzSTlwOWZsZGxZZm9VbEc2N3cwMS1MMjJzR3N5MWwwNjBnS1d2aldRNWVSTUNGYXBKdWYwekJfMHF3bERETl9RX0lnZGs3VEJtRW5OSmZLWFhGdk5hWDhrZjZEaGNrNjR5SnNNbUtXLWlYWUZJZ0pKc1NRUWhZU3Mtc0g5WHF0c05SalFUd1BGRVVmODZ2MmtnNlpMbHdnNnJLNlNWN0pHSmEzVG5iRFhYU01rd18zRThYYUFLZmNCSmM3eHZvTWhlbDBuag?oc=5",
-          "published": "2026-12-22",
-          "publisher": "Yahoo Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Fantasy Football FAAB Report: Emanuel Wilson, Harrison Wallace III, and 8 More Week 16 Waiver Wire Adds - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDZwWk9sbkFRTEpCekRyRFlLTXNycWIxSW5vRTVkZldscldNZjJTZFM0QmRybWJGQjV1WGEwR0FoU0dVNjljdHAxUngzRXdKMWU4Tzd1VWttTWs2SkNsaVV6RlBDbC1IS3M0clhFRWFvRHFIYTlTU3U2bE12QVpybTNlMUJNRTdPMG55WDduWUVfYkZaaDQ0b21wcTEtR2RuS0RLZ00zNmh0bHU4dXcxWk4tanVHYjFRNHpkZ3RoRVJ3d1VxeTM3T2dJRGhaWFVJeEVGNS1wc21iS3Qy?oc=5",
-          "published": "2026-12-22",
-          "publisher": "Sports Illustrated",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Fantasy football Week 16 waiver wire targets: Emanuel Wilson and Samaje Perine could rescue playoff lineups - CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3VzSGQ3N0NHN011SHNSRm51X0FUbnJNV0QwS09VZFFIYTRGenk5RXh0bk1ESmh5b1ktdlZNN0g2dHJvOS03UkRoaEY1MzlEUG1yUDlOa29xakJZZFctdV96RDNUbzJmUWxkODlDeGFrQ3pyOWhQc29UeDV6NzQ2cWlEMDE5Nk9Hb1RmSE5xTTRGUUtkNHNxMklMb3VUX00?oc=5",
-          "published": "2026-12-22",
-          "publisher": "CBS Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Fantasy Football Waiver Wire Week 16: Emanuel Wilson is back, Harrison Wallace stays hot - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjdrekJ2N19YdkNZejVVMUpsTzJnbjdEcEhHZmVHa1VOTzNnR2hGMDE5dWM4Ul9iLXM1M3BIVzlZUDdna1ZSaVJBanpEb3RKZDJXaEVybkpfTXpwNEdqQmVWNExuWXRsLUlSWS1Wdjlkd21Sdlp1a1MxSTY1NlZPYm9DQWJtWWdZX3ZTRkVYdnpLYzdndXl2UjdPRVJpYmJyNEQ0TF9mZmtEWXVFbHRYRWFEeHhwQ1pDOUUyQXpOSFl4N0JTWHFoZ0dHZ2szN2M?oc=5",
-          "published": "2026-12-21",
-          "publisher": "NBC Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
       "id": "4177",
       "name": "Mack Hollins",
       "team": "NE",
       "position": "WR",
       "snap_share_pct": 83.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -390,10 +415,339 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Who Should I Start for Week 15? Rhamondre Stevenson, Rashee Rice, Josh Downs, Travis Kelce, Hunter Henry, Emmett Johnson, Romeo Doubs, Mack Hollins, DeMario Douglas - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTHdmSk9sZ1BJUDF3MVRYOThtUjZ5VHhUWHN1UGtHbkxYTUo3SzNaWjFKQ0tWQXBHa3lFRXV6d3YxRlBtVUsxRWYySmRqdWlpYlBwdjliTGtlZmdhTlJObGFUa2E2QUdzSEhGeW1pcjdEMlh0bGNpSzRnSmdpYjRjYVVPMWFmdTU1eUZDb2k0djJLT18xdjd2MEZZeW91UWpjNjFndWxNV2FjX3lCdjZOa29ZX1cydlQzWk1VaFI0Mm5LWEx5LXEzazliWkJiUXg3ZGJhdUpuTDlqZUhzQ2o0MmRjU0RIb3gtNk1yZjdfRXhsLUVlbTJyMUZiNXNqMHdsZkl2eEdpSjRwam5ncW5Cd2hfYXdQMzJncFkwVQ?oc=5",
+          "title": "Mack Hollins Notches five catches in Week 15 - Fantasy Footballers Podcast",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWIxY0ZRb1pOcFRaV25xRVdMRlFGVmQ4QzhnYVVndjdZV2ZKNXN5aFhRUkpXVXRpWThYZzhXQ3lNMk1LMERhRXo1SjBIQ0dkV25mbzJuUjVTS0FrZVpPcmhQekV4SURyLXlQS0pGT2YzdVNMOFJsT1otNEM1WVd2YzFjelNPTzRZaE5VQk5sQTFQUndDblBKMkdoZw?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Fantasy Footballers Podcast",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "11435",
+      "name": "Emanuel Wilson",
+      "team": "SEA",
+      "position": "RB",
+      "snap_share_pct": 34.7,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 14, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Fantasy football Week 16 waiver wire targets: Emanuel Wilson and Samaje Perine could rescue playoff lineups - CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3VzSGQ3N0NHN011SHNSRm51X0FUbnJNV0QwS09VZFFIYTRGenk5RXh0bk1ESmh5b1ktdlZNN0g2dHJvOS03UkRoaEY1MzlEUG1yUDlOa29xakJZZFctdV96RDNUbzJmUWxkODlDeGFrQ3pyOWhQc29UeDV6NzQ2cWlEMDE5Nk9Hb1RmSE5xTTRGUUtkNHNxMklMb3VUX00?oc=5",
+          "published": "2026-12-22",
+          "publisher": "CBS Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Emanuel Wilson Top RB Waiver Target in Fantasy Football - Central Oregon Daily",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQWJBS3h4ZjZmWXRDaks4YWRXdWk3LVlPRzgwVWY5MjNsWU5FMzMtQlFLcFZyNHlsVWpCZGJfTHpBbWw1LVlQSmpwMXBQNzBLZU1aaDRLdk9STzlsWlltamxIZ2NLM3lrUXRMUXlQV2t1d09CWUNyQ0tEOV9Nd3NBanNZQmFXOWtPcHZUT1dSdUNvdE1GdGhnREFvLXZzUnQ2YjJ5b3BfQmUtbDlJN29scThYUzZHZUMzbXpKeF9tVzVEZ21ld1FQX0UxR1ZwZmlreVNpcmlhX0ZrOHFfRFE?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Central Oregon Daily",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Week 16 Fantasy Football Waiver Wire: Emanuel Wilson, Harrison Wallace III lead semifinal pickups - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdXN4dmpTNlRVeHRNemxWaVB6R3ZyVGlMTHZiMkY4Z0NmamtJblF1UE1raDNzSTlwOWZsZGxZZm9VbEc2N3cwMS1MMjJzR3N5MWwwNjBnS1d2aldRNWVSTUNGYXBKdWYwekJfMHF3bERETl9RX0lnZGs3VEJtRW5OSmZLWFhGdk5hWDhrZjZEaGNrNjR5SnNNbUtXLWlYWUZJZ0pKc1NRUWhZU3Mtc0g5WHF0c05SalFUd1BGRVVmODZ2MmtnNlpMbHdnNnJLNlNWN0pHSmEzVG5iRFhYU01rd18zRThYYUFLZmNCSmM3eHZvTWhlbDBuag?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Fantasy Football Waiver Wire Week 16: Emanuel Wilson is back, Harrison Wallace stays hot - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjdrekJ2N19YdkNZejVVMUpsTzJnbjdEcEhHZmVHa1VOTzNnR2hGMDE5dWM4Ul9iLXM1M3BIVzlZUDdna1ZSaVJBanpEb3RKZDJXaEVybkpfTXpwNEdqQmVWNExuWXRsLUlSWS1Wdjlkd21Sdlp1a1MxSTY1NlZPYm9DQWJtWWdZX3ZTRkVYdnpLYzdndXl2UjdPRVJpYmJyNEQ0TF9mZmtEWXVFbHRYRWFEeHhwQ1pDOUUyQXpOSFl4N0JTWHFoZ0dHZ2szN2M?oc=5",
+          "published": "2026-12-21",
+          "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "13293",
+      "name": "Ja'Kobi Lane",
+      "team": "BAL",
+      "position": "WR",
+      "snap_share_pct": 61.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Recent target volume",
+          "description": "7.3 targets per appearance in the source's recent sample; check trend and role.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        },
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 6, Questionable, Full Participation in Practice, Wrist. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Ja’Kobi Lane posts 4/63 on seven targets - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHhHUXdqNEpia19YQnBpOXplZXRXbzgyb2c3MnJqSFp0YVNjaHAyNDF0WmUweEhFZ0F2LUpDclVSck0ybjNMQ0tkT1czMGZEbGhrZnFFbFNnYzlyOUdmZTNjVWliSGNSRENTVThDS0RWRzFsT2llVHBqcUxqUHR1VGtFTVJIM0t3b0NSWnMwUkdfNnRCNGtOczh3Y004ZlNoVF9ZRHRqUDg?oc=5",
+          "published": "2026-12-21",
+          "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Ja’Kobi Lane Jumps Rashod Bateman - Draft Sharks",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEdaZHlVeE5nNW9RdTZpQTAwc3JUNHpDOUdUNnl1c1pDRWxBb2lqemlVSWtlblo0eG91dk1mbU5wM2NkLXJNRl9pZngzYTdudXVDM1lKclBwRTZYcnU5b0NBYXlxVzVHNDF5TDJYaU1CLWhfMEVERGZGN3NzM2FaVjcydnFNcGdoUkk1ZlI0MG5aZw?oc=5",
+          "published": "2026-12-21",
+          "publisher": "Draft Sharks",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "8210",
+      "name": "Chig Okonkwo",
+      "team": "WAS",
+      "position": "TE",
+      "snap_share_pct": 67.7,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 13, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Chig Okonkwo: Risky Start vs. Vikings? - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPREEtTjFVMno2bjlIQVNzV1R4ck9QbXh1TWVIaFVaRS1MNV9jaUhGSktCRmsxVHhkV2ZpTGpVX3dGS2lnUkh3dWRTWS1OYUk3R3lIdFVmcU5DZEpvQ3FqWFV6SEtXZThvbTdiSmpkYThkUUdJcXNFTlNIRklhQWtHU3lrMDdqbmVqWmc?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Chig Okonkwo is Barely Involved in Week 15 - NFL News | Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZE91MEczS3QtemQtMXUxRDBKaWFMMGt1MFNtZXBXTzZhckhLQkVkS05JRWJ4X3hPVUdBb3lVVnpJQUlMWXJkSnhzSWFhYlA3ZkpocWxpMmIyMnlDQWoyY0pIOFJqVDVWRVNCcEJualU0d09UTGV5TWs2OVMxMVBGNXc0R0w0TlVnY3prYkNnanBadFU?oc=5",
           "published": "2026-12-21",
           "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Chig Okonkwo Fantasy Football News, Rankings, Projections | Washington Commanders - FantasyPros",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RnVkWWEzNU1FVjBscnd4SFdlZFBZejBDc0pKN3kzUEwzbVJ1NzJobmRGd01OSkNMWWk2dExpVFplNkc4RUZiYXViazZUTklyaHV3NnRJLVNxMmdONTV2YmxWTFJiWmhkSGIxWHoxdGlPZFg2QjZnOExZSFdtZw?oc=5",
+          "published": "2026-12-19",
+          "publisher": "FantasyPros",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "13305",
+      "name": "Mike Washington Jr.",
+      "team": "LV",
+      "position": "RB",
+      "snap_share_pct": 28.7,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Own Sleeper injury flag (unverified)",
+          "description": "Mike Washington Jr.: Questionable. Check official club report before making a claim.",
+          "source_url": "https://www.nfl.com/injuries/"
+        },
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 7, Questionable, Did Not Participate In Practice, Foot. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Mike Washington Jr. or Omar Cooper Jr.: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdEtuejVubFNmSm5tbVNNYlBlMzk2ODd3YzdzaXNuRXBuaExLY3dwZnFNQVZnU19XeXVERkNuMVdsM2lJMXNsSW5ENVhXS0ZQb2Nuc1JQVXl4Q2w1azFwMTZQSHZOakN6SGJRSHdOaHhuQW5EVmFYc0pEYjNtWlZHV21NZVE5Q0tRUVRnMWp5Mk9pU2tXSVNuU1FZM1p5Z2s3VkRqQ2g1T0NmMWp1YldYN3M1UmxmME5henc?oc=5",
+          "published": "2026-12-20",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "13424",
+      "name": "Seth McGowan",
+      "team": "IND",
+      "position": "RB",
+      "snap_share_pct": 21.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Seth McGowan Upgraded to full practice Thursday - Fantasy Footballers Podcast",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0k5a2h0U0Z6X3I0bllJS1p1MHBpTXJYUmYySmU2eTFvRWcwaHRUUnBSMEFvS3RzYXp6a0UtU1VmV1hMb2dNR1ctcEU4V0FhWmQtc1FqankzOGJZYi1pVUd4alVLX2VTalFSMlFVNlkxY2ZDbmU3QVpwVGJZODlxSGlSaHBnYzhfeEdlQUhPME12QnZHZWJKX0VRVUFFNUk?oc=5",
+          "published": "2026-12-17",
+          "publisher": "Fantasy Footballers Podcast",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Colts' rookie RB Seth McGowan returns from injury with a bang - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnN5Q0xPdlVIOHVsT1RXejh4M1kzUXBlVWdYQkdaSllZSEtKMk1nYmc5aGFiTXRPUTVnWDZwcmtNYWhCbVRkaE0xc2FzMXE1ZGtpcXR2TXJrSUgxVmRYdVJ0QTI3NTByTXdQLUF3MmNlYWxKVEx3MHhNdVhob1Qzem9CeElHdnk2?oc=5",
+          "published": "2026-12-20",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Seth McGowan Off the Injury Report, Will Return in Week 15 - NFL News | Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdC1HVEtGNDU0eE5Jd2xqY3piUnRwUkp2NHk5d1hkdnFfbWNfdG82QXVHV1N2RDU4NHZzbWtaMC1iYjJYUXYzTjBJMjVJWTMtSU1Db0hGcy1oVjBtLUt2LTh6Nm1meVQydkd6SHJ2aVZIMWJydk8yck9lWjREQ2NJVmdScVpnT0xi?oc=5",
+          "published": "2026-12-18",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Is Seth McGowan playing vs. Titans? Full injury update for Colts RB Week 15 - Horseshoe Heroes",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGw5Y2RfR2R0ZEFXWDFwX3oyeWhFaFQ4dHRta2pVTEJLY0N1eklMRlIzdjNFUXNPZFVrZks4VWluQ1hjdkNxbWJwRWxuOHhkdnNtZ3hma01JTzdfWFc1VWRZNWU2bk5LRlpmaFdXd0I5ZzJVRTV0ODVEXzNyRFp5RnJ0WFVTRUxXQmFDOGY3ZzFSS1hZNEE?oc=5",
+          "published": "2026-12-20",
+          "publisher": "Horseshoe Heroes",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "13294",
+      "name": "Makai Lemon",
+      "team": "PHI",
+      "position": "WR",
+      "snap_share_pct": 90.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Teammate depth opportunity — provider-tag only",
+          "description": "PHI WR teammates listed ahead in Sleeper: DeVonta Smith (QUESTIONABLE), Dontayvion Wicks (QUESTIONABLE). Verify official injury and role before assuming more work.",
+          "source_url": "https://www.nfl.com/injuries/"
+        },
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 14, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        },
+        {
+          "type": "High recent participation",
+          "description": "Snap share 90.0%; targets, touches and route trends still need verification.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Makai Lemon goes 4-64 on five targets in loss - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHUxMGtmWDRZR3JhSTFRUHZwdEoyUjNJSlMyNjNFNEZqdW1mV1A3U3E1V1piTnZzZnNzTnFjWldYNHBXTHJUQ3g5R1V4UXQ2WDYzX093TjFHdlV4aFY3Ry1xM0RoZGJEQ0xLWHdQS1pUUG5qMVpIMllnN1B6SWFXVV9sTloyS1d0QlVOeENiUXpqZnJBeWd2R2xhYndMUnRDbGsxRmg5OHl4SzItbi15Nw?oc=5",
+          "published": "2026-12-20",
+          "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Who Should I Start for Week 16? Fernando Mendoza, Makai Lemon, Malachi Fields, Eli Raridon, Germie Bernard, Kaelon Black, Josh Cameron, Omar Cooper Jr., Reggie Virgil - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOOWYycHQ4aXlwaDcwdkpYdjBIbFJDcE1RSG9zSjNKUVEtZU5lQk9qYklVeTY3ZGNJMHVVRVA0LUl3MVRpUmZRemxZMzl5OWo1cTZHbkdla2hyWXpUQ2F2SkdrMGg3bDR5dUFtcEJIQTcxdG1qTGloSGJzc2t2NHJDMW44T0dyVzVOMWRMd2NIZjRjWVFUTmdjT3NNRHhFMFhmYVpFZ01FTUJXWDhiRkRFMWY5X2ZnZUpvODktZ2pvMks4V3RoZ3QyRU9aSTBBTS1xMzB3cTBXXzBtbUQxb3VyaHVXeGdoWElnSmJtdXZ0WHh6Q3gtYTRVYlJQWkdUMndDQ1NLbG5DSXVBZFNDWnBvTV9ab1NtcnY5R2Fv?oc=5",
+          "published": "2026-12-22",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Making Lemon-Ade on the Fantasy Football Waiver Wire: Makai Lemon is a Must-Add - WHAS11",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPWEZ6TGNkQW5QQjltby1KcGRGd3p6ODZlYkV6ME1lQ21vbWpHZGZLZXMxNzBNaDhZRllJWHNKX2Y5SHE1SlZPTGFCN3lteG53UmxpRVA4bWNpSjRVYjJrNFlYQlBmRy1rTTg5cmlaM2xwZjhpVGVTSU9OX2EtYmQtZ2JvQ1J5SG9RVnlwVjJDQWpTZjVsNFVNSDdjUlphaVFqRnBPbG53bll4WUYwVU5CaXA1amlZR1NMdDRnUUNIWXRNbU5DRmZmenQ5QVNmRmVveERrMW5QWVR4c0ZmQXBnZzdRLWM5NHFLQzZFSGdRMFkyOERlMkVzTFNqd0FOTzAwcjQwNlZmdHhvSENJMzVnYmEwdl9wRjlEVFhsUEM3Vkwxb2wzbEE?oc=5",
+          "published": "2026-12-22",
+          "publisher": "WHAS11",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Making Lemon-Ade on the Fantasy Football Waiver Wire: Makai Lemon is a Must-Add - kiiitv.com",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQS1dqOW5vR3BMdEJ0eS1TclczVFNvOU5tcVhOMm9iZ2N2bHdUOFl6VzZhdFdLc1A0bFVXdWF6a2NWcENYXzc0Z1VDd21KVmZQbW1XZkJzY3ptczZpeHFHS0lxQTVqcW5sSnpScEl4eUtlNEx3NEJiaERpT3IyVHFRS2ExdS1iUkl0WENHNUt2cl9vUE42M2syYXhCMnhSVDZrSDBEVUdERUtIbVFKbnp6Wm43LTJDMUhFVXVfZk96VkUwd1lDTEVSZEJWQkY3Q0lEdnVNZjY2UklzX1NQRWQ4cS02bGMtR2Rud05oTng1RV95aUJwOXdqSmx1OXV6aTVXR20wRzhNaEZxQUM1MVEyeEE1NDhaWDJDS3NNWGEtLWQ2OEowZmc?oc=5",
+          "published": "2026-12-22",
+          "publisher": "kiiitv.com",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "9482",
+      "name": "Michael Mayer",
+      "team": "LV",
+      "position": "TE",
+      "snap_share_pct": 77.3,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 12, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        },
+        {
+          "type": "High recent participation",
+          "description": "Snap share 77.3%; targets, touches and route trends still need verification.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Michael Mayer overthrown in end zone in loss - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGc3UWtXVlMwRzlxcVpLY2pKQkkxamc3dmZ5SE5ZS2NSWmlhZWRzSncwQW9ILU1MZTNDSWNieU1tNE9hWjJ5UHNtYUxFeTVYX3Biel9zMm5UdXQxVG56UEtNWjVBVjZRdTlwd0MtQ2k3bG1kXzJCOGtZeGlZN01tWFlBYVZZX1l1UldoeFJha3RwQm1XY2Y5RGpqUjJSQUwwVUxOdFhGWGgyNTdpcFAw?oc=5",
+          "published": "2026-12-22",
+          "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Michael Mayer Fantasy Football News, Rankings, Projections | Las Vegas Raiders - FantasyPros",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Ha2pGalBBZUtTTi03WXNfTVJiSndFQ1ppZi1DQUQySzZyeUdOWm0xekc3Q0dUdFVBaTI3WDhSVzhhQW1nZEZ1bE9Za2JMMEhYMFQ4aUdhU1haVGVRX2ZfSHJIWVR5Xy1tRWlxUWxRNTBLWW5seENCeA?oc=5",
+          "published": "2026-12-19",
+          "publisher": "FantasyPros",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "2505",
+      "name": "Darren Waller",
+      "team": "CAR",
+      "position": "TE",
+      "snap_share_pct": 52.3,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Doubtful, Did Not Participate In Practice, Knee. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Is Darren Waller Playing Today? (Injury Update, Betting Impact for Bengals vs. Panthers in NFL Week 15) - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc1dyRUpwTHdtVXMxZ1N6Q2JUeWtCdko5bUpIdVkzQ2UyYlh4ckdqOFEwZXBjYWg2WnVYSTFSSWxUSHNaRjBKdjI2REozMDVMei1UTHdaLV9JZE9rMjl6UzQ0NEhnRGdGQl9saHFmbnhzZ3ZLWDY0blE5TTZrZ3hBWnh4d3JzRG14S2xLN3AwdFBzZUVOd1pWRGJENG9lei1OVldTOGV4Ry1HQ3JBSVVyUnZnMA?oc=5",
+          "published": "2026-12-20",
+          "publisher": "Sports Illustrated",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Darren Waller not on practice report Thursday - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVzVEMUdYY1VHUUtYa2lncGZ3UEhmQlg3SVBSbUhmMzZRRUlxbm9yQ2d2OEo0dnhocEFiSzlDYlRUUzFybXJRaFJPRFo4bk04alVFUThrQUdLZ2IySzdtQnBnX24yeUtmR2NTWEpnd1F3Y3NpekJCZXNJN0NRbjB2TDdxQzhPd25uUDJhX1pyVQ?oc=5",
+          "published": "2026-12-17",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Darren Waller (knee) not practicing on Wednesday - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN1gtZ2VtRl9MZHhxYnRGbmZvd2t3VzZWMENrQ3pTMENBNjZJU2VPdVRzNTlHb0xqSlkwR1hSbkcxcEtVNFJCQktLSEpRdER1aW5Fdnl2TUpfY3doZVFZU2hTQWJPUUZfMDl1VjF1bHdGZFZLWC1pYUxwelpmZUFqSHBpUU84SHdVbklVX3FaQXJkRG1UWW1xenFlcGJPSnQyQ3ljUWFGdENjNFcxcVVuMzdB?oc=5",
+          "published": "2026-12-16",
+          "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Updated Bengals Injury Report: Oren Burks, Darren Waller Out vs Panthers with Samaje Perine Active - Lyndy's Sports Annuals",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTDJPeHg4QkNrT3F2M3YxaW1pRjg4Y3JXSUFmNG9KWTV2WmRFWWN0YUxLc195aXFFdXNmM0VTVGdXSkYySXVnMHQwQTRmck0zRkdVNjJ3MFB0V2xKTHlnekRPUWVtQXU2OUVWTmRxdWhleFAxMlRVaEJQMy1pRHJiNDdoeDhhTUFOVmNnNGtqQ3QxUjA2bTdSci1FTW5zTmdMZlR2ekIzS3R0OHdOa3ltaDJZUXhTSmRBd0x1aTNaeW44Z0pwYWVVNkZzV2RYbEgyMEdpTWxLejJhTkE3d3J4TmFIcw?oc=5",
+          "published": "2026-12-20",
+          "publisher": "Lyndy's Sports Annuals",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -404,7 +758,7 @@
       "team": "HOU",
       "position": "WR",
       "snap_share_pct": 60.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Recent target volume",
@@ -440,120 +794,56 @@
       ]
     },
     {
-      "id": "7571",
-      "name": "Rashod Bateman",
-      "team": "BAL",
+      "id": "12509",
+      "name": "Tre' Harris",
+      "team": "LAC",
       "position": "WR",
-      "snap_share_pct": 73.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "snap_share_pct": 64.3,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
+          "type": "Own Sleeper injury flag (unverified)",
+          "description": "Tre' Harris: Out. Check official club report before making a claim.",
+          "source_url": "https://www.nfl.com/injuries/"
+        },
+        {
+          "type": "Teammate depth opportunity — provider-tag only",
+          "description": "LAC WR teammates listed ahead in Sleeper: Ladd McConkey (OUT), Brenen Thompson (QUESTIONABLE). Verify official injury and role before assuming more work.",
+          "source_url": "https://www.nfl.com/injuries/"
+        },
+        {
           "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 15, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "description": "nflverse injury observation: 15, Questionable, Did Not Participate In Practice, Back. This record is not official game-day status and may be stale.",
           "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
         }
       ],
       "news": [
         {
-          "title": "NFL places Ravens WR Rashod Bateman on Commissioner's Exempt List following indictment - NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHAyRGVDZ2ViNll6VXFTSl82WHRkYWhGcGJJN1htWTlNeG1jUGNva0JaWWh1aF9xMDVqX01GMmJoVkM5SmpHTU5qYk5QWUhnYzBHR3Q0YlFxaDBkNEJUa3BMckktUjBDNVpWdVk0V0lHQzhlYmVzVlAxb19TQTN5aXg5UEUtaG5Ud25IWXhDUkt3RGp3aG83R0NhOEVYSkxmUm45aUkxczlLUldaRTBHSkl4ZU0xVHgxb0tTSjh5em05RDg?oc=5",
+          "title": "Tre' Harris Injury: Not practicing Tuesday - RotoWire",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY29DNDJSMVg4ZmlCQlZhRUZ3a1MxeF9TUDFTeFpBOWhKaGtDV1laelJhemlHb195dFZxTWdJV0FpSHc2V0RtNUZOMlNaMHdia0V2SXBWczBieUpycjZIZ2c1bW15N0pfVDRjWmluRmJMRE02NWlaTkt6QTdDQ2pmWkJ6SEdJcGIydEVubmo5U1hRSExsUUE?oc=5",
           "published": "2026-12-22",
-          "publisher": "NFL.com",
+          "publisher": "RotoWire",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "NFL Places Ravens WR Rashod Bateman On Commissioner’s Exempt List - FOX Sports",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTDRSMW5SazJ0NThRb3hjTXJWaEx1RHlCemF6N29SRzBDSGFPVjhhbGs5aEpGTHR5dEwxNGw0VF93ekxKV3hDYzVaTmhaeF92NHI0LWNJcGtpQkNLaGZLZ1hjdDQtWFZMa2hVTkdzb2RxZjE2ZkJxRlFOX3l0UzZucVUydjVubTNaYnlqRXNYMktQT1ZBRnRhd0xOUjFEOS1kVUZaSDFjSTlLWXI0RzllekFvVUxoWGY4TjUtRXcySmxqYndrN1ctWi1FNDV2b1JiclpV0gHTAUFVX3lxTE5LbUNFNGtSZHUwYWd3cmROZ0hvQ1BRX3FLSHZEQnlXSC1PdXNYSzE3OGRjVlFWWmxqNFo2VGYwTXdSQXVxbjRNYm1GYjgyNXlNWTJieWdyQnBQXzJ1RE9udWxkdTNtRWViOGt6aWdKQWd0eVVPTWtUS3VLSHJaVERwYmJ2QWJ4b2g4UFdjOUNzWkpMNVpGZHRiNjlLX1BjUkg3Ym9hQktwdEl4SUVhN1lYUDVqYU5RMENoXzlNbWlFVzZTUWNQR3VxYm1SbWRoRzY5YVU?oc=5",
-          "published": "2026-12-22",
-          "publisher": "FOX Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Ravens' Rashod Bateman indicted in domestic violence case, placed on NFL exempt list - WMAR 2 News Baltimore",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOXJubHhpejBLb0FJYUpBNlZLTzJnQzF4czNDTEVrNFQtS002YUtRZ1J6MEVDWnlOUE1oZlFDZ3dueHdWaW55dlF5MldieEZ2UXNZWF9XTzVkYWd1eERtSFlKdGZjVjdtRW9kdExhVnRrS3FMSmVQY25vUGVqczdud0p5UllvYnJGVkN2RHNlemhiV3NKZmtVX05DczJTZzRMWnMyazlZTElOYXY4V2JPTzUxbGRYUQ?oc=5",
-          "published": "2026-12-22",
-          "publisher": "WMAR 2 News Baltimore",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Rashod Bateman Placed on Commissioner Exempt List - Baltimore Ravens",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdnRRQnEtUmZDSnN5a05Vd2lyNnJ2WVFRd3ROUG5td3JmZHBTVEhzR0ZjWEFRdW1EN2ZaNk5taWYwcFVDVGM5cTZCQ0JVVTg4cTlpeUVwcWNwd1c3THFqUDR3dmpLdEZybmllV2VFWXJSVHFqMUE4ZGJVNWZiWW51dWtwUl93aG9k?oc=5",
-          "published": "2026-12-22",
-          "publisher": "Baltimore Ravens",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "13424",
-      "name": "Seth McGowan",
-      "team": "IND",
-      "position": "RB",
-      "snap_share_pct": 21.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 15, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Seth McGowan Upgraded to full practice Thursday - Fantasy Footballers Podcast",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0k5a2h0U0Z6X3I0bllJS1p1MHBpTXJYUmYySmU2eTFvRWcwaHRUUnBSMEFvS3RzYXp6a0UtU1VmV1hMb2dNR1ctcEU4V0FhWmQtc1FqankzOGJZYi1pVUd4alVLX2VTalFSMlFVNlkxY2ZDbmU3QVpwVGJZODlxSGlSaHBnYzhfeEdlQUhPME12QnZHZWJKX0VRVUFFNUk?oc=5",
+          "title": "Fowler: Tre’ Harris (back) expects to play tonight - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUZaM0pLTXFvWFhJVGVwQWZteDRYZGpWV2VsNGRGc2p6MTN1ZW9UU3NqNTFEcHFNdjRRWGNPejNad0gyODdNM1Q3QjR4WWY2aXFEQjE2WC0zQWtWakhuTGxDYjNva3RWV3RETG5ONGE1MXMyZ3lfYy1FaTVqS0lPNWY0aVJRanhiZ09SNy1STmJBV2ZRWEFLSWc4MmlQYVQ4dVp4NDNLWWFpeC14cHlBLUNn?oc=5",
           "published": "2026-12-17",
-          "publisher": "Fantasy Footballers Podcast",
+          "publisher": "NBC Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Is Seth McGowan playing vs. Titans? Full injury update for Colts RB Week 15 - Horseshoe Heroes",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGw5Y2RfR2R0ZEFXWDFwX3oyeWhFaFQ4dHRta2pVTEJLY0N1eklMRlIzdjNFUXNPZFVrZks4VWluQ1hjdkNxbWJwRWxuOHhkdnNtZ3hma01JTzdfWFc1VWRZNWU2bk5LRlpmaFdXd0I5ZzJVRTV0ODVEXzNyRFp5RnJ0WFVTRUxXQmFDOGY3ZzFSS1hZNEE?oc=5",
-          "published": "2026-12-20",
-          "publisher": "Horseshoe Heroes",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Colts' rookie RB Seth McGowan returns from injury with a bang - IndyStar",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM0ZqWTBKZFJ0UmIxek9wR3llRUxWNTZWU2hWS01mdUlpVmxYR0pUVmF3cWF0cGk4RGNLX0ZvcXhsWjJZUG11cjVzVUxIX0wzUkh1eERFT0JjN01tNTNwLWRlLXZLQkVzRnkyV1gyTi12U0JudE56WjlZSzdQeG1LZVNVMThQaU1ob01WX2tfbzhPZXVDTWxBZG9MQTJOM3lWYnVFMjhQWWRIaFhjVzY5OWt3Y3dHenhCTWU4cWhUaFhLbGZxOFVZd0l4bG9YTnRqZFpnOUJWeVFRWGFIRnlKaEhKTkVUOF95UVE?oc=5",
-          "published": "2026-12-20",
-          "publisher": "IndyStar",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Colts RB Seth McGowan upgraded to full participant in practice - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTl8xWFUyNGREcFRzX2g3eXhIdGdnS2UwRmZ4VHhNdHkyVE5heXNobU43YjNFNU1ERzBZcENIQU1vbzh1TEZIek43bWw2RV9fSDR1UUpmVlNFbTRldHN1TWxLaHlReFlCOUVxdy1KbGdpSHJGVnVMMmk5dG5rMUZGbVBacTdBZmY5bHI0?oc=5",
-          "published": "2026-12-17",
+          "title": "What Happened to Tre Harris? Why Chargers WR Is Not Playing vs 49ers - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU0NZSlBsSGRVYVRvVVl3enVDbm5VMGlJV2w2SGJ2elNhZFlpMkxxdXhaUnRvYjRGM1ByTU00VUZSRExFT1NncTgtVW1mREp0dFZOdEVmX21haUNNenk2REp3RkNabHBvSW5mWkJwekdyNng4eEQ3bXJDS2dlQTNFVk54Xzg4S3MtLU1BSmZB?oc=5",
+          "published": "2026-12-18",
           "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "9482",
-      "name": "Michael Mayer",
-      "team": "LV",
-      "position": "TE",
-      "snap_share_pct": 77.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 12, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
         },
         {
-          "type": "High recent participation",
-          "description": "Snap share 77.3%; targets, touches and route trends still need verification.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Michael Mayer overthrown in end zone in loss - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGc3UWtXVlMwRzlxcVpLY2pKQkkxamc3dmZ5SE5ZS2NSWmlhZWRzSncwQW9ILU1MZTNDSWNieU1tNE9hWjJ5UHNtYUxFeTVYX3Biel9zMm5UdXQxVG56UEtNWjVBVjZRdTlwd0MtQ2k3bG1kXzJCOGtZeGlZN01tWFlBYVZZX1l1UldoeFJha3RwQm1XY2Y5RGpqUjJSQUwwVUxOdFhGWGgyNTdpcFAw?oc=5",
-          "published": "2026-12-22",
-          "publisher": "NBC Sports",
+          "title": "Tre' Harris Limited in Tuesday's practice - Fantasy Footballers Podcast",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3pGSGJBOFFPVkQyTy1haERiNFhwSTQ4THprNl9JamZJMm5XNjZ1UndTMDZtNW1jWEtpV2p5Z0twbXMwWUdwRWZZdTVkUFEydXRKWFNIU0tqZ1BVVzBLanFnVVdTN2tqVGpWbFdvbVRrMEZuOXNPZUdKcmVNQlhvSU1Fa3VmYnJQRGY0Ymd3SDZjNzZD?oc=5",
+          "published": "2026-12-16",
+          "publisher": "Fantasy Footballers Podcast",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -564,7 +854,7 @@
       "team": "MIA",
       "position": "WR",
       "snap_share_pct": 80.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -588,8 +878,15 @@
         {
           "title": "Chris Bell sees four targets in Week 15 loss - NBC Sports",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNekExeFZWODFGM2ZaVGdsR0RCZkpWZ09Oa1VzcXdIZ2dVaGVLbk9lX3FaYmNKVi1reHBCcWlHLVhvWDFiaDUyN0paRGhDUDFhYldaelBVZjNabW05R285VUlJR3JFZ2FyQnlqQ3FYMUwzdXhhM21fbmJBRUVWQ3E0aksyMGZQMVhaanJDM01fby1Qc1JKMTFsV19rN1I5ZUswWHJodFozc1gwSG5zcGhr?oc=5",
-          "published": "2026-12-20",
+          "published": "2026-12-21",
           "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Chris Bell sees four targets in Week 15 - FantasyPros",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOG5aYkJoc0ZzY0w1RnhGc1g3elN4TVhsbXBaeG9FX1Ntb2pZb0pBUmVpa216eFlteVRBbXlfTlZvRFRSMTZBR05mV2NDLTBjYnA1OUhIM3V0MjM5enlaTjdZcWlRcTF6RUx3ckJnanpuRmhzcktSWlI5djU4aDVtRjluMjluVFZsdEREWtIBkgFBVV95cUxPRkRSOTY1QnVJWXVDdnI3Vlo0b1FEQmxRM0NUbW1aMjFpcUl6LW1YTVh6YVRTYXFBeVVRYk1UVzJwVVdZdjJhZUxOWTlERy02NDBSN0ExTm0xM1oxVUtyaVNqQ2lYRXR6MUhEREZBV1N4ZkYycjR1UjREaWxCakdJcGpzaGFxSEM1SHotQVBTUzlkUQ?oc=5",
+          "published": "2026-12-20",
+          "publisher": "FantasyPros",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
@@ -597,100 +894,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDJWT1JlSWV5cjdiUlFtNklsODJfQWNzR3hPZ3JTZ3EwNjJmdzZ6YUdUd1NRVDV1X1NEWDZrUGI2QkZ0a2xub050ekdCamxGeDZGbzJGbXBzOEdad2VmbG1vTlRPMXp5ejlhWUdNZHBjSjhXZWdMRmMyRjFxa0xiOTA0WjZxR2pFR1daemNkVmp1dHhMbmdmTUszMWtCVnU1aFFQMUZMQ1RfUTg?oc=5",
           "published": "2026-12-18",
           "publisher": "CBS Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Week 15 Fantasy Football Wide Receiver Streamers: Chris Bell And Harrison Wallace Could Take Over As WR1s - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLTdHakFVZHZ6Q202S1VBcmFiYlc5Yl9UUzlhR0I3TmEtYjlBbXVkb0lCS0ZaRWtjWDMyQ25sanNLR0Z3aXJjRjdHNDItT01mV19ORkctb1FJMHVBaVg5U3FXZy1QRWtLNWZsdmZKVlNQTThoMjQtRjdMVGpiQWNGZW82LU1ocmswa2NQTV9mQzVtVURtcUhlUEFXdG5WQ2dlRWhtUDRadzhCWndaRGdIQUppcjdPWlpaZThnVE5HZXZzVDAtd1RBZkhNQ2RMX1djdlM5dXB4RQ?oc=5",
-          "published": "2026-12-16",
-          "publisher": "Sports Illustrated",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "3634",
-      "name": "Kalif Raymond",
-      "team": "CHI",
-      "position": "WR",
-      "snap_share_pct": 51.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [],
-      "news": [
-        {
-          "title": "Fantasy Football Week 15 Deep-Sleepers: Jawhar Jordan, Kalif Raymond, and 4 Others - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUm9EMlhYNnUzQlZ5TElSOVdkcXZyeXZhT09pME1MSG9OMFhQbUNxUUlnRWdMZUhUeGl6Y2pzTHU1RDNDb3Ytd2J2ZDhEVHhSdEtBTGVuVHB5LVM3OWl6YUVnRFJ2ZjFYY2IwSEVHYU4yYjZaQXNHSnZLYzdpZXVsR0trU3M5NlZLeFhCdVhtNTcxUGRGaEphY1MzRXdNbjR4LXZYZ3JxSXkzNF8xVk5J?oc=5",
-          "published": "2026-12-19",
-          "publisher": "Sports Illustrated",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Who Should I Start for Week 15? Rome Odunze, Kalif Raymond, Kyle Monangai, D'Andre Swift, DJ Moore, Khalil Shakir, Luther Burden III, Keon Coleman, James Cook III - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2NOQUFlRFdTclpRQ2NlOFItSzRuLUtvNW1ON0ZjNHR3bEwyTzNiTDFJVUk5aTlXbWRZTk43Z2tDQmg2aXVRZGVpZk5NN0RLZ1J1YnA3TlBTdENmSDdXcDc2NjlPbzVKbDJRRFd0Q0QyM1k4WDNIZGkzdXNudHdqa2xtMTJ3eXpwekFudnJRV0o2Z3pYQzBIMG5LOUtHcTAzYjdxZHdzTS1RcDBGblRsRFVMamRBOEhHQkV2cEc3WkRWYjFPN29UQ2VZZEViamJDXy1zU18xY0ZtRXFfR1dXT21Nc2VKVFdvZzdtUUVsaGVrWUdtQkhpdjc3M3BidkN3bkFXYkFyNlJ4QlZwbmdMN0FzYnNNNWNM?oc=5",
-          "published": "2026-12-19",
-          "publisher": "RotoBaller",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Kalif Raymond or KC Concepcion Jr.: Who Should I Start in Week 15? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWC0wa0p5UmZmWGtyc2ZKNTJ4WnEyVmpoUnF5d2d5TnNheUZfOV9uRG9td0pfejQ3aU5sT3JaREpPakg3Yk1UbC1lUUd3ekdKbEEtZFY4ZWFVV1I5QU1pR1JKcldIejJQcUJCd1FzMkQ4UnN1TXg1RkNhZ0ltTFQyMkZkMkdHcWx5NWdJWWIyckx5S1ZXNXlqLXVVazg4U05VXzF6MGZtT3N6SlZDTVpGczY1VEE?oc=5",
-          "published": "2026-12-17",
-          "publisher": "RotoBaller",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "13294",
-      "name": "Makai Lemon",
-      "team": "PHI",
-      "position": "WR",
-      "snap_share_pct": 90.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Teammate depth opportunity — provider-tag only",
-          "description": "PHI WR teammates listed ahead in Sleeper: DeVonta Smith (QUESTIONABLE), Dontayvion Wicks (QUESTIONABLE). Verify official injury and role before assuming more work.",
-          "source_url": "https://www.nfl.com/injuries/"
-        },
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 14, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
-        },
-        {
-          "type": "High recent participation",
-          "description": "Snap share 90.0%; targets, touches and route trends still need verification.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Making Lemon-Ade on the Fantasy Football Waiver Wire: Makai Lemon is a Must-Add - WCNC",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNN3ZtT01zWTlKQkhkRTJKTVluZjFQa294TlNoZzliUmIxUlhGLVdfd2VLWmJHQzhfa014bFp2Z3Y4N20yd1RRY1hZS3psU3lHR3ZoS0VoanRHeFJaZ2JHS1h0NzRyM0o2QlNSZm9LWVZ0SmVjUGtORVExSDdqdk1YYWFuc1Y1aDZoSGYyZXBUVUNSNF9OMUtid1ZDT2dhNmUtTjNqRHp4S0VPVF9JZnJpYmRJRGUweU93M1FpNzhENjJPejh4OWp4a0o3ejMyV1g5M1N4LXhfZXZXT1NtMUZscW9tZjh5TjdXY3NzR2V6TnBuSWltWl9KZnFxQ0JNNmQzUWhsRTc0TXZTRzloUEhBcy1wVXpnZlpHdWJWS3ZyWGE0Q1k?oc=5",
-          "published": "2026-12-22",
-          "publisher": "WCNC",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Makai Lemon goes 4-64 on five targets in loss - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaHUxMGtmWDRZR3JhSTFRUHZwdEoyUjNJSlMyNjNFNEZqdW1mV1A3U3E1V1piTnZzZnNzTnFjWldYNHBXTHJUQ3g5R1V4UXQ2WDYzX093TjFHdlV4aFY3Ry1xM0RoZGJEQ0xLWHdQS1pUUG5qMVpIMllnN1B6SWFXVV9sTloyS1d0QlVOeENiUXpqZnJBeWd2R2xhYndMUnRDbGsxRmg5OHl4SzItbi15Nw?oc=5",
-          "published": "2026-12-20",
-          "publisher": "NBC Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Making Lemon-Ade on the Fantasy Football Waiver Wire: Makai Lemon is a Must-Add - kiiitv.com",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQS1dqOW5vR3BMdEJ0eS1TclczVFNvOU5tcVhOMm9iZ2N2bHdUOFl6VzZhdFdLc1A0bFVXdWF6a2NWcENYXzc0Z1VDd21KVmZQbW1XZkJzY3ptczZpeHFHS0lxQTVqcW5sSnpScEl4eUtlNEx3NEJiaERpT3IyVHFRS2ExdS1iUkl0WENHNUt2cl9vUE42M2syYXhCMnhSVDZrSDBEVUdERUtIbVFKbnp6Wm43LTJDMUhFVXVfZk96VkUwd1lDTEVSZEJWQkY3Q0lEdnVNZjY2UklzX1NQRWQ4cS02bGMtR2Rud05oTng1RV95aUJwOXdqSmx1OXV6aTVXR20wRzhNaEZxQUM1MVEyeEE1NDhaWDJDS3NNWGEtLWQ2OEowZmc?oc=5",
-          "published": "2026-12-22",
-          "publisher": "kiiitv.com",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Making Lemon-Ade on the Fantasy Football Waiver Wire: Makai Lemon is a Must-Add - KREM",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNUWJwNDlQWjdEeHdoWkR6YW9LTlZmTF8tZENmdFBDYXZtRXVOaWl5RjV6VmZNMXJVc3I5NWxFaC1YT1ZrTnRDOXdXMU9vQVNDOVBxX0RoOE8yYXlNMTc3d2pkZVctRDlwcVRqOVhwWkxMSGN1b1VINmtJSXQ2czVWY24ySVpCaVpfV0JmbmRMOUFOT3JOQlN3OURTcml1U05qTGVKLUNQR1E1QWMxNWdpcVlJa3FzT2JubGpMRUl0bEU4b0g5Um4zUkg1T2szTkpTZG9kb2xQUlNUUXRrQWNMNzV2Z0R2UDVYZHhnaVFLUUNzVklSSlRjUWlOWmpqcVBoMXhaV1FUZUhkZ1dFZ0xubkZtRHR3RkNpWEZKZV8zdDBuaFU?oc=5",
-          "published": "2026-12-22",
-          "publisher": "KREM",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -701,7 +904,7 @@
       "team": "LAC",
       "position": "TE",
       "snap_share_pct": 51.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -730,17 +933,17 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "David Njoku Injury: Limited again Tuesday - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUU9vZzNLWl9fRzVkaDV6d1dscDM5U191OU82ajE5T1RoWHZsdlljMUFWSlpTU21hVC1oVjF3REEycUpqSTctLTFfc2hLd2VGTVEwUU04UXhSbk8zM1luVHAwTWRkcnRwakQ3cWJySFYtVUZJQy1kbzFNVzlES1dvTGJvYjBOdF9KN2liOGRzVEJYY0RLd3c?oc=5",
-          "published": "2026-12-16",
-          "publisher": "RotoWire",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
           "title": "David Njoku Fantasy Football News, Rankings, Projections | Los Angeles Chargers - FantasyPros",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uRFp1eTdJa0Q1N1dSY0JKLTN2YXkyWngtYk5SRkdMdHNObUgwR1pVWjVicGFZR2RwQmQ2OGRwaEh0N1RuNXFTVXVzUmtMY1VuMDhUN01GMkRndHJZXzhOTUhNZzg4RHd2aFhmdzRTSGlYVlZuVUE?oc=5",
           "published": "2026-12-16",
           "publisher": "FantasyPros",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Tre’ Harris, David Njoku still limited Tuesday - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT19kSGlGQmRjTXh1UzNpQlNocFpCbGxHaE9LOWQzaGw5bHZsX25SbTE4aWQzVDdLcmJDeHpIRXNvX0l5dWE5YXMzbUZqc3FfWFRHbUh0b1p0MGxKc3Qwa1liWTJnUHBFRER0TDdoSnUwdnlpUG9fQk5hQ1Z6NC1YaDVUMmRmdWppUVZfb1NrNTR4QlVhczFVcjJLUV9sel9YckgwMEljRElmOTE5TjYw?oc=5",
+          "published": "2026-12-16",
+          "publisher": "NBC Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -751,7 +954,7 @@
       "team": "HOU",
       "position": "WR",
       "snap_share_pct": 43.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -771,6 +974,13 @@
       ],
       "news": [
         {
+          "title": "Tank Dell: Must-Add Waiver Wire Pickup for Week 16 Fantasy Football? - NFL News - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTVFwb0RZb1R1YUdmUmNvR2RHLU02dmo3bnZZUzJTMDFRMzljdm5mX0Rkb0ZIbzFoVUtKelZLcEVuTElSd2l1YXVmX1lfTVE4X0g1NFNaRVZGdW9jWDRab1JIdTQtdm55TlJ3NE1OeDVjc0tYZnlRWFkxbzB6cnJOSUZnQjZuVnVNWHh2OXNQbHNEVG12V19fUWZwa3dmdWc?oc=5",
+          "published": "2026-12-22",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
           "title": "Tank Dell Working through abdominal injury - Fantasy Footballers Podcast",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMkQzTjNqcW51VnRCczd1UHNrRjNUS0p3eXZoRjlfSlpYNEgtdFlobVdKRXNuN2RWWkVFQ2VhZXNKRVd1WGVlSnpRRnFxSjJsdjZ6ck5odWJUSE51T3FuVkQwWnYtZEtpakdydXdaXzY5MldYRjJzNTVWbTlsS045cDRpRm8taldQcThWdDJ1S0NEU19NaWU4M3F4RlpLbjA?oc=5",
           "published": "2026-12-22",
@@ -785,53 +995,85 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Tank Dell Injury: Working through abdominal injury - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUEZwOF9FbHZxQ2xZbGpIRHJqdjhPckpKVWE1TGVRM0FyYVJOUnlhXy0wWEJXdkRwSGdJZWE2aHE4X2JuYW1oOE1YYWdFdVotZHowbGJtTWhGdDVZN1k1NDhZdDd1WHNhN2E5SFBTWEFBLWtsYVUwSXd4aVlGOFhKTnRNbkYtOVFBdFFacFUxdTVUR0QwTzM3eXJQMzU3OUVIbVE?oc=5",
+          "title": "Tank Dell estimated as limited participant - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDV1M3NfQzkza0NZYW5IbTlJT3FMSk40SFBLQ1gzU2diRW5WWm1iV181eHZ2SVFyYWQwNFRwSFJQdjhiamp5QzdwRThkVlNQRlVOb2ZBbndXN1V0UG1La3M5ZGRNMm9RRDJlNzU5T2UxY0ZRU3g1aExURFVRUzZXeGEwVl9CU1lZbkRrUDNObkpESzlsekhZ?oc=5",
           "published": "2026-12-22",
-          "publisher": "RotoWire",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Texans' Tank Dell: Working through abdominal injury - CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcS1RRFhnalZGc3l0ODEyMWFRY0xQWld5Z3E4U2ZmZ1JoMlNLOGVEZVVVMTI5V2F2RlBYbGlPSVR6TFJPd0wtWVhLckQ4aWh3b1pNQ1EzRWJaQlB6Z1FiUGRUR3ZRemRsNE1nclpBbk9jeENEM1p3OFN5Z3d0b1dlaWVPem5sSzhFdnlpZFNhcWMwUGJiWnhfelJsT1B6VHc?oc=5",
-          "published": "2026-12-22",
-          "publisher": "CBS Sports",
+          "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
     },
     {
-      "id": "13305",
-      "name": "Mike Washington Jr.",
-      "team": "LV",
+      "id": "3634",
+      "name": "Kalif Raymond",
+      "team": "CHI",
+      "position": "WR",
+      "snap_share_pct": 51.7,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [],
+      "news": [
+        {
+          "title": "Fantasy Football Week 15 Deep-Sleepers: Jawhar Jordan, Kalif Raymond, and 4 Others - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUm9EMlhYNnUzQlZ5TElSOVdkcXZyeXZhT09pME1MSG9OMFhQbUNxUUlnRWdMZUhUeGl6Y2pzTHU1RDNDb3Ytd2J2ZDhEVHhSdEtBTGVuVHB5LVM3OWl6YUVnRFJ2ZjFYY2IwSEVHYU4yYjZaQXNHSnZLYzdpZXVsR0trU3M5NlZLeFhCdVhtNTcxUGRGaEphY1MzRXdNbjR4LXZYZ3JxSXkzNF8xVk5J?oc=5",
+          "published": "2026-12-19",
+          "publisher": "Sports Illustrated",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Kalif Raymond: Must-Add Waiver Wire Pickup for Week 15 Fantasy Football? - NFL News - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWhDM2hzVlVNUjRDTkRaQXRQTWNyaVlUNE14Uk1jTDJpWHVJdkY5Tk52aW9fbzFHa09lN0NIcll4LXdaZjhfZVdxWm1SQ3FZazZtZThad0lYbHZkdzVnNTBOX1JuWEtmY3ROQVVhaThSSUU3LXQ5akNUNzR4QndnUGRxbnZPRWo4YzBNRjFhRUxOWnc3ZkZScWI5ck1nNWt4ckZQYWhB?oc=5",
+          "published": "2026-12-15",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
+      "id": "8154",
+      "name": "Brian Robinson Jr.",
+      "team": "ATL",
       "position": "RB",
-      "snap_share_pct": 28.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "snap_share_pct": 22.3,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
-          "description": "Mike Washington Jr.: Questionable. Check official club report before making a claim.",
+          "description": "Brian Robinson Jr.: Out. Check official club report before making a claim.",
           "source_url": "https://www.nfl.com/injuries/"
         },
         {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 7, Questionable, Did Not Participate In Practice, Foot. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+          "type": "Teammate depth opportunity — provider-tag only",
+          "description": "ATL RB teammates listed ahead in Sleeper: Trey Sermon (IR). Verify official injury and role before assuming more work.",
+          "source_url": "https://www.nfl.com/injuries/"
         }
       ],
       "news": [
         {
-          "title": "Mike Washington Jr. or Omar Cooper Jr.: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdEtuejVubFNmSm5tbVNNYlBlMzk2ODd3YzdzaXNuRXBuaExLY3dwZnFNQVZnU19XeXVERkNuMVdsM2lJMXNsSW5ENVhXS0ZQb2Nuc1JQVXl4Q2w1azFwMTZQSHZOakN6SGJRSHdOaHhuQW5EVmFYc0pEYjNtWlZHV21NZVE5Q0tRUVRnMWp5Mk9pU2tXSVNuU1FZM1p5Z2s3VkRqQ2g1T0NmMWp1YldYN3M1UmxmME5henc?oc=5",
-          "published": "2026-12-20",
-          "publisher": "RotoBaller",
+          "title": "Fantasy Football Injury Update: Bijan Robinson’s Knee Injury Boosts Brian Robinson Jr.’s Week 16 Waiver Value - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX1puWTRtWWRsQUhZdTNfRVR0TXc5dkRTeE1kQzdPa19JakhNbnNib09JdFZlNHpaeVd6RWJ5bzhPT2RNUlh4c2Z6NkM5VUlSejVsSF92TW5rUGVfemFkNk5RZ1A2V0d5NVg5LU5WVW1ldXBhbVJWdnlMZFp1aUFQcFVBVmQxSy1Jc3l0TDh4UXYxaHdwd2YtcHhUc01TYi1vTUFvU0NkMHd6ZzEtTDJoT2I0aEJ0OVY4b2FtWXlyeWo1Q2FmZ0FsdHAxYmJuWTVxUmJHU2ZfUXNpd3FfNzVTanl3?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Sports Illustrated",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Mike Washington Jr. - Fantasy Football Fallers, Bust Candidates for Week 15 (2026)? - NFL News - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeExMYWlneFpMTXpTNmNRVUx0bXhRWFVGcGhpSHcxUS13Z3lYQ3ZfWXlyeEpWc2VzM29FRDh6YXZ6VHVmU25XYjJtb1NHaFdSREpnMUJJbzZoRXUzbnVtc1Z4dWdRX21yWkxKaXZONzliUlItWDl0S1plLVBpNWpJODlVV2t2cEQ2OS1RRVlLN1VjdmlqcGZMdnVZMkhLVkY0a1RUR3ZVRUFKTGFSbVE?oc=5",
-          "published": "2026-12-16",
-          "publisher": "RotoBaller",
+          "title": "Falcons injury report: Brian Robinson Jr., DeMarcco Hellams, LaCale London questionable ahead of Commanders matchup - Atlanta Falcons",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeDRWakFXS2dwYkM2Qk9YSlI1U1pPcXFocFpsYi1CWTJibWZCdnZaS09iREpEcm1VTzlSZnFMc0Z6bk9hR0l5clVUc3BxTGFtbXh5S3EyODF4dlcyYWhUeDI3V1hFTGZ0UDVweVI1ZXFvUlFKai12SHFScE0xYUFRZW1GRU10OE82cktjUXJvRWFGWmlKX3hoczA0ZU0tbmpCTFFKZzRSakFEOEhUZFQ0T1dQLWxnb0V0Zlp2ZHlB?oc=5",
+          "published": "2026-12-18",
+          "publisher": "Atlanta Falcons",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Brian Robinson Jr. Another limited practice - Fantasy Footballers Podcast",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSURyMDZHZVBNbnhMOWp0OW5PN0VUSk5oNlZOb1lpcmV2RVhZWGlidmtwWUZQTzBKMjBleEhmN2RLaWFLa29SWVEyOG00dldMa01vSFZYdWFoYTB2TlRIaEhzYzVKV2FUQmF3ZnNIMldsdnRGdlJPMi1iSGs1YTg3b2t4NTBVVFVBcGZvc0VkM0s3ckF0QW9aTw?oc=5",
+          "published": "2026-12-18",
+          "publisher": "Fantasy Footballers Podcast",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Should you add Brian Robinson Jr. if Bijan Robinson is out with a knee injury in fantasy football Week 16? - DraftKings Network",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbkpnWEFSd25hTjczOS1PVktPNzZRUHRuMUFWSkdLUnRORjNPSHJRMVV4YUxiWnhJdU1QYzRhckxhYmhib0d3WnNUcERVSUE0UFdTNm13YnhfWmwycEt6Mzc0Z1RzTC15VzI1UlBTel9udmJXR3JLN1lFeGtHSTVvUFc5ZVRxR3NZQy0zUmxMczVtSHk4Y01aMXQ4YkY3YUQ4SGhiek15RHZ0V25iaFpXQ01VbU1GNlJwR3BHTUZrQ0dBUmRlR1N4cUJma3I4MXl5a2t3S203QkFGdGZ2QkhxOFRocw?oc=5",
+          "published": "2026-12-22",
+          "publisher": "DraftKings Network",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -842,7 +1084,7 @@
       "team": "SEA",
       "position": "WR",
       "snap_share_pct": 58.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -882,86 +1124,12 @@
       ]
     },
     {
-      "id": "9479",
-      "name": "Darnell Washington",
-      "team": "PIT",
-      "position": "TE",
-      "snap_share_pct": 61.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 15, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Big Ben offers the Steelers a creative way to get Darnell Washington the football - Still Curtain",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDBmdkF4NW5xUDZuQ3F2N2FXbVFpN0hNbFE1VC04TzlZdTJmSTBTOWJ3c1E4N0VRV2IzQURXNXlfbjNTMnN0c0VVQ1ZkRm1uZXR6RjRnX1M5QkJJc3dDOXVpeWN0c2E2Y0ZtSGNEeEwyTDUxemg2amREZ2VTWTRycjRfZUtqRUp5UXQyVzN5eFF5Y1g5ZlpPdE9fZXFCM3FTWG1iWERrNWN3NG1uSXc?oc=5",
-          "published": "2026-12-16",
-          "publisher": "Still Curtain",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "8154",
-      "name": "Brian Robinson Jr.",
-      "team": "ATL",
-      "position": "RB",
-      "snap_share_pct": 22.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Own Sleeper injury flag (unverified)",
-          "description": "Brian Robinson Jr.: Out. Check official club report before making a claim.",
-          "source_url": "https://www.nfl.com/injuries/"
-        },
-        {
-          "type": "Teammate depth opportunity — provider-tag only",
-          "description": "ATL RB teammates listed ahead in Sleeper: Trey Sermon (IR). Verify official injury and role before assuming more work.",
-          "source_url": "https://www.nfl.com/injuries/"
-        }
-      ],
-      "news": [
-        {
-          "title": "Fantasy Football Injury Update: Bijan Robinson’s Knee Injury Boosts Brian Robinson Jr.’s Week 16 Waiver Value - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX1puWTRtWWRsQUhZdTNfRVR0TXc5dkRTeE1kQzdPa19JakhNbnNib09JdFZlNHpaeVd6RWJ5bzhPT2RNUlh4c2Z6NkM5VUlSejVsSF92TW5rUGVfemFkNk5RZ1A2V0d5NVg5LU5WVW1ldXBhbVJWdnlMZFp1aUFQcFVBVmQxSy1Jc3l0TDh4UXYxaHdwd2YtcHhUc01TYi1vTUFvU0NkMHd6ZzEtTDJoT2I0aEJ0OVY4b2FtWXlyeWo1Q2FmZ0FsdHAxYmJuWTVxUmJHU2ZfUXNpd3FfNzVTanl3?oc=5",
-          "published": "2026-12-22",
-          "publisher": "Sports Illustrated",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Falcons injury report: Brian Robinson Jr., DeMarcco Hellams, LaCale London questionable ahead of Commanders matchup - Atlanta Falcons",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeDRWakFXS2dwYkM2Qk9YSlI1U1pPcXFocFpsYi1CWTJibWZCdnZaS09iREpEcm1VTzlSZnFMc0Z6bk9hR0l5clVUc3BxTGFtbXh5S3EyODF4dlcyYWhUeDI3V1hFTGZ0UDVweVI1ZXFvUlFKai12SHFScE0xYUFRZW1GRU10OE82cktjUXJvRWFGWmlKX3hoczA0ZU0tbmpCTFFKZzRSakFEOEhUZFQ0T1dQLWxnb0V0Zlp2ZHlB?oc=5",
-          "published": "2026-12-18",
-          "publisher": "Atlanta Falcons",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Brian Robinson Jr. Another limited practice - Fantasy Footballers Podcast",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSURyMDZHZVBNbnhMOWp0OW5PN0VUSk5oNlZOb1lpcmV2RVhZWGlidmtwWUZQTzBKMjBleEhmN2RLaWFLa29SWVEyOG00dldMa01vSFZYdWFoYTB2TlRIaEhzYzVKV2FUQmF3ZnNIMldsdnRGdlJPMi1iSGs1YTg3b2t4NTBVVFVBcGZvc0VkM0s3ckF0QW9aTw?oc=5",
-          "published": "2026-12-18",
-          "publisher": "Fantasy Footballers Podcast",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Week 16 Waiver Wire: Brian Robinson Jr. could bulldoze fantasy semifinals opponents after Bijan injury - Lyndy's Sports Annuals",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIY25qNkhrSzhKNTM2LV90LXJnamdyZDRHMkFFMUxnc2haUy1aYVRnVXR3NDV5c0NBUUJKZEJIOWdHaDc3cVFRM1NUcVFZNEp1ODBCUUVyR0U1U1d6QVdwSFVCR0M1TV9aMUwxay00YVJDZGtyQjlnaWZDVm1PMWc?oc=5",
-          "published": "2026-12-22",
-          "publisher": "Lyndy's Sports Annuals",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
       "id": "13320",
       "name": "Zachariah Branch",
       "team": "ATL",
       "position": "WR",
       "snap_share_pct": 57.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -976,17 +1144,17 @@
       ],
       "news": [
         {
-          "title": "Falcons Reveal Zachariah Branch’s Plans for Rest of Season Following Injury - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2FKMEZFUWIyT2pWQU5TbjRDSU5qZTRWX2kzaWxVLXpLcElZQjFhM1EwU3RCaW1GcGJ2TGhpWmx3ZWMtMW82SmFHVDRvRGEtcnZxeFdHMFN0dFNMYVBZdjgyOTRaYzJjeU04OVNSUU5WWUo0ejNSZlRvSUNDdEVqak5zZlgzdGJUdnJZalIyU3Q2QmJh?oc=5",
-          "published": "2026-12-19",
-          "publisher": "Yahoo Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
           "title": "Dawgs in the NFL: Zachariah Branch’s first career touchdown snaps Atlanta Falcons losing streak - DawgNation",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNWU4VTU3VEFZYXVmeUN3cGNEQWozU1A1VmpteGZMS2JuUUR4VXhGd25EMDRfdVJ2bGZFN0U1QzVRSE12c1FkTVNlN05LMm5ISFVhMWRNb296c2tWVm92cnFhR0RsUjZJc3pDZlNRa3V1ZWFEbXdld2w0TDRibVRLdzBuVFNMTmYzQURFSXB3VUhOM1FRNFZtcDNlcHdfdkxTU2RXWGJRQU5XZEJzRGRTYUNFaGtLcjNza0YwVHRwdTZnWUw4ell0RExHdzRzelRCaGdEbV9NVVB2U05penNraFlGN3o?oc=5",
           "published": "2026-12-21",
           "publisher": "DawgNation",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Falcons Reveal Zachariah Branch’s Plans for Rest of Season Following Injury - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2FKMEZFUWIyT2pWQU5TbjRDSU5qZTRWX2kzaWxVLXpLcElZQjFhM1EwU3RCaW1GcGJ2TGhpWmx3ZWMtMW82SmFHVDRvRGEtcnZxeFdHMFN0dFNMYVBZdjgyOTRaYzJjeU04OVNSUU5WWUo0ejNSZlRvSUNDdEVqak5zZlgzdGJUdnJZalIyU3Q2QmJh?oc=5",
+          "published": "2026-12-19",
+          "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
@@ -1006,89 +1174,12 @@
       ]
     },
     {
-      "id": "8122",
-      "name": "Zonovan Knight",
-      "team": "ARI",
-      "position": "RB",
-      "snap_share_pct": 33.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [],
-      "news": []
-    },
-    {
-      "id": "13293",
-      "name": "Ja'Kobi Lane",
-      "team": "BAL",
-      "position": "WR",
-      "snap_share_pct": 61.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Recent target volume",
-          "description": "7.3 targets per appearance in the source's recent sample; check trend and role.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        },
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 6, Questionable, Full Participation in Practice, Wrist. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Ja’Kobi Lane posts 4/63 on seven targets - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHhHUXdqNEpia19YQnBpOXplZXRXbzgyb2c3MnJqSFp0YVNjaHAyNDF0WmUweEhFZ0F2LUpDclVSck0ybjNMQ0tkT1czMGZEbGhrZnFFbFNnYzlyOUdmZTNjVWliSGNSRENTVThDS0RWRzFsT2llVHBqcUxqUHR1VGtFTVJIM0t3b0NSWnMwUkdfNnRCNGtOczh3Y004ZlNoVF9ZRHRqUDg?oc=5",
-          "published": "2026-12-21",
-          "publisher": "NBC Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Ja’Kobi Lane Jumps Rashod Bateman - Draft Sharks",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEdaZHlVeE5nNW9RdTZpQTAwc3JUNHpDOUdUNnl1c1pDRWxBb2lqemlVSWtlblo0eG91dk1mbU5wM2NkLXJNRl9pZngzYTdudXVDM1lKclBwRTZYcnU5b0NBYXlxVzVHNDF5TDJYaU1CLWhfMEVERGZGN3NzM2FaVjcydnFNcGdoUkk1ZlI0MG5aZw?oc=5",
-          "published": "2026-12-21",
-          "publisher": "Draft Sharks",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Ravens' Ja'Kobi Lane: Team-high 63 rec yards in tie - CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQTNGdWVpTzhKNmdaOGMxS0FteTZPZ0c5QzlpMGlINkx2QmhvVGhEZTdzOEVZWk9raHdGNllHRDVEclF5LVVUMmFlY0dhUFR2eTFRbklGN1V5VVMzSHZDV0k2N1J1ODNJeWE4OExPb09HazRxZHExRXAzcmNVUVI1eFVpLVI2c0M1aFd0WGc1TlJlLVd6SFVNM0VLMVFVQQ?oc=5",
-          "published": "2026-12-18",
-          "publisher": "CBS Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
-      "id": "6819",
-      "name": "Michael Pittman Jr.",
-      "team": "PIT",
-      "position": "WR",
-      "snap_share_pct": 35.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Own Sleeper injury flag (unverified)",
-          "description": "Michael Pittman Jr.: IR. Check official club report before making a claim.",
-          "source_url": "https://www.nfl.com/injuries/"
-        }
-      ],
-      "news": [
-        {
-          "title": "Who Should I Start for Week 15? Romeo Doubs, Rhamondre Stevenson, Josh Cameron, Jahan Dotson, Michael Pittman Jr., Konata Mumpfield, Drake London, Austin Ekeler, Jerry Jeudy - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxONjR4aG1YQktTUHdvOFdxNE1rMURKUUwxZ2Y1UjExVTluQ0l0T1EzTHZ5T0dhMFhIaFVWRHhNcEJKS2JYNHM1R3lMQkVDR05UU0t5emtmcWRqQTNZRnA3Z1NQeTJ1MlhaRVo4QXFDemNKQ19lUGt0YlZXbmNIWUFUZEstTzZ2bm1zQ3RhWHc1ZFBDSUZjSnZlbnFDdkRCM2doSmZwUzRKXzJFWUxhRmVkaUN0dVJrZGJYWmtSV1lDYWJQMGhzdjRIWTZuVWUzMzE3TVVLWl9lUzFKQ0NxXzRBeTdobHBXMXp5R3BMTER6U1gwVXdMQmZHUWw3WDNRcmlORU1WbW5IRE5FZVFhUS1zMlRzQmJMcGNhamhWcGloOXA5Zm9M?oc=5",
-          "published": "2026-12-18",
-          "publisher": "RotoBaller",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
       "id": "9225",
       "name": "Tank Bigsby",
       "team": "PHI",
       "position": "RB",
       "snap_share_pct": 32.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -1124,12 +1215,36 @@
       ]
     },
     {
+      "id": "9479",
+      "name": "Darnell Washington",
+      "team": "PIT",
+      "position": "TE",
+      "snap_share_pct": 61.3,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        }
+      ],
+      "news": [
+        {
+          "title": "Big Ben offers the Steelers a creative way to get Darnell Washington the football - Still Curtain",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNDBmdkF4NW5xUDZuQ3F2N2FXbVFpN0hNbFE1VC04TzlZdTJmSTBTOWJ3c1E4N0VRV2IzQURXNXlfbjNTMnN0c0VVQ1ZkRm1uZXR6RjRnX1M5QkJJc3dDOXVpeWN0c2E2Y0ZtSGNEeEwyTDUxemg2amREZ2VTWTRycjRfZUtqRUp5UXQyVzN5eFF5Y1g5ZlpPdE9fZXFCM3FTWG1iWERrNWN3NG1uSXc?oc=5",
+          "published": "2026-12-16",
+          "publisher": "Still Curtain",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
+    },
+    {
       "id": "5857",
       "name": "Noah Fant",
       "team": "NO",
       "position": "TE",
       "snap_share_pct": 43.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1148,59 +1263,12 @@
       ]
     },
     {
-      "id": "9511",
-      "name": "Keaton Mitchell",
-      "team": "LAC",
-      "position": "RB",
-      "snap_share_pct": 20.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 13, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
-        }
-      ],
-      "news": []
-    },
-    {
-      "id": "13413",
-      "name": "Cyrus Allen",
-      "team": "KC",
-      "position": "WR",
-      "snap_share_pct": 42.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 7, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
-        }
-      ],
-      "news": [
-        {
-          "title": "Cyrus Allen held to one catch in loss Monday - FantasyPros",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObmxneEpGUmVaSGJlRU9ra1JOTkpOSUluTW1QMFRCYXljQlVqZmJPZ1lSR1Q3b2ZveXZ3OGhxeWhob01xLUl0T2xTaTlaQzdkNDFkN2RkM0F5TlFPX19ZOG0zcjN5aXJXV1lXUjR1QTltQzJ5V1ZyMFlmZnJaVTNQVzNoZ1oyMlZxZlQ4RFE5N2t2S2fSAZgBQVVfeXFMUENLaGtULVRCcVFQRjMtbjhZVmRQbWk0T0NyZG9JT2xPYmhuNllUMDZ6U0FXSWtrOE0zNHlkQk40VjV0TjNKUU5uQUJmdXhleGpzRHctSXdnLUhNUWd3UnJvUjlyQmJzMm5aMzNITU5VYmhvOVhQSzRJNlVmdTdRNWdJMzA1b1NqdmVlendMcFRydkk5dUtwbkU?oc=5",
-          "published": "2026-12-22",
-          "publisher": "FantasyPros",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Cyrus Allen - Fantasy Football Risers, Breakouts for Week 15 (2026) - NFL News - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkN0QUFhYzg3VV9JbTQ0ZlhPVjJLclhLcVR0WVZsUnNyU1NyR2xiZ3g3cHJPZGQ3dFMwQXFJNkRycUZ5TlVVSDVaS3ZXaFdHaFVTdVhjbjNQQ20xVS1PbjdOVXFFeEtJOEpyZW93YXdWREdYb1hrRWZWd1lMdlVmUDRQcGZldW9peUgyam5nOWNtdm9oYlhURVBNcEZkMVRl?oc=5",
-          "published": "2026-12-18",
-          "publisher": "RotoBaller",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        }
-      ]
-    },
-    {
       "id": "11630",
       "name": "Roman Wilson",
       "team": "PIT",
       "position": "WR",
       "snap_share_pct": 15.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -1221,12 +1289,112 @@
       "news": []
     },
     {
+      "id": "13413",
+      "name": "Cyrus Allen",
+      "team": "KC",
+      "position": "WR",
+      "snap_share_pct": 42.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 7, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
+        }
+      ],
+      "news": []
+    },
+    {
+      "id": "12529",
+      "name": "TreVeyon Henderson",
+      "team": "NE",
+      "position": "RB",
+      "snap_share_pct": 21.3,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Questionable, Full Participation in Practice, Illness. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": []
+    },
+    {
+      "id": "9511",
+      "name": "Keaton Mitchell",
+      "team": "LAC",
+      "position": "RB",
+      "snap_share_pct": 20.7,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 13, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": []
+    },
+    {
+      "id": "8122",
+      "name": "Zonovan Knight",
+      "team": "ARI",
+      "position": "RB",
+      "snap_share_pct": 33.3,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [],
+      "news": []
+    },
+    {
+      "id": "6819",
+      "name": "Michael Pittman Jr.",
+      "team": "PIT",
+      "position": "WR",
+      "snap_share_pct": 35.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Own Sleeper injury flag (unverified)",
+          "description": "Michael Pittman Jr.: IR. Check official club report before making a claim.",
+          "source_url": "https://www.nfl.com/injuries/"
+        }
+      ],
+      "news": []
+    },
+    {
+      "id": "11729",
+      "name": "Sione Vaki",
+      "team": "DET",
+      "position": "RB",
+      "snap_share_pct": 35.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 15, Out, Did Not Participate In Practice, Concussion. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": []
+    },
+    {
       "id": "13264",
       "name": "Dohnte Meyers",
       "team": "CIN",
       "position": "WR",
       "snap_share_pct": 29.3,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [],
+      "news": []
+    },
+    {
+      "id": "1339",
+      "name": "Zach Ertz",
+      "team": "PHI",
+      "position": "TE",
+      "snap_share_pct": 18.7,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [],
       "news": []
     },
@@ -1236,7 +1404,7 @@
       "team": "DAL",
       "position": "TE",
       "snap_share_pct": 78.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1252,39 +1420,13 @@
       "news": []
     },
     {
-      "id": "1339",
-      "name": "Zach Ertz",
-      "team": "PHI",
-      "position": "TE",
-      "snap_share_pct": 18.7,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [],
-      "news": []
-    },
-    {
       "id": "12542",
       "name": "Efton Chism III",
       "team": "NE",
       "position": "WR",
       "snap_share_pct": 26.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [],
-      "news": []
-    },
-    {
-      "id": "10235",
-      "name": "Roschon Johnson",
-      "team": "CHI",
-      "position": "RB",
-      "snap_share_pct": 1.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [
-        {
-          "type": "Published injury report observation — historical",
-          "description": "nflverse injury observation: 13, Full Participation in Practice. This record is not official game-day status and may be stale.",
-          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
-        }
-      ],
       "news": []
     },
     {
@@ -1293,7 +1435,7 @@
       "team": "TB",
       "position": "WR",
       "snap_share_pct": null,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Recent target volume",
@@ -1309,7 +1451,7 @@
       "team": "LAR",
       "position": "WR",
       "snap_share_pct": null,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -1320,13 +1462,35 @@
       "news": []
     },
     {
-      "id": "11579",
-      "name": "Audric Estime",
-      "team": "CLE",
+      "id": "10235",
+      "name": "Roschon Johnson",
+      "team": "CHI",
       "position": "RB",
-      "snap_share_pct": 30.0,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
-      "signals": [],
+      "snap_share_pct": 1.0,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Published injury report observation — historical",
+          "description": "nflverse injury observation: 13, Full Participation in Practice. This record is not official game-day status and may be stale.",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rush_2026.csv"
+        }
+      ],
+      "news": []
+    },
+    {
+      "id": "13418",
+      "name": "Robert Henry Jr.",
+      "team": "SEA",
+      "position": "RB",
+      "snap_share_pct": null,
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
+      "signals": [
+        {
+          "type": "Teammate depth opportunity — provider-tag only",
+          "description": "SEA RB teammates listed ahead in Sleeper: Robbie Ouzts (IR), Jacardia Wright (OUT), Jadarian Price (IR), Zach Charbonnet (OUT). Verify official injury and role before assuming more work.",
+          "source_url": "https://www.nfl.com/injuries/"
+        }
+      ],
       "news": []
     },
     {
@@ -1335,7 +1499,7 @@
       "team": "LAR",
       "position": "TE",
       "snap_share_pct": null,
-      "checked_at": "2026-12-22T19:11:50.884564+00:00",
+      "checked_at": "2026-12-23T00:22:51.959578+00:00",
       "signals": [],
       "news": []
     }
