@@ -1,32 +1,82 @@
 {
-  "generated_at_utc": "2026-12-23T15:42:24.668412+00:00",
-  "roster_snapshot_utc": "2026-12-23T15:42:17.605659+00:00",
-  "trade_qualified_for_negotiation_review": [],
+  "generated_at_utc": "2026-12-23T21:15:02.845949+00:00",
+  "roster_snapshot_utc": "2026-12-23T21:14:55.956702+00:00",
+  "trade_qualified_for_negotiation_review": [
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 134.445,
+      "dirty_birds_before": 132.365,
+      "dirty_birds_delta_ppg": 2.08,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR",
+          "projected_ppg": 7.34
+        },
+        {
+          "id": "MIN",
+          "name": "Minnesota Vikings",
+          "pos": "DEF",
+          "projected_ppg": 7.26
+        }
+      ],
+      "market_quote": {
+        "paid": 2751,
+        "paid_to_received_ratio": 0.814,
+        "received": 3379,
+        "relative_value_difference_pct": -18.6
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 3.509,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 101.31,
+      "opponent_before": 99.48,
+      "opponent_delta_ppg": 1.83,
+      "opponent_drop_to_fit": "Keenan Allen",
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 18.87,
+      "projected_ppg_sent": 14.61,
+      "receive": [
+        {
+          "id": "6804",
+          "name": "Jordan Love",
+          "pos": "QB",
+          "projected_ppg": 18.87
+        }
+      ],
+      "starter_benefit": {
+        "them": 1.83,
+        "us": 2.08
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    }
+  ],
   "trade_rejected": [
     {
       "give": [
+        "C.J. Stroud",
         "Jonah Coleman"
       ],
       "reasons": [
-        "Requires further outgoing roster action",
-        "Reserve player valuation unresolved"
+        "Opponent has insufficient demonstrated benefit"
       ],
       "receive": [
-        "Jared Goff",
-        "Davante Adams"
+        "Josh Allen"
       ]
     },
     {
       "give": [
-        "Jonah Coleman",
-        "Minnesota Vikings"
+        "Chase Brown"
       ],
       "reasons": [
-        "Too little projected starter benefit for roster disruption",
-        "Overpays in outgoing assets for a marginal gain"
+        "Too little projected starter benefit for roster disruption"
       ],
       "receive": [
-        "Josh Allen"
+        "Brock Purdy"
       ]
     },
     {
@@ -35,19 +85,6 @@
       ],
       "reasons": [
         "Opponent has insufficient demonstrated benefit",
-        "Requires further outgoing roster action"
-      ],
-      "receive": [
-        "Joe Burrow",
-        "Rhamondre Stevenson"
-      ]
-    },
-    {
-      "give": [
-        "Christian McCaffrey"
-      ],
-      "reasons": [
-        "Too little projected starter benefit for roster disruption",
         "Requires further outgoing roster action"
       ],
       "receive": [
@@ -57,23 +94,43 @@
     },
     {
       "give": [
-        "Jonah Coleman",
-        "Quentin Johnston"
+        "Christian McCaffrey"
       ],
       "reasons": [
-        "Too little projected starter benefit for roster disruption",
         "Opponent has insufficient demonstrated benefit",
-        "Overpays in outgoing assets for a marginal gain"
+        "Requires further outgoing roster action"
       ],
       "receive": [
-        "Parker Washington"
+        "Joe Burrow",
+        "DJ Moore"
       ]
     }
   ],
-  "trade_status": "No defensible opening offers",
+  "trade_status": "Ideas require Coach review",
   "waiver_research_shortlist": [
     {
-      "bench_depth_difference_ppg": 4.17,
+      "bench_depth_difference_ppg": 2.13,
+      "coach_authorization_required": true,
+      "drop_id": "9228",
+      "evidence_flags": [
+        "No listed coverage caveats"
+      ],
+      "hypothetical_drop": "Bryce Young",
+      "modeled_starter_gain_ppg": 1.58,
+      "not_yet_verified": [
+        "current waiver lock",
+        "official game availability",
+        "week-by-week role",
+        "reasonable FAAB cost"
+      ],
+      "player": "J.J. McCarthy",
+      "position": "QB",
+      "research_tier": "starting-lineup candidate",
+      "source_player_id": "11565",
+      "team": "NYG"
+    },
+    {
+      "bench_depth_difference_ppg": 4.07,
       "coach_authorization_required": true,
       "drop_id": "13414",
       "evidence_flags": [
@@ -94,7 +151,7 @@
       "team": "NYG"
     },
     {
-      "bench_depth_difference_ppg": 3.08,
+      "bench_depth_difference_ppg": 3.0,
       "coach_authorization_required": true,
       "drop_id": "7694",
       "evidence_flags": [
@@ -115,7 +172,7 @@
       "team": "CHI"
     },
     {
-      "bench_depth_difference_ppg": 2.62,
+      "bench_depth_difference_ppg": 2.1,
       "coach_authorization_required": true,
       "drop_id": "13301",
       "evidence_flags": [
@@ -136,28 +193,7 @@
       "team": "CLE"
     },
     {
-      "bench_depth_difference_ppg": 2.52,
-      "coach_authorization_required": true,
-      "drop_id": "13301",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Antonio Williams",
-      "modeled_starter_gain_ppg": 0.0,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Caleb Douglas",
-      "position": "WR",
-      "research_tier": "depth candidate",
-      "source_player_id": "13296",
-      "team": "MIA"
-    },
-    {
-      "bench_depth_difference_ppg": 2.02,
+      "bench_depth_difference_ppg": 2.01,
       "coach_authorization_required": true,
       "drop_id": "13414",
       "evidence_flags": [
@@ -176,9 +212,30 @@
       "research_tier": "depth candidate",
       "source_player_id": "11579",
       "team": "CLE"
+    },
+    {
+      "bench_depth_difference_ppg": 2.0,
+      "coach_authorization_required": true,
+      "drop_id": "13301",
+      "evidence_flags": [
+        "No listed coverage caveats"
+      ],
+      "hypothetical_drop": "Antonio Williams",
+      "modeled_starter_gain_ppg": 0.0,
+      "not_yet_verified": [
+        "current waiver lock",
+        "official game availability",
+        "week-by-week role",
+        "reasonable FAAB cost"
+      ],
+      "player": "Caleb Douglas",
+      "position": "WR",
+      "research_tier": "depth candidate",
+      "source_player_id": "13296",
+      "team": "MIA"
     }
   ],
-  "waiver_screened_count": 5,
+  "waiver_screened_count": 6,
   "warnings": [
     "Waiver research is NOT a pickup/drop recommendation; all moves need fresh eligibility and role confirmation.",
     "A zero-starter-gain player can still have depth value; this list uses limited projections.",

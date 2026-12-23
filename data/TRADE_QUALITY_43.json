@@ -1,11 +1,11 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-23T15:42:28.310947+00:00",
-  "candidates_evaluated": 49998,
-  "market_matched": 4691,
+  "generated_at_utc": "2026-12-23T21:15:05.875845+00:00",
+  "candidates_evaluated": 49140,
+  "market_matched": 4644,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-23T15:42:25.124961+00:00",
+  "market_as_of": "2026-12-23T19:59:10.706858+00:00",
   "projection_as_of": "2026-12-23T15:42:25.490788+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
@@ -39,11 +39,11 @@
       ],
       "our_gain": 2.68,
       "their_gain": 3.88,
-      "market_paid_received_ratio": 0.995,
+      "market_paid_received_ratio": 0.968,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 4.994,
+      "score": 4.912,
       "not_an_approved_offer": true
     },
     {
@@ -51,8 +51,8 @@
       "opponent_name": "DANGER CLOSE ",
       "give": [
         {
-          "id": "13345",
-          "name": "Jonah Coleman",
+          "id": "9224",
+          "name": "Chase Brown",
           "pos": "RB"
         },
         {
@@ -73,13 +73,13 @@
           "pos": "QB"
         }
       ],
-      "our_gain": 1.97,
-      "their_gain": 4.6,
-      "market_paid_received_ratio": 0.984,
+      "our_gain": 3.26,
+      "their_gain": 3.3,
+      "market_paid_received_ratio": 0.865,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 4.681,
+      "score": 4.834,
       "not_an_approved_offer": true
     },
     {
@@ -118,9 +118,9 @@
       "opponent_name": "EmanAndYoMomma",
       "give": [
         {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "pos": "WR"
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB"
         },
         {
           "id": "9758",
@@ -130,18 +130,23 @@
       ],
       "receive": [
         {
-          "id": "6804",
-          "name": "Jordan Love",
+          "id": "5012",
+          "name": "Mark Andrews",
+          "pos": "TE"
+        },
+        {
+          "id": "4984",
+          "name": "Josh Allen",
           "pos": "QB"
         }
       ],
-      "our_gain": 3.04,
-      "their_gain": 0.94,
-      "market_paid_received_ratio": 0.889,
+      "our_gain": 3.01,
+      "their_gain": 0.97,
+      "market_paid_received_ratio": 0.874,
       "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": "Keenan Allen",
+      "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.272,
+      "score": 3.215,
       "not_an_approved_offer": true
     },
     {

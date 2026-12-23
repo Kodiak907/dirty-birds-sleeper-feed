@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-23T15:42:24.668412+00:00
+Generated: 2026-12-23T21:15:02.845949+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,25 +8,25 @@ Generated: 2026-12-23T15:42:24.668412+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Tyrone Tracy Jr. | RB | +0.00 | 4.17 | Kaelon Black | depth candidate |
-| Colston Loveland | TE | +0.00 | 3.08 | Tommy Tremble | depth candidate |
-| Denzel Boston | WR | +0.00 | 2.62 | Antonio Williams | depth candidate |
-| Caleb Douglas | WR | +0.00 | 2.52 | Antonio Williams | depth candidate |
-| Audric Estime | RB | +0.00 | 2.02 | Kaelon Black | depth candidate |
+| J.J. McCarthy | QB | +1.58 | 2.13 | Bryce Young | starting-lineup candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 4.07 | Kaelon Black | depth candidate |
+| Colston Loveland | TE | +0.00 | 3.0 | Tommy Tremble | depth candidate |
+| Denzel Boston | WR | +0.00 | 2.1 | Antonio Williams | depth candidate |
+| Audric Estime | RB | +0.00 | 2.01 | Kaelon Black | depth candidate |
+| Caleb Douglas | WR | +0.00 | 2.0 | Antonio Williams | depth candidate |
 
 ## Trade proposals
 
-**No defensible opening offers**
+**Ideas require Coach review**
 
 The prior two trades are suppressed because both teams' projected gains were marginal relative to the assets involved.
 
 ## Rejected old offers
 
-- Jonah Coleman for Jared Goff, Davante Adams: Requires further outgoing roster action; Reserve player valuation unresolved
-- Jonah Coleman, Minnesota Vikings for Josh Allen: Too little projected starter benefit for roster disruption; Overpays in outgoing assets for a marginal gain
-- Christian McCaffrey for Joe Burrow, Rhamondre Stevenson: Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
-- Christian McCaffrey for Joe Burrow, Mike Evans: Too little projected starter benefit for roster disruption; Requires further outgoing roster action
-- Jonah Coleman, Quentin Johnston for Parker Washington: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit; Overpays in outgoing assets for a marginal gain
+- C.J. Stroud, Jonah Coleman for Josh Allen: Opponent has insufficient demonstrated benefit
+- Chase Brown for Brock Purdy: Too little projected starter benefit for roster disruption
+- Christian McCaffrey for Joe Burrow, Mike Evans: Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
+- Christian McCaffrey for Joe Burrow, DJ Moore: Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
 
 ## Required checks
 

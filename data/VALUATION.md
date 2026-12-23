@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-23T15:42:24.308607+00:00
-Sleeper snapshot: 2026-12-23T15:42:17.605659+00:00
+Generated: 2026-12-23T21:15:02.442631+00:00
+Sleeper snapshot: 2026-12-23T21:14:55.956702+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -30,6 +30,7 @@ The points below average actual fantasy scoring over completed Weeks 1–15, wit
 | Sean Tucker | RB | 21.30 | 1.42 | 1/15 |
 | Tampa Bay Buccaneers | DEF | 16.00 | 1.07 | 3/15 |
 | Tommy Tremble | TE | 14.00 | 0.93 | 1/15 |
+| Tank Bigsby | RB | 11.10 | 0.74 | 2/15 |
 
 ## Opponent historical lineup signal
 Illustrative lineup using best season-to-date averages, not an achievable or recommended lineup.

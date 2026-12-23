@@ -1,12 +1,12 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-23T15:42:24.241328+00:00
-Sleeper snapshot: 2026-12-23T15:42:17.605659+00:00
+Generated: 2026-12-23T21:15:02.351095+00:00
+Sleeper snapshot: 2026-12-23T21:14:55.956702+00:00
 
 Roster change entries: 2. New completed trade entries: 0.
 
-- Shameless Shoebills: added Antonio Williams; dropped none
-- JA’MARRTRIX: added Emanuel Wilson, Gunnar Helm, Xavier Restrepo, Harrison Wallace III; dropped Raheim Sanders, Caleb Douglas, Denzel Boston, Cade Otton
+- Shameless Shoebills: added Tank Bigsby; dropped none
+- JA’MARRTRIX: added Brian Robinson Jr.; dropped Gunnar Helm
 
 ## Limits
 

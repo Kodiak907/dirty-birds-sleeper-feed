@@ -1,22 +1,22 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-23T15:42:24.207881+00:00
-Sleeper snapshot: 2026-12-23T15:42:17.605659+00:00
+Generated: 2026-12-23T21:15:02.314816+00:00
+Sleeper snapshot: 2026-12-23T21:14:55.956702+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**6 transaction changes:** 5 completed, 0 pending/processing, 1 failed.
+**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1441266506162774016` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Gunnar Helm → JA’MARRTRIX (#7) | Dropped: Raheim Sanders → JA’MARRTRIX (#7) | FAAB bid: $1
-- **NEW** · transaction `1440870024788066304` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Xavier Restrepo → JA’MARRTRIX (#7) | Dropped: Caleb Douglas → JA’MARRTRIX (#7) | FAAB bid: $1
-- **NEW** · transaction `1440587435506417664` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Harrison Wallace III → JA’MARRTRIX (#7) | Dropped: Denzel Boston → JA’MARRTRIX (#7) | FAAB bid: $2
-- **NEW** · transaction `1440542062603669504` · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Antonio Williams → Shameless Shoebills (#1) | FAAB bid: $0
-- **NEW** · transaction `1440473616713027584` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Emanuel Wilson → JA’MARRTRIX (#7) | Dropped: Cade Otton → JA’MARRTRIX (#7) | FAAB bid: $5
-- **NEW** · transaction `1440174366645059584` · WAIVER · FAILED · Shameless Shoebills (#1) | Added: Emanuel Wilson → Shameless Shoebills (#1) | FAAB bid: $0
+- **NEW** · transaction `1441571773555417088` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tank Bigsby → Shameless Shoebills (#1) | Dropped: Seth McGowan → Shameless Shoebills (#1)
+- **NEW** · transaction `1441544146631294976` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1)
+- **NEW** · transaction `1441543688474861568` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Brian Robinson Jr. → JA’MARRTRIX (#7) | Dropped: Gunnar Helm → JA’MARRTRIX (#7)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-23T21:15:02.314816+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Brian Robinson Jr. → JA’MARRTRIX (#7) | Dropped: Gunnar Helm → JA’MARRTRIX (#7)
+- 2026-12-23T21:15:02.314816+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1)
+- 2026-12-23T21:15:02.314816+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tank Bigsby → Shameless Shoebills (#1) | Dropped: Seth McGowan → Shameless Shoebills (#1)
 - 2026-12-23T15:42:24.207881+00:00 · new_transaction · WAIVER · FAILED · Shameless Shoebills (#1) | Added: Emanuel Wilson → Shameless Shoebills (#1) | FAAB bid: $0
 - 2026-12-23T15:42:24.207881+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Emanuel Wilson → JA’MARRTRIX (#7) | Dropped: Cade Otton → JA’MARRTRIX (#7) | FAAB bid: $5
 - 2026-12-23T15:42:24.207881+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Antonio Williams → Shameless Shoebills (#1) | FAAB bid: $0
@@ -39,9 +39,6 @@ League: 1399157532559192064
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · FAILED · Cokerthestroker (#12) | Added: Raheim Sanders → Cokerthestroker (#12) | FAAB bid: $0
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Isiah Pacheco → Cokerthestroker (#12) | Dropped: Tucker Kraft → Cokerthestroker (#12) | FAAB bid: $0
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Cade Otton → JA’MARRTRIX (#7) | FAAB bid: $5
-- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Sean Tucker → Shameless Shoebills (#1) | Dropped: Brandon Aiyuk → Shameless Shoebills (#1) | FAAB bid: $23
-- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Quentin Johnston → Shameless Shoebills (#1) | Dropped: Tank Dell → Shameless Shoebills (#1) | FAAB bid: $7
-- 2026-12-16T01:02:57.062631+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Sione Vaki → JA’MARRTRIX (#7)
 
 ## Important limits
 

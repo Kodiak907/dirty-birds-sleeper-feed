@@ -2,30 +2,30 @@
   "current_roster_reference": {
     "DEF": {
       "name": "Tampa Bay Buccaneers",
-      "ppg": 6.485
+      "ppg": 6.3
     },
     "K": {
       "name": "Will Reichard",
-      "ppg": 7.37
+      "ppg": 7.365
     },
     "QB": {
       "name": "Bryce Young",
-      "ppg": 15.96
+      "ppg": 15.28
     },
     "RB": {
-      "name": "Sean Tucker",
-      "ppg": 4.03
+      "name": "Tank Bigsby",
+      "ppg": 3.97
     },
     "TE": {
       "name": "Tommy Tremble",
-      "ppg": 5.72
+      "ppg": 5.61
     },
     "WR": {
       "name": "Quentin Johnston",
-      "ppg": 6.97
+      "ppg": 7.115
     }
   },
-  "generated_at_utc": "2026-12-23T15:42:24.489858+00:00",
+  "generated_at_utc": "2026-12-23T21:15:02.649036+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -41,12 +41,12 @@
           "targets_per_game": null
         },
         "name": "New Orleans Saints",
-        "ppg": 6.71,
+        "ppg": 6.68,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": 0.22,
+        "same_position_uplift_ppg": 0.38,
         "screen_only": true,
         "sleeper_id": "NO",
         "team": "NO"
@@ -62,35 +62,13 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "New England Patriots",
-        "ppg": 6.52,
-        "replacement_reference": {
-          "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
-        },
-        "same_position_uplift_ppg": 0.03,
-        "screen_only": true,
-        "sleeper_id": "NE",
-        "team": "NE"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
         "name": "Green Bay Packers",
-        "ppg": 6.25,
+        "ppg": 6.42,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": -0.24,
+        "same_position_uplift_ppg": 0.12,
         "screen_only": true,
         "sleeper_id": "GB",
         "team": "GB"
@@ -106,13 +84,35 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "New York Jets",
-        "ppg": 6.11,
+        "name": "New England Patriots",
+        "ppg": 6.24,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": -0.38,
+        "same_position_uplift_ppg": -0.06,
+        "screen_only": true,
+        "sleeper_id": "NE",
+        "team": "NE"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "New York Jets",
+        "ppg": 5.95,
+        "replacement_reference": {
+          "name": "Tampa Bay Buccaneers",
+          "ppg": 6.3
+        },
+        "same_position_uplift_ppg": -0.35,
         "screen_only": true,
         "sleeper_id": "NYJ",
         "team": "NYJ"
@@ -129,12 +129,12 @@
           "targets_per_game": null
         },
         "name": "Baltimore Ravens",
-        "ppg": 5.95,
+        "ppg": 5.92,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": -0.54,
+        "same_position_uplift_ppg": -0.38,
         "screen_only": true,
         "sleeper_id": "BAL",
         "team": "BAL"
@@ -151,12 +151,12 @@
           "targets_per_game": null
         },
         "name": "Tennessee Titans",
-        "ppg": 5.92,
+        "ppg": 5.79,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": -0.57,
+        "same_position_uplift_ppg": -0.51,
         "screen_only": true,
         "sleeper_id": "TEN",
         "team": "TEN"
@@ -173,12 +173,12 @@
           "targets_per_game": null
         },
         "name": "Los Angeles Chargers",
-        "ppg": 5.54,
+        "ppg": 5.38,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": -0.95,
+        "same_position_uplift_ppg": -0.92,
         "screen_only": true,
         "sleeper_id": "LAC",
         "team": "LAC"
@@ -194,35 +194,13 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Indianapolis Colts",
-        "ppg": 5.29,
-        "replacement_reference": {
-          "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
-        },
-        "same_position_uplift_ppg": -1.19,
-        "screen_only": true,
-        "sleeper_id": "IND",
-        "team": "IND"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
         "name": "New York Giants",
-        "ppg": 4.96,
+        "ppg": 5.05,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": -1.53,
+        "same_position_uplift_ppg": -1.25,
         "screen_only": true,
         "sleeper_id": "NYG",
         "team": "NYG"
@@ -238,13 +216,35 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Washington Commanders",
-        "ppg": 4.89,
+        "name": "Indianapolis Colts",
+        "ppg": 5.0,
         "replacement_reference": {
           "name": "Tampa Bay Buccaneers",
-          "ppg": 6.485
+          "ppg": 6.3
         },
-        "same_position_uplift_ppg": -1.6,
+        "same_position_uplift_ppg": -1.3,
+        "screen_only": true,
+        "sleeper_id": "IND",
+        "team": "IND"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Washington Commanders",
+        "ppg": 4.79,
+        "replacement_reference": {
+          "name": "Tampa Bay Buccaneers",
+          "ppg": 6.3
+        },
+        "same_position_uplift_ppg": -1.51,
         "screen_only": true,
         "sleeper_id": "WAS",
         "team": "WAS"
@@ -263,12 +263,12 @@
           "targets_per_game": null
         },
         "name": "Brandon Aubrey",
-        "ppg": 7.13,
+        "ppg": 7.43,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.37
+          "ppg": 7.365
         },
-        "same_position_uplift_ppg": -0.24,
+        "same_position_uplift_ppg": 0.06,
         "screen_only": true,
         "sleeper_id": "11533",
         "team": "DAL"
@@ -285,12 +285,12 @@
           "targets_per_game": null
         },
         "name": "Justin Tucker",
-        "ppg": 6.96,
+        "ppg": 7.19,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.37
+          "ppg": 7.365
         },
-        "same_position_uplift_ppg": -0.42,
+        "same_position_uplift_ppg": -0.17,
         "screen_only": true,
         "sleeper_id": "1264",
         "team": null
@@ -306,35 +306,13 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Chase McLaughlin",
-        "ppg": 6.74,
-        "replacement_reference": {
-          "name": "Will Reichard",
-          "ppg": 7.37
-        },
-        "same_position_uplift_ppg": -0.63,
-        "screen_only": true,
-        "sleeper_id": "6650",
-        "team": "TB"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
         "name": "Trey Smack",
-        "ppg": 6.42,
+        "ppg": 6.56,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.37
+          "ppg": 7.365
         },
-        "same_position_uplift_ppg": -0.95,
+        "same_position_uplift_ppg": -0.81,
         "screen_only": true,
         "sleeper_id": "13545",
         "team": "GB"
@@ -350,13 +328,35 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Tyler Loop",
-        "ppg": 6.28,
+        "name": "Chase McLaughlin",
+        "ppg": 6.53,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.37
+          "ppg": 7.365
         },
-        "same_position_uplift_ppg": -1.09,
+        "same_position_uplift_ppg": -0.84,
+        "screen_only": true,
+        "sleeper_id": "6650",
+        "team": "TB"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Tyler Loop",
+        "ppg": 6.25,
+        "replacement_reference": {
+          "name": "Will Reichard",
+          "ppg": 7.365
+        },
+        "same_position_uplift_ppg": -1.12,
         "screen_only": true,
         "sleeper_id": "12711",
         "team": "BAL"
@@ -372,35 +372,13 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Cameron Dicker",
-        "ppg": 6.22,
-        "replacement_reference": {
-          "name": "Will Reichard",
-          "ppg": 7.37
-        },
-        "same_position_uplift_ppg": -1.15,
-        "screen_only": true,
-        "sleeper_id": "8259",
-        "team": "LAC"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
-        },
         "name": "Chris Boswell",
-        "ppg": 6.16,
+        "ppg": 6.12,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.37
+          "ppg": 7.365
         },
-        "same_position_uplift_ppg": -1.21,
+        "same_position_uplift_ppg": -1.25,
         "screen_only": true,
         "sleeper_id": "1945",
         "team": "PIT"
@@ -416,13 +394,35 @@
           "snap_trend_3_appearances_pp": null,
           "targets_per_game": null
         },
-        "name": "Wil Lutz",
-        "ppg": 5.85,
+        "name": "Cameron Dicker",
+        "ppg": 6.03,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.37
+          "ppg": 7.365
         },
-        "same_position_uplift_ppg": -1.52,
+        "same_position_uplift_ppg": -1.33,
+        "screen_only": true,
+        "sleeper_id": "8259",
+        "team": "LAC"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Wil Lutz",
+        "ppg": 5.75,
+        "replacement_reference": {
+          "name": "Will Reichard",
+          "ppg": 7.365
+        },
+        "same_position_uplift_ppg": -1.61,
         "screen_only": true,
         "sleeper_id": "3678",
         "team": "DEN"
@@ -442,7 +442,7 @@
         "ppg": 5.67,
         "replacement_reference": {
           "name": "Will Reichard",
-          "ppg": 7.37
+          "ppg": 7.365
         },
         "same_position_uplift_ppg": -1.7,
         "screen_only": true,
@@ -466,12 +466,12 @@
           "targets_per_game": 0.0
         },
         "name": "J.J. McCarthy",
-        "ppg": 16.95,
+        "ppg": 17.41,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 15.96
+          "ppg": 15.28
         },
-        "same_position_uplift_ppg": 0.99,
+        "same_position_uplift_ppg": 2.13,
         "screen_only": true,
         "sleeper_id": "11565",
         "team": "NYG"
@@ -491,12 +491,12 @@
           "targets_per_game": 0.0
         },
         "name": "Jacoby Brissett",
-        "ppg": 13.24,
+        "ppg": 13.81,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 15.96
+          "ppg": 15.28
         },
-        "same_position_uplift_ppg": -2.72,
+        "same_position_uplift_ppg": -1.46,
         "screen_only": true,
         "sleeper_id": "3257",
         "team": "ARI"
@@ -516,12 +516,12 @@
           "targets_per_game": 0.0
         },
         "name": "Tanner McKee",
-        "ppg": 10.1,
+        "ppg": 9.26,
         "replacement_reference": {
           "name": "Bryce Young",
-          "ppg": 15.96
+          "ppg": 15.28
         },
-        "same_position_uplift_ppg": -5.87,
+        "same_position_uplift_ppg": -6.02,
         "screen_only": true,
         "sleeper_id": "9230",
         "team": "PHI"
@@ -543,15 +543,37 @@
           "targets_per_game": 1.0
         },
         "name": "Tyrone Tracy Jr.",
-        "ppg": 8.46,
+        "ppg": 8.52,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": 4.43,
+        "same_position_uplift_ppg": 4.54,
         "screen_only": true,
         "sleeper_id": "11655",
         "team": "NYG"
+      },
+      {
+        "audit": {
+          "carries_per_game": 9.0,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 30.0,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": 0.0
+        },
+        "name": "Audric Estime",
+        "ppg": 6.46,
+        "replacement_reference": {
+          "name": "Tank Bigsby",
+          "ppg": 3.97
+        },
+        "same_position_uplift_ppg": 2.49,
+        "screen_only": true,
+        "sleeper_id": "11579",
+        "team": "CLE"
       },
       {
         "audit": {
@@ -570,36 +592,14 @@
           "targets_per_game": 0.67
         },
         "name": "Raheim Sanders",
-        "ppg": 6.36,
+        "ppg": 6.43,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": 2.33,
+        "same_position_uplift_ppg": 2.46,
         "screen_only": true,
         "sleeper_id": "12472",
-        "team": "CLE"
-      },
-      {
-        "audit": {
-          "carries_per_game": 9.0,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 30.0,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": 0.0
-        },
-        "name": "Audric Estime",
-        "ppg": 6.31,
-        "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
-        },
-        "same_position_uplift_ppg": 2.28,
-        "screen_only": true,
-        "sleeper_id": "11579",
         "team": "CLE"
       },
       {
@@ -623,12 +623,12 @@
           "targets_per_game": 0.33
         },
         "name": "Mike Washington Jr.",
-        "ppg": 5.7,
+        "ppg": 5.77,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": 1.67,
+        "same_position_uplift_ppg": 1.8,
         "screen_only": true,
         "sleeper_id": "13305",
         "team": "LV"
@@ -648,70 +648,15 @@
           "targets_per_game": 0.33
         },
         "name": "Seth McGowan",
-        "ppg": 5.68,
+        "ppg": 5.62,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
         "same_position_uplift_ppg": 1.65,
         "screen_only": true,
         "sleeper_id": "13424",
         "team": "IND"
-      },
-      {
-        "audit": {
-          "carries_per_game": null,
-          "flags": [
-            "sleeper_injury_out",
-            "carries_missing"
-          ],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 22.3,
-          "snap_trend_3_appearances_pp": 5.0,
-          "targets_per_game": null
-        },
-        "name": "Brian Robinson Jr.",
-        "ppg": 4.71,
-        "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
-        },
-        "same_position_uplift_ppg": 0.68,
-        "screen_only": true,
-        "sleeper_id": "8154",
-        "team": "ATL"
-      },
-      {
-        "audit": {
-          "carries_per_game": 6.67,
-          "flags": [
-            "sleeper_injury_ir",
-            "injury_report_observation_review"
-          ],
-          "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "report_primary_injury": "Abdomen",
-            "report_status": "Questionable",
-            "week": "14"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 32.0,
-          "snap_trend_3_appearances_pp": -24.0,
-          "targets_per_game": 0.67
-        },
-        "name": "Tank Bigsby",
-        "ppg": 4.09,
-        "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
-        },
-        "same_position_uplift_ppg": 0.06,
-        "screen_only": true,
-        "sleeper_id": "9225",
-        "team": "PHI"
       },
       {
         "audit": {
@@ -732,12 +677,12 @@
           "targets_per_game": 1.33
         },
         "name": "TreVeyon Henderson",
-        "ppg": 3.0,
+        "ppg": 3.02,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": -1.03,
+        "same_position_uplift_ppg": -0.96,
         "screen_only": true,
         "sleeper_id": "12529",
         "team": "NE"
@@ -757,12 +702,12 @@
           "targets_per_game": 2.0
         },
         "name": "Keaton Mitchell",
-        "ppg": 2.58,
+        "ppg": 2.62,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": -1.46,
+        "same_position_uplift_ppg": -1.35,
         "screen_only": true,
         "sleeper_id": "9511",
         "team": "LAC"
@@ -781,12 +726,12 @@
           "targets_per_game": null
         },
         "name": "Zonovan Knight",
-        "ppg": 2.57,
+        "ppg": 2.52,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": -1.46,
+        "same_position_uplift_ppg": -1.45,
         "screen_only": true,
         "sleeper_id": "8122",
         "team": "ARI"
@@ -810,12 +755,12 @@
           "targets_per_game": 2.0
         },
         "name": "Sione Vaki",
-        "ppg": 2.25,
+        "ppg": 2.17,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": -1.78,
+        "same_position_uplift_ppg": -1.8,
         "screen_only": true,
         "sleeper_id": "11729",
         "team": "DET"
@@ -835,12 +780,12 @@
           "targets_per_game": 0.0
         },
         "name": "Roschon Johnson",
-        "ppg": 0.41,
+        "ppg": 0.36,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": -3.62,
+        "same_position_uplift_ppg": -3.61,
         "screen_only": true,
         "sleeper_id": "10235",
         "team": "CHI"
@@ -863,10 +808,10 @@
         "name": "Robert Henry Jr.",
         "ppg": 0.07,
         "replacement_reference": {
-          "name": "Sean Tucker",
-          "ppg": 4.03
+          "name": "Tank Bigsby",
+          "ppg": 3.97
         },
-        "same_position_uplift_ppg": -3.96,
+        "same_position_uplift_ppg": -3.9,
         "screen_only": true,
         "sleeper_id": "13418",
         "team": "SEA"
@@ -888,12 +833,12 @@
           "targets_per_game": 3.33
         },
         "name": "Colston Loveland",
-        "ppg": 8.79,
+        "ppg": 8.62,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": 3.08,
+        "same_position_uplift_ppg": 3.0,
         "screen_only": true,
         "sleeper_id": "12517",
         "team": "CHI"
@@ -913,15 +858,65 @@
           "targets_per_game": 4.67
         },
         "name": "Chig Okonkwo",
-        "ppg": 5.74,
+        "ppg": 5.83,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": 0.02,
+        "same_position_uplift_ppg": 0.21,
         "screen_only": true,
         "sleeper_id": "8210",
         "team": "WAS"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "week": "12"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 77.3,
+          "snap_trend_3_appearances_pp": 5.0,
+          "targets_per_game": 5.33
+        },
+        "name": "Michael Mayer",
+        "ppg": 5.58,
+        "replacement_reference": {
+          "name": "Tommy Tremble",
+          "ppg": 5.61
+        },
+        "same_position_uplift_ppg": -0.03,
+        "screen_only": true,
+        "sleeper_id": "9482",
+        "team": "LV"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": {
+            "practice_status": "Full Participation in Practice",
+            "week": "5"
+          },
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 84.7,
+          "snap_trend_3_appearances_pp": -18.0,
+          "targets_per_game": 6.0
+        },
+        "name": "Gunnar Helm",
+        "ppg": 5.47,
+        "replacement_reference": {
+          "name": "Tommy Tremble",
+          "ppg": 5.61
+        },
+        "same_position_uplift_ppg": -0.14,
+        "screen_only": true,
+        "sleeper_id": "12502",
+        "team": "TEN"
       },
       {
         "audit": {
@@ -942,40 +937,15 @@
           "targets_per_game": 3.0
         },
         "name": "Darren Waller",
-        "ppg": 5.61,
+        "ppg": 5.42,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": -0.11,
+        "same_position_uplift_ppg": -0.19,
         "screen_only": true,
         "sleeper_id": "2505",
         "team": "CAR"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [],
-          "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "12"
-          },
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 77.3,
-          "snap_trend_3_appearances_pp": 5.0,
-          "targets_per_game": 5.33
-        },
-        "name": "Michael Mayer",
-        "ppg": 5.61,
-        "replacement_reference": {
-          "name": "Tommy Tremble",
-          "ppg": 5.72
-        },
-        "same_position_uplift_ppg": -0.11,
-        "screen_only": true,
-        "sleeper_id": "9482",
-        "team": "LV"
       },
       {
         "audit": {
@@ -992,12 +962,12 @@
           "targets_per_game": 5.0
         },
         "name": "Cade Otton",
-        "ppg": 5.05,
+        "ppg": 5.0,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": -0.67,
+        "same_position_uplift_ppg": -0.61,
         "screen_only": true,
         "sleeper_id": "8111",
         "team": "TB"
@@ -1019,12 +989,12 @@
           "targets_per_game": 4.67
         },
         "name": "David Njoku",
-        "ppg": 4.91,
+        "ppg": 4.97,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": -0.81,
+        "same_position_uplift_ppg": -0.64,
         "screen_only": true,
         "sleeper_id": "4033",
         "team": "LAC"
@@ -1045,12 +1015,12 @@
           "targets_per_game": null
         },
         "name": "Colby Parkinson",
-        "ppg": 4.89,
+        "ppg": 4.79,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": -0.83,
+        "same_position_uplift_ppg": -0.82,
         "screen_only": true,
         "sleeper_id": "6865",
         "team": "LAR"
@@ -1070,12 +1040,12 @@
           "targets_per_game": 2.0
         },
         "name": "Darnell Washington",
-        "ppg": 3.29,
+        "ppg": 3.34,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": -2.43,
+        "same_position_uplift_ppg": -2.27,
         "screen_only": true,
         "sleeper_id": "9479",
         "team": "PIT"
@@ -1095,37 +1065,15 @@
           "targets_per_game": 2.0
         },
         "name": "Noah Fant",
-        "ppg": 3.19,
+        "ppg": 3.24,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": -2.53,
+        "same_position_uplift_ppg": -2.37,
         "screen_only": true,
         "sleeper_id": "5857",
         "team": "NO"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 18.7,
-          "snap_trend_3_appearances_pp": -11.0,
-          "targets_per_game": 2.67
-        },
-        "name": "Zach Ertz",
-        "ppg": 0.96,
-        "replacement_reference": {
-          "name": "Tommy Tremble",
-          "ppg": 5.72
-        },
-        "same_position_uplift_ppg": -4.76,
-        "screen_only": true,
-        "sleeper_id": "1339",
-        "team": "PHI"
       },
       {
         "audit": {
@@ -1142,15 +1090,37 @@
           "targets_per_game": 2.0
         },
         "name": "Brevyn Spann-Ford",
-        "ppg": 0.93,
+        "ppg": 0.94,
         "replacement_reference": {
           "name": "Tommy Tremble",
-          "ppg": 5.72
+          "ppg": 5.61
         },
-        "same_position_uplift_ppg": -4.79,
+        "same_position_uplift_ppg": -4.67,
         "screen_only": true,
         "sleeper_id": "11593",
         "team": "DAL"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": 18.7,
+          "snap_trend_3_appearances_pp": -11.0,
+          "targets_per_game": 2.67
+        },
+        "name": "Zach Ertz",
+        "ppg": 0.91,
+        "replacement_reference": {
+          "name": "Tommy Tremble",
+          "ppg": 5.61
+        },
+        "same_position_uplift_ppg": -4.7,
+        "screen_only": true,
+        "sleeper_id": "1339",
+        "team": "PHI"
       }
     ],
     "WR": [
@@ -1174,12 +1144,12 @@
           "targets_per_game": 2.67
         },
         "name": "Denzel Boston",
-        "ppg": 9.74,
+        "ppg": 9.45,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": 2.77,
+        "same_position_uplift_ppg": 2.33,
         "screen_only": true,
         "sleeper_id": "13346",
         "team": "CLE"
@@ -1199,12 +1169,12 @@
           "targets_per_game": 3.67
         },
         "name": "Caleb Douglas",
-        "ppg": 9.64,
+        "ppg": 9.35,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": 2.67,
+        "same_position_uplift_ppg": 2.23,
         "screen_only": true,
         "sleeper_id": "13296",
         "team": "MIA"
@@ -1224,12 +1194,12 @@
           "targets_per_game": 4.33
         },
         "name": "Malachi Fields",
-        "ppg": 7.18,
+        "ppg": 7.36,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": 0.21,
+        "same_position_uplift_ppg": 0.25,
         "screen_only": true,
         "sleeper_id": "13285",
         "team": "NYG"
@@ -1249,15 +1219,40 @@
           "targets_per_game": 4.0
         },
         "name": "Adonai Mitchell",
-        "ppg": 6.84,
+        "ppg": 6.91,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -0.12,
+        "same_position_uplift_ppg": -0.21,
         "screen_only": true,
         "sleeper_id": "11625",
         "team": "NYJ"
+      },
+      {
+        "audit": {
+          "carries_per_game": 0.0,
+          "flags": [
+            "snap_data_missing",
+            "usage_sample_missing"
+          ],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": 6.0
+        },
+        "name": "Ted Hurst III",
+        "ppg": 6.37,
+        "replacement_reference": {
+          "name": "Quentin Johnston",
+          "ppg": 7.115
+        },
+        "same_position_uplift_ppg": -0.75,
+        "screen_only": true,
+        "sleeper_id": "13317",
+        "team": "TB"
       },
       {
         "audit": {
@@ -1276,40 +1271,15 @@
           "targets_per_game": 7.0
         },
         "name": "Mack Hollins",
-        "ppg": 6.41,
+        "ppg": 6.27,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -0.56,
+        "same_position_uplift_ppg": -0.85,
         "screen_only": true,
         "sleeper_id": "4177",
         "team": "NE"
-      },
-      {
-        "audit": {
-          "carries_per_game": 0.0,
-          "flags": [
-            "snap_data_missing",
-            "usage_sample_missing"
-          ],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": 6.0
-        },
-        "name": "Ted Hurst III",
-        "ppg": 6.29,
-        "replacement_reference": {
-          "name": "Quentin Johnston",
-          "ppg": 6.97
-        },
-        "same_position_uplift_ppg": -0.68,
-        "screen_only": true,
-        "sleeper_id": "13317",
-        "team": "TB"
       },
       {
         "audit": {
@@ -1330,12 +1300,12 @@
           "targets_per_game": 7.33
         },
         "name": "Ja'Kobi Lane",
-        "ppg": 5.84,
+        "ppg": 5.96,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -1.13,
+        "same_position_uplift_ppg": -1.16,
         "screen_only": true,
         "sleeper_id": "13293",
         "team": "BAL"
@@ -1355,12 +1325,12 @@
           "targets_per_game": 4.67
         },
         "name": "Makai Lemon",
-        "ppg": 5.62,
+        "ppg": 5.38,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -1.34,
+        "same_position_uplift_ppg": -1.74,
         "screen_only": true,
         "sleeper_id": "13294",
         "team": "PHI"
@@ -1384,12 +1354,12 @@
           "targets_per_game": 6.33
         },
         "name": "Marvin Harrison Jr.",
-        "ppg": 5.53,
+        "ppg": 5.38,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -1.44,
+        "same_position_uplift_ppg": -1.74,
         "screen_only": true,
         "sleeper_id": "11628",
         "team": "HOU"
@@ -1414,12 +1384,12 @@
           "targets_per_game": 4.33
         },
         "name": "Tre' Harris",
-        "ppg": 5.37,
+        "ppg": 5.33,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -1.6,
+        "same_position_uplift_ppg": -1.78,
         "screen_only": true,
         "sleeper_id": "12509",
         "team": "LAC"
@@ -1439,12 +1409,12 @@
           "targets_per_game": 5.0
         },
         "name": "Chris Bell",
-        "ppg": 5.29,
+        "ppg": 5.16,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -1.67,
+        "same_position_uplift_ppg": -1.96,
         "screen_only": true,
         "sleeper_id": "13311",
         "team": "MIA"
@@ -1465,12 +1435,12 @@
           "targets_per_game": null
         },
         "name": "Konata Mumpfield",
-        "ppg": 5.13,
+        "ppg": 5.02,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -1.84,
+        "same_position_uplift_ppg": -2.1,
         "screen_only": true,
         "sleeper_id": "12718",
         "team": "LAR"
@@ -1492,12 +1462,12 @@
           "targets_per_game": 5.0
         },
         "name": "Tank Dell",
-        "ppg": 4.85,
+        "ppg": 4.75,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -2.12,
+        "same_position_uplift_ppg": -2.36,
         "screen_only": true,
         "sleeper_id": "9502",
         "team": "HOU"
@@ -1514,12 +1484,12 @@
           "targets_per_game": 5.67
         },
         "name": "Kalif Raymond",
-        "ppg": 4.71,
+        "ppg": 4.66,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -2.25,
+        "same_position_uplift_ppg": -2.46,
         "screen_only": true,
         "sleeper_id": "3634",
         "team": "CHI"
@@ -1539,12 +1509,12 @@
           "targets_per_game": 1.67
         },
         "name": "Rashid Shaheed",
-        "ppg": 4.57,
+        "ppg": 4.5,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -2.4,
+        "same_position_uplift_ppg": -2.62,
         "screen_only": true,
         "sleeper_id": "8676",
         "team": "SEA"
@@ -1564,12 +1534,12 @@
           "targets_per_game": 4.67
         },
         "name": "Zachariah Branch",
-        "ppg": 4.34,
+        "ppg": 4.39,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -2.62,
+        "same_position_uplift_ppg": -2.72,
         "screen_only": true,
         "sleeper_id": "13320",
         "team": "ATL"
@@ -1594,12 +1564,12 @@
           "targets_per_game": 1.33
         },
         "name": "Roman Wilson",
-        "ppg": 3.12,
+        "ppg": 3.16,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -3.85,
+        "same_position_uplift_ppg": -3.96,
         "screen_only": true,
         "sleeper_id": "11630",
         "team": "PIT"
@@ -1619,12 +1589,12 @@
           "targets_per_game": 3.0
         },
         "name": "Cyrus Allen",
-        "ppg": 3.03,
+        "ppg": 2.95,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -3.94,
+        "same_position_uplift_ppg": -4.17,
         "screen_only": true,
         "sleeper_id": "13413",
         "team": "KC"
@@ -1644,12 +1614,12 @@
           "targets_per_game": null
         },
         "name": "Michael Pittman Jr.",
-        "ppg": 2.55,
+        "ppg": 2.58,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -4.42,
+        "same_position_uplift_ppg": -4.54,
         "screen_only": true,
         "sleeper_id": "6819",
         "team": "PIT"
@@ -1666,12 +1636,12 @@
           "targets_per_game": 1.33
         },
         "name": "Dohnte Meyers",
-        "ppg": 2.04,
+        "ppg": 2.06,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -4.93,
+        "same_position_uplift_ppg": -5.05,
         "screen_only": true,
         "sleeper_id": "13264",
         "team": "CIN"
@@ -1688,12 +1658,12 @@
           "targets_per_game": 2.33
         },
         "name": "Efton Chism III",
-        "ppg": 0.9,
+        "ppg": 0.89,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -6.07,
+        "same_position_uplift_ppg": -6.23,
         "screen_only": true,
         "sleeper_id": "12542",
         "team": "NE"
@@ -1714,12 +1684,12 @@
           "targets_per_game": null
         },
         "name": "Tutu Atwell",
-        "ppg": 0.83,
+        "ppg": 0.79,
         "replacement_reference": {
           "name": "Quentin Johnston",
-          "ppg": 6.97
+          "ppg": 7.115
         },
-        "same_position_uplift_ppg": -6.13,
+        "same_position_uplift_ppg": -6.33,
         "screen_only": true,
         "sleeper_id": "7562",
         "team": "LAR"
@@ -1727,5 +1697,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-23T15:42:17.605659+00:00"
+  "snapshot_utc": "2026-12-23T21:14:55.956702+00:00"
 }

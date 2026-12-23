@@ -1,8 +1,8 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-23T15:42:29.653249+00:00
-Sleeper snapshot: 2026-12-23T15:42:17.605659+00:00
-nflverse observations: 2026-12-23T15:42:23.760205+00:00; injury feed loaded: True
+Generated: 2026-12-23T21:15:07.208316+00:00
+Sleeper snapshot: 2026-12-23T21:14:55.956702+00:00
+nflverse observations: 2026-12-23T21:15:01.932633+00:00; injury feed loaded: True
 
 **New observed changes:** 0. Initial baseline: False.
 
@@ -20,6 +20,7 @@ nflverse observations: 2026-12-23T15:42:23.760205+00:00; injury feed loaded: Tru
 | Tommy Tremble | No tag | Week 14 observation: Full Participation in Practice | 81.3% | Verify current status before kickoff |
 | Isaiah Likely | No tag | Week 15 observation: Full Participation in Practice | 82.0% | Verify current status before kickoff |
 | Chase Brown | No tag | Week 16 observation: Limited Participation in Practice | 72.3% | Verify current status before kickoff |
+| Tank Bigsby | IR | Week 14 observation: Questionable, Full Participation in Practice, Abdomen | 32.0% | Stale NFL status conflict: Recent on-field work conflicts with an unverified Sleeper unavailable tag; verify current NFL and fantasy designations before lineup decisions. |
 | Bryce Young | No tag | Week 15 observation: Full Participation in Practice | 96.3% | Verify current status before kickoff |
 | Jaxon Smith-Njigba | No tag | Week 15 observation: Full Participation in Practice | 72.7% | Verify current status before kickoff |
 | Sean Tucker | No tag | Week 7 observation: Full Participation in Practice | 22.7% | Verify current status before kickoff |
