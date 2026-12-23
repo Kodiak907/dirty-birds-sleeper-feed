@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-23T07:07:31.307791+00:00
-Sleeper snapshot: 2026-12-23T07:07:26.169942+00:00
+Generated: 2026-12-23T15:42:24.308607+00:00
+Sleeper snapshot: 2026-12-23T15:42:17.605659+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -25,6 +25,7 @@ The points below average actual fantasy scoring over completed Weeks 1–15, wit
 | Will Reichard | K | 101.00 | 6.73 | 10/15 |
 | Kaelon Black | RB | 77.60 | 5.17 | 14/15 |
 | Pat Bryant | WR | 72.20 | 4.81 | 5/15 |
+| Antonio Williams | WR | 45.00 | 3.00 | 5/15 |
 | Quentin Johnston | WR | 30.70 | 2.05 | 5/15 |
 | Sean Tucker | RB | 21.30 | 1.42 | 1/15 |
 | Tampa Bay Buccaneers | DEF | 16.00 | 1.07 | 3/15 |

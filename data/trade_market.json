@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T07:07:31.243834+00:00",
+  "generated_at_utc": "2026-12-23T15:42:24.241328+00:00",
   "note": "Research-only; counts/imbalances are not valuations, offers, or intentions.",
   "profiles": [
     {
@@ -32,6 +32,7 @@
         ],
         "WR": [
           "Amon-Ra St. Brown",
+          "Antonio Williams",
           "Jaxon Smith-Njigba",
           "Pat Bryant",
           "Quentin Johnston"
@@ -410,7 +411,7 @@
       "trades_completed": 2
     },
     {
-      "faab_used": 230,
+      "faab_used": 239,
       "id": 7,
       "manager": "kingslayer1o4",
       "points_for": 1642.38,
@@ -428,24 +429,24 @@
         ],
         "RB": [
           "Cam Skattebo",
+          "Emanuel Wilson",
           "Emmett Johnson",
           "Jeremiyah Love",
           "Kenneth Walker III",
           "Ollie Gordon II",
-          "Raheim Sanders",
           "Zach Charbonnet"
         ],
         "TE": [
           "Brock Bowers",
-          "Cade Otton"
+          "Gunnar Helm"
         ],
         "WR": [
-          "Caleb Douglas",
           "Chris Olave",
-          "Denzel Boston",
+          "Harrison Wallace III",
           "Ja'Marr Chase",
           "Jordyn Tyson",
-          "Michael Wilson"
+          "Michael Wilson",
+          "Xavier Restrepo"
         ]
       },
       "record": "7-7",
@@ -461,6 +462,22 @@
         {
           "bid": 5,
           "player": "Cade Otton"
+        },
+        {
+          "bid": 1,
+          "player": "Gunnar Helm"
+        },
+        {
+          "bid": 1,
+          "player": "Xavier Restrepo"
+        },
+        {
+          "bid": 2,
+          "player": "Harrison Wallace III"
+        },
+        {
+          "bid": 5,
+          "player": "Emanuel Wilson"
         },
         {
           "bid": 30,
@@ -772,5 +789,5 @@
       "trades_completed": 5
     }
   ],
-  "source_snapshot_utc": "2026-12-23T07:07:26.169942+00:00"
+  "source_snapshot_utc": "2026-12-23T15:42:17.605659+00:00"
 }

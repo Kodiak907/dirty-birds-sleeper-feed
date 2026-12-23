@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-23T07:07:31.378412+00:00
-Sleeper snapshot: 2026-12-23T07:07:26.169942+00:00
+Generated: 2026-12-23T15:42:24.363775+00:00
+Sleeper snapshot: 2026-12-23T15:42:17.605659+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -9,7 +9,7 @@ Sleeper snapshot: 2026-12-23T07:07:26.169942+00:00
 |---|---:|
 | QB | 324 |
 | RB | 622 |
-| WR | 1296 |
+| WR | 1295 |
 | TE | 618 |
 | K | 139 |
 | DEF | 12 |
@@ -29,8 +29,8 @@ Sleeper snapshot: 2026-12-23T07:07:26.169942+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Tyrone Tracy Jr. | NYG | 8.46 | 100% | 33.7% | Not flagged |
-| 2 | Audric Estime | CLE | 6.31 | 100% | 30.0% | Not flagged |
-| 3 | Emanuel Wilson | SEA | 6.27 | 100% | 34.7% | Not flagged |
+| 2 | Raheim Sanders | CLE | 6.36 | 100% | 34.3% | IR |
+| 3 | Audric Estime | CLE | 6.31 | 100% | 30.0% | Not flagged |
 | 4 | Mike Washington Jr. | LV | 5.70 | 100% | 28.7% | Questionable |
 | 5 | Seth McGowan | IND | 5.68 | 100% | 21.0% | Not flagged |
 | 6 | Brian Robinson Jr. | ATL | 4.71 | 100% | 22.3% | Out |
@@ -45,18 +45,18 @@ Sleeper snapshot: 2026-12-23T07:07:26.169942+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Malachi Fields | NYG | 7.18 | 100% | 82.0% | Not flagged |
-| 2 | Antonio Williams | WAS | 7.12 | 100% | 66.0% | Not flagged |
-| 3 | Adonai Mitchell | NYJ | 6.84 | 100% | 67.7% | Not flagged |
-| 4 | Mack Hollins | NE | 6.41 | 100% | 83.3% | IR |
-| 5 | Ted Hurst III | TB | 6.29 | 100% | — | Not flagged |
-| 6 | Ja'Kobi Lane | BAL | 5.84 | 100% | 61.0% | Not flagged |
-| 7 | Makai Lemon | PHI | 5.62 | 100% | 90.0% | Not flagged |
-| 8 | Marvin Harrison Jr. | HOU | 5.53 | 100% | 60.3% | Not flagged |
-| 9 | Tre' Harris | LAC | 5.37 | 100% | 64.3% | Out |
-| 10 | Chris Bell | MIA | 5.29 | 100% | 80.7% | Not flagged |
-| 11 | Konata Mumpfield | LAR | 5.13 | 100% | — | Not flagged |
-| 12 | Tank Dell | HOU | 4.85 | 100% | 43.0% | IR |
+| 1 | Denzel Boston | CLE | 9.74 | 100% | 51.3% | Not flagged |
+| 2 | Caleb Douglas | MIA | 9.64 | 100% | 67.0% | Not flagged |
+| 3 | Malachi Fields | NYG | 7.18 | 100% | 82.0% | Not flagged |
+| 4 | Adonai Mitchell | NYJ | 6.84 | 100% | 67.7% | Not flagged |
+| 5 | Mack Hollins | NE | 6.41 | 100% | 83.3% | IR |
+| 6 | Ted Hurst III | TB | 6.29 | 100% | — | Not flagged |
+| 7 | Ja'Kobi Lane | BAL | 5.84 | 100% | 61.0% | Not flagged |
+| 8 | Makai Lemon | PHI | 5.62 | 100% | 90.0% | Not flagged |
+| 9 | Marvin Harrison Jr. | HOU | 5.53 | 100% | 60.3% | Not flagged |
+| 10 | Tre' Harris | LAC | 5.37 | 100% | 64.3% | Out |
+| 11 | Chris Bell | MIA | 5.29 | 100% | 80.7% | Not flagged |
+| 12 | Konata Mumpfield | LAR | 5.13 | 100% | — | Not flagged |
 
 ### TE
 
@@ -66,12 +66,13 @@ Sleeper snapshot: 2026-12-23T07:07:26.169942+00:00
 | 2 | Chig Okonkwo | WAS | 5.74 | 100% | 67.7% | Not flagged |
 | 3 | Michael Mayer | LV | 5.61 | 100% | 77.3% | Not flagged |
 | 4 | Darren Waller | CAR | 5.61 | 100% | 52.3% | Not flagged |
-| 5 | David Njoku | LAC | 4.91 | 100% | 51.3% | IR |
-| 6 | Colby Parkinson | LAR | 4.89 | 100% | — | Not flagged |
-| 7 | Darnell Washington | PIT | 3.29 | 100% | 61.3% | Not flagged |
-| 8 | Noah Fant | NO | 3.19 | 100% | 43.7% | Not flagged |
-| 9 | Zach Ertz | PHI | 0.96 | 100% | 18.7% | Not flagged |
-| 10 | Brevyn Spann-Ford | DAL | 0.93 | 100% | 78.0% | Not flagged |
+| 5 | Cade Otton | TB | 5.05 | 100% | 92.7% | Not flagged |
+| 6 | David Njoku | LAC | 4.91 | 100% | 51.3% | IR |
+| 7 | Colby Parkinson | LAR | 4.89 | 100% | — | Not flagged |
+| 8 | Darnell Washington | PIT | 3.29 | 100% | 61.3% | Not flagged |
+| 9 | Noah Fant | NO | 3.19 | 100% | 43.7% | Not flagged |
+| 10 | Zach Ertz | PHI | 0.96 | 100% | 18.7% | Not flagged |
+| 11 | Brevyn Spann-Ford | DAL | 0.93 | 100% | 78.0% | Not flagged |
 
 ### K
 
@@ -113,13 +114,14 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | J.J. McCarthy | QB | NYG | 16.95 | 96.3% |
 | Jacoby Brissett | QB | ARI | 13.24 | 86.0% |
 | Tanner McKee | QB | PHI | 10.10 | 45.7% |
+| Denzel Boston | WR | CLE | 9.74 | 51.3% |
+| Caleb Douglas | WR | MIA | 9.64 | 67.0% |
 | Colston Loveland | TE | CHI | 8.79 | 63.0% |
 | Tyrone Tracy Jr. | RB | NYG | 8.46 | 33.7% |
 | Malachi Fields | WR | NYG | 7.18 | 82.0% |
-| Antonio Williams | WR | WAS | 7.12 | 66.0% |
 | Adonai Mitchell | WR | NYJ | 6.84 | 67.7% |
 | Mack Hollins | WR | NE | 6.41 | 83.3% |
-| Emanuel Wilson | RB | SEA | 6.27 | 34.7% |
+| Raheim Sanders | RB | CLE | 6.36 | 34.3% |
 | Ja'Kobi Lane | WR | BAL | 5.84 | 61.0% |
 | Chig Okonkwo | TE | WAS | 5.74 | 67.7% |
 | Mike Washington Jr. | RB | LV | 5.70 | 28.7% |
@@ -129,12 +131,11 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Darren Waller | TE | CAR | 5.61 | 52.3% |
 | Marvin Harrison Jr. | WR | HOU | 5.53 | 60.3% |
 | Tre' Harris | WR | LAC | 5.37 | 64.3% |
-| Chris Bell | WR | MIA | 5.29 | 80.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **44**
+Candidates with independently sourced projections AND usage data: **46**
 
 ## Coverage and rules
 

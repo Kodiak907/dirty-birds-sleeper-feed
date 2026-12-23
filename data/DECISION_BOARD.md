@@ -18,8 +18,8 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Tyrone Tracy Jr. | 8.46 | +4.43 | 33.7% | Carries 7.3 | No modeled flags (not medically cleared) |
-| 2 | Audric Estime | 6.31 | +2.28 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
-| 3 | Emanuel Wilson | 6.27 | +2.24 | 34.7% | Carries 11.0 | No modeled flags (not medically cleared) |
+| 2 | Raheim Sanders | 6.36 | +2.33 | 34.3% | Carries 13.0 | sleeper_injury_ir |
+| 3 | Audric Estime | 6.31 | +2.28 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
 | 4 | Mike Washington Jr. | 5.70 | +1.67 | 28.7% | Carries 9.7 | sleeper_injury_questionable, injury_report_observation_review |
 | 5 | Seth McGowan | 5.68 | +1.65 | 21.0% | Carries 6.3 | No modeled flags (not medically cleared) |
 | 6 | Brian Robinson Jr. | 4.71 | +0.68 | 22.3% | — | sleeper_injury_out, carries_missing |
@@ -34,18 +34,18 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Malachi Fields | 7.18 | +0.21 | 82.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
-| 2 | Antonio Williams | 7.12 | +0.16 | 66.0% | Tgt 6.7 | No modeled flags (not medically cleared) |
-| 3 | Adonai Mitchell | 6.84 | -0.12 | 67.7% | Tgt 4.0 | No modeled flags (not medically cleared) |
-| 4 | Mack Hollins | 6.41 | -0.56 | 83.3% | Tgt 7.0 | sleeper_injury_ir |
-| 5 | Ted Hurst III | 6.29 | -0.68 | — | Tgt 6.0 | snap_data_missing, usage_sample_missing |
-| 6 | Ja'Kobi Lane | 5.84 | -1.13 | 61.0% | Tgt 7.3 | injury_report_observation_review |
-| 7 | Makai Lemon | 5.62 | -1.34 | 90.0% | Tgt 4.7 | No modeled flags (not medically cleared) |
-| 8 | Marvin Harrison Jr. | 5.53 | -1.44 | 60.3% | Tgt 6.3 | injury_report_observation_review |
-| 9 | Tre' Harris | 5.37 | -1.60 | 64.3% | Tgt 4.3 | sleeper_injury_out, injury_report_observation_review |
-| 10 | Chris Bell | 5.29 | -1.67 | 80.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
-| 11 | Konata Mumpfield | 5.13 | -1.84 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 12 | Tank Dell | 4.85 | -2.12 | 43.0% | Tgt 5.0 | sleeper_injury_ir |
+| 1 | Denzel Boston | 9.74 | +2.77 | 51.3% | Tgt 2.7 | injury_report_observation_review |
+| 2 | Caleb Douglas | 9.64 | +2.67 | 67.0% | Tgt 3.7 | No modeled flags (not medically cleared) |
+| 3 | Malachi Fields | 7.18 | +0.21 | 82.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
+| 4 | Adonai Mitchell | 6.84 | -0.12 | 67.7% | Tgt 4.0 | No modeled flags (not medically cleared) |
+| 5 | Mack Hollins | 6.41 | -0.56 | 83.3% | Tgt 7.0 | sleeper_injury_ir |
+| 6 | Ted Hurst III | 6.29 | -0.68 | — | Tgt 6.0 | snap_data_missing, usage_sample_missing |
+| 7 | Ja'Kobi Lane | 5.84 | -1.13 | 61.0% | Tgt 7.3 | injury_report_observation_review |
+| 8 | Makai Lemon | 5.62 | -1.34 | 90.0% | Tgt 4.7 | No modeled flags (not medically cleared) |
+| 9 | Marvin Harrison Jr. | 5.53 | -1.44 | 60.3% | Tgt 6.3 | injury_report_observation_review |
+| 10 | Tre' Harris | 5.37 | -1.60 | 64.3% | Tgt 4.3 | sleeper_injury_out, injury_report_observation_review |
+| 11 | Chris Bell | 5.29 | -1.67 | 80.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
+| 12 | Konata Mumpfield | 5.13 | -1.84 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 
 ## TE — reference: Tommy Tremble (5.72 PPG)
 
@@ -55,12 +55,13 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 2 | Chig Okonkwo | 5.74 | +0.02 | 67.7% | Tgt 4.7 | No modeled flags (not medically cleared) |
 | 3 | Darren Waller | 5.61 | -0.11 | 52.3% | Tgt 3.0 | injury_report_observation_review |
 | 4 | Michael Mayer | 5.61 | -0.11 | 77.3% | Tgt 5.3 | No modeled flags (not medically cleared) |
-| 5 | David Njoku | 4.91 | -0.81 | 51.3% | Tgt 4.7 | sleeper_injury_ir |
-| 6 | Colby Parkinson | 4.89 | -0.83 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 7 | Darnell Washington | 3.29 | -2.43 | 61.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 8 | Noah Fant | 3.19 | -2.53 | 43.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 9 | Zach Ertz | 0.96 | -4.76 | 18.7% | Tgt 2.7 | No modeled flags (not medically cleared) |
-| 10 | Brevyn Spann-Ford | 0.93 | -4.79 | 78.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 5 | Cade Otton | 5.05 | -0.67 | 92.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
+| 6 | David Njoku | 4.91 | -0.81 | 51.3% | Tgt 4.7 | sleeper_injury_ir |
+| 7 | Colby Parkinson | 4.89 | -0.83 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
+| 8 | Darnell Washington | 3.29 | -2.43 | 61.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 9 | Noah Fant | 3.19 | -2.53 | 43.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 10 | Zach Ertz | 0.96 | -4.76 | 18.7% | Tgt 2.7 | No modeled flags (not medically cleared) |
+| 11 | Brevyn Spann-Ford | 0.93 | -4.79 | 78.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
 
 ## K — reference: Will Reichard (7.37 PPG)
 

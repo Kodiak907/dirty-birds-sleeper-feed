@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-23T07:07:35.337808+00:00
-Sleeper snapshot: 2026-12-23T07:07:26.169942+00:00
-nflverse observations: 2026-12-23T07:07:30.915402+00:00; injury feed loaded: True
+Generated: 2026-12-23T15:42:29.653249+00:00
+Sleeper snapshot: 2026-12-23T15:42:17.605659+00:00
+nflverse observations: 2026-12-23T15:42:23.760205+00:00; injury feed loaded: True
 
-**New observed changes:** 18. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -12,6 +12,7 @@ nflverse observations: 2026-12-23T07:07:30.915402+00:00; injury feed loaded: Tru
 |---|---|---|---:|---|
 | Will Reichard | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 | Pat Bryant | Raw tag IR (superseded by verified activation) | Week 12 observation: Full Participation in Practice | 69.7% | Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified. |
+| Antonio Williams | No tag | Week 16 observation: Limited Participation in Practice | 66.0% | Verify current status before kickoff |
 | Jonah Coleman | Raw tag IR (superseded by verified activation) | Week 7 observation: Questionable, Full Participation in Practice, Ankle | 49.0% | Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified. |
 | Kaelon Black | No tag | Week 6 observation: Did Not Participate In Practice | 22.7% | Verify current status before kickoff |
 | Christian McCaffrey | No tag | Week 14 observation: Full Participation in Practice | 73.3% | Verify current status before kickoff |
@@ -29,24 +30,8 @@ nflverse observations: 2026-12-23T07:07:30.915402+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Chase Brown** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Antonio Williams** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Christian Watson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Colston Loveland** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Dallas Goedert** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Darius Cooper** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
-- **DeVonta Smith** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Jayden Daniels** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Joe Burrow** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Josh Jacobs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Samaje Perine** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Saquon Barkley** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
-- **Stefon Diggs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
-- **T.J. Hockenson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Tank Dell** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Will Shipley** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
-- **Xavier Hutchinson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Zach Charbonnet** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

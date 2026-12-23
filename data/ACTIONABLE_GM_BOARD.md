@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-23T07:07:31.751007+00:00
+Generated: 2026-12-23T15:42:24.668412+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -10,6 +10,8 @@ Generated: 2026-12-23T07:07:31.751007+00:00
 |---|---|---:|---:|---|---|
 | Tyrone Tracy Jr. | RB | +0.00 | 4.17 | Kaelon Black | depth candidate |
 | Colston Loveland | TE | +0.00 | 3.08 | Tommy Tremble | depth candidate |
+| Denzel Boston | WR | +0.00 | 2.62 | Antonio Williams | depth candidate |
+| Caleb Douglas | WR | +0.00 | 2.52 | Antonio Williams | depth candidate |
 | Audric Estime | RB | +0.00 | 2.02 | Kaelon Black | depth candidate |
 
 ## Trade proposals
