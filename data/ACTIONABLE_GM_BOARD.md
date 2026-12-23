@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-23T00:22:51.547157+00:00
+Generated: 2026-12-23T07:07:31.751007+00:00
 
 **Realistic research, not automatic offers or claims.**
 

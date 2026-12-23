@@ -35,7 +35,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Malachi Fields | 7.18 | +0.21 | 82.0% | Tgt 4.3 | No modeled flags (not medically cleared) |
-| 2 | Antonio Williams | 7.12 | +0.16 | 66.0% | Tgt 6.7 | injury_report_observation_review |
+| 2 | Antonio Williams | 7.12 | +0.16 | 66.0% | Tgt 6.7 | No modeled flags (not medically cleared) |
 | 3 | Adonai Mitchell | 6.84 | -0.12 | 67.7% | Tgt 4.0 | No modeled flags (not medically cleared) |
 | 4 | Mack Hollins | 6.41 | -0.56 | 83.3% | Tgt 7.0 | sleeper_injury_ir |
 | 5 | Ted Hurst III | 6.29 | -0.68 | — | Tgt 6.0 | snap_data_missing, usage_sample_missing |
@@ -51,7 +51,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Colston Loveland | 8.79 | +3.08 | 63.0% | Tgt 3.3 | injury_report_observation_review |
+| 1 | Colston Loveland | 8.79 | +3.08 | 63.0% | Tgt 3.3 | No modeled flags (not medically cleared) |
 | 2 | Chig Okonkwo | 5.74 | +0.02 | 67.7% | Tgt 4.7 | No modeled flags (not medically cleared) |
 | 3 | Darren Waller | 5.61 | -0.11 | 52.3% | Tgt 3.0 | injury_report_observation_review |
 | 4 | Michael Mayer | 5.61 | -0.11 | 77.3% | Tgt 5.3 | No modeled flags (not medically cleared) |
