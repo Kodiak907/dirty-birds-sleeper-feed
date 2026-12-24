@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-24T02:27:00.072740+00:00
-Sleeper snapshot: 2026-12-24T02:26:50.076994+00:00
+Generated: 2026-12-24T10:07:24.043301+00:00
+Sleeper snapshot: 2026-12-24T10:07:19.014521+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -10,7 +10,7 @@ Sleeper snapshot: 2026-12-24T02:26:50.076994+00:00
 | QB | 324 |
 | RB | 620 |
 | WR | 1295 |
-| TE | 619 |
+| TE | 618 |
 | K | 139 |
 | DEF | 12 |
 
@@ -61,18 +61,17 @@ Sleeper snapshot: 2026-12-24T02:26:50.076994+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Colston Loveland | CHI | 8.62 | 100% | 63.0% | Not flagged |
-| 2 | Chig Okonkwo | WAS | 5.83 | 100% | 67.7% | Not flagged |
-| 3 | Michael Mayer | LV | 5.58 | 100% | 77.3% | Not flagged |
-| 4 | Gunnar Helm | TEN | 5.47 | 100% | 84.7% | Not flagged |
-| 5 | Darren Waller | CAR | 5.42 | 100% | 52.3% | Not flagged |
-| 6 | Cade Otton | TB | 5.00 | 100% | 92.7% | Not flagged |
-| 7 | David Njoku | LAC | 4.97 | 100% | 51.3% | IR |
-| 8 | Colby Parkinson | LAR | 4.79 | 100% | — | Not flagged |
-| 9 | Darnell Washington | PIT | 3.34 | 100% | 61.3% | Not flagged |
-| 10 | Noah Fant | NO | 3.24 | 100% | 43.7% | Not flagged |
-| 11 | Brevyn Spann-Ford | DAL | 0.94 | 100% | 78.0% | Not flagged |
-| 12 | Zach Ertz | PHI | 0.91 | 100% | 18.7% | Not flagged |
+| 1 | Chig Okonkwo | WAS | 5.83 | 100% | 67.7% | Not flagged |
+| 2 | Michael Mayer | LV | 5.58 | 100% | 77.3% | Not flagged |
+| 3 | Gunnar Helm | TEN | 5.47 | 100% | 84.7% | Not flagged |
+| 4 | Darren Waller | CAR | 5.42 | 100% | 52.3% | Not flagged |
+| 5 | Cade Otton | TB | 5.00 | 100% | 92.7% | Not flagged |
+| 6 | David Njoku | LAC | 4.97 | 100% | 51.3% | IR |
+| 7 | Colby Parkinson | LAR | 4.79 | 100% | — | Not flagged |
+| 8 | Darnell Washington | PIT | 3.34 | 100% | 61.3% | Not flagged |
+| 9 | Noah Fant | NO | 3.24 | 100% | 43.7% | Not flagged |
+| 10 | Brevyn Spann-Ford | DAL | 0.94 | 100% | 78.0% | Not flagged |
+| 11 | Zach Ertz | PHI | 0.91 | 100% | 18.7% | Not flagged |
 
 ### K
 
@@ -116,7 +115,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Denzel Boston | WR | CLE | 9.45 | 51.3% |
 | Caleb Douglas | WR | MIA | 9.35 | 67.0% |
 | Tanner McKee | QB | PHI | 9.26 | 45.7% |
-| Colston Loveland | TE | CHI | 8.62 | 63.0% |
 | Tyrone Tracy Jr. | RB | NYG | 8.52 | 33.7% |
 | Malachi Fields | WR | NYG | 7.36 | 82.0% |
 | Adonai Mitchell | WR | NYJ | 6.91 | 67.7% |
@@ -131,11 +129,12 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Darren Waller | TE | CAR | 5.42 | 52.3% |
 | Makai Lemon | WR | PHI | 5.38 | 90.0% |
 | Marvin Harrison Jr. | WR | HOU | 5.38 | 60.3% |
+| Tre' Harris | WR | LAC | 5.33 | 64.3% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **45**
+Candidates with independently sourced projections AND usage data: **44**
 
 ## Coverage and rules
 

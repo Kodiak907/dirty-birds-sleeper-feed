@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-24T02:26:59.934321+00:00
-Sleeper snapshot: 2026-12-24T02:26:50.076994+00:00
+Generated: 2026-12-24T10:07:23.906492+00:00
+Sleeper snapshot: 2026-12-24T10:07:19.014521+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- suck my dickerson: added Colston Loveland; dropped none
 
 ## Limits
 

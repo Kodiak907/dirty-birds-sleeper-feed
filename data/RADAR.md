@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-24T02:26:59.894498+00:00
-Sleeper snapshot: 2026-12-24T02:26:50.076994+00:00
+Generated: 2026-12-24T10:07:23.866696+00:00
+Sleeper snapshot: 2026-12-24T10:07:19.014521+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1441696663038095360` · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Colston Loveland → suck my dickerson (#11)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-24T10:07:23.866696+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Colston Loveland → suck my dickerson (#11)
 - 2026-12-23T21:15:02.314816+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Brian Robinson Jr. → JA’MARRTRIX (#7) | Dropped: Gunnar Helm → JA’MARRTRIX (#7)
 - 2026-12-23T21:15:02.314816+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1)
 - 2026-12-23T21:15:02.314816+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tank Bigsby → Shameless Shoebills (#1) | Dropped: Seth McGowan → Shameless Shoebills (#1)
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Justin Herbert → Cokerthestroker (#12) | Dropped: Joe Milton → Cokerthestroker (#12) | FAAB bid: $0
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · FAILED · Cokerthestroker (#12) | Added: Raheim Sanders → Cokerthestroker (#12) | FAAB bid: $0
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Isiah Pacheco → Cokerthestroker (#12) | Dropped: Tucker Kraft → Cokerthestroker (#12) | FAAB bid: $0
-- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Cade Otton → JA’MARRTRIX (#7) | FAAB bid: $5
 
 ## Important limits
 

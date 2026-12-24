@@ -4745,7 +4745,7 @@
       "type": "snake"
     }
   ],
-  "fetched_at_utc": "2026-12-24T02:26:50.076994+00:00",
+  "fetched_at_utc": "2026-12-24T10:07:19.014521+00:00",
   "league": {
     "avatar": "e0e5b7b1e573ccb16828abb70bd77bd5",
     "bracket_id": 1441253773644152832,
@@ -4753,14 +4753,14 @@
     "company_id": null,
     "draft_id": "1399157533943312384",
     "group_id": null,
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_author_avatar": "06a7a98b6f1801cd134db689a08ddb92",
+    "last_author_display_name": "Kodiak907",
+    "last_author_id": "1399093464662073344",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
-    "last_message_id": "1441571773668667392",
+    "last_message_id": "1441699059839565824",
     "last_message_text_map": null,
-    "last_message_time": 1798060003252,
+    "last_message_time": 1798090350640,
     "last_pinned_message_id": "1440549224990117888",
     "last_read_id": null,
     "league_id": "1399157532559192064",
@@ -11660,6 +11660,7 @@
           "11631",
           "11786",
           "12512",
+          "12517",
           "12522",
           "12527",
           "3271",
@@ -11680,6 +11681,7 @@
           "11631": 0.0,
           "11786": 0.0,
           "12512": 0.0,
+          "12517": 0.0,
           "12522": 0.0,
           "12527": 0.0,
           "3271": 0.0,
@@ -11700,12 +11702,12 @@
           "12522",
           "5967",
           "6790",
-          "10218",
+          "9487",
           "6794",
-          "3271",
+          "8130",
           "12527",
-          "11631",
-          "3451",
+          "12517",
+          "11786",
           "CHI"
         ],
         "starters_points": [
@@ -18478,7 +18480,6 @@
         "fpts_against": 1659,
         "fpts_against_decimal": 32,
         "fpts_decimal": 10,
-        "locked": 1,
         "losses": 9,
         "ppts": 1578,
         "ppts_decimal": 64,
@@ -18732,7 +18733,6 @@
         "fpts_against": 1517,
         "fpts_against_decimal": 62,
         "fpts_decimal": 20,
-        "locked": 1,
         "losses": 6,
         "ppts": 1835,
         "ppts_decimal": 40,
@@ -18918,7 +18918,6 @@
         "fpts_against": 1377,
         "fpts_against_decimal": 88,
         "fpts_decimal": 70,
-        "locked": 1,
         "losses": 8,
         "ppts": 1674,
         "ppts_decimal": 54,
@@ -19015,6 +19014,7 @@
         "11631",
         "11786",
         "12512",
+        "12517",
         "12522",
         "12527",
         "3271",
@@ -19051,12 +19051,12 @@
         "12522",
         "5967",
         "6790",
-        "10218",
+        "9487",
         "6794",
-        "3271",
+        "8130",
         "12527",
-        "11631",
-        "3451",
+        "12517",
+        "11786",
         "CHI"
       ],
       "taxi": null
@@ -19101,7 +19101,6 @@
         "fpts_against": 1575,
         "fpts_against_decimal": 98,
         "fpts_decimal": 32,
-        "locked": 1,
         "losses": 5,
         "ppts": 1897,
         "ppts_decimal": 56,
@@ -22890,6 +22889,29 @@
       }
     ],
     "16": [
+      {
+        "adds": {
+          "12517": 11
+        },
+        "consenter_ids": [
+          11
+        ],
+        "created": 1798089779199,
+        "creator": "1269115911856463873",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 16,
+        "metadata": null,
+        "roster_ids": [
+          11
+        ],
+        "settings": null,
+        "status": "complete",
+        "status_updated": 1798089779199,
+        "transaction_id": "1441696663038095360",
+        "type": "free_agent",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "9225": 1

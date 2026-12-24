@@ -3595,109 +3595,6 @@
     ],
     "TE": [
       {
-        "bench_depth_delta_ppg": 1.27,
-        "best_candidate_drop": {
-          "added_starters": [],
-          "after_ppg": 132.365,
-          "before_ppg": 132.365,
-          "displaced_starters": [],
-          "drop": "Antonio Williams",
-          "drop_id": "13301",
-          "drop_is_fantasy_reserve": false,
-          "projected_lineup_gain_ppg": 0.0
-        },
-        "candidate": "Colston Loveland",
-        "candidate_drop_options": [
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Antonio Williams",
-            "drop_id": "13301",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Kaelon Black",
-            "drop_id": "13414",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Tank Bigsby",
-            "drop_id": "9225",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Bryce Young",
-            "drop_id": "9228",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Sean Tucker",
-            "drop_id": "9506",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Quentin Johnston",
-            "drop_id": "9754",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 132.365,
-            "before_ppg": 132.365,
-            "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          }
-        ],
-        "candidate_id": "12517",
-        "improves_projected_starters": false,
-        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
-        "position": "TE",
-        "projection_ppg": 8.615,
-        "team": "CHI",
-        "warnings": []
-      },
-      {
         "bench_depth_delta_ppg": -1.52,
         "best_candidate_drop": {
           "added_starters": [],
@@ -6914,7 +6811,7 @@
       }
     ]
   },
-  "generated_at_utc": "2026-12-24T02:27:00.339926+00:00",
+  "generated_at_utc": "2026-12-24T10:07:24.329110+00:00",
   "limitations": [
     "Averages over explicitly projected weeks, not week-specific starting projections.",
     "Drop comparison is hypothetical; do not cut injured stashes or IR players on this model alone.",
@@ -6922,6 +6819,6 @@
     "Cumulative two-FLEX impact is recalculated but future schedules and injuries are not weighted."
   ],
   "model": "Exact 1QB/2RB/2WR/1TE/2FLEX/K/DEF lineup; swap one acquired candidate for one currently owned player.",
-  "sleeper_snapshot_utc": "2026-12-24T02:26:50.076994+00:00",
+  "sleeper_snapshot_utc": "2026-12-24T10:07:19.014521+00:00",
   "source_projection_date": "2026-12-23T15:42:25.490788+00:00"
 }

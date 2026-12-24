@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-24T02:26:50.076994+00:00
+Updated: 2026-12-24T10:07:19.014521+00:00
 League: 1399157532559192064
 NFL week: 16
 
@@ -19,8 +19,9 @@ NFL week: 16
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-- lineup_change â roster/transaction 7
-- lineup_change â roster/transaction 8
+- Roster 11: added Colston Loveland; dropped none
+- lineup_change â roster/transaction 11
+- Transaction 1441696663038095360: free_agent / complete / rosters [11] / adds {'12517': 11} / drops None / FAAB bid None
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

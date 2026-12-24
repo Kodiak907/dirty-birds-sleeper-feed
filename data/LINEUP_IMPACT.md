@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-24T02:27:00.339926+00:00
+Generated: 2026-12-24T10:07:24.329110+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **132.37**. Weeks with partial projections and injury status require manual verification.
@@ -50,18 +50,17 @@ Baseline illustrative optimal PPG: **132.37**. Weeks with partial projections an
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Colston Loveland | 8.62 | Bench-depth scenario: Antonio Williams | +0.00 | +1.27 | No flagged data gap; review still required |
-| 2 | Chig Okonkwo | 5.83 | Bench-depth scenario: Antonio Williams | +0.00 | -1.52 | No flagged data gap; review still required |
-| 3 | Michael Mayer | 5.58 | Bench-depth scenario: Antonio Williams | +0.00 | -1.76 | No flagged data gap; review still required |
-| 4 | Gunnar Helm | 5.47 | Bench-depth scenario: Antonio Williams | +0.00 | -1.88 | No flagged data gap; review still required |
-| 5 | Darren Waller | 5.42 | Bench-depth scenario: Antonio Williams | +0.00 | -1.92 | No flagged data gap; review still required |
-| 6 | Cade Otton | 5.00 | Bench-depth scenario: Antonio Williams | +0.00 | -2.34 | No flagged data gap; review still required |
-| 7 | David Njoku | 4.97 | Bench-depth scenario: Antonio Williams | +0.00 | -2.37 | Availability status: ir |
-| 8 | Colby Parkinson | 4.79 | Bench-depth scenario: Antonio Williams | +0.00 | -2.55 | No sourced usage; Limited snap sample |
-| 9 | Darnell Washington | 3.34 | Bench-depth scenario: Antonio Williams | +0.00 | -4.00 | No flagged data gap; review still required |
-| 10 | Noah Fant | 3.24 | Bench-depth scenario: Antonio Williams | +0.00 | -4.11 | No flagged data gap; review still required |
-| 11 | Brevyn Spann-Ford | 0.94 | Bench-depth scenario: Antonio Williams | +0.00 | -6.41 | No flagged data gap; review still required |
-| 12 | Zach Ertz | 0.91 | Bench-depth scenario: Antonio Williams | +0.00 | -6.43 | No flagged data gap; review still required |
+| 1 | Chig Okonkwo | 5.83 | Bench-depth scenario: Antonio Williams | +0.00 | -1.52 | No flagged data gap; review still required |
+| 2 | Michael Mayer | 5.58 | Bench-depth scenario: Antonio Williams | +0.00 | -1.76 | No flagged data gap; review still required |
+| 3 | Gunnar Helm | 5.47 | Bench-depth scenario: Antonio Williams | +0.00 | -1.88 | No flagged data gap; review still required |
+| 4 | Darren Waller | 5.42 | Bench-depth scenario: Antonio Williams | +0.00 | -1.92 | No flagged data gap; review still required |
+| 5 | Cade Otton | 5.00 | Bench-depth scenario: Antonio Williams | +0.00 | -2.34 | No flagged data gap; review still required |
+| 6 | David Njoku | 4.97 | Bench-depth scenario: Antonio Williams | +0.00 | -2.37 | Availability status: ir |
+| 7 | Colby Parkinson | 4.79 | Bench-depth scenario: Antonio Williams | +0.00 | -2.55 | No sourced usage; Limited snap sample |
+| 8 | Darnell Washington | 3.34 | Bench-depth scenario: Antonio Williams | +0.00 | -4.00 | No flagged data gap; review still required |
+| 9 | Noah Fant | 3.24 | Bench-depth scenario: Antonio Williams | +0.00 | -4.11 | No flagged data gap; review still required |
+| 10 | Brevyn Spann-Ford | 0.94 | Bench-depth scenario: Antonio Williams | +0.00 | -6.41 | No flagged data gap; review still required |
+| 11 | Zach Ertz | 0.91 | Bench-depth scenario: Antonio Williams | +0.00 | -6.43 | No flagged data gap; review still required |
 
 ## K
 

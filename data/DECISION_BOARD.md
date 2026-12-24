@@ -22,7 +22,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 3 | Raheim Sanders | 6.43 | +2.46 | 34.3% | Carries 13.0 | sleeper_injury_ir |
 | 4 | Mike Washington Jr. | 5.77 | +1.80 | 28.7% | Carries 9.7 | sleeper_injury_questionable, injury_report_observation_review |
 | 5 | Seth McGowan | 5.62 | +1.65 | 21.0% | Carries 6.3 | No modeled flags (not medically cleared) |
-| 6 | TreVeyon Henderson | 3.02 | -0.96 | 21.3% | Carries 4.7 | injury_report_observation_review |
+| 6 | TreVeyon Henderson | 3.02 | -0.96 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
 | 7 | Keaton Mitchell | 2.62 | -1.35 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
 | 8 | Zonovan Knight | 2.52 | -1.45 | 33.3% | — | carries_missing |
 | 9 | Sione Vaki | 2.17 | -1.80 | 35.0% | Carries 7.3 | injury_report_observation_review |
@@ -42,7 +42,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 7 | Ja'Kobi Lane | 5.96 | -1.16 | 61.0% | Tgt 7.3 | injury_report_observation_review |
 | 8 | Makai Lemon | 5.38 | -1.74 | 90.0% | Tgt 4.7 | No modeled flags (not medically cleared) |
 | 9 | Marvin Harrison Jr. | 5.38 | -1.74 | 60.3% | Tgt 6.3 | injury_report_observation_review |
-| 10 | Tre' Harris | 5.33 | -1.78 | 64.3% | Tgt 4.3 | sleeper_injury_out, injury_report_observation_review |
+| 10 | Tre' Harris | 5.33 | -1.78 | 64.3% | Tgt 4.3 | sleeper_injury_out |
 | 11 | Chris Bell | 5.16 | -1.96 | 80.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
 | 12 | Konata Mumpfield | 5.02 | -2.10 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 
@@ -50,18 +50,17 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Colston Loveland | 8.62 | +3.00 | 63.0% | Tgt 3.3 | No modeled flags (not medically cleared) |
-| 2 | Chig Okonkwo | 5.83 | +0.21 | 67.7% | Tgt 4.7 | No modeled flags (not medically cleared) |
-| 3 | Michael Mayer | 5.58 | -0.03 | 77.3% | Tgt 5.3 | No modeled flags (not medically cleared) |
-| 4 | Gunnar Helm | 5.47 | -0.14 | 84.7% | Tgt 6.0 | No modeled flags (not medically cleared) |
-| 5 | Darren Waller | 5.42 | -0.19 | 52.3% | Tgt 3.0 | injury_report_observation_review |
-| 6 | Cade Otton | 5.00 | -0.61 | 92.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
-| 7 | David Njoku | 4.97 | -0.64 | 51.3% | Tgt 4.7 | sleeper_injury_ir |
-| 8 | Colby Parkinson | 4.79 | -0.82 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 9 | Darnell Washington | 3.34 | -2.27 | 61.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 10 | Noah Fant | 3.24 | -2.37 | 43.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 11 | Brevyn Spann-Ford | 0.94 | -4.67 | 78.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 12 | Zach Ertz | 0.91 | -4.70 | 18.7% | Tgt 2.7 | No modeled flags (not medically cleared) |
+| 1 | Chig Okonkwo | 5.83 | +0.21 | 67.7% | Tgt 4.7 | No modeled flags (not medically cleared) |
+| 2 | Michael Mayer | 5.58 | -0.03 | 77.3% | Tgt 5.3 | No modeled flags (not medically cleared) |
+| 3 | Gunnar Helm | 5.47 | -0.14 | 84.7% | Tgt 6.0 | No modeled flags (not medically cleared) |
+| 4 | Darren Waller | 5.42 | -0.19 | 52.3% | Tgt 3.0 | No modeled flags (not medically cleared) |
+| 5 | Cade Otton | 5.00 | -0.61 | 92.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
+| 6 | David Njoku | 4.97 | -0.64 | 51.3% | Tgt 4.7 | sleeper_injury_ir |
+| 7 | Colby Parkinson | 4.79 | -0.82 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
+| 8 | Darnell Washington | 3.34 | -2.27 | 61.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 9 | Noah Fant | 3.24 | -2.37 | 43.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 10 | Brevyn Spann-Ford | 0.94 | -4.67 | 78.0% | Tgt 2.0 | No modeled flags (not medically cleared) |
+| 11 | Zach Ertz | 0.91 | -4.70 | 18.7% | Tgt 2.7 | No modeled flags (not medically cleared) |
 
 ## K — reference: Will Reichard (7.37 PPG)
 
