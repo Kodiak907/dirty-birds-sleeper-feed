@@ -1,14 +1,14 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-24T17:39:36.434023+00:00
-Sleeper snapshot: 2026-12-24T17:39:29.952582+00:00
+Generated: 2026-12-24T22:45:42.680740+00:00
+Sleeper snapshot: 2026-12-24T22:45:31.730926+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
 | QB | 324 |
-| RB | 620 |
+| RB | 621 |
 | WR | 1295 |
 | TE | 618 |
 | K | 139 |
@@ -33,12 +33,13 @@ Sleeper snapshot: 2026-12-24T17:39:29.952582+00:00
 | 3 | Raheim Sanders | CLE | 6.39 | 100% | 34.3% | IR |
 | 4 | Mike Washington Jr. | LV | 5.80 | 100% | 28.7% | Questionable |
 | 5 | Seth McGowan | IND | 5.63 | 100% | 21.0% | Not flagged |
-| 6 | TreVeyon Henderson | NE | 3.02 | 100% | 21.3% | Not flagged |
-| 7 | Keaton Mitchell | LAC | 2.62 | 100% | 20.7% | Not flagged |
-| 8 | Zonovan Knight | ARI | 2.52 | 100% | 33.3% | Not flagged |
-| 9 | Sione Vaki | DET | 2.18 | 100% | 35.0% | Not flagged |
-| 10 | Roschon Johnson | CHI | 0.36 | 100% | 1.0% | Not flagged |
-| 11 | Robert Henry Jr. | SEA | 0.07 | 100% | — | Not flagged |
+| 6 | Brian Robinson Jr. | ATL | 4.84 | 100% | 22.3% | Out |
+| 7 | TreVeyon Henderson | NE | 3.02 | 100% | 21.3% | Not flagged |
+| 8 | Keaton Mitchell | LAC | 2.62 | 100% | 20.7% | Not flagged |
+| 9 | Zonovan Knight | ARI | 2.52 | 100% | 33.3% | Not flagged |
+| 10 | Sione Vaki | DET | 2.18 | 100% | 35.0% | Not flagged |
+| 11 | Roschon Johnson | CHI | 0.36 | 100% | 1.0% | Not flagged |
+| 12 | Robert Henry Jr. | SEA | 0.07 | 100% | — | Not flagged |
 
 ### WR
 
@@ -134,7 +135,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **44**
+Candidates with independently sourced projections AND usage data: **45**
 
 ## Coverage and rules
 

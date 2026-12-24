@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-24T17:39:41.039492+00:00
-Sleeper snapshot: 2026-12-24T17:39:29.952582+00:00
-nflverse observations: 2026-12-24T17:39:35.901338+00:00; injury feed loaded: True
+Generated: 2026-12-24T22:45:47.808014+00:00
+Sleeper snapshot: 2026-12-24T22:45:31.730926+00:00
+nflverse observations: 2026-12-24T22:45:41.995194+00:00; injury feed loaded: True
 
-**New observed changes:** 1. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,7 +31,8 @@ nflverse observations: 2026-12-24T17:39:35.901338+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Bucky Irving** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

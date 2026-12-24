@@ -22,12 +22,13 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 3 | Raheim Sanders | 6.39 | +2.00 | 34.3% | Carries 13.0 | sleeper_injury_ir |
 | 4 | Mike Washington Jr. | 5.80 | +1.42 | 28.7% | Carries 9.7 | sleeper_injury_questionable, injury_report_observation_review |
 | 5 | Seth McGowan | 5.63 | +1.25 | 21.0% | Carries 6.3 | No modeled flags (not medically cleared) |
-| 6 | TreVeyon Henderson | 3.02 | -1.37 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
-| 7 | Keaton Mitchell | 2.62 | -1.76 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
-| 8 | Zonovan Knight | 2.52 | -1.86 | 33.3% | — | carries_missing |
-| 9 | Sione Vaki | 2.18 | -2.20 | 35.0% | Carries 7.3 | injury_report_observation_review |
-| 10 | Roschon Johnson | 0.36 | -4.02 | 1.0% | Carries 0.0 | No modeled flags (not medically cleared) |
-| 11 | Robert Henry Jr. | 0.07 | -4.31 | — | — | snap_data_missing, usage_sample_missing, carries_missing |
+| 6 | Brian Robinson Jr. | 4.84 | +0.46 | 22.3% | — | sleeper_injury_out, carries_missing |
+| 7 | TreVeyon Henderson | 3.02 | -1.37 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
+| 8 | Keaton Mitchell | 2.62 | -1.76 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
+| 9 | Zonovan Knight | 2.52 | -1.86 | 33.3% | — | carries_missing |
+| 10 | Sione Vaki | 2.18 | -2.20 | 35.0% | Carries 7.3 | injury_report_observation_review |
+| 11 | Roschon Johnson | 0.36 | -4.02 | 1.0% | Carries 0.0 | No modeled flags (not medically cleared) |
+| 12 | Robert Henry Jr. | 0.07 | -4.31 | — | — | snap_data_missing, usage_sample_missing, carries_missing |
 
 ## WR — reference: Quentin Johnston (7.11 PPG)
 

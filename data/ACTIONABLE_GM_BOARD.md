@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-24T17:39:36.783673+00:00
+Generated: 2026-12-24T22:45:42.987840+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -21,10 +21,7 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- C.J. Stroud, Jonah Coleman for Josh Allen: Opponent has insufficient demonstrated benefit
-- Chase Brown for Brock Purdy: Too little projected starter benefit for roster disruption
-- Christian McCaffrey for Joe Burrow, Mike Evans: Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
-- Christian McCaffrey for Joe Burrow, DJ Moore: Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
+- Amon-Ra St. Brown for Patrick Mahomes, Zay Flowers: Requires further outgoing roster action
 
 ## Required checks
 
