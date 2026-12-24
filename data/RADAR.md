@@ -1,16 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-23T21:15:02.314816+00:00
-Sleeper snapshot: 2026-12-23T21:14:55.956702+00:00
+Generated: 2026-12-24T02:26:59.894498+00:00
+Sleeper snapshot: 2026-12-24T02:26:50.076994+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**3 transaction changes:** 3 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1441571773555417088` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Tank Bigsby → Shameless Shoebills (#1) | Dropped: Seth McGowan → Shameless Shoebills (#1)
-- **NEW** · transaction `1441544146631294976` · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Seth McGowan → Shameless Shoebills (#1)
-- **NEW** · transaction `1441543688474861568` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Brian Robinson Jr. → JA’MARRTRIX (#7) | Dropped: Gunnar Helm → JA’MARRTRIX (#7)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

@@ -1,12 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-23T21:15:02.351095+00:00
-Sleeper snapshot: 2026-12-23T21:14:55.956702+00:00
+Generated: 2026-12-24T02:26:59.934321+00:00
+Sleeper snapshot: 2026-12-24T02:26:50.076994+00:00
 
-Roster change entries: 2. New completed trade entries: 0.
-
-- Shameless Shoebills: added Tank Bigsby; dropped none
-- JA’MARRTRIX: added Brian Robinson Jr.; dropped Gunnar Helm
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 

@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-23T21:14:55.956702+00:00
+Updated: 2026-12-24T02:26:50.076994+00:00
 League: 1399157532559192064
 NFL week: 16
 
@@ -19,11 +19,8 @@ NFL week: 16
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-- Roster 1: added Tank Bigsby; dropped none
-- Roster 7: added Brian Robinson Jr.; dropped Gunnar Helm
-- Transaction 1441571773555417088: free_agent / complete / rosters [1] / adds {'9225': 1} / drops {'13424': 1} / FAAB bid None
-- Transaction 1441544146631294976: free_agent / complete / rosters [1] / adds {'13424': 1} / drops None / FAAB bid None
-- Transaction 1441543688474861568: free_agent / complete / rosters [7] / adds {'8154': 7} / drops {'12502': 7} / FAAB bid None
+- lineup_change â roster/transaction 7
+- lineup_change â roster/transaction 8
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.
