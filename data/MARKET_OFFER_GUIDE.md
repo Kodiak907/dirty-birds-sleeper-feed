@@ -2,20 +2,18 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-23T19:59:11.011544+00:00
+Updated: 2026-12-24T20:00:06.825099+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 8. Unpriced candidate packages: 4.
+Fully priced in-range opportunities: 4. Unpriced candidate packages: 0.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-| 1 | 10 | C.J. Stroud, Jonah Coleman | Josh Allen | 0.91× | +3.01 | +0.97 |
-| 2 | 4 | Chase Brown | Brock Purdy | 0.90× | +1.17 | +5.39 |
-| 3 | 10 | Antonio Williams, Minnesota Vikings | Jordan Love | 0.81× | +2.08 | +1.83 |
-| 4 | 5 | Christian McCaffrey | Joe Burrow, Mike Evans | 0.84× | +1.67 | +0.73 |
-| 5 | 5 | Christian McCaffrey | Joe Burrow, DJ Moore | 0.82× | +1.63 | +0.77 |
+| 1 | 10 | Jonah Coleman, Tank Bigsby | Josh Allen | 0.87× | +4.72 | +4.20 |
+| 2 | 4 | Pat Bryant, Tank Bigsby | Brock Purdy | 1.09× | +2.88 | +7.91 |
+| 3 | 5 | Amon-Ra St. Brown | Patrick Mahomes, Zay Flowers | 0.84× | +1.62 | +1.43 |
 
 ## Negotiation protocol
 
