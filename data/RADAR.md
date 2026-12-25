@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-24T22:45:42.539279+00:00
-Sleeper snapshot: 2026-12-24T22:45:31.730926+00:00
+Generated: 2026-12-25T02:59:40.392386+00:00
+Sleeper snapshot: 2026-12-25T02:59:34.501392+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1441951523650162688` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Brian Robinson Jr. → JA’MARRTRIX (#7)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

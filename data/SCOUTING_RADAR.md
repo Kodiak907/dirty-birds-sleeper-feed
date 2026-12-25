@@ -1,12 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-24T22:45:42.572748+00:00
-Sleeper snapshot: 2026-12-24T22:45:31.730926+00:00
+Generated: 2026-12-25T02:59:40.424614+00:00
+Sleeper snapshot: 2026-12-25T02:59:34.501392+00:00
 
-Roster change entries: 2. New completed trade entries: 0.
-
-- JA’MARRTRIX: added none; dropped Brian Robinson Jr.
-- JA’MARRTRIX: reserve status changed
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 

@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-24T22:45:42.987840+00:00",
-  "roster_snapshot_utc": "2026-12-24T22:45:31.730926+00:00",
+  "generated_at_utc": "2026-12-25T02:59:40.842409+00:00",
+  "roster_snapshot_utc": "2026-12-25T02:59:34.501392+00:00",
   "trade_qualified_for_negotiation_review": [
     {
       "acceptance_probability": null,
@@ -145,7 +145,7 @@
       "team": "NYG"
     },
     {
-      "bench_depth_difference_ppg": 4.1,
+      "bench_depth_difference_ppg": 4.03,
       "coach_authorization_required": true,
       "drop_id": "13414",
       "evidence_flags": [
@@ -166,28 +166,7 @@
       "team": "NYG"
     },
     {
-      "bench_depth_difference_ppg": 2.13,
-      "coach_authorization_required": true,
-      "drop_id": "13301",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Antonio Williams",
-      "modeled_starter_gain_ppg": 0.0,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Caleb Douglas",
-      "position": "WR",
-      "research_tier": "depth candidate",
-      "source_player_id": "13296",
-      "team": "MIA"
-    },
-    {
-      "bench_depth_difference_ppg": 2.08,
+      "bench_depth_difference_ppg": 2.01,
       "coach_authorization_required": true,
       "drop_id": "13414",
       "evidence_flags": [
@@ -208,7 +187,7 @@
       "team": "CLE"
     }
   ],
-  "waiver_screened_count": 4,
+  "waiver_screened_count": 3,
   "warnings": [
     "Waiver research is NOT a pickup/drop recommendation; all moves need fresh eligibility and role confirmation.",
     "A zero-starter-gain player can still have depth value; this list uses limited projections.",

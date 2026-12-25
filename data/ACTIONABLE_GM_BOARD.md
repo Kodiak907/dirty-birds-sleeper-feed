@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-24T22:45:42.987840+00:00
+Generated: 2026-12-25T02:59:40.842409+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -9,9 +9,8 @@ Generated: 2026-12-24T22:45:42.987840+00:00
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
 | J.J. McCarthy | QB | +2.12 | 2.12 | Bryce Young | starting-lineup candidate |
-| Tyrone Tracy Jr. | RB | +0.00 | 4.1 | Kaelon Black | depth candidate |
-| Caleb Douglas | WR | +0.00 | 2.13 | Antonio Williams | depth candidate |
-| Audric Estime | RB | +0.00 | 2.08 | Kaelon Black | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.00 | 4.03 | Kaelon Black | depth candidate |
+| Audric Estime | RB | +0.00 | 2.01 | Kaelon Black | depth candidate |
 
 ## Trade proposals
 
