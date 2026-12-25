@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-25T17:39:17.122493+00:00
-Sleeper snapshot: 2026-12-25T17:39:06.394974+00:00
-nflverse observations: 2026-12-25T17:39:11.383486+00:00; injury feed loaded: True
+Generated: 2026-12-25T22:45:39.333192+00:00
+Sleeper snapshot: 2026-12-25T22:45:28.838030+00:00
+nflverse observations: 2026-12-25T22:45:34.108884+00:00; injury feed loaded: True
 
-**New observed changes:** 4. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,10 +31,8 @@ nflverse observations: 2026-12-25T17:39:11.383486+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Dallas Goedert** (snap_share_change): Snap share rose 70.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Marvin Harrison Jr.** (snap_share_change): Snap share rose 20.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Tanner McKee** (snap_share_change): Snap share rose 87.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Xavier Hutchinson** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 
