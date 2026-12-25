@@ -44,8 +44,8 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 8 | Ja'Kobi Lane | 6.02 | -1.10 | 61.0% | Tgt 7.3 | injury_report_observation_review |
 | 9 | Tre' Harris | 5.34 | -1.78 | 64.3% | Tgt 4.3 | sleeper_injury_out |
 | 10 | Chris Bell | 5.14 | -1.98 | 80.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
-| 11 | Marvin Harrison Jr. | 5.11 | -2.01 | 60.3% | Tgt 7.0 | injury_report_observation_review |
-| 12 | Makai Lemon | 4.84 | -2.28 | 90.0% | Tgt 5.7 | No modeled flags (not medically cleared) |
+| 11 | Marvin Harrison Jr. | 5.11 | -2.01 | 67.0% | Tgt 7.0 | injury_report_observation_review |
+| 12 | Makai Lemon | 4.84 | -2.28 | 89.7% | Tgt 5.7 | No modeled flags (not medically cleared) |
 
 ## TE — reference: Tommy Tremble (5.61 PPG)
 
@@ -61,7 +61,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 8 | Colby Parkinson | 4.93 | -0.68 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 9 | Darnell Washington | 3.33 | -2.28 | 61.3% | Tgt 2.0 | No modeled flags (not medically cleared) |
 | 10 | Noah Fant | 3.24 | -2.37 | 43.7% | Tgt 2.0 | No modeled flags (not medically cleared) |
-| 11 | Zach Ertz | 0.82 | -4.79 | 18.7% | Tgt 2.7 | No modeled flags (not medically cleared) |
+| 11 | Zach Ertz | 0.82 | -4.79 | 15.3% | Tgt 2.7 | No modeled flags (not medically cleared) |
 
 ## K — reference: Will Reichard (7.37 PPG)
 

@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-25T10:16:53.850346+00:00
-Sleeper snapshot: 2026-12-25T10:16:45.067014+00:00
+Generated: 2026-12-25T17:39:11.951433+00:00
+Sleeper snapshot: 2026-12-25T17:39:06.394974+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -55,8 +55,8 @@ Sleeper snapshot: 2026-12-25T10:16:45.067014+00:00
 | 8 | Ja'Kobi Lane | BAL | 6.02 | 100% | 61.0% | Not flagged |
 | 9 | Tre' Harris | LAC | 5.34 | 100% | 64.3% | Out |
 | 10 | Chris Bell | MIA | 5.14 | 100% | 80.7% | Not flagged |
-| 11 | Marvin Harrison Jr. | HOU | 5.11 | 100% | 60.3% | Not flagged |
-| 12 | Makai Lemon | PHI | 4.84 | 100% | 90.0% | Not flagged |
+| 11 | Marvin Harrison Jr. | HOU | 5.11 | 100% | 67.0% | Not flagged |
+| 12 | Makai Lemon | PHI | 4.84 | 100% | 89.7% | Not flagged |
 
 ### TE
 
@@ -72,7 +72,7 @@ Sleeper snapshot: 2026-12-25T10:16:45.067014+00:00
 | 8 | Colby Parkinson | LAR | 4.93 | 100% | — | Not flagged |
 | 9 | Darnell Washington | PIT | 3.33 | 100% | 61.3% | Not flagged |
 | 10 | Noah Fant | NO | 3.24 | 100% | 43.7% | Not flagged |
-| 11 | Zach Ertz | PHI | 0.82 | 100% | 18.7% | Not flagged |
+| 11 | Zach Ertz | PHI | 0.82 | 100% | 15.3% | Not flagged |
 
 ### K
 
@@ -130,7 +130,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Darren Waller | TE | CAR | 5.38 | 52.3% |
 | Tre' Harris | WR | LAC | 5.34 | 64.3% |
 | Chris Bell | WR | MIA | 5.14 | 80.7% |
-| Marvin Harrison Jr. | WR | HOU | 5.11 | 60.3% |
+| Marvin Harrison Jr. | WR | HOU | 5.11 | 67.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 

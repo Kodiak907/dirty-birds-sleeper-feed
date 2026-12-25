@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-25T10:16:59.174289+00:00
-Sleeper snapshot: 2026-12-25T10:16:45.067014+00:00
-nflverse observations: 2026-12-25T10:16:53.205826+00:00; injury feed loaded: True
+Generated: 2026-12-25T17:39:17.122493+00:00
+Sleeper snapshot: 2026-12-25T17:39:06.394974+00:00
+nflverse observations: 2026-12-25T17:39:11.383486+00:00; injury feed loaded: True
 
-**New observed changes:** 17. Initial baseline: False.
+**New observed changes:** 4. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -20,7 +20,7 @@ nflverse observations: 2026-12-25T10:16:53.205826+00:00; injury feed loaded: Tru
 | Tommy Tremble | No tag | Week 14 observation: Full Participation in Practice | 81.3% | Verify current status before kickoff |
 | Isaiah Likely | No tag | Week 15 observation: Full Participation in Practice | 82.0% | Verify current status before kickoff |
 | Chase Brown | No tag | Week 16 observation: Questionable, Full Participation in Practice, Ankle | 72.3% | Verify current status before kickoff |
-| Tank Bigsby | IR | Week 14 observation: Questionable, Full Participation in Practice, Abdomen | 32.0% | Stale NFL status conflict: Recent on-field work conflicts with an unverified Sleeper unavailable tag; verify current NFL and fantasy designations before lineup decisions. |
+| Tank Bigsby | IR | Week 14 observation: Questionable, Full Participation in Practice, Abdomen | 27.3% | Stale NFL status conflict: Recent on-field work conflicts with an unverified Sleeper unavailable tag; verify current NFL and fantasy designations before lineup decisions. |
 | Bryce Young | No tag | Week 16 observation: Full Participation in Practice | 96.3% | Verify current status before kickoff |
 | Jaxon Smith-Njigba | No tag | Week 15 observation: Full Participation in Practice | 72.7% | Verify current status before kickoff |
 | Sean Tucker | No tag | Week 7 observation: Full Participation in Practice | 22.7% | Verify current status before kickoff |
@@ -31,23 +31,10 @@ nflverse observations: 2026-12-25T10:16:53.205826+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Amon-Ra St. Brown** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
-- **Antonio Williams** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Chase Brown** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'report_primary_injury': 'Ankle', 'report_status': 'Questionable', 'week': '16'}
-- **Brock Bowers** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Cam Skattebo** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Chris Rodriguez Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Chuba Hubbard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Darnell Washington** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **David Njoku** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **DeMario Douglas** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Isiah Pacheco** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '16'}
-- **Jalen Coker** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
-- **Jordyn Tyson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Samaje Perine** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Sione Vaki** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '16'}
-- **Tony Pollard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '16'}
-- **Zach Charbonnet** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Concussion', 'report_status': 'Out', 'week': '16'}
+- **Dallas Goedert** (snap_share_change): Snap share rose 70.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Marvin Harrison Jr.** (snap_share_change): Snap share rose 20.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Tanner McKee** (snap_share_change): Snap share rose 87.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Xavier Hutchinson** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
 
 ## Guardrails
 
