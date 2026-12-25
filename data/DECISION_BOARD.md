@@ -26,7 +26,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 7 | TreVeyon Henderson | 2.86 | -1.59 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
 | 8 | Keaton Mitchell | 2.62 | -1.83 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
 | 9 | Zonovan Knight | 2.52 | -1.93 | 33.3% | — | carries_missing |
-| 10 | Sione Vaki | 2.20 | -2.25 | 35.0% | Carries 7.3 | injury_report_observation_review |
+| 10 | Sione Vaki | 2.20 | -2.25 | 35.0% | Carries 7.3 | No modeled flags (not medically cleared) |
 | 11 | Roschon Johnson | 0.36 | -4.09 | 1.0% | Carries 0.0 | No modeled flags (not medically cleared) |
 | 12 | Robert Henry Jr. | 0.07 | -4.38 | — | — | snap_data_missing, usage_sample_missing, carries_missing |
 
@@ -44,8 +44,8 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 8 | Ja'Kobi Lane | 6.02 | -1.10 | 61.0% | Tgt 7.3 | injury_report_observation_review |
 | 9 | Tre' Harris | 5.34 | -1.78 | 64.3% | Tgt 4.3 | sleeper_injury_out |
 | 10 | Chris Bell | 5.14 | -1.98 | 80.7% | Tgt 5.0 | No modeled flags (not medically cleared) |
-| 11 | Marvin Harrison Jr. | 5.11 | -2.01 | 60.3% | Tgt 6.3 | injury_report_observation_review |
-| 12 | Makai Lemon | 4.84 | -2.28 | 90.0% | Tgt 4.7 | No modeled flags (not medically cleared) |
+| 11 | Marvin Harrison Jr. | 5.11 | -2.01 | 60.3% | Tgt 7.0 | injury_report_observation_review |
+| 12 | Makai Lemon | 4.84 | -2.28 | 90.0% | Tgt 5.7 | No modeled flags (not medically cleared) |
 
 ## TE — reference: Tommy Tremble (5.61 PPG)
 
