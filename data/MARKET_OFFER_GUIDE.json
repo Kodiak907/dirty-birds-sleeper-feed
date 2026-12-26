@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T19:54:10.008574+00:00",
+  "generated_at_utc": "2026-12-26T18:54:40.455918+00:00",
   "limitations": [
     "Value ratios are not exchange rates or manager acceptance probabilities.",
     "Full-PPR market baseline differs from FFL half-PPR.",
@@ -11,10 +11,115 @@
   "market_baseline": "12-team 1QB FULL PPR redraft; FFL is HALF PPR",
   "no_automatic_trade_offers": true,
   "not_a_probability": true,
-  "priced_candidates": 0,
-  "qualified_top_five": [],
+  "priced_candidates": 4,
+  "qualified_top_five": [
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 137.11,
+      "dirty_birds_before": 133.705,
+      "dirty_birds_delta_ppg": 3.41,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "projected_ppg": 12.68
+        },
+        {
+          "id": "9225",
+          "name": "Tank Bigsby",
+          "pos": "RB",
+          "projected_ppg": 8.43
+        }
+      ],
+      "market_quote": {
+        "paid": 5997,
+        "paid_to_received_ratio": 0.87,
+        "received": 6890,
+        "relative_value_difference_pct": -13.0
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 5.856,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 99.95,
+      "opponent_before": 96.84,
+      "opponent_delta_ppg": 3.11,
+      "opponent_drop_to_fit": "Keenan Allen",
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 24.09,
+      "projected_ppg_sent": 21.1,
+      "receive": [
+        {
+          "id": "4984",
+          "name": "Josh Allen",
+          "pos": "QB",
+          "projected_ppg": 24.09
+        }
+      ],
+      "starter_benefit": {
+        "them": 3.11,
+        "us": 3.41
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    },
+    {
+      "acceptance_probability": null,
+      "dirty_birds_after": 136.775,
+      "dirty_birds_before": 133.705,
+      "dirty_birds_delta_ppg": 3.07,
+      "dirty_birds_drop_to_fit": null,
+      "give": [
+        {
+          "id": "13345",
+          "name": "Jonah Coleman",
+          "pos": "RB",
+          "projected_ppg": 12.68
+        },
+        {
+          "id": "9225",
+          "name": "Tank Bigsby",
+          "pos": "RB",
+          "projected_ppg": 8.43
+        }
+      ],
+      "market_quote": {
+        "paid": 5997,
+        "paid_to_received_ratio": 0.936,
+        "received": 6408,
+        "relative_value_difference_pct": -6.4
+      },
+      "market_screen": "in_range",
+      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
+      "mutual_benefit_screen_score": 2.715,
+      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
+      "opponent_after": 108.65,
+      "opponent_before": 108.57,
+      "opponent_delta_ppg": 0.08,
+      "opponent_drop_to_fit": "Bucky Irving",
+      "opponent_roster_id": 5,
+      "projected_ppg_received": 23.75,
+      "projected_ppg_sent": 21.1,
+      "receive": [
+        {
+          "id": "6770",
+          "name": "Joe Burrow",
+          "pos": "QB",
+          "projected_ppg": 23.75
+        }
+      ],
+      "starter_benefit": {
+        "them": 0.08,
+        "us": 3.07
+      },
+      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
+      "warnings": []
+    }
+  ],
   "source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "source_as_of": "2026-12-25T19:54:09.925406+00:00",
+  "source_as_of": "2026-12-26T18:54:40.279638+00:00",
   "unpriced_cases": 0,
   "unpriced_examples": []
 }

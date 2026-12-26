@@ -2,17 +2,17 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-25T19:54:10.008574+00:00
+Updated: 2026-12-26T18:54:40.455918+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 0. Unpriced candidate packages: 0.
+Fully priced in-range opportunities: 4. Unpriced candidate packages: 0.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-
-No fully priced, mutually beneficial packages passed the conservative market screen. Do not force a trade.
+| 1 | 10 | Jonah Coleman, Tank Bigsby | Josh Allen | 0.87× | +3.41 | +3.11 |
+| 2 | 5 | Jonah Coleman, Tank Bigsby | Joe Burrow | 0.94× | +3.07 | +0.08 |
 
 ## Negotiation protocol
 

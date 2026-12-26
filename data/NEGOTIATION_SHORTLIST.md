@@ -1,29 +1,29 @@
 # Dirty Birds — Negotiation Intelligence Shortlist
 
-Generated: 2026-12-25T19:54:09.981516+00:00
+Generated: 2026-12-26T18:54:40.433334+00:00
 
 **Screened trade ideas only; not market-priced, predicted to be accepted, or authorized offers.**
 
 | # | Opponent roster | Give | Receive | Our gain | Their gain | Playoff weeks 15/16/17 | Warnings |
 |---:|---:|---|---|---:|---:|---|---|
-| 1 | 4 | Sean Tucker, Tank Bigsby | Brock Purdy | +4.82 | +4.77 | —/-1.8/+7.0 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections; Negative playoff-week modeled effect |
-| 2 | 10 | Chase Brown, Tank Bigsby | Josh Allen | +4.93 | +2.65 | —/+5.3/+6.5 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
-| 3 | 5 | Sean Tucker | Patrick Mahomes | +1.87 | +0.14 | —/-4.2/+3.6 | Incomplete fantasy playoff lineup projections; Negative playoff-week modeled effect |
-| 4 | 2 | Tank Bigsby, Will Reichard | Evan McPherson | +0.87 | +0.14 | —/+1.0/+0.8 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
+| 1 | 4 | Tank Bigsby, Quentin Johnston | Brock Purdy | +4.81 | +2.67 | —/+3.0/+6.6 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
+| 2 | 10 | Pat Bryant, Tank Bigsby | Josh Allen | +4.45 | +2.06 | —/+5.9/+5.4 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
+| 3 | 5 | Jonah Coleman, Tank Bigsby | Joe Burrow | +3.07 | +0.08 | —/+5.9/+2.7 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
+| 4 | 5 | Sean Tucker, Tank Bigsby | Patrick Mahomes | +1.89 | +1.26 | —/-3.8/+3.5 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections; Negative playoff-week modeled effect |
 
 ## What the other manager might gain
 
-**1. Brock Purdy** — Opponent projected starters improve +4.77 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 3% (not a trade price).
+**1. Brock Purdy** — Opponent projected starters improve +2.67 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 0% (not a trade price).
 
-**2. Josh Allen** — Opponent projected starters improve +2.65 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 11% (not a trade price).
+**2. Josh Allen** — Opponent projected starters improve +2.06 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 16% (not a trade price).
 
-**3. Patrick Mahomes** — Opponent projected starters improve +0.14 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 28% (not a trade price).
+**3. Joe Burrow** — Opponent projected starters improve +0.08 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 20% (not a trade price).
 
-**4. Evan McPherson** — Opponent projected starters improve +0.14 PPG; potential shallow position(s): K.
-Diagnostic positional-percentile imbalance: 25% (not a trade price).
+**4. Patrick Mahomes** — Opponent projected starters improve +1.26 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 24% (not a trade price).
 
 ## Verification before discussions
 
