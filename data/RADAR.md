@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-26T02:54:43.312218+00:00
-Sleeper snapshot: 2026-12-26T02:54:34.758627+00:00
+Generated: 2026-12-26T09:45:02.796475+00:00
+Sleeper snapshot: 2026-12-26T09:44:54.922734+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1442342629403553792` · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Brandon Aubrey → DeeboSix0 (#8) | Dropped: Drew Stevens → DeeboSix0 (#8)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

@@ -1,6 +1,6 @@
 # Pregame forecast locks and calibration
 
-Updated: 2026-12-26T02:54:46.855432+00:00
+Updated: 2026-12-26T09:45:06.991363+00:00
 
 **Current Week 16:** 18 locked player forecasts; 0 newly locked.
 **Completed-week backtest sample:** 133 actual player outcomes.

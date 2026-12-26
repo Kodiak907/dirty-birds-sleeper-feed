@@ -1,41 +1,41 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-26T02:54:46.816238+00:00 | Forecast as of: 2026-12-25T17:39:12.586847+00:00
+Generated: 2026-12-26T09:45:06.951710+00:00 | Forecast as of: 2026-12-26T09:45:03.904158+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 16 (playoffs)
 
-**Projected optimal score:** 137.73
+**Projected optimal score:** 138.49
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | PHI | 16.86 |
-| Christian McCaffrey | RB | KC | 16.84 |
-| Sean Tucker | RB | ATL | 16.35 |
-| Jaxon Smith-Njigba | WR | LA | 19.60 |
-| Amon-Ra St. Brown | WR | NYG | 15.35 |
+| Christian McCaffrey | RB | KC | 17.53 |
+| Sean Tucker | RB | ATL | 16.19 |
+| Jaxon Smith-Njigba | WR | LA | 19.45 |
+| Amon-Ra St. Brown | WR | NYG | 15.13 |
 | Isaiah Likely | TE | DET | 11.72 |
-| Will Reichard | K | WAS | 7.93 |
-| Minnesota Vikings | DEF | WAS | 7.54 |
-| Jonah Coleman | RB | BUF | 13.13 |
-| Chase Brown | RB | IND | 12.41 |
+| Will Reichard | K | WAS | 7.97 |
+| Minnesota Vikings | DEF | WAS | 7.55 |
+| Jonah Coleman | RB | BUF | 13.29 |
+| Chase Brown | RB | IND | 12.80 |
 
 ## Week 17 (playoffs)
 
-**Projected optimal score:** 132.58
+**Projected optimal score:** 132.94
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | GB | 16.09 |
-| Christian McCaffrey | RB | PHI | 19.80 |
-| Jonah Coleman | RB | NE | 12.21 |
-| Jaxon Smith-Njigba | WR | CAR | 20.84 |
-| Amon-Ra St. Brown | WR | CHI | 16.05 |
+| C.J. Stroud | QB | GB | 16.13 |
+| Christian McCaffrey | RB | PHI | 19.44 |
+| Jonah Coleman | RB | NE | 12.06 |
+| Jaxon Smith-Njigba | WR | CAR | 21.48 |
+| Amon-Ra St. Brown | WR | CHI | 16.02 |
 | Isaiah Likely | TE | DAL | 12.94 |
 | Will Reichard | K | NYJ | 6.80 |
 | Minnesota Vikings | DEF | NYJ | 6.99 |
-| Pat Bryant | WR | NE | 10.86 |
+| Pat Bryant | WR | NE | 11.08 |
 | Chase Brown | RB | BAL | 10.00 |
 
 ## Prediction tracking and calibration
