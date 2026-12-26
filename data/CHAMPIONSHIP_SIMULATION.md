@@ -1,6 +1,6 @@
 # Dirty Birds — Phase VIII Conditional Championship Simulator
 
-Generated: 2026-12-25T20:48:36.946013+00:00 | Live league week: 16
+Generated: 2026-12-26T19:38:42.553636+00:00 | Live league week: 16
 
 **Not actual playoff qualification odds.** This assumes the league's current top six teams become the playoff seeds.
 It also assumes a 6-team Week 15–17 bracket, two byes, and weekly score volatility of 22% (minimum 8 points).
@@ -9,8 +9,6 @@ It also assumes a 6-team Week 15–17 bracket, two byes, and weekly score volati
 
 Roster 11, week 15: no complete projection
 Roster 8, week 15: no complete projection
-Roster 8, week 16: no complete projection
-Roster 8, week 17: no complete projection
 Roster 12, week 15: no complete projection
 Roster 1, week 15: no complete projection
 Roster 6, week 15: no complete projection
