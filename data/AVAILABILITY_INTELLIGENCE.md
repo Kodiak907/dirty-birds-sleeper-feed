@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-26T16:16:11.205444+00:00
-Sleeper snapshot: 2026-12-26T16:15:58.717889+00:00
-nflverse observations: 2026-12-26T16:16:06.173565+00:00; injury feed loaded: True
+Generated: 2026-12-26T20:47:15.798717+00:00
+Sleeper snapshot: 2026-12-26T20:47:06.307280+00:00
+nflverse observations: 2026-12-26T20:47:11.072710+00:00; injury feed loaded: True
 
-**New observed changes:** 8. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,14 +31,8 @@ nflverse observations: 2026-12-26T16:16:06.173565+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Colston Loveland** (snap_share_change): Snap share rose 54.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **DJ Moore** (snap_share_change): Snap share rose 17.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Emanuel Wilson** (snap_share_change): Snap share rose 24.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Josh Jacobs** (snap_share_change): Snap share rose 15.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Kalif Raymond** (snap_share_change): Snap share fell 19.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Keon Coleman** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Rashid Shaheed** (snap_share_change): Snap share fell 15.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Rome Odunze** (snap_share_change): Snap share fell 30.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

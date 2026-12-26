@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-26T16:16:07.095858+00:00
+Generated: 2026-12-26T20:47:12.046913+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -15,12 +15,13 @@ Generated: 2026-12-26T16:16:07.095858+00:00
 
 ## Trade proposals
 
-**No defensible opening offers**
+**Ideas require Coach review**
 
 The prior two trades are suppressed because both teams' projected gains were marginal relative to the assets involved.
 
 ## Rejected old offers
 
+- Jonah Coleman, Tank Bigsby for Joe Burrow: Opponent has insufficient demonstrated benefit
 
 ## Required checks
 

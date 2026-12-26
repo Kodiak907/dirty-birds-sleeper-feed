@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-26T16:16:07.485221+00:00",
-  "source_snapshot_utc": "2026-12-26T16:15:58.717889+00:00",
+  "generated_at_utc": "2026-12-26T20:47:12.181627+00:00",
+  "source_snapshot_utc": "2026-12-26T20:47:06.307280+00:00",
   "candidate_count": 45,
   "news_queries_attempted": 30,
-  "news_query_failures": 2,
-  "news_status": "degraded",
+  "news_query_failures": 0,
+  "news_status": "connected",
   "limitations": [
     "Public news index displays dated headlines only; link and verify individual reporting.",
     "Sleeper injury and depth ranks are provider reports, not official NFL activations.",
@@ -19,7 +19,7 @@
       "team": "NYG",
       "position": "QB",
       "snap_share_pct": 96.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -62,7 +62,7 @@
       "team": "NYG",
       "position": "RB",
       "snap_share_pct": 33.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -93,7 +93,7 @@
       "team": "MIA",
       "position": "WR",
       "snap_share_pct": 67.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -138,7 +138,7 @@
       "team": "CLE",
       "position": "RB",
       "snap_share_pct": 30.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": [
         {
@@ -170,7 +170,7 @@
       "team": "ARI",
       "position": "QB",
       "snap_share_pct": 86.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -206,7 +206,7 @@
       "team": "PHI",
       "position": "QB",
       "snap_share_pct": 45.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -230,17 +230,17 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Tanner McKee 0-4 as Eagles starter, 72.0 passer rating; Cole Payton should start last two games - 懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZR0Y2eVFfeXNwUkFMNXA1OWRBTWx3bi1xcTNTWjYzZzZ3TEhieVNrWi11b0tOWnhXeFg3SkVWSGhWRGhsRzIyZ0RsZGg1eVU?oc=5",
-          "published": "2026-12-26",
-          "publisher": "懂球帝",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
           "title": "Eagles QB Joe Milton out for the season due to high ankle sprain, Tanner McKee to start - Yahoo Sports",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbk1aOXVCLURVeXo5d29YbVFnUnhVMWFIQ284SnNlT0JCY0wyYXVWbVNWZUhYc2pNaGg0WW5sc09Kdk1DMHFwdVpqbzRCbVpBWHhRVnhyMzRpdnNTaDZzSUkwRE44YktSUHpkWEdtQUJRcURiRUNMVjBGT3M0ZXp6VDlPSjBjWV8xZTdDcWFPS3kxdC1PY0E4Q2FVSGtKWXdrNG10b2kzTDluZ0Q0aXAzV09ISHdMR3pWaHRFS0Zzc0g0eEVkck85ZXdpQ0FUNUJoU0lFTm1ObGVIVTB6cHlCVEZycmR6V1U?oc=5",
           "published": "2026-12-23",
           "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Eagles vs. Texans injury report: Tanner McKee starts, Saquon Barkley done for the year as Tank Dell stays questionable - Lyndy's Sports Annuals",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWHlsdVVvTVdyTFpxNHdvQ0V5UE53eThzWHAyZmRBWFhpTkNtdnZFZnFTSXd0aGZlbW1qSGdSTUhXd0Y1MFA1d1gwTW93aGtETzJIOURSZUs5bWZoRmxFMUtVMC1qeTZTSmE3ckdxdjdDa3l1Mnc3Tk5IOFlQVGJnV3VkekhiLWl0ZWlPX0FmREpMOEpvZ3F0YXZJSjdLTkhoaUhfb0d2dkUzQ010YzBMY1pkRlVfMDRNdjFNVnRCQWUya0cxcGV4Rld4eXJoNzhiMlZxcnBPWm92a3dWN3JGOFBmVXhmR19NMkdCZDVEV3NtenNEQmk0?oc=5",
+          "published": "2026-12-24",
+          "publisher": "Lyndy's Sports Annuals",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -251,7 +251,7 @@
       "team": "CLE",
       "position": "WR",
       "snap_share_pct": 51.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -268,9 +268,9 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Denzel Boston records just one catch on five targets - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSHBGTW5ESmh6ZW1UYjc3bFExQ3VjaHc0M3ZNUHR3QjNqV0hwTFhxamtuNXEyTVd5MmFNM08zbk9pODBoVGR6LW5rZFFHb2R4dlplV1lFUlhhT3FVb1ZadlJ5NFV6ampIVUNGWnVXSThLYlhDdGJtUTI5b3AyQW9OaENma1NOdnRFNFRj?oc=5",
-          "published": "2026-12-21",
+          "title": "Is Denzel Boston playing today? Browns Week 15 injury report with WR questionable - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWhxMHNLd0ozR25zMzVWMXFjcDZvNDN3dk9iaE5FRnd6aUVLWnZaSXhRTS1ZaVY0dFZYemdyRG9VVmU2VGxYRkZiZTlhbDNlcWxtNGc0LU5aNzlxMW51Z3JvNWg2QnNMenE0a1lXakxKZzVJcVpicGZLR1dZZWdaS1BteHNEaFVaOExEaDNMT08wb1RGNXBmOGtSeXp2R0w1V2lMSzl3?oc=5",
+          "published": "2026-12-22",
           "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
@@ -282,10 +282,10 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Is Denzel Boston Playing Today? (Injury Update, Betting Impact for Browns vs. Giants in NFL Week 15) - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOUs4bzdJSGxWODh4VkxjSTU5M2JhY3VXaXEtaXBoY0dySVhLZ0NRazZBV2ctX0ctd1BmTFJHazh5YzNPMDVFNkdQMnVobzFOQWN6MTVGOUllT29fcVdUQjZaZ1YyZlRxM2ExeHpvREM0WnJJelo1My1sWFFuWXVmdzVSTVhES3VuUlRtVjlPQlR2My1zSWs2dldKa2xrTFprMWFkMkxmX2hpSEd6VXVN?oc=5",
-          "published": "2026-12-20",
-          "publisher": "Sports Illustrated",
+          "title": "Browns get huge Denzel Boston injury update - ClutchPoints",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3ZHMDN5c0taT1hiQXBIYUtOX3JyWmlNVmQxRk5KeUtmTXMxVjJLYkNtNG1TeTNYaWlNRElxd3h0dV9LQ0V4YXZHa2h5ZXUwWlU4U2FhcWZYZ184OHNWcWI0MU5hWnVHQnVBLTdFR09YQnczcTBqUW1XZ2kzWlcwTUhoNGEwX3hHWHZtZ05kTlIyaFltTGMxcmdxN1Nyb1pyN0E?oc=5",
+          "published": "2026-12-19",
+          "publisher": "ClutchPoints",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -296,7 +296,7 @@
       "team": "ATL",
       "position": "RB",
       "snap_share_pct": 22.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -332,10 +332,10 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Falcons injury report: Brian Robinson Jr., DeMarcco Hellams, LaCale London questionable ahead of Commanders matchup - Atlanta Falcons",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeDRWakFXS2dwYkM2Qk9YSlI1U1pPcXFocFpsYi1CWTJibWZCdnZaS09iREpEcm1VTzlSZnFMc0Z6bk9hR0l5clVUc3BxTGFtbXh5S3EyODF4dlcyYWhUeDI3V1hFTGZ0UDVweVI1ZXFvUlFKai12SHFScE0xYUFRZW1GRU10OE82cktjUXJvRWFGWmlKX3hoczA0ZU0tbmpCTFFKZzRSakFEOEhUZFQ0T1dQLWxnb0V0Zlp2ZHlB?oc=5",
-          "published": "2026-12-18",
-          "publisher": "Atlanta Falcons",
+          "title": "Week 16 Waiver Wire: Brian Robinson Jr. could bulldoze fantasy semifinals opponents after Bijan injury - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1RRcEtVNDNkZGJpQUkxM2Z2N3hRTWR2c1ZwYTV6NlMtdWVxLUtyYXp2NFllU2lwdXRJckwtVnoxeks5RU85RUFzeEEwaThZV0tram5sQ3oxam1RS21yZExuRGpMRFJGQ2VxRkI4M2JpWVFnS0RpOFJpdTBGT3dvamF4OWdrWGJVTlE?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -346,7 +346,7 @@
       "team": "NYG",
       "position": "WR",
       "snap_share_pct": 82.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -396,7 +396,7 @@
       "team": "NYJ",
       "position": "WR",
       "snap_share_pct": 67.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -405,6 +405,13 @@
         }
       ],
       "news": [
+        {
+          "title": "Adonai Mitchell Week 16 Outlook for Fantasy Football (2026) - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdWdNU1prSk9YWk83OUJISy16YjM4OFg3bnFCek1QaEdtc2ExblJFSGNUOHZqUEV4eDZRS3BxR3RvY3g5Vi1vRGdwaVludTJsM2U4Ym40WnpNSjdqcWZvRHRNekEwTDhtZ1F5Q3NMQ3B3elh2eThJOE1TLTBaSk9GUkx3Q2JpYXVLQkp4aGdPUzVIYUU1OThmX0pVOTZrb1dUenppVXdfZk92QW8?oc=5",
+          "published": "2026-12-26",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
         {
           "title": "Adonai Mitchell: Must-Add Waiver Wire Pickup for Week 16 Fantasy Football? - NFL News - RotoBaller",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUnhndlg0Y3hQVExzZFBXbXRTNnlTYVZUREdENXNINi1OcU93aVBTUEFTaFBfMHluYW9GWDdMSmIwUWpkdl9kTHlPb2czZFRXVlBjVmYycmFMV2Zaa1RMdjFZQ19KT2p2VkpseFdQQ21vV0RFN0hFQkpxN2ZBSkpqVkN3dmNqMjBuM05Wa1U4MVctLVl6aUZSUGF0MTVDTlRLNGxaS3ZvTmI2YjhQYmc?oc=5",
@@ -425,13 +432,6 @@
           "published": "2026-12-18",
           "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Adonai Mitchell or Josh Cameron: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVG94T2NwbU5ISXA1RlJfaTJSWTNrTkhjbWRJUGVVSHZqZjFHVERELVhRc2dTeVh1Qm13TTJ2dlNCd2N4aF9BeWpxSWJIUlVfY3JwRXktVkFfeGdPX1lobVdMYmJ4TFJBVHJWYk95RHN5dkxXT2c2czlSTFVQaW9nb1hhZTZUOUJwU0ZNQVBUaHpxMl9vQWtYTWhuZ0F3MHNFNmVlckdDb2trbGo3X3QzSFdPT0I5QQ?oc=5",
-          "published": "2026-12-23",
-          "publisher": "RotoBaller",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
     },
@@ -441,7 +441,7 @@
       "team": "CLE",
       "position": "RB",
       "snap_share_pct": 34.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -466,9 +466,9 @@
       ],
       "news": [
         {
-          "title": "Deebo Samuel Sr. or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRW1oTWhtUjB5LXBnRW1BNm1xTGNrS1U0Z0ZBQjlISDlBVXJzdXRKV2VjRjdCWllpN2c5T3J6TFpmODFvczduX3Q3U3RwaFdCeF9MTmtpelU3NkJXSmQtalZUVjNzR3dBTE5MY0RiZVdudWFEczg4dG1fUk5vbXZCXzk3aXJrcTBwc00xZjBvMkxqNVVEV1BDY2txY0pmNnpkUjF3Mm9ySFQ2RV9jc2dhNFRCYk4zTG8?oc=5",
-          "published": "2026-12-25",
+          "title": "Raheim Sanders - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1pyYW1ieUlYS2k0SEU4TldSOC1BTWZlV0R5eGpicTJCc1c5MjJoR1JnaV9ZVGk1ai16Tl94R0QwOUNyYk90eTNQb2lydFpTS09UVEY4cVNQdkk2WXlYWU84U3QzZVIyV1AwTmdPY3VtSThfU21MWlk0RHRYR2ZJSC1heEt3REk5RDdCdEJVU2JHdzJMSEtnUFNrXzA0a1Z4eE9zNVlQZkE?oc=5",
+          "published": "2026-12-19",
           "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
@@ -480,16 +480,16 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Raheim Sanders - Fantasy Football Waiver Wire Pickups for Week 15 (2026) - NFL News - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1pyYW1ieUlYS2k0SEU4TldSOC1BTWZlV0R5eGpicTJCc1c5MjJoR1JnaV9ZVGk1ai16Tl94R0QwOUNyYk90eTNQb2lydFpTS09UVEY4cVNQdkk2WXlYWU84U3QzZVIyV1AwTmdPY3VtSThfU21MWlk0RHRYR2ZJSC1heEt3REk5RDdCdEJVU2JHdzJMSEtnUFNrXzA0a1Z4eE9zNVlQZkE?oc=5",
-          "published": "2026-12-19",
+          "title": "Deebo Samuel Sr. or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRW1oTWhtUjB5LXBnRW1BNm1xTGNrS1U0Z0ZBQjlISDlBVXJzdXRKV2VjRjdCWllpN2c5T3J6TFpmODFvczduX3Q3U3RwaFdCeF9MTmtpelU3NkJXSmQtalZUVjNzR3dBTE5MY0RiZVdudWFEczg4dG1fUk5vbXZCXzk3aXJrcTBwc00xZjBvMkxqNVVEV1BDY2txY0pmNnpkUjF3Mm9ySFQ2RV9jc2dhNFRCYk4zTG8?oc=5",
+          "published": "2026-12-25",
           "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Audric Estimé or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdHpjVGZGSTZ0OS1BUWFrTEtoeWk0ZkRNcmxiSUx5TU1pSld1YXRwc2Y2WHZITGs2STBNS0VLMG8yemhyYkdRQ08wdkowRzdkTGRQV1ZnLTV5TWViRVJyUzZDd3djbzZIQmVUc3VOWkxtM0c1LTZEVVRaaFNKVnlidlVZNUVFY1dWUXhldVdRTXgzRUpsbTBlaEVzcHdhXzc1MFJPRFFZUWhuNml5TFpIMGdVSS1Tdw?oc=5",
-          "published": "2026-12-23",
+          "title": "Malik Willis or Raheim Sanders: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSy1hZS1GeUVRZ2YzSmN5VGlnQ2JLcWN6bVVTeUktNXQ3N2xFNTFzSlBPNXU2RHd6WUNsbWZPMFdkSGhTQmx4ai1NVXpvMHVyenlBN3VTVXJDTms1T2xQNF9acDRmSmd6dGNuYXZGcEZGLU45cDRndDgyc0NVS3lERy1ZNllzZEhzczJkbm5BRDFQZjZmbmhMNE1HWWYyTGJwSlRoYjBqb3hmMmxuVy01SjhZc20?oc=5",
+          "published": "2026-12-24",
           "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
@@ -501,7 +501,7 @@
       "team": "NE",
       "position": "WR",
       "snap_share_pct": 83.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -552,7 +552,7 @@
       "team": "BAL",
       "position": "WR",
       "snap_share_pct": 61.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Recent target volume",
@@ -602,7 +602,7 @@
       "team": "WAS",
       "position": "TE",
       "snap_share_pct": 67.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -626,17 +626,17 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Chig Okonkwo limited to just one catch in Week 15 - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjZKZ3J6a096R2ZRMTVXT2FVVEkyQ2I0VEk2Wmd2MXVIU3dybURvQW9STWRtMHpLbmZtbEVBVnhsRmVNUEJ1QUdmSklqd0gwSlA3bVhPN3c3WkNOSzhPT0lSelVRampKTlFXRjZhUms4Mkk1ejgyQVA1TzRnVl9LaVEtNnktajlHM0E?oc=5",
-          "published": "2026-12-20",
-          "publisher": "Yahoo Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
           "title": "Chig Okonkwo is Barely Involved in Week 15 - NFL News | Fantasy Football - RotoBaller",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZE91MEczS3QtemQtMXUxRDBKaWFMMGt1MFNtZXBXTzZhckhLQkVkS05JRWJ4X3hPVUdBb3lVVnpJQUlMWXJkSnhzSWFhYlA3ZkpocWxpMmIyMnlDQWoyY0pIOFJqVDVWRVNCcEJualU0d09UTGV5TWs2OVMxMVBGNXc0R0w0TlVnY3prYkNnanBadFU?oc=5",
           "published": "2026-12-21",
           "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Chig Okonkwo: Risky Start vs. Vikings? - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPREEtTjFVMno2bjlIQVNzV1R4ck9QbXh1TWVIaFVaRS1MNV9jaUhGSktCRmsxVHhkV2ZpTGpVX3dGS2lnUkh3dWRTWS1OYUk3R3lIdFVmcU5DZEpvQ3FqWFV6SEtXZThvbTdiSmpkYThkUUdJcXNFTlNIRklhQWtHU3lrMDdqbmVqWmc?oc=5",
+          "published": "2026-12-22",
+          "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -647,7 +647,7 @@
       "team": "LV",
       "position": "RB",
       "snap_share_pct": 28.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -676,7 +676,7 @@
       "team": "TEN",
       "position": "TE",
       "snap_share_pct": 84.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Recent target volume",
@@ -699,7 +699,36 @@
           "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "Gunnar Helm NFL Stats & News - RotoWire",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15dy1Dc3Q4RTVsaWduWWFuUld6SGJUUTlqMDdvWHhTS0pJN3lyOEJwWlhGMjNqRlNwZjRlaVVhSFA5NHpqSFF3Zi1TRGYtTnM2djdvR25DUDR4YWIwcGkzR0NtLXRFS2FJMmc?oc=5",
+          "published": "2026-12-24",
+          "publisher": "RotoWire",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Gunnar Helm stays hot with Week 15 TD vs. Indy - NBC Sports",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1NqcS1ldGZzMEx2NlI5YVo4cm44Z3l1WE1vV0ljN2tKLVhPQWR2TnhjVmo3MjZxdXRoejBvNml4aHAwSV9uX0prQ3lLRHJwcnZNWHcxYlphTUJGeGZkdlUxSVdKOS1vSkYwQjV2aFZGSGpvYVkzQXhLWTkwVy1lekUyc3FLTlh3ZVVKUWFVSGxUeVVZMWktbU92QXlKUWtwRVV1a3dmLS1sQlY4QmxGZQ?oc=5",
+          "published": "2026-12-20",
+          "publisher": "NBC Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Week 16 Fantasy Football QB & TE Rankings: Trevor Lawrence, Cam Ward, Gunnar Helm & Tyler Warren - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRDV0UlM4TVljVmRKc21SNlpZUXhNWFFGQml6anVtMG9JcmhCZEwzT0NYR0RzeFhrQ1RvVGtTbXdyMVFkYjVJaGR2N01xZzRBOUwyMEF0TkcxWloyT2xKWWtXYTNiQ3BJaUp4aXV0TUVQUFBZZVl5SGp1Q1pHRU51SU82M1BJcmFzVGc?oc=5",
+          "published": "2026-12-23",
+          "publisher": "Yahoo Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Fantasy Football Tight End Streaming Week 16: Take the Helm - 4for4",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemdZdHNIOEdfdFBTLW1ydUhnWVNmNnh3aVMxSkVaczNUNmVEZXBjSVJTVE1SZmdJdTgwRjlRZHV3N3BVUTZKd2JJZERhUno0bm13R0tqWWQtV21ucU1qeXhYSzJlWGZUamRia25nRUE1TjBCRjRpYnlIOEtPRHkwZ0ZTb3EwTlE0eGwyaDl3?oc=5",
+          "published": "2026-12-22",
+          "publisher": "4for4",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
     },
     {
       "id": "13320",
@@ -707,7 +736,7 @@
       "team": "ATL",
       "position": "WR",
       "snap_share_pct": 57.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -757,7 +786,7 @@
       "team": "IND",
       "position": "RB",
       "snap_share_pct": 21.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -766,6 +795,13 @@
         }
       ],
       "news": [
+        {
+          "title": "Who Should I Start for Week 16? Chase Brown, Samaje Perine, Anthony Richardson Sr., Joe Burrow, Mike Gesicki, Jonathan Taylor, Tyler Warren, Tee Higgins, Seth McGowan - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZS12bDFFdUxSeDRBaEs3cEFmcXlFOUl0UW8yVVlhNi1KQkxkZnhqOXE1VmMxa2F3Mmh5dkdqaGNvR2RzelpGenlzTFk5U2xiMUd4Q0VfdXM4QWF6VTkwU3dGMEFoeG8zbVZ2UU1tLWUzNWdYSFkxN282Z1BkRlVLUXJzbFFtRTM3U2ZWRkdHNTJVeE52MUh6Zlg1VDVGY2lheER1Ni1iZV9kZnI3a003WlBPMjYwZFNmVFdwS1J1MFo4YmtXMi1Uc1ZyUEhuM3l0Wk51d1Ftdjh5WUVBZzBJN0xRWXZhcWt2X05YejBkYVhWRG4xN2JuOG9wNEdXa1FtSFlNXzZuVVlKMGJMVzB1WHhoRjVla0NBWGdmOThB?oc=5",
+          "published": "2026-12-26",
+          "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
         {
           "title": "Seth McGowan busts a long TD run in return after long injury absence - Yahoo Sports",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZmFhTVdWQ2l0bEhOWHVQRjFKdlVydDVjZEY3ZTFlNTM0NlV3cERTUk5penUyTDgxSkRNZWxBaUpCZ3pxZ09uYjFZajhaamRqN0FtbFlXZ3B6bHJDSjFPck5sczdhUDBkWDd2d1lEakhrZ3FIclh5eWdPbDJ6aUk4dnFzRi1idw?oc=5",
@@ -781,17 +817,10 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Seth McGowan (hamstring) cleared to play in Wk 15 - NBC Sports",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOFZsaEpObE55eS1HUlRzbVFiSkhuVE1kcTI2N21id2p5MnFjX1FtS19KZFVVd2VvRHV3RG1ocVZsUG5VUi1rbGJVbjE2UU9uZUdUZGRrQlZUU0VaaXkwNV8zY25Ia1cwRkpiUlhDWE9GNEVpeG5GQklhTjhkS3Bod2d6N3I4aGYzNDRaWVVldjRsSkFEQU1qX21uc05xSVNrRXRzbDNiaFFVLWlpUWo5Z0t6VQ?oc=5",
-          "published": "2026-12-18",
-          "publisher": "NBC Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Colts' rookie RB Seth McGowan returns from injury with a bang - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnN5Q0xPdlVIOHVsT1RXejh4M1kzUXBlVWdYQkdaSllZSEtKMk1nYmc5aGFiTXRPUTVnWDZwcmtNYWhCbVRkaE0xc2FzMXE1ZGtpcXR2TXJrSUgxVmRYdVJ0QTI3NTByTXdQLUF3MmNlYWxKVEx3MHhNdVhob1Qzem9CeElHdnk2?oc=5",
+          "title": "Colts' rookie RB Seth McGowan returns from injury with a bang - IndyStar",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM0ZqWTBKZFJ0UmIxek9wR3llRUxWNTZWU2hWS01mdUlpVmxYR0pUVmF3cWF0cGk4RGNLX0ZvcXhsWjJZUG11cjVzVUxIX0wzUkh1eERFT0JjN01tNTNwLWRlLXZLQkVzRnkyV1gyTi12U0JudE56WjlZSzdQeG1LZVNVMThQaU1ob01WX2tfbzhPZXVDTWxBZG9MQTJOM3lWYnVFMjhQWWRIaFhjVzY5OWt3Y3dHenhCTWU4cWhUaFhLbGZxOFVZd0l4bG9YTnRqZFpnOUJWeVFRWGFIRnlKaEhKTkVUOF95UVE?oc=5",
           "published": "2026-12-20",
-          "publisher": "Yahoo Sports",
+          "publisher": "IndyStar",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -802,7 +831,7 @@
       "team": "CAR",
       "position": "TE",
       "snap_share_pct": 52.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -812,9 +841,9 @@
       ],
       "news": [
         {
-          "title": "Darren Waller not expected to be available for Week 16 - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnBXdE9VZm9rVEhzM3RSNFQ0YTJiUGpKY3IxdWU1N3M3NWF3eWVyTFFtMGhUQ2NWMENuSTQ0UjZzdFFWbS00WlVjajJCeE9MNlB2SHZrcFhBN0IzcjItTTNrV0J2OEltb2s5bVg5emRZM2haMHllYlB6ckpyeEMxUjZOUWNhYWdkTm43N2RULTlrbjg?oc=5",
-          "published": "2026-12-25",
+          "title": "Panthers TE Darren Waller provides crucial injury update - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNblNGblhFYU11VzBMVEgzc0hmSXpqVDBsRll2dEpHRENFNngxY1VmR21XSk94QU1fd1pVbVZCNmFmMk1aanRsR3JpNGV1dFhsTU00bVhrR1JQcXN5aTh5NVlaTm4wUTB0VlZOWGRmQmR6Nm5RNlZKUEJMWHNfQmlDTE1QTEVLSW5leWZFWVd2Y2Q?oc=5",
+          "published": "2026-12-24",
           "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
@@ -847,7 +876,7 @@
       "team": "HOU",
       "position": "WR",
       "snap_share_pct": 67.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Recent target volume",
@@ -888,10 +917,10 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Texans vs Eagles Player Props for Marvin Harrison Jr., Tanner McKee, Eli Stowers - Action Network",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX09ubGZ1WlRqdjktZy1iQ1ZZb1hrcXVBMmJOREdJbWdpcG1vTGhISC1sM3E4YVdGS3FGTTBQX3VpM0VVdEtmczh4dnZ2cXQyeFp5YzVnc1pOQmhibUZXY1VXeWZ6RmhIVlluYTJtYlBsMFV3RzBuWHhMQkwzekxoZWNMUk5JcF9mX1VxcUdUWk40VWYwM012THNucVF4RG9qTWViUnZPeFBXUmRvMXJvNw?oc=5",
-          "published": "2026-12-24",
-          "publisher": "Action Network",
+          "title": "Texans QB C.J. Stroud keeps it real on Marvin Harrison Jr. connection after game-winning TD vs. Eagles - ClutchPoints",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNFUta0VvWTB4UjdkWUlXUWJCR1ZDR3BIS3hLWGxVWERvMlc3ZnNMeFlNbFNZV2JERXh4aVl4WmctZEpHd2NrYXFsUzZVTWNsaG1PX3hNa0VpTTM2RTZtMkxjdFQtSW1xT2NKeDA1MEhoVDdkeURJZkR5U3ZNbkJPTmFkOUg0N25FQWlVT0FlTzdVOU5tcW5DN3M1S0Fka1UtT19rNmtKTWVuT2Rkc2xENHdTYWJoYUZLNWtHaEtVZllDRldxcjBPMVpn?oc=5",
+          "published": "2026-12-25",
+          "publisher": "ClutchPoints",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -902,7 +931,7 @@
       "team": "MIA",
       "position": "WR",
       "snap_share_pct": 80.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -945,7 +974,7 @@
       "team": "DAL",
       "position": "TE",
       "snap_share_pct": 78.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -960,17 +989,17 @@
       ],
       "news": [
         {
-          "title": "Brevyn Spann-Ford or James Mitchell: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEJFMTlGRFk1WkpuVTZJZnF4NENHcGRWYmhOY1hNNGxNandhbUhWMGxYOEtZYUtaLURERHpiX0Y5OVhaWWtjYXhMeUlteURyN1AwYTJUVndJWmJRX1djWjRzR2JvYXlyUXUwYktPMFpIVjZoc3M2bjNlc0ZTb211S0dqeGkzRjNlTWdOajlPZnFFNlVYejNXRktvZVhkUDBwZElIeFVINHBUTkhpWUpKX1JiS2tlLTRENkE?oc=5",
-          "published": "2026-12-25",
-          "publisher": "RotoBaller",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
           "title": "Cowboys' Brevyn Spann-Ford: Makes one catch in Week 15 - CBS Sports",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVBSYUlSZnV5NnAzLXRpaWZqanREcEdhcENTN2JYeW5aMndneGpwaFEzR0ZFdDVEYlBmeGswdDdua3pFQlFacGd1V2ZMcWV5Sm5SWkdJYTFRUGRqbTFZdDYycVdIM1RWVlF5dV9hT0gwTGw1WHl1U2dTelYzRUNUT2t1bkVfYzRWYXp1azAzNmgwTHlnY21sTXk4dmM2dmxTTHRV?oc=5",
           "published": "2026-12-22",
           "publisher": "CBS Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Brevyn Spann-Ford or James Mitchell: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEJFMTlGRFk1WkpuVTZJZnF4NENHcGRWYmhOY1hNNGxNandhbUhWMGxYOEtZYUtaLURERHpiX0Y5OVhaWWtjYXhMeUlteURyN1AwYTJUVndJWmJRX1djWjRzR2JvYXlyUXUwYktPMFpIVjZoc3M2bjNlc0ZTb211S0dqeGkzRjNlTWdOajlPZnFFNlVYejNXRktvZVhkUDBwZElIeFVINHBUTkhpWUpKX1JiS2tlLTRENkE?oc=5",
+          "published": "2026-12-25",
+          "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
@@ -981,9 +1010,9 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "Barion Brown or Brevyn Spann-Ford: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnloc0ZOWUJfNFBkQmNkQUs5XzZqdE1jUG52QzNKWHlIRmM5OEpCVzBQUmVVRGVIaTZaZ0dGWm11dlM1NlRvakRxN0hBMlgwdVlod1B0eFExUGZrSV9HRm1xUnNHMS12M0FlTk9zemx5eS05bEhoQjZvTXdWSXFkNGNYMnp0NE9zTmNQaDZjMzF6TlZRRXd3X2c5RUdXUEU5dThvbkpqc0Rtc0Rka3EwdDA4Z183Y1U?oc=5",
-          "published": "2026-12-25",
+          "title": "Brevyn Spann-Ford or Tre' Harris: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWV1QS0xV21oUktRU0hjSUVxYTZpLW9GSUZRTTVCT0ZXX3lHMGVkV3gyZnhfazRTU3MyTmJWckZmRmRybDhoLUlaRmMwSU9zeDQzSVBVUEFtTS1IMGJfUnM5aTFkOEs4MTdNdEVFNDZhZkhhZWxVZlNwRldDd19hbWZ4MHNqTU92Z2JrSXh2QjNIdTRFdU4yRXlidGsxdnBzMzRhVWxFeVhkZkdOZ0s2NG9qNmE?oc=5",
+          "published": "2026-12-24",
           "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
@@ -995,7 +1024,7 @@
       "team": "TB",
       "position": "TE",
       "snap_share_pct": 92.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Recent reception volume",
@@ -1027,13 +1056,6 @@
           "published": "2026-12-23",
           "publisher": "RotoBaller",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
-          "title": "Fantasy Football Week 15 Start 'Em Sit 'Em: Cade Otton or Kyle Pitts? - Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU21uRmpSZXE2NnEteFg3b01WRXpwa2g1NHdXbGZCaEwxdEktSE5YUnhxUTM5WGo5ZVMzNF9BNC1DakJvMTlzQWFKSUJQb3BsVGdaaElkcUFsMlZGMDBtSFBQSHJGS01pYzl2dnFHV2cxa2xSVFRHSFVDMEJEZTdrT2NFcHVkT09FUnRibzE2OHZkYzlaZEJqaFE0cnhYN2EydDQxYjlfTQ?oc=5",
-          "published": "2026-12-18",
-          "publisher": "Sports Illustrated",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
     },
@@ -1043,7 +1065,7 @@
       "team": "LAC",
       "position": "TE",
       "snap_share_pct": 51.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -1065,17 +1087,17 @@
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
-          "title": "David Njoku Injury: Questionable despite full practices - RotoWire",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRmdZRmJCQVBTMTlLNFc4dGJIYkRGNmpxeTRXWnRhV2NqY3JRZkN5V3ItS3diLV96SmNSal9yampaX1JMbjJxUW9HSW1qcGU1eG5rRUtGRFNTVWI1OUtoeTh0djJ5a0c1MmVaLVk4MkEtMlpOVlNxYktSV2llLUxkODVOX3lKYXlLSGo4Tkx1SllLbWgzUDBjVzY0OGRkUHBMMHRYNUdnRXo?oc=5",
-          "published": "2026-12-25",
-          "publisher": "RotoWire",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
           "title": "Chargers' David Njoku: Logs full practice Thursday - CBS Sports",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeTAtc0pZNkVaRktEZXhrX05CaFNnMDBtTUhCMGRlRjhxbGRYMXZYRVJpTllPUndmdDZBRU1ZQU9vaWhwanNhRWFkLVBfMG1LRFZpOGFjY3hGOThQQm1yZVhYZUVLSXRqY3dzX3lNOEcya1ZXWmo2Tm5DYWZaaG02akhDM3dtdWplUl9lTTc4R1hoaDdRT1lucWxRdFI5QQ?oc=5",
           "published": "2026-12-24",
           "publisher": "CBS Sports",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "David Njoku Injury: Managing foot injury - RotoWire",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVdPYmhSYmhZaTBMaTYxaThhWl9yaG9XbnpaZkFkUDZnWURLbFNucF9GSUpYS1ZMXzhjZHRNWksxS1ZaMl9MWnExU3BTX0pqeTZPdHhxWi1ETTdjMGxlbVdwYnJsdHg5dXVWY1JBM2FOY3drcUNBbXh6cVFIYWpDRGl2WnFxdXV6TjNVeGJKQ2FWZURH?oc=5",
+          "published": "2026-12-23",
+          "publisher": "RotoWire",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         },
         {
@@ -1093,7 +1115,7 @@
       "team": "PHI",
       "position": "WR",
       "snap_share_pct": 89.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -1153,7 +1175,7 @@
       "team": "CHI",
       "position": "WR",
       "snap_share_pct": 51.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": [
         {
@@ -1185,7 +1207,7 @@
       "team": "SEA",
       "position": "WR",
       "snap_share_pct": 56.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1209,7 +1231,7 @@
       "team": "PIT",
       "position": "TE",
       "snap_share_pct": 61.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1217,7 +1239,15 @@
           "source_url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv, https://github.com/nflverse/nflverse-data/releases/download/pfr_advstats/advstats_week_rec_2026.csv"
         }
       ],
-      "news": []
+      "news": [
+        {
+          "title": "Darnell Washington News: Pittsburgh's top tight end for Week 16 - RotoWire",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXBnZ0p4bHotZFMzSFNlRWd5TVRoREgyQ0x1aF9hLVd6SmtFWGJBeFpmTE83WU9PWVF0Y05qODFFYXc3UUljV1JwRlNuYllWRENKZE1MYVpEcXZHMEVOajVNUUxZUFBKYkE1Qno2bzNobUVJR0RXRk5LVmxLM1Vya2t1eHBHTmxpMzg5eVZyTkp2RS1ndmY1b3VVT0VuSVM0RTJGaGVkbjM2NnNpTkNkdGtn?oc=5",
+          "published": "2026-12-26",
+          "publisher": "RotoWire",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        }
+      ]
     },
     {
       "id": "5857",
@@ -1225,7 +1255,7 @@
       "team": "NO",
       "position": "TE",
       "snap_share_pct": 43.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1241,7 +1271,7 @@
       "team": "PIT",
       "position": "WR",
       "snap_share_pct": 15.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -1261,17 +1291,17 @@
       ],
       "news": [
         {
-          "title": "Mason Rudolph knows Roman Wilson needs more targets - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGw5WE9lSjZGR2NSeVFPUVRDZmFTbHpiMEwyeGdlbHFXSmNvM1duYVF5aE44ekdOYmN6d19MSGF0SlJoT2lUaVZtc2wySnpPbDd2N0lTN0lVc29fUXFQbWtqTGhiWDZ3QU9ZRUM5U2RMZU5TcUwtVnVtelNrUFlPajQyY2EyQjdtbjhxMVN3?oc=5",
-          "published": "2026-12-19",
-          "publisher": "Yahoo Sports",
-          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
-        },
-        {
           "title": "Reggie Virgil or Roman Wilson: Who Should I Start in Week 16? Fantasy Football - RotoBaller",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2FPeklRVlVCVlRvUE5wVFh1aWM4ek0zQThCY1VXU1d5d1V0VXVrNmNzSU9MOC1PZEIzN2lGbVNzUkluODlXRWp1UThReXVacmQ4YXk1MWtQOHZEZ2NVZUxVWXkwbHVlTlJiMTd5T19XZVVEVUZkczloa2dMNXIzN0dBOTVpRGYyb0ZWU1dsUFh6b2Q0dVUzWkk5RlNULV9NSXRKanVqYThEQ2NKemdyYWJNbw?oc=5",
           "published": "2026-12-23",
           "publisher": "RotoBaller",
+          "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
+        },
+        {
+          "title": "Mason Rudolph knows Roman Wilson needs more targets - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGw5WE9lSjZGR2NSeVFPUVRDZmFTbHpiMEwyeGdlbHFXSmNvM1duYVF5aE44ekdOYmN6d19MSGF0SlJoT2lUaVZtc2wySnpPbDd2N0lTN0lVc29fUXFQbWtqTGhiWDZ3QU9ZRUM5U2RMZU5TcUwtVnVtelNrUFlPajQyY2EyQjdtbjhxMVN3?oc=5",
+          "published": "2026-12-19",
+          "publisher": "Yahoo Sports",
           "verification": "HEADLINE_ONLY_NOT_FACT_CHECKED"
         }
       ]
@@ -1282,7 +1312,7 @@
       "team": "KC",
       "position": "WR",
       "snap_share_pct": 42.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1298,7 +1328,7 @@
       "team": "NE",
       "position": "RB",
       "snap_share_pct": 21.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1314,7 +1344,7 @@
       "team": "LAC",
       "position": "RB",
       "snap_share_pct": 20.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1330,7 +1360,7 @@
       "team": "PIT",
       "position": "WR",
       "snap_share_pct": 35.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Own Sleeper injury flag (unverified)",
@@ -1346,7 +1376,7 @@
       "team": "ARI",
       "position": "RB",
       "snap_share_pct": 33.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": []
     },
@@ -1356,7 +1386,7 @@
       "team": "DET",
       "position": "RB",
       "snap_share_pct": 35.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1372,7 +1402,7 @@
       "team": "CIN",
       "position": "WR",
       "snap_share_pct": 29.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": []
     },
@@ -1382,7 +1412,7 @@
       "team": "NE",
       "position": "WR",
       "snap_share_pct": 26.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": []
     },
@@ -1392,7 +1422,7 @@
       "team": "PHI",
       "position": "TE",
       "snap_share_pct": 15.3,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": []
     },
@@ -1402,7 +1432,7 @@
       "team": "SF",
       "position": "WR",
       "snap_share_pct": 54.7,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": []
     },
@@ -1412,7 +1442,7 @@
       "team": "CHI",
       "position": "RB",
       "snap_share_pct": 1.0,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Published injury report observation — historical",
@@ -1428,7 +1458,7 @@
       "team": "LAR",
       "position": "WR",
       "snap_share_pct": null,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -1444,7 +1474,7 @@
       "team": "TB",
       "position": "WR",
       "snap_share_pct": null,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Recent target volume",
@@ -1460,7 +1490,7 @@
       "team": "SEA",
       "position": "RB",
       "snap_share_pct": null,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [
         {
           "type": "Teammate depth opportunity — provider-tag only",
@@ -1476,7 +1506,7 @@
       "team": "LAR",
       "position": "TE",
       "snap_share_pct": null,
-      "checked_at": "2026-12-26T16:16:07.485221+00:00",
+      "checked_at": "2026-12-26T20:47:12.181627+00:00",
       "signals": [],
       "news": []
     }
