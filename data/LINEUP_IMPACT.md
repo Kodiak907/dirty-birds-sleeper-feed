@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-25T22:45:35.062455+00:00
+Generated: 2026-12-26T02:54:43.686197+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **132.97**. Weeks with partial projections and injury status require manual verification.
@@ -67,15 +67,14 @@ Baseline illustrative optimal PPG: **132.97**. Weeks with partial projections an
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Brandon Aubrey | 7.42 | Will Reichard | +0.06 | +0.06 | No sourced usage |
-| 2 | Justin Tucker | 7.19 | Bench-depth scenario: Antonio Williams | +0.00 | -0.12 | No sourced usage |
-| 3 | Trey Smack | 6.56 | Bench-depth scenario: Antonio Williams | +0.00 | -0.76 | No sourced usage |
-| 4 | Chase McLaughlin | 6.53 | Bench-depth scenario: Antonio Williams | +0.00 | -0.79 | No sourced usage |
-| 5 | Tyler Loop | 6.25 | Bench-depth scenario: Antonio Williams | +0.00 | -1.06 | No sourced usage |
-| 6 | Chris Boswell | 6.10 | Bench-depth scenario: Antonio Williams | +0.00 | -1.22 | No sourced usage |
-| 7 | Cameron Dicker | 6.03 | Bench-depth scenario: Antonio Williams | +0.00 | -1.28 | No sourced usage |
-| 8 | Wil Lutz | 5.75 | Bench-depth scenario: Antonio Williams | +0.00 | -1.56 | No sourced usage |
-| 9 | Andre Szmyt | 5.64 | Bench-depth scenario: Antonio Williams | +0.00 | -1.67 | No sourced usage |
+| 1 | Justin Tucker | 7.19 | Bench-depth scenario: Antonio Williams | +0.00 | -0.12 | No sourced usage |
+| 2 | Trey Smack | 6.56 | Bench-depth scenario: Antonio Williams | +0.00 | -0.76 | No sourced usage |
+| 3 | Chase McLaughlin | 6.53 | Bench-depth scenario: Antonio Williams | +0.00 | -0.79 | No sourced usage |
+| 4 | Tyler Loop | 6.25 | Bench-depth scenario: Antonio Williams | +0.00 | -1.06 | No sourced usage |
+| 5 | Chris Boswell | 6.10 | Bench-depth scenario: Antonio Williams | +0.00 | -1.22 | No sourced usage |
+| 6 | Cameron Dicker | 6.03 | Bench-depth scenario: Antonio Williams | +0.00 | -1.28 | No sourced usage |
+| 7 | Wil Lutz | 5.75 | Bench-depth scenario: Antonio Williams | +0.00 | -1.56 | No sourced usage |
+| 8 | Andre Szmyt | 5.64 | Bench-depth scenario: Antonio Williams | +0.00 | -1.67 | No sourced usage |
 
 ## DEF
 

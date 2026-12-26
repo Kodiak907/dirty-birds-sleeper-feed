@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-25T22:45:34.615479+00:00
-Sleeper snapshot: 2026-12-25T22:45:28.838030+00:00
+Generated: 2026-12-26T02:54:43.340015+00:00
+Sleeper snapshot: 2026-12-26T02:54:34.758627+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- DeeboSix0: added Brandon Aubrey; dropped Drew Stevens
 
 ## Limits
 

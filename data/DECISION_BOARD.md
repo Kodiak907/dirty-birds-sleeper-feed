@@ -67,15 +67,14 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Brandon Aubrey | 7.42 | +0.05 | — | — | No modeled flags (not medically cleared) |
-| 2 | Justin Tucker | 7.19 | -0.17 | — | — | No modeled flags (not medically cleared) |
-| 3 | Trey Smack | 6.56 | -0.81 | — | — | No modeled flags (not medically cleared) |
-| 4 | Chase McLaughlin | 6.53 | -0.83 | — | — | No modeled flags (not medically cleared) |
-| 5 | Tyler Loop | 6.25 | -1.11 | — | — | No modeled flags (not medically cleared) |
-| 6 | Chris Boswell | 6.10 | -1.27 | — | — | No modeled flags (not medically cleared) |
-| 7 | Cameron Dicker | 6.03 | -1.33 | — | — | No modeled flags (not medically cleared) |
-| 8 | Wil Lutz | 5.75 | -1.61 | — | — | No modeled flags (not medically cleared) |
-| 9 | Andre Szmyt | 5.64 | -1.72 | — | — | No modeled flags (not medically cleared) |
+| 1 | Justin Tucker | 7.19 | -0.17 | — | — | No modeled flags (not medically cleared) |
+| 2 | Trey Smack | 6.56 | -0.81 | — | — | No modeled flags (not medically cleared) |
+| 3 | Chase McLaughlin | 6.53 | -0.83 | — | — | No modeled flags (not medically cleared) |
+| 4 | Tyler Loop | 6.25 | -1.11 | — | — | No modeled flags (not medically cleared) |
+| 5 | Chris Boswell | 6.10 | -1.27 | — | — | No modeled flags (not medically cleared) |
+| 6 | Cameron Dicker | 6.03 | -1.33 | — | — | No modeled flags (not medically cleared) |
+| 7 | Wil Lutz | 5.75 | -1.61 | — | — | No modeled flags (not medically cleared) |
+| 8 | Andre Szmyt | 5.64 | -1.72 | — | — | No modeled flags (not medically cleared) |
 
 ## DEF — reference: Tampa Bay Buccaneers (6.42 PPG)
 

@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-25T22:45:34.578976+00:00
-Sleeper snapshot: 2026-12-25T22:45:28.838030+00:00
+Generated: 2026-12-26T02:54:43.312218+00:00
+Sleeper snapshot: 2026-12-26T02:54:34.758627+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1442342629403553792` · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Brandon Aubrey → DeeboSix0 (#8) | Dropped: Drew Stevens → DeeboSix0 (#8)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-26T02:54:43.312218+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Brandon Aubrey → DeeboSix0 (#8) | Dropped: Drew Stevens → DeeboSix0 (#8)
 - 2026-12-24T22:45:42.539279+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Brian Robinson Jr. → JA’MARRTRIX (#7)
 - 2026-12-24T10:07:23.866696+00:00 · new_transaction · FREE_AGENT · COMPLETE · suck my dickerson (#11) | Added: Colston Loveland → suck my dickerson (#11)
 - 2026-12-23T21:15:02.314816+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Brian Robinson Jr. → JA’MARRTRIX (#7) | Dropped: Gunnar Helm → JA’MARRTRIX (#7)
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Ted Hurst III → JA’MARRTRIX (#7)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Audric Estime → JA’MARRTRIX (#7)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · COMPLETE · Cokerthestroker (#12) | Added: Justin Herbert → Cokerthestroker (#12) | Dropped: Joe Milton → Cokerthestroker (#12) | FAAB bid: $0
-- 2026-12-16T12:17:43.871187+00:00 · new_transaction · WAIVER · FAILED · Cokerthestroker (#12) | Added: Raheim Sanders → Cokerthestroker (#12) | FAAB bid: $0
 
 ## Important limits
 

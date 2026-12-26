@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-25T22:45:34.827327+00:00
-Sleeper snapshot: 2026-12-25T22:45:28.838030+00:00
+Generated: 2026-12-26T02:54:43.499760+00:00
+Sleeper snapshot: 2026-12-26T02:54:34.758627+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -78,15 +78,14 @@ Sleeper snapshot: 2026-12-25T22:45:28.838030+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Brandon Aubrey | DAL | 7.42 | 100% | — | Not flagged |
-| 2 | Justin Tucker | - | 7.19 | 100% | — | Not flagged |
-| 3 | Trey Smack | GB | 6.56 | 100% | — | Not flagged |
-| 4 | Chase McLaughlin | TB | 6.53 | 100% | — | Not flagged |
-| 5 | Tyler Loop | BAL | 6.25 | 100% | — | Not flagged |
-| 6 | Chris Boswell | PIT | 6.10 | 100% | — | Not flagged |
-| 7 | Cameron Dicker | LAC | 6.03 | 100% | — | Not flagged |
-| 8 | Wil Lutz | DEN | 5.75 | 100% | — | Not flagged |
-| 9 | Andre Szmyt | CLE | 5.64 | 100% | — | Not flagged |
+| 1 | Justin Tucker | - | 7.19 | 100% | — | Not flagged |
+| 2 | Trey Smack | GB | 6.56 | 100% | — | Not flagged |
+| 3 | Chase McLaughlin | TB | 6.53 | 100% | — | Not flagged |
+| 4 | Tyler Loop | BAL | 6.25 | 100% | — | Not flagged |
+| 5 | Chris Boswell | PIT | 6.10 | 100% | — | Not flagged |
+| 6 | Cameron Dicker | LAC | 6.03 | 100% | — | Not flagged |
+| 7 | Wil Lutz | DEN | 5.75 | 100% | — | Not flagged |
+| 8 | Andre Szmyt | CLE | 5.64 | 100% | — | Not flagged |
 
 ### DEF
 
