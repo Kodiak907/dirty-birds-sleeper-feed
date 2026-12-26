@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-26T09:45:02.933729+00:00
-Sleeper snapshot: 2026-12-26T09:44:54.922734+00:00
+Generated: 2026-12-26T16:16:06.784670+00:00
+Sleeper snapshot: 2026-12-26T16:15:58.717889+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
