@@ -2,8 +2,10 @@
   "added_starters": [],
   "baseline_fantasy_reserve_excluded": {
     "complete": true,
-    "missing_projection": [],
-    "ppg": 138.49,
+    "missing_projection": [
+      "Chase Brown"
+    ],
+    "ppg": 137.75,
     "starters": [
       {
         "id": "9758",
@@ -21,7 +23,7 @@
         "id": "9506",
         "name": "Sean Tucker",
         "position": "RB",
-        "ppg": 16.19
+        "ppg": 16.15
       },
       {
         "id": "9488",
@@ -39,19 +41,19 @@
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 11.72
+        "ppg": 11.78
       },
       {
         "id": "11792",
         "name": "Will Reichard",
         "position": "K",
-        "ppg": 7.97
+        "ppg": 7.9
       },
       {
         "id": "MIN",
         "name": "Minnesota Vikings",
         "position": "DEF",
-        "ppg": 7.55
+        "ppg": 7.49
       },
       {
         "id": "13345",
@@ -60,20 +62,22 @@
         "ppg": 13.29
       },
       {
-        "id": "9224",
-        "name": "Chase Brown",
-        "position": "RB",
-        "ppg": 12.8
+        "id": "12492",
+        "name": "Pat Bryant",
+        "position": "WR",
+        "ppg": 12.17
       }
     ]
   },
   "difference_ppg": 0.0,
   "explicit_excluded_ids": [],
-  "generated_at_utc": "2026-12-26T20:47:17.143901+00:00",
+  "generated_at_utc": "2026-12-27T00:36:02.157298+00:00",
   "hard_status_excluded": {
     "complete": true,
-    "missing_projection": [],
-    "ppg": 138.49,
+    "missing_projection": [
+      "Chase Brown"
+    ],
+    "ppg": 137.75,
     "starters": [
       {
         "id": "9758",
@@ -91,7 +95,7 @@
         "id": "9506",
         "name": "Sean Tucker",
         "position": "RB",
-        "ppg": 16.19
+        "ppg": 16.15
       },
       {
         "id": "9488",
@@ -109,19 +113,19 @@
         "id": "8131",
         "name": "Isaiah Likely",
         "position": "TE",
-        "ppg": 11.72
+        "ppg": 11.78
       },
       {
         "id": "11792",
         "name": "Will Reichard",
         "position": "K",
-        "ppg": 7.97
+        "ppg": 7.9
       },
       {
         "id": "MIN",
         "name": "Minnesota Vikings",
         "position": "DEF",
-        "ppg": 7.55
+        "ppg": 7.49
       },
       {
         "id": "13345",
@@ -130,10 +134,10 @@
         "ppg": 13.29
       },
       {
-        "id": "9224",
-        "name": "Chase Brown",
-        "position": "RB",
-        "ppg": 12.8
+        "id": "12492",
+        "name": "Pat Bryant",
+        "position": "WR",
+        "ppg": 12.17
       }
     ]
   },
@@ -404,8 +408,8 @@
   "removed_starters": [],
   "reported_inactives_on_roster": [],
   "sleeper_discrepancies": [],
-  "snapshot_utc": "2026-12-26T20:47:06.307280+00:00",
-  "source_availability_generated_at_utc": "2026-12-26T20:47:15.798717+00:00",
+  "snapshot_utc": "2026-12-27T00:35:48.111094+00:00",
+  "source_availability_generated_at_utc": "2026-12-27T00:35:58.745541+00:00",
   "stale_metadata_conflicts": [
     {
       "handling": "review_conflicting_or_unverified_sleeper_tag",
