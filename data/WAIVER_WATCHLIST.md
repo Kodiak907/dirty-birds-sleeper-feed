@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-27T07:03:09.963194+00:00
-Sleeper snapshot: 2026-12-27T07:03:03.699659+00:00
+Generated: 2026-12-27T14:27:09.389682+00:00
+Sleeper snapshot: 2026-12-27T14:27:03.357631+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -29,11 +29,11 @@ Sleeper snapshot: 2026-12-27T07:03:03.699659+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Tyrone Tracy Jr. | NYG | 8.52 | 100% | 33.7% | Not flagged |
-| 2 | Brian Robinson Jr. | ATL | 8.21 | 100% | 22.3% | Out |
-| 3 | Audric Estime | CLE | 6.46 | 100% | 30.0% | Not flagged |
-| 4 | Raheim Sanders | CLE | 6.36 | 100% | 34.3% | IR |
-| 5 | Mike Washington Jr. | LV | 5.78 | 100% | 28.7% | Questionable |
-| 6 | Seth McGowan | IND | 5.60 | 100% | 21.0% | Not flagged |
+| 2 | Audric Estime | CLE | 6.46 | 100% | 30.0% | Not flagged |
+| 3 | Raheim Sanders | CLE | 6.36 | 100% | 34.3% | IR |
+| 4 | Mike Washington Jr. | LV | 5.78 | 100% | 28.7% | Questionable |
+| 5 | Seth McGowan | IND | 5.60 | 100% | 22.0% | Not flagged |
+| 6 | Jonathon Brooks | CAR | 3.77 | 100% | 23.3% | IR |
 | 7 | TreVeyon Henderson | NE | 2.86 | 100% | 21.3% | Not flagged |
 | 8 | Keaton Mitchell | LAC | 2.62 | 100% | 20.7% | Not flagged |
 | 9 | Zonovan Knight | ARI | 2.52 | 100% | 33.3% | Not flagged |
@@ -61,7 +61,7 @@ Sleeper snapshot: 2026-12-27T07:03:03.699659+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Chig Okonkwo | WAS | 5.76 | 100% | 67.7% | Not flagged |
+| 1 | Chig Okonkwo | WAS | 5.76 | 100% | 64.3% | Not flagged |
 | 2 | Gunnar Helm | TEN | 5.74 | 100% | 84.7% | Not flagged |
 | 3 | Darren Waller | CAR | 5.38 | 100% | 52.3% | Not flagged |
 | 4 | Brevyn Spann-Ford | DAL | 5.12 | 100% | 78.0% | Not flagged |
@@ -114,20 +114,20 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Caleb Douglas | WR | MIA | 9.46 | 67.0% |
 | Denzel Boston | WR | CLE | 9.28 | 51.3% |
 | Tyrone Tracy Jr. | RB | NYG | 8.52 | 33.7% |
-| Brian Robinson Jr. | RB | ATL | 8.21 | 22.3% |
 | Malachi Fields | WR | NYG | 7.36 | 82.0% |
 | Adonai Mitchell | WR | NYJ | 6.96 | 67.7% |
 | Raheim Sanders | RB | CLE | 6.36 | 34.3% |
 | Mack Hollins | WR | NE | 6.29 | 83.3% |
 | Ja'Kobi Lane | WR | BAL | 6.02 | 61.0% |
 | Mike Washington Jr. | RB | LV | 5.78 | 28.7% |
-| Chig Okonkwo | TE | WAS | 5.76 | 67.7% |
+| Chig Okonkwo | TE | WAS | 5.76 | 64.3% |
 | Gunnar Helm | TE | TEN | 5.74 | 84.7% |
-| Seth McGowan | RB | IND | 5.60 | 21.0% |
+| Seth McGowan | RB | IND | 5.60 | 22.0% |
 | Zachariah Branch | WR | ATL | 5.57 | 57.3% |
 | Marvin Harrison Jr. | WR | HOU | 5.41 | 67.0% |
 | Darren Waller | TE | CAR | 5.38 | 52.3% |
 | Chris Bell | WR | MIA | 5.20 | 80.7% |
+| Brevyn Spann-Ford | TE | DAL | 5.12 | 78.0% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 

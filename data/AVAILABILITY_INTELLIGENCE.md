@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-27T07:03:14.432859+00:00
-Sleeper snapshot: 2026-12-27T07:03:03.699659+00:00
-nflverse observations: 2026-12-27T07:03:09.406217+00:00; injury feed loaded: True
+Generated: 2026-12-27T14:27:13.976786+00:00
+Sleeper snapshot: 2026-12-27T14:27:03.357631+00:00
+nflverse observations: 2026-12-27T14:27:08.903614+00:00; injury feed loaded: True
 
-**New observed changes:** 3. Initial baseline: False.
+**New observed changes:** 6. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -12,7 +12,7 @@ nflverse observations: 2026-12-27T07:03:09.406217+00:00; injury feed loaded: Tru
 |---|---|---|---:|---|
 | Will Reichard | No tag | No matched report (not clearance) | — | Verify current status before kickoff |
 | Pat Bryant | Raw tag IR (superseded by verified activation) | Week 12 observation: Full Participation in Practice | 73.7% | Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified. |
-| Antonio Williams | No tag | Week 16 observation: Full Participation in Practice | 66.0% | Verify current status before kickoff |
+| Antonio Williams | No tag | Week 16 observation: Full Participation in Practice | 64.3% | Verify current status before kickoff |
 | Jonah Coleman | Raw tag IR (superseded by verified activation) | Week 7 observation: Questionable, Full Participation in Practice, Ankle | 44.3% | Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified. |
 | Kaelon Black | No tag | Week 6 observation: Did Not Participate In Practice | 22.7% | Verify current status before kickoff |
 | Christian McCaffrey | No tag | Week 16 observation: Full Participation in Practice | 73.3% | Verify current status before kickoff |
@@ -31,9 +31,12 @@ nflverse observations: 2026-12-27T07:03:09.406217+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Amon-Ra St. Brown** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ribs', 'report_status': 'Questionable', 'week': '16'}
-- **Isiah Pacheco** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_status': 'Questionable', 'week': '16'}
-- **Pat Freiermuth** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Knee', 'report_secondary_injury': 'Hamstring', 'report_status': 'Out', 'week': '16'}
+- **Antonio Williams** (snap_share_change): Snap share rose 35.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Jacory Croskey-Merritt** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Mike Gesicki** (snap_share_change): Snap share fell 15.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Rachaad White** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Samaje Perine** (snap_share_change): Snap share rose 42.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+- **Seth McGowan** (snap_share_change): Snap share rose 16.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
 
 ## Guardrails
 

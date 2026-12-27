@@ -1,18 +1,18 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-27T07:03:13.855131+00:00 | Forecast as of: 2026-12-27T00:35:54.598969+00:00
+Generated: 2026-12-27T14:27:13.276454+00:00 | Forecast as of: 2026-12-27T14:27:09.961088+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
 
 ## Week 16 (playoffs)
 
-**Projected optimal score:** 137.75
+**Projected optimal score:** 137.74
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
 | C.J. Stroud | QB | PHI | 16.86 |
 | Christian McCaffrey | RB | KC | 17.53 |
-| Sean Tucker | RB | ATL | 16.15 |
+| Sean Tucker | RB | ATL | 16.14 |
 | Jaxon Smith-Njigba | WR | LA | 19.45 |
 | Amon-Ra St. Brown | WR | NYG | 15.13 |
 | Isaiah Likely | TE | DET | 11.78 |
@@ -23,20 +23,20 @@ Generated: 2026-12-27T07:03:13.855131+00:00 | Forecast as of: 2026-12-27T00:35:5
 
 ## Week 17 (playoffs)
 
-**Projected optimal score:** 132.81
+**Projected optimal score:** 132.35
 
 | Starter | Position | Opponent | Projection |
 |---|---|---|---:|
-| C.J. Stroud | QB | GB | 16.18 |
-| Christian McCaffrey | RB | PHI | 19.55 |
-| Jonah Coleman | RB | NE | 12.22 |
-| Jaxon Smith-Njigba | WR | CAR | 20.95 |
-| Amon-Ra St. Brown | WR | CHI | 16.05 |
+| C.J. Stroud | QB | GB | 15.95 |
+| Christian McCaffrey | RB | PHI | 19.63 |
+| Jonah Coleman | RB | NE | 12.16 |
+| Jaxon Smith-Njigba | WR | CAR | 20.86 |
+| Amon-Ra St. Brown | WR | CHI | 16.14 |
 | Isaiah Likely | TE | DAL | 12.94 |
-| Will Reichard | K | NYJ | 6.82 |
-| Minnesota Vikings | DEF | NYJ | 7.10 |
-| Pat Bryant | WR | NE | 11.00 |
-| Chase Brown | RB | BAL | 10.00 |
+| Will Reichard | K | NYJ | 6.79 |
+| Minnesota Vikings | DEF | NYJ | 6.95 |
+| Pat Bryant | WR | NE | 11.01 |
+| Chase Brown | RB | BAL | 9.92 |
 
 ## Prediction tracking and calibration
 

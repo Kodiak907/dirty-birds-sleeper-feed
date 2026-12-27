@@ -18,11 +18,11 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Tyrone Tracy Jr. | 8.52 | +4.06 | 33.7% | Carries 7.3 | No modeled flags (not medically cleared) |
-| 2 | Brian Robinson Jr. | 8.21 | +3.76 | 22.3% | — | sleeper_injury_out, carries_missing |
-| 3 | Audric Estime | 6.46 | +2.00 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
-| 4 | Raheim Sanders | 6.36 | +1.91 | 34.3% | Carries 13.0 | sleeper_injury_ir |
-| 5 | Mike Washington Jr. | 5.78 | +1.32 | 28.7% | Carries 9.7 | sleeper_injury_questionable, injury_report_observation_review |
-| 6 | Seth McGowan | 5.60 | +1.14 | 21.0% | Carries 4.0 | No modeled flags (not medically cleared) |
+| 2 | Audric Estime | 6.46 | +2.00 | 30.0% | Carries 9.0 | No modeled flags (not medically cleared) |
+| 3 | Raheim Sanders | 6.36 | +1.91 | 34.3% | Carries 13.0 | sleeper_injury_ir |
+| 4 | Mike Washington Jr. | 5.78 | +1.32 | 28.7% | Carries 9.7 | sleeper_injury_questionable, injury_report_observation_review |
+| 5 | Seth McGowan | 5.60 | +1.14 | 22.0% | Carries 4.0 | No modeled flags (not medically cleared) |
+| 6 | Jonathon Brooks | 3.77 | -0.69 | 23.3% | Carries 6.7 | sleeper_injury_ir |
 | 7 | TreVeyon Henderson | 2.86 | -1.60 | 21.3% | Carries 4.7 | injury_report_observation_review |
 | 8 | Keaton Mitchell | 2.62 | -1.83 | 20.7% | Carries 1.7 | No modeled flags (not medically cleared) |
 | 9 | Zonovan Knight | 2.52 | -1.94 | 33.3% | — | carries_missing |
@@ -50,7 +50,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Chig Okonkwo | 5.76 | +0.16 | 67.7% | Tgt 3.3 | No modeled flags (not medically cleared) |
+| 1 | Chig Okonkwo | 5.76 | +0.16 | 64.3% | Tgt 3.3 | No modeled flags (not medically cleared) |
 | 2 | Gunnar Helm | 5.74 | +0.14 | 84.7% | Tgt 6.0 | No modeled flags (not medically cleared) |
 | 3 | Darren Waller | 5.38 | -0.22 | 52.3% | Tgt 3.0 | injury_report_observation_review |
 | 4 | Brevyn Spann-Ford | 5.12 | -0.47 | 78.0% | Tgt 2.0 | No modeled flags (not medically cleared) |

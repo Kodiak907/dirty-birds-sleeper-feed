@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-27T07:03:10.213532+00:00
+Generated: 2026-12-27T14:27:09.581888+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **130.70**. Weeks with partial projections and injury status require manual verification.
@@ -18,11 +18,11 @@ Baseline illustrative optimal PPG: **130.70**. Weeks with partial projections an
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
 | 1 | Tyrone Tracy Jr. | 8.52 | Antonio Williams | +0.02 | +1.24 | No flagged data gap; review still required |
-| 2 | Brian Robinson Jr. | 8.21 | Bench-depth scenario: Antonio Williams | +0.00 | +0.94 | Availability status: out |
-| 3 | Audric Estime | 6.46 | Bench-depth scenario: Antonio Williams | +0.00 | -0.81 | Limited snap sample |
-| 4 | Raheim Sanders | 6.36 | Bench-depth scenario: Antonio Williams | +0.00 | -0.92 | Availability status: ir |
-| 5 | Mike Washington Jr. | 5.78 | Bench-depth scenario: Antonio Williams | +0.00 | -1.50 | Availability status: questionable |
-| 6 | Seth McGowan | 5.60 | Bench-depth scenario: Antonio Williams | +0.00 | -1.68 | No flagged data gap; review still required |
+| 2 | Audric Estime | 6.46 | Bench-depth scenario: Antonio Williams | +0.00 | -0.81 | Limited snap sample |
+| 3 | Raheim Sanders | 6.36 | Bench-depth scenario: Antonio Williams | +0.00 | -0.92 | Availability status: ir |
+| 4 | Mike Washington Jr. | 5.78 | Bench-depth scenario: Antonio Williams | +0.00 | -1.50 | Availability status: questionable |
+| 5 | Seth McGowan | 5.60 | Bench-depth scenario: Antonio Williams | +0.00 | -1.68 | No flagged data gap; review still required |
+| 6 | Jonathon Brooks | 3.77 | Bench-depth scenario: Antonio Williams | +0.00 | -3.50 | Availability status: ir |
 | 7 | TreVeyon Henderson | 2.86 | Bench-depth scenario: Antonio Williams | +0.00 | -4.42 | No flagged data gap; review still required |
 | 8 | Keaton Mitchell | 2.62 | Bench-depth scenario: Antonio Williams | +0.00 | -4.66 | No flagged data gap; review still required |
 | 9 | Zonovan Knight | 2.52 | Bench-depth scenario: Antonio Williams | +0.00 | -4.75 | No flagged data gap; review still required |
