@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-27T00:35:58.745541+00:00
-Sleeper snapshot: 2026-12-27T00:35:48.111094+00:00
-nflverse observations: 2026-12-27T00:35:53.609611+00:00; injury feed loaded: True
+Generated: 2026-12-27T07:03:14.432859+00:00
+Sleeper snapshot: 2026-12-27T07:03:03.699659+00:00
+nflverse observations: 2026-12-27T07:03:09.406217+00:00; injury feed loaded: True
 
-**New observed changes:** 0. Initial baseline: False.
+**New observed changes:** 3. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -16,7 +16,7 @@ nflverse observations: 2026-12-27T00:35:53.609611+00:00; injury feed loaded: Tru
 | Jonah Coleman | Raw tag IR (superseded by verified activation) | Week 7 observation: Questionable, Full Participation in Practice, Ankle | 44.3% | Stale NFL status conflict: Verified official club activation supersedes the older Sleeper IR label; the player's CURRENT game-day active/inactive status is NOT verified. |
 | Kaelon Black | No tag | Week 6 observation: Did Not Participate In Practice | 22.7% | Verify current status before kickoff |
 | Christian McCaffrey | No tag | Week 16 observation: Full Participation in Practice | 73.3% | Verify current status before kickoff |
-| Amon-Ra St. Brown | No tag | Week 16 observation: Limited Participation in Practice | 71.3% | Verify current status before kickoff |
+| Amon-Ra St. Brown | No tag | Week 16 observation: Questionable, Limited Participation in Practice, Ribs | 71.3% | Verify current status before kickoff |
 | Tommy Tremble | No tag | Week 14 observation: Full Participation in Practice | 81.3% | Verify current status before kickoff |
 | Isaiah Likely | No tag | Week 15 observation: Full Participation in Practice | 82.0% | Verify current status before kickoff |
 | Chase Brown | No tag | Week 16 observation: Questionable, Full Participation in Practice, Ankle | 72.3% | Verify current status before kickoff |
@@ -31,8 +31,9 @@ nflverse observations: 2026-12-27T00:35:53.609611+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
-
+- **Amon-Ra St. Brown** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ribs', 'report_status': 'Questionable', 'week': '16'}
+- **Isiah Pacheco** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Ankle', 'report_status': 'Questionable', 'week': '16'}
+- **Pat Freiermuth** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Knee', 'report_secondary_injury': 'Hamstring', 'report_status': 'Out', 'week': '16'}
 
 ## Guardrails
 
