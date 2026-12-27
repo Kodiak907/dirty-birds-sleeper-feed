@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-27T14:27:09.269924+00:00
-Sleeper snapshot: 2026-12-27T14:27:03.357631+00:00
+Generated: 2026-12-27T19:38:23.952322+00:00
+Sleeper snapshot: 2026-12-27T19:38:18.629065+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1442816882586431488` · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Brian Robinson Jr. → CREAM MACHINE  (#2) | Dropped: Jonathon Brooks → CREAM MACHINE  (#2)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-27T14:27:09.647439+00:00
+Generated: 2026-12-27T19:38:24.510907+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,11 +8,10 @@ Generated: 2026-12-27T14:27:09.647439+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| Caleb Douglas | WR | +0.96 | 2.18 | Antonio Williams | depth candidate |
-| J.J. McCarthy | QB | +0.88 | 2.13 | Bryce Young | depth candidate |
-| Denzel Boston | WR | +0.78 | 2.0 | Antonio Williams | depth candidate |
-| Tyrone Tracy Jr. | RB | +0.02 | 4.06 | Kaelon Black | depth candidate |
-| Audric Estime | RB | +0.00 | 2.0 | Kaelon Black | depth candidate |
+| Caleb Douglas | WR | +1.00 | 2.21 | Antonio Williams | depth candidate |
+| J.J. McCarthy | QB | +0.99 | 2.18 | Bryce Young | depth candidate |
+| Denzel Boston | WR | +0.94 | 2.16 | Antonio Williams | depth candidate |
+| Tyrone Tracy Jr. | RB | +0.03 | 4.06 | Kaelon Black | depth candidate |
 
 ## Trade proposals
 
@@ -22,7 +21,8 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- Jonah Coleman, Tank Bigsby for Joe Burrow: Opponent has insufficient demonstrated benefit
+- Bryce Young, Sean Tucker for Patrick Mahomes: Opponent has insufficient demonstrated benefit
+- Amon-Ra St. Brown for Malik Nabers, Omarion Hampton: Requires further outgoing roster action
 
 ## Required checks
 

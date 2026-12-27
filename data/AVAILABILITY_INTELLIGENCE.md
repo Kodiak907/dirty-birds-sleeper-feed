@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-27T14:27:13.976786+00:00
-Sleeper snapshot: 2026-12-27T14:27:03.357631+00:00
-nflverse observations: 2026-12-27T14:27:08.903614+00:00; injury feed loaded: True
+Generated: 2026-12-27T19:38:28.449269+00:00
+Sleeper snapshot: 2026-12-27T19:38:18.629065+00:00
+nflverse observations: 2026-12-27T19:38:23.570889+00:00; injury feed loaded: True
 
-**New observed changes:** 6. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,12 +31,8 @@ nflverse observations: 2026-12-27T14:27:08.903614+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Antonio Williams** (snap_share_change): Snap share rose 35.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Jacory Croskey-Merritt** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Mike Gesicki** (snap_share_change): Snap share fell 15.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Rachaad White** (snap_share_change): Snap share fell 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Samaje Perine** (snap_share_change): Snap share rose 42.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Seth McGowan** (snap_share_change): Snap share rose 16.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 
