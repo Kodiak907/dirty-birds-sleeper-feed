@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-28T07:19:00.718956+00:00
-Sleeper snapshot: 2026-12-28T07:18:50.958087+00:00
+Generated: 2026-12-28T16:22:15.243364+00:00
+Sleeper snapshot: 2026-12-28T16:22:07.428896+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -29,14 +29,14 @@ Sleeper snapshot: 2026-12-28T07:18:50.958087+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Audric Estime | CLE | 6.55 | 100% | 30.0% | Not flagged |
-| 2 | Raheim Sanders | CLE | 6.47 | 100% | 34.3% | IR |
-| 3 | Mike Washington Jr. | LV | 5.83 | 100% | 28.7% | Questionable |
+| 2 | Raheim Sanders | CLE | 6.47 | 100% | 36.0% | IR |
+| 3 | Mike Washington Jr. | LV | 5.83 | 100% | 26.0% | Questionable |
 | 4 | Seth McGowan | IND | 5.60 | 100% | 22.0% | Not flagged |
-| 5 | Jonathon Brooks | CAR | 3.85 | 100% | 23.3% | IR |
+| 5 | Jonathon Brooks | CAR | 3.85 | 100% | 25.7% | IR |
 | 6 | TreVeyon Henderson | NE | 2.86 | 100% | 21.3% | Not flagged |
-| 7 | Keaton Mitchell | LAC | 2.75 | 100% | 20.7% | Not flagged |
-| 8 | Alvin Kamara | NO | 2.58 | 100% | 11.7% | Not flagged |
-| 9 | Zonovan Knight | ARI | 2.51 | 100% | 33.3% | Not flagged |
+| 7 | Keaton Mitchell | LAC | 2.75 | 100% | 13.7% | Not flagged |
+| 8 | Alvin Kamara | NO | 2.58 | 100% | 11.0% | Not flagged |
+| 9 | Zonovan Knight | ARI | 2.51 | 100% | 18.0% | Not flagged |
 | 10 | Sione Vaki | DET | 2.20 | 100% | 35.0% | Not flagged |
 | 11 | Roschon Johnson | CHI | 1.01 | 100% | 1.0% | Not flagged |
 
@@ -44,17 +44,17 @@ Sleeper snapshot: 2026-12-28T07:18:50.958087+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Caleb Douglas | MIA | 9.59 | 100% | 67.0% | Not flagged |
-| 2 | Denzel Boston | CLE | 9.44 | 100% | 51.3% | Not flagged |
+| 1 | Caleb Douglas | MIA | 9.59 | 100% | 71.3% | Not flagged |
+| 2 | Denzel Boston | CLE | 9.44 | 100% | 65.3% | Not flagged |
 | 3 | Malachi Fields | NYG | 7.54 | 100% | 82.0% | Not flagged |
-| 4 | Adonai Mitchell | NYJ | 6.86 | 100% | 67.7% | Not flagged |
+| 4 | Adonai Mitchell | NYJ | 6.86 | 100% | 67.0% | Not flagged |
 | 5 | Konata Mumpfield | LAR | 6.38 | 100% | — | Not flagged |
 | 6 | Ted Hurst III | TB | 6.38 | 100% | — | Not flagged |
-| 7 | Mack Hollins | NE | 6.25 | 100% | 83.3% | IR |
-| 8 | Ja'Kobi Lane | BAL | 6.07 | 100% | 61.0% | Not flagged |
-| 9 | Zachariah Branch | ATL | 5.58 | 100% | 57.3% | Not flagged |
+| 7 | Mack Hollins | NE | 6.25 | 100% | 88.7% | IR |
+| 8 | Ja'Kobi Lane | BAL | 6.07 | 100% | 80.3% | Not flagged |
+| 9 | Zachariah Branch | ATL | 5.58 | 100% | 64.3% | Not flagged |
 | 10 | Marvin Harrison Jr. | HOU | 5.37 | 100% | 67.0% | Not flagged |
-| 11 | Chris Bell | MIA | 5.26 | 100% | 80.7% | Not flagged |
+| 11 | Chris Bell | MIA | 5.26 | 100% | 86.0% | Not flagged |
 | 12 | Makai Lemon | PHI | 4.84 | 100% | 89.7% | Not flagged |
 
 ### TE
@@ -62,13 +62,13 @@ Sleeper snapshot: 2026-12-28T07:18:50.958087+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Chig Okonkwo | WAS | 5.76 | 100% | 64.3% | Not flagged |
-| 2 | Gunnar Helm | TEN | 5.71 | 100% | 84.7% | Not flagged |
-| 3 | Brevyn Spann-Ford | DAL | 5.18 | 100% | 78.0% | Not flagged |
-| 4 | David Njoku | LAC | 5.02 | 100% | 51.3% | IR |
-| 5 | Darnell Washington | PIT | 4.92 | 100% | 61.3% | Not flagged |
-| 6 | Cade Otton | TB | 4.88 | 100% | 92.7% | Not flagged |
+| 2 | Gunnar Helm | TEN | 5.71 | 100% | 79.7% | Not flagged |
+| 3 | Brevyn Spann-Ford | DAL | 5.18 | 100% | 83.3% | Not flagged |
+| 4 | David Njoku | LAC | 5.02 | 100% | 48.3% | IR |
+| 5 | Darnell Washington | PIT | 4.92 | 100% | 62.7% | Not flagged |
+| 6 | Cade Otton | TB | 4.88 | 100% | 94.7% | Not flagged |
 | 7 | Colby Parkinson | LAR | 4.85 | 100% | — | Not flagged |
-| 8 | Noah Fant | NO | 3.33 | 100% | 43.7% | Not flagged |
+| 8 | Noah Fant | NO | 3.33 | 100% | 46.3% | Not flagged |
 | 9 | Zach Ertz | PHI | 0.82 | 100% | 15.3% | Not flagged |
 
 ### K
@@ -109,24 +109,24 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 |---|---|---|---:|---:|
 | J.J. McCarthy | QB | NYG | 17.27 | 96.3% |
 | Jacoby Brissett | QB | ARI | 14.12 | 86.0% |
-| Caleb Douglas | WR | MIA | 9.59 | 67.0% |
-| Denzel Boston | WR | CLE | 9.44 | 51.3% |
+| Caleb Douglas | WR | MIA | 9.59 | 71.3% |
+| Denzel Boston | WR | CLE | 9.44 | 65.3% |
 | Tanner McKee | QB | PHI | 9.32 | 45.7% |
 | Malachi Fields | WR | NYG | 7.54 | 82.0% |
-| Adonai Mitchell | WR | NYJ | 6.86 | 67.7% |
-| Raheim Sanders | RB | CLE | 6.47 | 34.3% |
-| Mack Hollins | WR | NE | 6.25 | 83.3% |
-| Ja'Kobi Lane | WR | BAL | 6.07 | 61.0% |
-| Mike Washington Jr. | RB | LV | 5.83 | 28.7% |
+| Adonai Mitchell | WR | NYJ | 6.86 | 67.0% |
+| Raheim Sanders | RB | CLE | 6.47 | 36.0% |
+| Mack Hollins | WR | NE | 6.25 | 88.7% |
+| Ja'Kobi Lane | WR | BAL | 6.07 | 80.3% |
+| Mike Washington Jr. | RB | LV | 5.83 | 26.0% |
 | Chig Okonkwo | TE | WAS | 5.76 | 64.3% |
-| Gunnar Helm | TE | TEN | 5.71 | 84.7% |
+| Gunnar Helm | TE | TEN | 5.71 | 79.7% |
 | Seth McGowan | RB | IND | 5.60 | 22.0% |
-| Zachariah Branch | WR | ATL | 5.58 | 57.3% |
+| Zachariah Branch | WR | ATL | 5.58 | 64.3% |
 | Marvin Harrison Jr. | WR | HOU | 5.37 | 67.0% |
-| Chris Bell | WR | MIA | 5.26 | 80.7% |
-| Brevyn Spann-Ford | TE | DAL | 5.18 | 78.0% |
-| David Njoku | TE | LAC | 5.02 | 51.3% |
-| Darnell Washington | TE | PIT | 4.92 | 61.3% |
+| Chris Bell | WR | MIA | 5.26 | 86.0% |
+| Brevyn Spann-Ford | TE | DAL | 5.18 | 83.3% |
+| David Njoku | TE | LAC | 5.02 | 48.3% |
+| Darnell Washington | TE | PIT | 4.92 | 62.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
