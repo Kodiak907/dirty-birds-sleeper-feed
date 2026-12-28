@@ -1,33 +1,33 @@
 # Dirty Birds — Negotiation Intelligence Shortlist
 
-Generated: 2026-12-27T18:54:12.665727+00:00
+Generated: 2026-12-28T23:50:53.403645+00:00
 
 **Screened trade ideas only; not market-priced, predicted to be accepted, or authorized offers.**
 
 | # | Opponent roster | Give | Receive | Our gain | Their gain | Playoff weeks 15/16/17 | Warnings |
 |---:|---:|---|---|---:|---:|---|---|
-| 1 | 4 | Tank Bigsby, Quentin Johnston | Brock Purdy | +4.88 | +4.15 | —/+3.1/+6.6 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
-| 2 | 10 | Jonah Coleman, Quentin Johnston | Josh Allen | +3.44 | +2.61 | —/+2.2/+4.7 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
-| 3 | 3 | Will Reichard | Omarion Hampton, Jason Sanders | +2.08 | +1.05 | —/-1.6/+0.7 | Incomplete fantasy playoff lineup projections; Negative playoff-week modeled effect |
-| 4 | 3 | Will Reichard | Travis Etienne Jr., Jason Sanders | +1.94 | +1.19 | —/-1.6/+1.0 | Travis Etienne Jr.: snap coverage absent; Incomplete fantasy playoff lineup projections; Negative playoff-week modeled effect |
-| 5 | 5 | Sean Tucker | Patrick Mahomes | +2.02 | +0.56 | —/-6.3/+3.7 | Incomplete fantasy playoff lineup projections; Negative playoff-week modeled effect |
+| 1 | 4 | Tank Bigsby, Quentin Johnston | Brock Purdy | +4.77 | +4.44 | —/+2.9/+6.7 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
+| 2 | 10 | Pat Bryant, Tank Bigsby | Josh Allen | +3.84 | +2.19 | —/+2.9/+5.3 | Unnecessary extra outgoing asset under aggregate PPG model; Incomplete fantasy playoff lineup projections |
+| 3 | 5 | Tank Bigsby | Patrick Mahomes | +2.10 | +1.55 | —/+0.5/+3.7 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
+| 4 | 3 | Amon-Ra St. Brown | Tee Higgins, Travis Etienne Jr. | +2.43 | +0.09 | —/-0.1/+1.5 | Travis Etienne Jr.: snap coverage absent; Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
+| 5 | 3 | Amon-Ra St. Brown | Tee Higgins, Omarion Hampton | +2.28 | +0.24 | —/-0.1/+0.7 | Large sum-of-positional-percentiles imbalance (NOT market pricing); Incomplete fantasy playoff lineup projections |
 
 ## What the other manager might gain
 
-**1. Brock Purdy** — Opponent projected starters improve +4.15 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 2% (not a trade price).
+**1. Brock Purdy** — Opponent projected starters improve +4.44 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 0% (not a trade price).
 
-**2. Josh Allen** — Opponent projected starters improve +2.61 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 19% (not a trade price).
-
-**3. Omarion Hampton, Jason Sanders** — Opponent projected starters improve +1.05 PPG; no clear shallow-position signal.
+**2. Josh Allen** — Opponent projected starters improve +2.19 PPG; no clear shallow-position signal.
 Diagnostic positional-percentile imbalance: 16% (not a trade price).
 
-**4. Travis Etienne Jr., Jason Sanders** — Opponent projected starters improve +1.19 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 15% (not a trade price).
+**3. Patrick Mahomes** — Opponent projected starters improve +1.55 PPG; no clear shallow-position signal.
+Diagnostic positional-percentile imbalance: 37% (not a trade price).
 
-**5. Patrick Mahomes** — Opponent projected starters improve +0.56 PPG; no clear shallow-position signal.
-Diagnostic positional-percentile imbalance: 28% (not a trade price).
+**4. Tee Higgins, Travis Etienne Jr.** — Opponent projected starters improve +0.09 PPG; potential shallow position(s): WR.
+Diagnostic positional-percentile imbalance: 42% (not a trade price).
+
+**5. Tee Higgins, Omarion Hampton** — Opponent projected starters improve +0.24 PPG; potential shallow position(s): WR.
+Diagnostic positional-percentile imbalance: 41% (not a trade price).
 
 ## Verification before discussions
 
