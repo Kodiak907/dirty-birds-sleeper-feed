@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-28T06:03:17.403476+00:00
-Sleeper snapshot: 2026-12-28T06:03:09.624726+00:00
+Generated: 2026-12-28T07:19:00.575523+00:00
+Sleeper snapshot: 2026-12-28T07:18:50.958087+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1443125622183321600` · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Tyrone Tracy Jr. → DeeboSix0 (#8) | Dropped: Alvin Kamara → DeeboSix0 (#8)
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

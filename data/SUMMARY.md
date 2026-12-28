@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2026-12-28T06:03:09.624726+00:00
+Updated: 2026-12-28T07:18:50.958087+00:00
 League: 1399157532559192064
 NFL week: 16
 
@@ -19,8 +19,7 @@ NFL week: 16
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-- Roster 8: added Tyrone Tracy Jr.; dropped Alvin Kamara
-- Transaction 1443125622183321600: free_agent / complete / rosters [8] / adds {'11655': 8} / drops {'4035': 8} / FAAB bid None
+No changes versus previous captured snapshot.
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.
