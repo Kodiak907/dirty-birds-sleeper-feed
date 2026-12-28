@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-28T00:12:00.275449+00:00
-Sleeper snapshot: 2026-12-28T00:11:53.329437+00:00
+Generated: 2026-12-28T06:03:17.403476+00:00
+Sleeper snapshot: 2026-12-28T06:03:09.624726+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1443125622183321600` · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Tyrone Tracy Jr. → DeeboSix0 (#8) | Dropped: Alvin Kamara → DeeboSix0 (#8)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-28T06:03:17.403476+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Tyrone Tracy Jr. → DeeboSix0 (#8) | Dropped: Alvin Kamara → DeeboSix0 (#8)
 - 2026-12-27T14:27:09.269924+00:00 · new_transaction · FREE_AGENT · COMPLETE · CREAM MACHINE  (#2) | Added: Brian Robinson Jr. → CREAM MACHINE  (#2) | Dropped: Jonathon Brooks → CREAM MACHINE  (#2)
 - 2026-12-26T02:54:43.312218+00:00 · new_transaction · FREE_AGENT · COMPLETE · DeeboSix0 (#8) | Added: Brandon Aubrey → DeeboSix0 (#8) | Dropped: Drew Stevens → DeeboSix0 (#8)
 - 2026-12-24T22:45:42.539279+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Brian Robinson Jr. → JA’MARRTRIX (#7)
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-17T21:08:25.945852+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Added: Andre Szmyt → Shameless Shoebills (#1) | Dropped: Michael Mayer → Shameless Shoebills (#1)
 - 2026-12-17T16:28:05.162484+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Dropped: Chase McLaughlin → kfsn (#6)
 - 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Ted Hurst III → JA’MARRTRIX (#7)
-- 2026-12-16T12:17:43.871187+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Dropped: Audric Estime → JA’MARRTRIX (#7)
 
 ## Important limits
 

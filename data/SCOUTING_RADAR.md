@@ -1,9 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-28T00:12:00.315757+00:00
-Sleeper snapshot: 2026-12-28T00:11:53.329437+00:00
+Generated: 2026-12-28T06:03:17.430436+00:00
+Sleeper snapshot: 2026-12-28T06:03:09.624726+00:00
 
-No roster changes or newly completed trades detected since previous scouting run.
+Roster change entries: 1. New completed trade entries: 0.
+
+- DeeboSix0: added Tyrone Tracy Jr.; dropped Alvin Kamara
 
 ## Limits
 

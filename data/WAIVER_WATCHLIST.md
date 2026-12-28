@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-28T00:12:00.470630+00:00
-Sleeper snapshot: 2026-12-28T00:11:53.329437+00:00
+Generated: 2026-12-28T06:03:17.619741+00:00
+Sleeper snapshot: 2026-12-28T06:03:09.624726+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -28,14 +28,14 @@ Sleeper snapshot: 2026-12-28T00:11:53.329437+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Tyrone Tracy Jr. | NYG | 8.52 | 100% | 33.7% | Not flagged |
-| 2 | Raheim Sanders | CLE | 6.45 | 100% | 34.3% | IR |
-| 3 | Audric Estime | CLE | 6.44 | 100% | 30.0% | Not flagged |
-| 4 | Mike Washington Jr. | LV | 5.78 | 100% | 28.7% | Questionable |
-| 5 | Seth McGowan | IND | 5.54 | 100% | 22.0% | Not flagged |
-| 6 | Jonathon Brooks | CAR | 3.77 | 100% | 23.3% | IR |
-| 7 | TreVeyon Henderson | NE | 2.86 | 100% | 21.3% | Not flagged |
-| 8 | Keaton Mitchell | LAC | 2.62 | 100% | 20.7% | Not flagged |
+| 1 | Raheim Sanders | CLE | 6.45 | 100% | 34.3% | IR |
+| 2 | Audric Estime | CLE | 6.44 | 100% | 30.0% | Not flagged |
+| 3 | Mike Washington Jr. | LV | 5.78 | 100% | 28.7% | Questionable |
+| 4 | Seth McGowan | IND | 5.54 | 100% | 22.0% | Not flagged |
+| 5 | Jonathon Brooks | CAR | 3.77 | 100% | 23.3% | IR |
+| 6 | TreVeyon Henderson | NE | 2.86 | 100% | 21.3% | Not flagged |
+| 7 | Keaton Mitchell | LAC | 2.62 | 100% | 20.7% | Not flagged |
+| 8 | Alvin Kamara | NO | 2.54 | 100% | 11.7% | Not flagged |
 | 9 | Zonovan Knight | ARI | 2.52 | 100% | 33.3% | Not flagged |
 | 10 | Sione Vaki | DET | 2.18 | 100% | 35.0% | Not flagged |
 | 11 | Roschon Johnson | CHI | 0.55 | 100% | 1.0% | Not flagged |
@@ -113,7 +113,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Tanner McKee | QB | PHI | 9.50 | 45.7% |
 | Caleb Douglas | WR | MIA | 9.49 | 67.0% |
 | Denzel Boston | WR | CLE | 9.44 | 51.3% |
-| Tyrone Tracy Jr. | RB | NYG | 8.52 | 33.7% |
 | Malachi Fields | WR | NYG | 7.36 | 82.0% |
 | Adonai Mitchell | WR | NYJ | 6.94 | 67.7% |
 | Raheim Sanders | RB | CLE | 6.45 | 34.3% |
@@ -128,6 +127,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Darren Waller | TE | CAR | 5.38 | 52.3% |
 | Chris Bell | WR | MIA | 5.24 | 80.7% |
 | Brevyn Spann-Ford | TE | DAL | 5.13 | 78.0% |
+| Darnell Washington | TE | PIT | 5.02 | 61.3% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 

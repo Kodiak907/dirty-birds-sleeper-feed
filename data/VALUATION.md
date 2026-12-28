@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-28T00:12:00.402540+00:00
-Sleeper snapshot: 2026-12-28T00:11:53.329437+00:00
+Generated: 2026-12-28T06:03:17.573700+00:00
+Sleeper snapshot: 2026-12-28T06:03:09.624726+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -40,7 +40,7 @@ Illustrative lineup using best season-to-date averages, not an achievable or rec
 | Shameless Shoebills | 8-6 | 122.64 | 15 |
 | DeeboSix0 | 11-3 | 111.48 | 1 |
 | suck my dickerson | 11-3 | 107.87 | 1 |
-| Victorious Secret | 6-8 | 107.19 | 5 |
+|  | 6-8 | 107.19 | 5 |
 | Cokerthestroker | 9-5 | 105.69 | 5 |
 | kfsn | 8-6 | 104.70 | 2 |
 | JA’MARRTRIX | 7-7 | 103.67 | 5 |

@@ -5,12 +5,12 @@
     "warning": "No retrospective claims from forecasts captured after kickoff. Only archived predictions are eligible."
   },
   "excluded_fantasy_reserve_player_ids": [],
-  "generated_at_utc": "2026-12-28T00:12:04.284230+00:00",
+  "generated_at_utc": "2026-12-28T06:03:21.265079+00:00",
   "model": "1 QB / 2 RB / 2 WR / 1 TE / 2 FLEX / K / DEF. Week-specific Sleeper forecast; missing estimates never imputed.",
-  "projection_as_of": "2026-12-27T14:27:09.961088+00:00",
+  "projection_as_of": "2026-12-28T06:03:18.221559+00:00",
   "projection_source": "Sleeper NFL weekly projection endpoint; https://api.sleeper.app/v1/projections/nfl/regular/{season}/{week}",
   "roster_id": 1,
-  "snapshot_utc": "2026-12-28T00:11:53.329437+00:00",
+  "snapshot_utc": "2026-12-28T06:03:09.624726+00:00",
   "warnings": [
     "Current fantasy reserve players excluded; verify NFL availability separately.",
     "Publisher weekly estimates are not verified start/sit recommendations or injury predictions.",
@@ -23,7 +23,7 @@
       "missing_projection": [
         "Chase Brown"
       ],
-      "ppg": 137.74,
+      "ppg": 137.85,
       "starters": [
         {
           "id": "9758",
@@ -37,14 +37,14 @@
           "name": "Christian McCaffrey",
           "opponent": "KC",
           "position": "RB",
-          "ppg": 17.53
+          "ppg": 17.4
         },
         {
           "id": "9506",
           "name": "Sean Tucker",
           "opponent": "ATL",
           "position": "RB",
-          "ppg": 16.14
+          "ppg": 16.02
         },
         {
           "id": "9488",
@@ -58,14 +58,14 @@
           "name": "Amon-Ra St. Brown",
           "opponent": "NYG",
           "position": "WR",
-          "ppg": 15.13
+          "ppg": 15.18
         },
         {
           "id": "8131",
           "name": "Isaiah Likely",
           "opponent": "DET",
           "position": "TE",
-          "ppg": 11.78
+          "ppg": 12.09
         },
         {
           "id": "11792",
@@ -100,42 +100,42 @@
     "17": {
       "complete": true,
       "missing_projection": [],
-      "ppg": 132.35,
+      "ppg": 132.29,
       "starters": [
         {
           "id": "9758",
           "name": "C.J. Stroud",
           "opponent": "GB",
           "position": "QB",
-          "ppg": 15.95
+          "ppg": 15.85
         },
         {
           "id": "4034",
           "name": "Christian McCaffrey",
           "opponent": "PHI",
           "position": "RB",
-          "ppg": 19.63
+          "ppg": 19.72
         },
         {
           "id": "13345",
           "name": "Jonah Coleman",
           "opponent": "NE",
           "position": "RB",
-          "ppg": 12.16
+          "ppg": 12.12
         },
         {
           "id": "9488",
           "name": "Jaxon Smith-Njigba",
           "opponent": "CAR",
           "position": "WR",
-          "ppg": 20.86
+          "ppg": 20.87
         },
         {
           "id": "7547",
           "name": "Amon-Ra St. Brown",
           "opponent": "CHI",
           "position": "WR",
-          "ppg": 16.14
+          "ppg": 16.26
         },
         {
           "id": "8131",
@@ -149,28 +149,28 @@
           "name": "Will Reichard",
           "opponent": "NYJ",
           "position": "K",
-          "ppg": 6.79
+          "ppg": 6.55
         },
         {
           "id": "MIN",
           "name": "Minnesota Vikings",
           "opponent": "NYJ",
           "position": "DEF",
-          "ppg": 6.95
+          "ppg": 6.78
         },
         {
           "id": "12492",
           "name": "Pat Bryant",
           "opponent": "NE",
           "position": "WR",
-          "ppg": 11.01
+          "ppg": 10.91
         },
         {
           "id": "9224",
           "name": "Chase Brown",
           "opponent": "BAL",
           "position": "RB",
-          "ppg": 9.92
+          "ppg": 10.29
         }
       ]
     }

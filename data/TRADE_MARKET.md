@@ -1,7 +1,7 @@
 # Dirty Birds — Trade Market Intelligence
 
-Generated: 2026-12-28T00:12:00.315757+00:00
-Sleeper snapshot: 2026-12-28T00:11:53.329437+00:00
+Generated: 2026-12-28T06:03:17.430436+00:00
+Sleeper snapshot: 2026-12-28T06:03:09.624726+00:00
 
 **Research only. No active offers inferred; no transaction actions performed.**
 
@@ -11,7 +11,7 @@ Sleeper snapshot: 2026-12-28T00:11:53.329437+00:00
 | CREAM MACHINE | 5-9 | 4 / 5 / 7 / 3 | 0 | 68 |
 | BigOlBoyle | 5-9 | 3 / 8 / 3 / 1 | 1 | 0 |
 | DANGER CLOSE | 4-10 | 2 / 4 / 9 / 3 | 1 | 125 |
-| Victorious Secret | 6-8 | 2 / 5 / 6 / 3 | 5 | 45 |
+| 5 | 6-8 | 2 / 5 / 6 / 3 | 5 | 45 |
 | kfsn | 8-6 | 3 / 5 / 5 / 3 | 2 | 25 |
 | JA’MARRTRIX | 7-7 | 2 / 7 / 6 / 1 | 5 | 239 |
 | DeeboSix0 | 11-3 | 3 / 5 / 7 / 1 | 1 | 65 |

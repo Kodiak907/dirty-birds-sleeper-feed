@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-28T00:12:00.402540+00:00",
+  "generated_at_utc": "2026-12-28T06:03:17.573700+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -5731,7 +5731,7 @@
       },
       "record": "6-8",
       "roster_id": 5,
-      "team": "Victorious Secret"
+      "team": ""
     },
     {
       "completed_trade_count": 2,
@@ -8049,6 +8049,33 @@
           ]
         },
         {
+          "actual_points_total": -0.6,
+          "actual_points_weekly_avg": -0.04,
+          "id": "11655",
+          "n_weeks": 15,
+          "name": "Tyrone Tracy Jr.",
+          "nonzero_weeks": 1,
+          "on_fantasy_reserve": false,
+          "position": "RB",
+          "weekly_points": [
+            -0.6,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
           "actual_points_total": 79.6,
           "actual_points_weekly_avg": 5.31,
           "id": "11783",
@@ -8208,33 +8235,6 @@
             10.3,
             5.8,
             12.5
-          ]
-        },
-        {
-          "actual_points_total": 66.7,
-          "actual_points_weekly_avg": 4.45,
-          "id": "4035",
-          "n_weeks": 15,
-          "name": "Alvin Kamara",
-          "nonzero_weeks": 11,
-          "on_fantasy_reserve": false,
-          "position": "RB",
-          "weekly_points": [
-            0.0,
-            4.7,
-            4.6,
-            20.3,
-            1.6,
-            13.9,
-            9.7,
-            0.0,
-            0.0,
-            0.0,
-            6.7,
-            1.8,
-            1.0,
-            1.0,
-            1.4
           ]
         },
         {
@@ -8679,30 +8679,30 @@
             ]
           },
           {
-            "actual_points_total": 66.7,
-            "actual_points_weekly_avg": 4.45,
-            "id": "4035",
+            "actual_points_total": -0.6,
+            "actual_points_weekly_avg": -0.04,
+            "id": "11655",
             "n_weeks": 15,
-            "name": "Alvin Kamara",
-            "nonzero_weeks": 11,
+            "name": "Tyrone Tracy Jr.",
+            "nonzero_weeks": 1,
             "on_fantasy_reserve": false,
             "position": "RB",
             "weekly_points": [
-              0.0,
-              4.7,
-              4.6,
-              20.3,
-              1.6,
-              13.9,
-              9.7,
+              -0.6,
               0.0,
               0.0,
               0.0,
-              6.7,
-              1.8,
-              1.0,
-              1.0,
-              1.4
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
             ]
           }
         ],
@@ -13070,6 +13070,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-28T00:11:53.329437+00:00",
+  "snapshot_utc": "2026-12-28T06:03:09.624726+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-15"
 }

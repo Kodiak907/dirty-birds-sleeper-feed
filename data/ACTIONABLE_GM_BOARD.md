@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-28T00:12:00.850055+00:00
+Generated: 2026-12-28T06:03:17.864927+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -11,7 +11,6 @@ Generated: 2026-12-28T00:12:00.850055+00:00
 | Caleb Douglas | WR | +1.00 | 2.21 | Antonio Williams | depth candidate |
 | J.J. McCarthy | QB | +0.99 | 2.18 | Bryce Young | depth candidate |
 | Denzel Boston | WR | +0.94 | 2.16 | Antonio Williams | depth candidate |
-| Tyrone Tracy Jr. | RB | +0.03 | 4.06 | Kaelon Black | depth candidate |
 
 ## Trade proposals
 
