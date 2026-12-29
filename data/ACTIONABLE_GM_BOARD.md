@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-28T16:22:15.629374+00:00
+Generated: 2026-12-29T01:00:13.263972+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -21,8 +21,7 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- Bryce Young, Sean Tucker for Patrick Mahomes: Opponent has insufficient demonstrated benefit
-- Amon-Ra St. Brown for Malik Nabers, Omarion Hampton: Requires further outgoing roster action
+- Amon-Ra St. Brown for Tee Higgins, Omarion Hampton: Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
 
 ## Required checks
 

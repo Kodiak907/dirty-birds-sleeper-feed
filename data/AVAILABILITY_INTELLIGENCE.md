@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-28T16:22:19.677260+00:00
-Sleeper snapshot: 2026-12-28T16:22:07.428896+00:00
-nflverse observations: 2026-12-28T16:22:14.720224+00:00; injury feed loaded: True
+Generated: 2026-12-29T01:00:17.391188+00:00
+Sleeper snapshot: 2026-12-29T01:00:08.209321+00:00
+nflverse observations: 2026-12-29T01:00:12.394746+00:00; injury feed loaded: True
 
-**New observed changes:** 21. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,27 +31,8 @@ nflverse observations: 2026-12-28T16:22:14.720224+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Christian McCaffrey** (snap_share_change): Snap share rose 23.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Alvin Kamara** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Braelon Allen** (snap_share_change): Snap share fell 22.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Brandin Cooks** (snap_share_change): Snap share fell 19.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Breece Hall** (snap_share_change): Snap share rose 21.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Brian Robinson Jr.** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Corey Kiner** (snap_share_change): Snap share rose 26.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Demarcus Robinson** (snap_share_change): Snap share rose 34.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Geno Smith** (snap_share_change): Snap share fell 82.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Jakobi Meyers** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Jeremiyah Love** (snap_share_change): Snap share rose 29.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Jordan Watkins** (snap_share_change): Snap share rose 28.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Josh Cameron** (snap_share_change): Snap share fell 27.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Juwan Johnson** (snap_share_change): Snap share fell 28.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Kimani Vidal** (snap_share_change): Snap share fell 16.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Quinshon Judkins** (snap_share_change): Snap share fell 44.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Raheim Sanders** (snap_share_change): Snap share fell 33.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Rhamondre Stevenson** (snap_share_change): Snap share fell 36.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Romeo Doubs** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Zachariah Branch** (snap_share_change): Snap share rose 18.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Zonovan Knight** (snap_share_change): Snap share fell 35.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

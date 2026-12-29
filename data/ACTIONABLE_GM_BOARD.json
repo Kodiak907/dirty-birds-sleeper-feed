@@ -1,107 +1,107 @@
 {
-  "generated_at_utc": "2026-12-28T16:22:15.629374+00:00",
-  "roster_snapshot_utc": "2026-12-28T16:22:07.428896+00:00",
+  "generated_at_utc": "2026-12-29T01:00:13.263972+00:00",
+  "roster_snapshot_utc": "2026-12-29T01:00:08.209321+00:00",
   "trade_qualified_for_negotiation_review": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.83,
-      "dirty_birds_before": 130.505,
-      "dirty_birds_delta_ppg": 4.33,
+      "dirty_birds_after": 135.08,
+      "dirty_birds_before": 131.1,
+      "dirty_birds_delta_ppg": 3.98,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
           "id": "9506",
           "name": "Sean Tucker",
           "pos": "RB",
-          "projected_ppg": 8.49
+          "projected_ppg": 9.19
         },
         {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "pos": "RB",
-          "projected_ppg": 8.48
+          "id": "9754",
+          "name": "Quentin Johnston",
+          "pos": "WR",
+          "projected_ppg": 7.93
         }
       ],
       "market_quote": {
-        "paid": 3535,
-        "paid_to_received_ratio": 0.847,
-        "received": 4172,
-        "relative_value_difference_pct": -15.3
+        "paid": 5689,
+        "paid_to_received_ratio": 0.896,
+        "received": 6351,
+        "relative_value_difference_pct": -10.4
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 8.038,
+      "mutual_benefit_screen_score": 7.989,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 95.715,
-      "opponent_before": 91.01,
-      "opponent_delta_ppg": 4.7,
+      "opponent_after": 95.54,
+      "opponent_before": 90.31,
+      "opponent_delta_ppg": 5.23,
       "opponent_drop_to_fit": "Chris Rodriguez Jr.",
       "opponent_roster_id": 4,
-      "projected_ppg_received": 21.29,
-      "projected_ppg_sent": 16.97,
+      "projected_ppg_received": 21.12,
+      "projected_ppg_sent": 17.12,
       "receive": [
         {
           "id": "8183",
           "name": "Brock Purdy",
           "pos": "QB",
-          "projected_ppg": 21.29
+          "projected_ppg": 21.12
         }
       ],
       "starter_benefit": {
-        "them": 4.7,
-        "us": 4.33
+        "them": 5.23,
+        "us": 3.98
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 134.52,
-      "dirty_birds_before": 130.505,
-      "dirty_birds_delta_ppg": 4.02,
+      "dirty_birds_after": 133.2,
+      "dirty_birds_before": 131.1,
+      "dirty_birds_delta_ppg": 2.1,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "pos": "WR",
-          "projected_ppg": 11.59
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "projected_ppg": 16.36
         },
         {
-          "id": "9506",
-          "name": "Sean Tucker",
+          "id": "9225",
+          "name": "Tank Bigsby",
           "pos": "RB",
-          "projected_ppg": 8.49
+          "projected_ppg": 8.4
         }
       ],
       "market_quote": {
-        "paid": 6419,
-        "paid_to_received_ratio": 0.932,
-        "received": 6890,
-        "relative_value_difference_pct": -6.8
+        "paid": 3224,
+        "paid_to_received_ratio": 0.972,
+        "received": 3316,
+        "relative_value_difference_pct": -2.8
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 5.365,
+      "mutual_benefit_screen_score": 3.263,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 98.745,
-      "opponent_before": 96.715,
-      "opponent_delta_ppg": 2.03,
-      "opponent_drop_to_fit": "Keenan Allen",
-      "opponent_roster_id": 10,
-      "projected_ppg_received": 24.09,
-      "projected_ppg_sent": 20.08,
+      "opponent_after": 110.06,
+      "opponent_before": 108.515,
+      "opponent_delta_ppg": 1.55,
+      "opponent_drop_to_fit": "Bucky Irving",
+      "opponent_roster_id": 5,
+      "projected_ppg_received": 18.45,
+      "projected_ppg_sent": 24.76,
       "receive": [
         {
-          "id": "4984",
-          "name": "Josh Allen",
+          "id": "4046",
+          "name": "Patrick Mahomes",
           "pos": "QB",
-          "projected_ppg": 24.09
+          "projected_ppg": 18.45
         }
       ],
       "starter_benefit": {
-        "them": 2.03,
-        "us": 4.02
+        "them": 1.55,
+        "us": 2.1
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
@@ -110,25 +110,14 @@
   "trade_rejected": [
     {
       "give": [
-        "Bryce Young",
-        "Sean Tucker"
-      ],
-      "reasons": [
-        "Opponent has insufficient demonstrated benefit"
-      ],
-      "receive": [
-        "Patrick Mahomes"
-      ]
-    },
-    {
-      "give": [
         "Amon-Ra St. Brown"
       ],
       "reasons": [
+        "Opponent has insufficient demonstrated benefit",
         "Requires further outgoing roster action"
       ],
       "receive": [
-        "Malik Nabers",
+        "Tee Higgins",
         "Omarion Hampton"
       ]
     }
