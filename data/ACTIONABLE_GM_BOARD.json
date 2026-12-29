@@ -1,107 +1,55 @@
 {
-  "generated_at_utc": "2026-12-29T17:08:23.995537+00:00",
-  "roster_snapshot_utc": "2026-12-29T17:08:15.474229+00:00",
+  "generated_at_utc": "2026-12-29T23:27:22.452426+00:00",
+  "roster_snapshot_utc": "2026-12-29T23:27:16.034692+00:00",
   "trade_qualified_for_negotiation_review": [
     {
       "acceptance_probability": null,
-      "dirty_birds_after": 135.08,
-      "dirty_birds_before": 131.1,
-      "dirty_birds_delta_ppg": 3.98,
+      "dirty_birds_after": 139.585,
+      "dirty_birds_before": 136.105,
+      "dirty_birds_delta_ppg": 3.48,
       "dirty_birds_drop_to_fit": null,
       "give": [
         {
-          "id": "9506",
-          "name": "Sean Tucker",
+          "id": "13345",
+          "name": "Jonah Coleman",
           "pos": "RB",
-          "projected_ppg": 9.19
+          "projected_ppg": 12.7
         },
         {
-          "id": "9754",
-          "name": "Quentin Johnston",
+          "id": "13301",
+          "name": "Antonio Williams",
           "pos": "WR",
-          "projected_ppg": 7.93
+          "projected_ppg": 7.91
         }
       ],
       "market_quote": {
-        "paid": 5689,
-        "paid_to_received_ratio": 0.896,
-        "received": 6351,
-        "relative_value_difference_pct": -10.4
+        "paid": 5897,
+        "paid_to_received_ratio": 0.871,
+        "received": 6774,
+        "relative_value_difference_pct": -12.9
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 7.989,
+      "mutual_benefit_screen_score": 5.136,
       "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 95.54,
-      "opponent_before": 90.31,
-      "opponent_delta_ppg": 5.23,
-      "opponent_drop_to_fit": "Chris Rodriguez Jr.",
-      "opponent_roster_id": 4,
-      "projected_ppg_received": 21.12,
-      "projected_ppg_sent": 17.12,
+      "opponent_after": 98.365,
+      "opponent_before": 96.08,
+      "opponent_delta_ppg": 2.28,
+      "opponent_drop_to_fit": "Austin Ekeler",
+      "opponent_roster_id": 10,
+      "projected_ppg_received": 23.64,
+      "projected_ppg_sent": 20.61,
       "receive": [
         {
-          "id": "8183",
-          "name": "Brock Purdy",
+          "id": "4984",
+          "name": "Josh Allen",
           "pos": "QB",
-          "projected_ppg": 21.12
+          "projected_ppg": 23.64
         }
       ],
       "starter_benefit": {
-        "them": 5.23,
-        "us": 3.98
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 133.2,
-      "dirty_birds_before": 131.1,
-      "dirty_birds_delta_ppg": 2.1,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 16.36
-        },
-        {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "pos": "RB",
-          "projected_ppg": 8.4
-        }
-      ],
-      "market_quote": {
-        "paid": 3224,
-        "paid_to_received_ratio": 0.972,
-        "received": 3316,
-        "relative_value_difference_pct": -2.8
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 3.263,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 110.06,
-      "opponent_before": 108.515,
-      "opponent_delta_ppg": 1.55,
-      "opponent_drop_to_fit": "Bucky Irving",
-      "opponent_roster_id": 5,
-      "projected_ppg_received": 18.45,
-      "projected_ppg_sent": 24.76,
-      "receive": [
-        {
-          "id": "4046",
-          "name": "Patrick Mahomes",
-          "pos": "QB",
-          "projected_ppg": 18.45
-        }
-      ],
-      "starter_benefit": {
-        "them": 1.55,
-        "us": 2.1
+        "them": 2.28,
+        "us": 3.48
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
@@ -110,15 +58,26 @@
   "trade_rejected": [
     {
       "give": [
-        "Amon-Ra St. Brown"
+        "Tank Bigsby",
+        "Antonio Williams"
       ],
       "reasons": [
-        "Opponent has insufficient demonstrated benefit",
-        "Requires further outgoing roster action"
+        "Overpays in outgoing assets for a marginal gain"
       ],
       "receive": [
-        "Tee Higgins",
-        "Omarion Hampton"
+        "Jared Goff"
+      ]
+    },
+    {
+      "give": [
+        "C.J. Stroud"
+      ],
+      "reasons": [
+        "Too little projected starter benefit for roster disruption",
+        "Opponent has insufficient demonstrated benefit"
+      ],
+      "receive": [
+        "Shedeur Sanders"
       ]
     }
   ],

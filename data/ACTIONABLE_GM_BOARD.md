@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-29T17:08:23.995537+00:00
+Generated: 2026-12-29T23:27:22.452426+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -19,7 +19,8 @@ The prior two trades are suppressed because both teams' projected gains were mar
 
 ## Rejected old offers
 
-- Amon-Ra St. Brown for Tee Higgins, Omarion Hampton: Opponent has insufficient demonstrated benefit; Requires further outgoing roster action
+- Tank Bigsby, Antonio Williams for Jared Goff: Overpays in outgoing assets for a marginal gain
+- C.J. Stroud for Shedeur Sanders: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit
 
 ## Required checks
 

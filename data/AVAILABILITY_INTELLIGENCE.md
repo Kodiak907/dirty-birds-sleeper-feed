@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-29T17:08:29.483334+00:00
-Sleeper snapshot: 2026-12-29T17:08:15.474229+00:00
-nflverse observations: 2026-12-29T17:08:23.050951+00:00; injury feed loaded: True
+Generated: 2026-12-29T23:27:26.774230+00:00
+Sleeper snapshot: 2026-12-29T23:27:16.034692+00:00
+nflverse observations: 2026-12-29T23:27:21.553071+00:00; injury feed loaded: True
 
-**New observed changes:** 4. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,10 +31,8 @@ nflverse observations: 2026-12-29T17:08:23.050951+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Amon-Ra St. Brown** (snap_share_change): Snap share rose 34.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Cam Skattebo** (snap_share_change): Snap share fell 24.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Jahmyr Gibbs** (snap_share_change): Snap share fell 17.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
-- **Tyrone Tracy Jr.** (snap_share_change): Snap share rose 19.0 percentage points between last two recorded appearances (week 16); confirm role/injury context.
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 
