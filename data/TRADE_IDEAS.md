@@ -1,28 +1,28 @@
 # Dirty Birds — Mutually Beneficial Trade Ideas
 
-Generated: 2026-12-28T23:50:52.936402+00:00
+Generated: 2026-12-29T21:15:09.815859+00:00
 
 **These are statistical conversation starters, NOT predicted acceptances or recommended offers.**
 Only projected starting-lineup gains (not medical-adjusted values) are tested. Ranking deliberately requires both teams to gain.
 
 | # | Opponent roster | We give | We receive | Our gain | Their gain | Extra cut |
 |---:|---:|---|---|---:|---:|---|
-| 1 | 4 | Tank Bigsby, Quentin Johnston | Brock Purdy | +4.77 | +4.44 |  Them: Chris Rodriguez Jr. |
-| 2 | 4 | Sean Tucker, Quentin Johnston | Brock Purdy | +3.98 | +5.23 |  Them: Chris Rodriguez Jr. |
-| 3 | 4 | Sean Tucker, Tank Bigsby | Brock Purdy | +3.52 | +5.69 |  Them: Chris Rodriguez Jr. |
-| 4 | 4 | Tank Bigsby, Antonio Williams | Brock Purdy | +4.77 | +3.78 |  Them: Chris Rodriguez Jr. |
-| 5 | 10 | Pat Bryant, Sean Tucker | Josh Allen | +3.05 | +2.98 |  Them: Keenan Allen |
-| 6 | 10 | Jonah Coleman, Quentin Johnston | Josh Allen | +3.14 | +2.89 |  Them: Keenan Allen |
-| 7 | 10 | Pat Bryant, Tank Bigsby | Josh Allen | +3.84 | +2.19 |  Them: Keenan Allen |
-| 8 | 10 | Jonah Coleman, Tank Bigsby | Josh Allen | +2.67 | +3.36 |  Them: Keenan Allen |
-| 9 | 5 | Tank Bigsby | Patrick Mahomes | +2.10 | +1.55 | None |
-| 10 | 5 | C.J. Stroud, Tank Bigsby | Patrick Mahomes | +2.10 | +1.55 |  Them: Bucky Irving |
-| 11 | 5 | Bryce Young, Tank Bigsby | Patrick Mahomes | +2.10 | +1.55 |  Them: Bucky Irving |
-| 12 | 5 | Tank Bigsby, Quentin Johnston | Patrick Mahomes | +2.10 | +1.55 |  Them: Bucky Irving |
-| 13 | 3 | Jonah Coleman | Travis Etienne Jr., Omarion Hampton | +1.68 | +0.84 | Us: Antonio Williams |
-| 14 | 3 | C.J. Stroud | Spencer Rattler, Omarion Hampton | +2.37 | +0.16 | Us: Antonio Williams |
-| 15 | 3 | Amon-Ra St. Brown | Tee Higgins, Omarion Hampton | +2.28 | +0.24 | Us: Antonio Williams |
-| 16 | 3 | Amon-Ra St. Brown | Tee Higgins, Travis Etienne Jr. | +2.43 | +0.09 | Us: Antonio Williams |
+| 1 | 4 | Tank Bigsby, Antonio Williams | Brock Purdy | +5.15 | +4.63 |  Them: Chris Rodriguez Jr. |
+| 2 | 4 | Tank Bigsby, Quentin Johnston | Brock Purdy | +5.15 | +4.61 |  Them: Chris Rodriguez Jr. |
+| 3 | 4 | Tank Bigsby, Quentin Johnston | Jared Goff | +1.52 | +8.24 |  Them: Chris Rodriguez Jr. |
+| 4 | 4 | Tank Bigsby, Antonio Williams | Jared Goff | +1.52 | +8.25 |  Them: Chris Rodriguez Jr. |
+| 5 | 10 | Jonah Coleman, Tank Bigsby | Josh Allen | +3.11 | +2.66 |  Them: Austin Ekeler |
+| 6 | 10 | Jonah Coleman, Antonio Williams | Josh Allen | +3.48 | +2.28 |  Them: Austin Ekeler |
+| 7 | 10 | Jonah Coleman, Quentin Johnston | Josh Allen | +3.48 | +2.27 |  Them: Austin Ekeler |
+| 8 | 10 | Pat Bryant, Tank Bigsby | Josh Allen | +4.27 | +1.50 |  Them: Austin Ekeler |
+| 9 | 5 | Tank Bigsby | Patrick Mahomes | +2.48 | +1.45 | None |
+| 10 | 5 | C.J. Stroud, Tank Bigsby | Patrick Mahomes | +2.48 | +1.45 |  Them: Bucky Irving |
+| 11 | 5 | Bryce Young, Tank Bigsby | Patrick Mahomes | +2.48 | +1.45 |  Them: Bucky Irving |
+| 12 | 5 | Tank Bigsby, Antonio Williams | Patrick Mahomes | +2.48 | +1.45 |  Them: Bucky Irving |
+| 13 | 8 | Sean Tucker | Caleb Williams, George Pickens | +0.51 | +0.25 | Us: Antonio Williams |
+| 14 | 8 | Jonah Coleman | Shedeur Sanders, George Pickens | +0.67 | +0.09 | Us: Antonio Williams |
+| 15 | 8 | C.J. Stroud | Shedeur Sanders | +0.76 | +0.00 | None |
+| 16 | 8 | Bryce Young | Shedeur Sanders | +0.76 | +0.00 | None |
 
 ## Due diligence before negotiating
 

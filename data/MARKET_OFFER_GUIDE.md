@@ -2,18 +2,18 @@
 
 Values by TheTradeCalc: https://thetradecalc.com
 
-Updated: 2026-12-28T23:50:53.426079+00:00
+Updated: 2026-12-29T21:15:10.307079+00:00
 
 **Read-only market-informed shortlist, not acceptance predictions or authorized offers.**
 TheTradeCalc's reference is 12-team full-PPR redraft. FFL is half-PPR; do not treat this as precise FFL pricing.
 
-Fully priced in-range opportunities: 4. Unpriced candidate packages: 2.
+Fully priced in-range opportunities: 3. Unpriced candidate packages: 0.
 
 | # | Opponent | Our outgoing | Incoming | Market paid / received | Our lineup Δ | Their lineup Δ |
 |---:|---:|---|---|---:|---:|---:|
-| 1 | 4 | Sean Tucker, Quentin Johnston | Brock Purdy | 0.90× | +3.98 | +5.23 |
-| 2 | 5 | C.J. Stroud, Tank Bigsby | Patrick Mahomes | 0.97× | +2.10 | +1.55 |
-| 3 | 3 | Amon-Ra St. Brown | Tee Higgins, Omarion Hampton | 0.86× | +2.28 | +0.24 |
+| 1 | 10 | Jonah Coleman, Antonio Williams | Josh Allen | 0.87× | +3.48 | +2.28 |
+| 2 | 4 | Tank Bigsby, Antonio Williams | Jared Goff | 1.04× | +1.52 | +8.25 |
+| 3 | 8 | C.J. Stroud | Shedeur Sanders | 0.87× | +0.76 | +0.00 |
 
 ## Negotiation protocol
 
