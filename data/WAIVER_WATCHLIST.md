@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-29T08:10:26.606620+00:00
-Sleeper snapshot: 2026-12-29T08:10:21.371143+00:00
+Generated: 2026-12-29T17:08:23.605342+00:00
+Sleeper snapshot: 2026-12-29T17:08:15.474229+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -20,7 +20,7 @@ Sleeper snapshot: 2026-12-29T08:10:21.371143+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | J.J. McCarthy | NYG | 17.32 | 100% | 96.3% | Not flagged |
+| 1 | J.J. McCarthy | NYG | 17.32 | 100% | 95.7% | Not flagged |
 | 2 | Jacoby Brissett | ARI | 14.07 | 100% | 86.0% | Not flagged |
 | 3 | Tanner McKee | PHI | 9.19 | 100% | 45.7% | Not flagged |
 
@@ -37,7 +37,7 @@ Sleeper snapshot: 2026-12-29T08:10:21.371143+00:00
 | 7 | TreVeyon Henderson | NE | 2.86 | 100% | 21.3% | Not flagged |
 | 8 | Keaton Mitchell | LAC | 2.72 | 100% | 13.7% | Not flagged |
 | 9 | Alvin Kamara | NO | 2.58 | 100% | 11.0% | Not flagged |
-| 10 | Sione Vaki | DET | 2.54 | 100% | 35.0% | Not flagged |
+| 10 | Sione Vaki | DET | 2.54 | 100% | 36.3% | Not flagged |
 | 11 | Zonovan Knight | ARI | 2.51 | 100% | 18.0% | Not flagged |
 | 12 | Roschon Johnson | CHI | 1.03 | 100% | 1.0% | Not flagged |
 
@@ -48,7 +48,7 @@ Sleeper snapshot: 2026-12-29T08:10:21.371143+00:00
 | 1 | Denzel Boston | CLE | 9.44 | 100% | 65.3% | Not flagged |
 | 2 | Caleb Douglas | MIA | 9.16 | 100% | 71.3% | Not flagged |
 | 3 | Konata Mumpfield | LAR | 8.46 | 100% | — | Not flagged |
-| 4 | Malachi Fields | NYG | 7.55 | 100% | 82.0% | Not flagged |
+| 4 | Malachi Fields | NYG | 7.55 | 100% | 83.0% | Not flagged |
 | 5 | Adonai Mitchell | NYJ | 6.79 | 100% | 67.0% | Not flagged |
 | 6 | Ja'Kobi Lane | BAL | 6.57 | 100% | 80.3% | Not flagged |
 | 7 | Ted Hurst III | TB | 6.37 | 100% | — | Not flagged |
@@ -108,12 +108,12 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 
 | Player | Pos | Team | ROS PPG* | Recent 3-appearance snap share |
 |---|---|---|---:|---:|
-| J.J. McCarthy | QB | NYG | 17.32 | 96.3% |
+| J.J. McCarthy | QB | NYG | 17.32 | 95.7% |
 | Jacoby Brissett | QB | ARI | 14.07 | 86.0% |
 | Denzel Boston | WR | CLE | 9.44 | 65.3% |
 | Tanner McKee | QB | PHI | 9.19 | 45.7% |
 | Caleb Douglas | WR | MIA | 9.16 | 71.3% |
-| Malachi Fields | WR | NYG | 7.55 | 82.0% |
+| Malachi Fields | WR | NYG | 7.55 | 83.0% |
 | Adonai Mitchell | WR | NYJ | 6.79 | 67.0% |
 | Ja'Kobi Lane | WR | BAL | 6.57 | 80.3% |
 | Raheim Sanders | RB | CLE | 6.44 | 36.0% |

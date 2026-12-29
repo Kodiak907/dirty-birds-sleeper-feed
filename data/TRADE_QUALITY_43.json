@@ -1,11 +1,11 @@
 {
   "version": "4.3",
-  "generated_at_utc": "2026-12-29T08:10:29.667442+00:00",
+  "generated_at_utc": "2026-12-29T17:08:28.173191+00:00",
   "candidates_evaluated": 46644,
-  "market_matched": 4171,
+  "market_matched": 4064,
   "source": "Current Sleeper lineups, Sleeper half-PPR projections, TheTradeCalc market",
   "market_source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "market_as_of": "2026-12-28T23:50:53.352971+00:00",
+  "market_as_of": "2026-12-29T17:08:24.235107+00:00",
   "projection_as_of": "2026-12-29T01:00:13.564635+00:00",
   "market_baseline": "12-team full-PPR; FFL is half-PPR",
   "rejected_due_to_stale_sources": false,
@@ -39,11 +39,47 @@
       ],
       "our_gain": 1.52,
       "their_gain": 8.25,
-      "market_paid_received_ratio": 1.036,
+      "market_paid_received_ratio": 0.902,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 6.363,
+      "score": 6.177,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 4,
+      "opponent_name": "DANGER CLOSE ",
+      "give": [
+        {
+          "id": "9225",
+          "name": "Tank Bigsby",
+          "pos": "RB"
+        },
+        {
+          "id": "13301",
+          "name": "Antonio Williams",
+          "pos": "WR"
+        }
+      ],
+      "receive": [
+        {
+          "id": "8119",
+          "name": "Jahan Dotson",
+          "pos": "WR"
+        },
+        {
+          "id": "3163",
+          "name": "Jared Goff",
+          "pos": "QB"
+        }
+      ],
+      "our_gain": 1.52,
+      "their_gain": 6.16,
+      "market_paid_received_ratio": 0.989,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 5.183,
       "not_an_approved_offer": true
     },
     {
@@ -75,47 +111,11 @@
       ],
       "our_gain": 3.98,
       "their_gain": 1.65,
-      "market_paid_received_ratio": 0.993,
+      "market_paid_received_ratio": 0.99,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": null,
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 4.95,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 4,
-      "opponent_name": "DANGER CLOSE ",
-      "give": [
-        {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "pos": "RB"
-        },
-        {
-          "id": "13301",
-          "name": "Antonio Williams",
-          "pos": "WR"
-        }
-      ],
-      "receive": [
-        {
-          "id": "12514",
-          "name": "Emeka Egbuka",
-          "pos": "WR"
-        },
-        {
-          "id": "3163",
-          "name": "Jared Goff",
-          "pos": "QB"
-        }
-      ],
-      "our_gain": 1.52,
-      "their_gain": 6.31,
-      "market_paid_received_ratio": 0.866,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 4.903,
+      "score": 4.939,
       "not_an_approved_offer": true
     },
     {
@@ -142,47 +142,11 @@
       ],
       "our_gain": 3.48,
       "their_gain": 2.14,
-      "market_paid_received_ratio": 0.971,
+      "market_paid_received_ratio": 0.985,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": "Austin Ekeler",
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 4.678,
-      "not_an_approved_offer": true
-    },
-    {
-      "opponent_roster_id": 5,
-      "opponent_name": "5",
-      "give": [
-        {
-          "id": "9506",
-          "name": "Sean Tucker",
-          "pos": "RB"
-        },
-        {
-          "id": "12492",
-          "name": "Pat Bryant",
-          "pos": "WR"
-        }
-      ],
-      "receive": [
-        {
-          "id": "7611",
-          "name": "Rhamondre Stevenson",
-          "pos": "RB"
-        },
-        {
-          "id": "6770",
-          "name": "Joe Burrow",
-          "pos": "QB"
-        }
-      ],
-      "our_gain": 3.23,
-      "their_gain": 0.7,
-      "market_paid_received_ratio": 0.873,
-      "ours_cut_to_fit": null,
-      "theirs_cut_to_fit": null,
-      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.269,
+      "score": 4.72,
       "not_an_approved_offer": true
     },
     {
@@ -209,11 +173,47 @@
       ],
       "our_gain": 2.48,
       "their_gain": 1.45,
-      "market_paid_received_ratio": 0.972,
+      "market_paid_received_ratio": 0.962,
       "ours_cut_to_fit": null,
       "theirs_cut_to_fit": "Bucky Irving",
       "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
-      "score": 3.267,
+      "score": 3.236,
+      "not_an_approved_offer": true
+    },
+    {
+      "opponent_roster_id": 5,
+      "opponent_name": "5",
+      "give": [
+        {
+          "id": "9225",
+          "name": "Tank Bigsby",
+          "pos": "RB"
+        },
+        {
+          "id": "9758",
+          "name": "C.J. Stroud",
+          "pos": "QB"
+        }
+      ],
+      "receive": [
+        {
+          "id": "12491",
+          "name": "Corey Kiner",
+          "pos": "RB"
+        },
+        {
+          "id": "4046",
+          "name": "Patrick Mahomes",
+          "pos": "QB"
+        }
+      ],
+      "our_gain": 2.48,
+      "their_gain": 1.45,
+      "market_paid_received_ratio": 0.938,
+      "ours_cut_to_fit": null,
+      "theirs_cut_to_fit": null,
+      "why_both_benefit": "Both modeled legal lineups gain projected points and independent market values are reasonably balanced. Confirm health, playoff schedules and manager needs.",
+      "score": 3.164,
       "not_an_approved_offer": true
     }
   ],

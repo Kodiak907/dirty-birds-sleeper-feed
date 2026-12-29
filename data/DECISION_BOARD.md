@@ -9,7 +9,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | J.J. McCarthy | 17.32 | +1.97 | 96.3% | — | No modeled flags (not medically cleared) |
+| 1 | J.J. McCarthy | 17.32 | +1.97 | 95.7% | — | No modeled flags (not medically cleared) |
 | 2 | Jacoby Brissett | 14.07 | -1.28 | 86.0% | — | No modeled flags (not medically cleared) |
 | 3 | Tanner McKee | 9.19 | -6.16 | 45.7% | — | No modeled flags (not medically cleared) |
 
@@ -26,7 +26,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 7 | TreVeyon Henderson | 2.86 | -1.51 | 21.3% | Carries 4.7 | injury_report_observation_review |
 | 8 | Keaton Mitchell | 2.72 | -1.65 | 13.7% | Carries 2.0 | No modeled flags (not medically cleared) |
 | 9 | Alvin Kamara | 2.58 | -1.78 | 11.0% | Carries 2.0 | No modeled flags (not medically cleared) |
-| 10 | Sione Vaki | 2.54 | -1.82 | 35.0% | Carries 6.3 | No modeled flags (not medically cleared) |
+| 10 | Sione Vaki | 2.54 | -1.82 | 36.3% | Carries 6.3 | No modeled flags (not medically cleared) |
 | 11 | Zonovan Knight | 2.51 | -1.86 | 18.0% | — | carries_missing |
 | 12 | Roschon Johnson | 1.03 | -3.33 | 1.0% | Carries 0.0 | No modeled flags (not medically cleared) |
 
@@ -37,7 +37,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 1 | Denzel Boston | 9.44 | +1.55 | 65.3% | Tgt 4.3 | injury_report_observation_review |
 | 2 | Caleb Douglas | 9.16 | +1.27 | 71.3% | Tgt 6.0 | No modeled flags (not medically cleared) |
 | 3 | Konata Mumpfield | 8.46 | +0.57 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
-| 4 | Malachi Fields | 7.55 | -0.33 | 82.0% | Tgt 3.3 | No modeled flags (not medically cleared) |
+| 4 | Malachi Fields | 7.55 | -0.33 | 83.0% | Tgt 3.3 | No modeled flags (not medically cleared) |
 | 5 | Adonai Mitchell | 6.79 | -1.10 | 67.0% | Tgt 2.7 | No modeled flags (not medically cleared) |
 | 6 | Ja'Kobi Lane | 6.57 | -1.32 | 80.3% | Tgt 6.0 | injury_report_observation_review |
 | 7 | Ted Hurst III | 6.37 | -1.52 | — | Tgt 7.7 | snap_data_missing, usage_sample_missing |

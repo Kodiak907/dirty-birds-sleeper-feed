@@ -1,7 +1,7 @@
 # Dirty Birds — Lineup Decision Backtesting
 
-Updated: 2026-12-29T08:10:30.625563+00:00
-Newly frozen future weeks: 17.
+Updated: 2026-12-29T17:08:29.264017+00:00
+Newly frozen future weeks: none.
 Comparable completed-week evaluations: 7.
 
 The model snapshot is stored **before the first NFL game of the week**.
