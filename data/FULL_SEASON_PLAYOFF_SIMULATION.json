@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-29T00:16:59.739724+00:00",
+  "generated_at_utc": "2026-12-29T21:54:20.145012+00:00",
   "historical_variability_audit": {
-    "completed_weeks": 15,
-    "leave_one_out_team_residual_sd": 24.83,
-    "mean_total_points": 111.5,
+    "completed_weeks": 16,
+    "leave_one_out_team_residual_sd": 24.98,
+    "mean_total_points": 110.5,
     "method": "Leave-one-out residual from each team's other completed weekly scores; unadjusted for changing lineups and schedules.",
-    "model_sd_points": 24.83,
-    "observations": 180,
-    "observed_total_score_sd": 25.37,
+    "model_sd_points": 24.98,
+    "observations": 192,
+    "observed_total_score_sd": 25.53,
     "status": "descriptive_historical_sample",
     "warning": "Observed score variability is not forecast error calibration. Only genuine archived pregame forecasts can measure predictive accuracy."
   },
   "missing_weeks": [],
-  "projection_as_of": "2026-12-28T06:03:18.221559+00:00",
-  "roster_snapshot_as_of": "2026-12-28T16:22:07.428896+00:00",
+  "projection_as_of": "2026-12-29T01:00:13.564635+00:00",
+  "roster_snapshot_as_of": "2026-12-29T17:08:15.474229+00:00",
   "status": "blocked_missing_verified_fixtures"
 }
