@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-29T01:00:13.263972+00:00",
-  "roster_snapshot_utc": "2026-12-29T01:00:08.209321+00:00",
+  "generated_at_utc": "2026-12-29T08:10:26.940366+00:00",
+  "roster_snapshot_utc": "2026-12-29T08:10:21.371143+00:00",
   "trade_qualified_for_negotiation_review": [
     {
       "acceptance_probability": null,
@@ -125,14 +125,14 @@
   "trade_status": "Ideas require Coach review",
   "waiver_research_shortlist": [
     {
-      "bench_depth_difference_ppg": 1.96,
+      "bench_depth_difference_ppg": 1.97,
       "coach_authorization_required": true,
       "drop_id": "9228",
       "evidence_flags": [
         "No listed coverage caveats"
       ],
       "hypothetical_drop": "Bryce Young",
-      "modeled_starter_gain_ppg": 0.91,
+      "modeled_starter_gain_ppg": 1.57,
       "not_yet_verified": [
         "current waiver lock",
         "official game availability",
@@ -141,54 +141,12 @@
       ],
       "player": "J.J. McCarthy",
       "position": "QB",
-      "research_tier": "depth candidate",
+      "research_tier": "starting-lineup candidate",
       "source_player_id": "11565",
       "team": "NYG"
     },
     {
-      "bench_depth_difference_ppg": 2.31,
-      "coach_authorization_required": true,
-      "drop_id": "13301",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Antonio Williams",
-      "modeled_starter_gain_ppg": 0.41,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Caleb Douglas",
-      "position": "WR",
-      "research_tier": "depth candidate",
-      "source_player_id": "13296",
-      "team": "MIA"
-    },
-    {
-      "bench_depth_difference_ppg": 2.16,
-      "coach_authorization_required": true,
-      "drop_id": "13301",
-      "evidence_flags": [
-        "No listed coverage caveats"
-      ],
-      "hypothetical_drop": "Antonio Williams",
-      "modeled_starter_gain_ppg": 0.25,
-      "not_yet_verified": [
-        "current waiver lock",
-        "official game availability",
-        "week-by-week role",
-        "reasonable FAAB cost"
-      ],
-      "player": "Denzel Boston",
-      "position": "WR",
-      "research_tier": "depth candidate",
-      "source_player_id": "13346",
-      "team": "CLE"
-    },
-    {
-      "bench_depth_difference_ppg": 2.1,
+      "bench_depth_difference_ppg": 4.0,
       "coach_authorization_required": true,
       "drop_id": "13414",
       "evidence_flags": [
@@ -209,7 +167,7 @@
       "team": "CLE"
     }
   ],
-  "waiver_screened_count": 4,
+  "waiver_screened_count": 2,
   "warnings": [
     "Waiver research is NOT a pickup/drop recommendation; all moves need fresh eligibility and role confirmation.",
     "A zero-starter-gain player can still have depth value; this list uses limited projections.",

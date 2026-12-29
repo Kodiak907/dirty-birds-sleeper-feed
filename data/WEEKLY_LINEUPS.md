@@ -1,25 +1,8 @@
 # Dirty Birds — Week-by-Week Optimizer
 
-Generated: 2026-12-29T01:00:16.837018+00:00 | Forecast as of: 2026-12-29T01:00:13.564635+00:00
+Generated: 2026-12-29T08:10:30.292545+00:00 | Forecast as of: 2026-12-29T01:00:13.564635+00:00
 
 **Read-only; reserve players excluded. Estimates do not constitute verified active/inactive information.**
-
-## Week 16 (playoffs)
-
-**Projected optimal score:** 137.63
-
-| Starter | Position | Opponent | Projection |
-|---|---|---|---:|
-| C.J. Stroud | QB | PHI | 16.86 |
-| Christian McCaffrey | RB | KC | 17.40 |
-| Sean Tucker | RB | ATL | 16.02 |
-| Jaxon Smith-Njigba | WR | LA | 19.45 |
-| Amon-Ra St. Brown | WR | NYG | 15.03 |
-| Isaiah Likely | TE | DET | 12.02 |
-| Will Reichard | K | WAS | 7.90 |
-| Minnesota Vikings | DEF | WAS | 7.49 |
-| Jonah Coleman | RB | BUF | 13.29 |
-| Pat Bryant | WR | BUF | 12.17 |
 
 ## Week 17 (playoffs)
 

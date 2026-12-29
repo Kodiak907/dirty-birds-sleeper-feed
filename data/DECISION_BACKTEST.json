@@ -1,5 +1,5 @@
 {
-  "completed_comparable_weeks": 6,
+  "completed_comparable_weeks": 7,
   "evaluations": [
     {
       "comparison_note": "Retrospective only; not proof the frozen lineup was preferable using injury news at lock.",
@@ -142,6 +142,28 @@
       "status": "comparable_retrospective",
       "submitted_lineup_actual_points": 139.7,
       "week": 15
+    },
+    {
+      "comparison_note": "Retrospective only; not proof the frozen lineup was preferable using injury news at lock.",
+      "frozen_lineup_actual_points": 118.76,
+      "frozen_predicted_ppg": 133.39,
+      "model_lineup_names": [
+        "C.J. Stroud",
+        "Christian McCaffrey",
+        "Jonah Coleman",
+        "Jaxon Smith-Njigba",
+        "Amon-Ra St. Brown",
+        "Isaiah Likely",
+        "Will Reichard",
+        "Minnesota Vikings",
+        "Chase Brown",
+        "Pat Bryant"
+      ],
+      "model_prediction_error": 14.63,
+      "retrospective_margin": -9.62,
+      "status": "comparable_retrospective",
+      "submitted_lineup_actual_points": 128.38,
+      "week": 16
     }
   ],
   "guardrails": [
@@ -154,9 +176,11 @@
     "Injuries, availability, weather and game-by-game roster lock still require Coach review.",
     "Never perform roster moves."
   ],
-  "newly_archived_weeks": [],
-  "pending_weeks": [
-    16
+  "newly_archived_weeks": [
+    17
   ],
-  "updated_at_utc": "2026-12-29T01:00:17.165494+00:00"
+  "pending_weeks": [
+    17
+  ],
+  "updated_at_utc": "2026-12-29T08:10:30.625563+00:00"
 }
