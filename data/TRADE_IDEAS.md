@@ -1,6 +1,6 @@
 # Dirty Birds — Mutually Beneficial Trade Ideas
 
-Generated: 2026-12-29T21:15:09.815859+00:00
+Generated: 2026-12-30T20:48:13.461118+00:00
 
 **These are statistical conversation starters, NOT predicted acceptances or recommended offers.**
 Only projected starting-lineup gains (not medical-adjusted values) are tested. Ranking deliberately requires both teams to gain.

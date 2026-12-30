@@ -1,6 +1,6 @@
 {
   "all_reviewed": 16,
-  "generated_at_utc": "2026-12-29T21:15:10.285360+00:00",
+  "generated_at_utc": "2026-12-30T20:48:13.953176+00:00",
   "limitations": [
     "Acceptance odds unavailable. Never convert score to a probability.",
     "Position depth heuristic is a rough proxy for roster needs, not manager preference.",
@@ -10,7 +10,7 @@
   "market_truth": "No independently verified ADP, expert trade chart or league negotiation behavior has been sourced. Position-relative projected PPG is NOT fair market value.",
   "screen_formula": "1.5*our line-up gain + 0.9*min(their gain,5) + 0.35*mean valid weeks 15-17 gain - 2*percentile imbalance - 2*redundant outgoing - 1 if playoff weeks incomplete",
   "source_projections_as_of": "2026-12-29T01:00:13.564635+00:00",
-  "source_rosters_as_of": "2026-12-29T17:08:15.474229+00:00",
+  "source_rosters_as_of": "2026-12-30T20:44:00.320185+00:00",
   "top_five": [
     {
       "acceptance_probability": null,
@@ -39,7 +39,7 @@
       "market_value_source": null,
       "mutual_benefit_screen_score": 8.781,
       "negotiation_rationale": "Opponent projected starters improve +4.63 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 10.575,
+      "negotiation_screen_score": 10.501,
       "opponent_after": 92.225,
       "opponent_before": 87.595,
       "opponent_delta_ppg": 4.63,
@@ -51,7 +51,7 @@
         "17": 7.41
       },
       "position_relative_percentile_sum_received": 0.92,
-      "position_relative_percentile_sum_sent": 0.866,
+      "position_relative_percentile_sum_sent": 0.832,
       "projected_ppg_received": 20.89,
       "projected_ppg_sent": 16.18,
       "receive": [
@@ -63,7 +63,7 @@
         }
       ],
       "redundant_outgoing_package": true,
-      "surrogate_balance_gap_fraction": 0.059,
+      "surrogate_balance_gap_fraction": 0.096,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
@@ -94,7 +94,7 @@
       "market_value_source": null,
       "mutual_benefit_screen_score": 5.082,
       "negotiation_rationale": "Opponent projected starters improve +1.50 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 6.613,
+      "negotiation_screen_score": 6.296,
       "opponent_after": 97.58,
       "opponent_before": 96.08,
       "opponent_delta_ppg": 1.5,
@@ -103,10 +103,10 @@
       "playoff_week_gains_ppg": {
         "15": null,
         "16": 2.89,
-        "17": 9.42
+        "17": 7.45
       },
       "position_relative_percentile_sum_received": 0.96,
-      "position_relative_percentile_sum_sent": 1.127,
+      "position_relative_percentile_sum_sent": 1.109,
       "projected_ppg_received": 23.64,
       "projected_ppg_sent": 19.82,
       "receive": [
@@ -118,7 +118,7 @@
         }
       ],
       "redundant_outgoing_package": true,
-      "surrogate_balance_gap_fraction": 0.148,
+      "surrogate_balance_gap_fraction": 0.134,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
@@ -143,7 +143,7 @@
       "market_value_source": null,
       "mutual_benefit_screen_score": 3.496,
       "negotiation_rationale": "Opponent projected starters improve +1.45 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 4.079,
+      "negotiation_screen_score": 4.027,
       "opponent_after": 109.575,
       "opponent_before": 108.12,
       "opponent_delta_ppg": 1.45,
@@ -155,7 +155,7 @@
         "17": 4.48
       },
       "position_relative_percentile_sum_received": 0.68,
-      "position_relative_percentile_sum_sent": 0.404,
+      "position_relative_percentile_sum_sent": 0.386,
       "projected_ppg_received": 18.22,
       "projected_ppg_sent": 8.28,
       "receive": [
@@ -167,7 +167,7 @@
         }
       ],
       "redundant_outgoing_package": false,
-      "surrogate_balance_gap_fraction": 0.406,
+      "surrogate_balance_gap_fraction": 0.432,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
@@ -198,7 +198,7 @@
       "market_value_source": null,
       "mutual_benefit_screen_score": 6.979,
       "negotiation_rationale": "Opponent projected starters improve +8.24 PPG; no clear shallow-position signal",
-      "negotiation_screen_score": 3.818,
+      "negotiation_screen_score": 3.878,
       "opponent_after": 95.835,
       "opponent_before": 87.595,
       "opponent_delta_ppg": 8.24,
@@ -210,7 +210,7 @@
         "17": 2.01
       },
       "position_relative_percentile_sum_received": 0.64,
-      "position_relative_percentile_sum_sent": 0.85,
+      "position_relative_percentile_sum_sent": 0.817,
       "projected_ppg_received": 17.27,
       "projected_ppg_sent": 16.17,
       "receive": [
@@ -222,7 +222,7 @@
         }
       ],
       "redundant_outgoing_package": true,
-      "surrogate_balance_gap_fraction": 0.247,
+      "surrogate_balance_gap_fraction": 0.217,
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
     },
