@@ -4744,7 +4744,7 @@
       "type": "snake"
     }
   ],
-  "fetched_at_utc": "2026-12-30T06:01:50.699307+00:00",
+  "fetched_at_utc": "2026-12-30T14:05:41.304914+00:00",
   "league": {
     "avatar": "e0e5b7b1e573ccb16828abb70bd77bd5",
     "bracket_id": 1441253773644152832,
@@ -4757,9 +4757,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1443125622334308352",
+    "last_message_id": "1443912225587732480",
     "last_message_text_map": null,
-    "last_message_time": 1798430469644,
+    "last_message_time": 1798618010473,
     "last_pinned_message_id": "1440549224990117888",
     "last_read_id": null,
     "league_id": "1399157532559192064",
@@ -4965,7 +4965,7 @@
       "last_report": 14,
       "last_scored_leg": 16,
       "league_average_match": 0,
-      "leg": 16,
+      "leg": 17,
       "max_keepers": 1,
       "max_subs": 0,
       "num_teams": 12,
@@ -11798,18 +11798,18 @@
     "17": [
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 1,
         "players": [
           "11792",
           "12492",
           "13301",
           "13345",
           "13414",
+          "2306",
           "4034",
+          "6650",
           "7547",
-          "7694",
           "8131",
-          "9224",
           "9225",
           "9228",
           "9488",
@@ -11817,7 +11817,7 @@
           "9754",
           "9758",
           "MIN",
-          "TB"
+          "NYJ"
         ],
         "players_points": {
           "11792": 0.0,
@@ -11825,11 +11825,11 @@
           "13301": 0.0,
           "13345": 0.0,
           "13414": 0.0,
+          "2306": 0.0,
           "4034": 0.0,
+          "6650": 0.0,
           "7547": 0.0,
-          "7694": 0.0,
           "8131": 0.0,
-          "9224": 0.0,
           "9225": 0.0,
           "9228": 0.0,
           "9488": 0.0,
@@ -11837,12 +11837,12 @@
           "9754": 0.0,
           "9758": 0.0,
           "MIN": 0.0,
-          "TB": 0.0
+          "NYJ": 0.0
         },
         "points": 0.0,
         "roster_id": 1,
         "starters": [
-          "9228",
+          "2306",
           "4034",
           "9506",
           "9488",
@@ -11850,7 +11850,7 @@
           "8131",
           "12492",
           "7547",
-          "11792",
+          "6650",
           "MIN"
         ],
         "starters_points": [
@@ -11946,7 +11946,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 4,
         "players": [
           "11562",
           "11586",
@@ -12018,7 +12018,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 4,
         "players": [
           "10219",
           "12514",
@@ -12094,7 +12094,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 5,
         "players": [
           "11584",
           "11637",
@@ -12236,7 +12236,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 1,
         "players": [
           "10232",
           "11435",
@@ -12244,9 +12244,9 @@
           "11604",
           "12481",
           "12495",
-          "12520",
           "13281",
           "13287",
+          "13296",
           "13337",
           "13670",
           "6083",
@@ -12265,9 +12265,9 @@
           "11604": 0.0,
           "12481": 0.0,
           "12495": 0.0,
-          "12520": 0.0,
           "13281": 0.0,
           "13287": 0.0,
+          "13296": 0.0,
           "13337": 0.0,
           "13670": 0.0,
           "6083": 0.0,
@@ -12308,7 +12308,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 2,
         "players": [
           "11533",
           "11560",
@@ -12448,7 +12448,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 5,
         "players": [
           "11539",
           "1479",
@@ -12512,7 +12512,7 @@
       },
       {
         "custom_points": null,
-        "matchup_id": null,
+        "matchup_id": 2,
         "players": [
           "10218",
           "11577",
@@ -19221,7 +19221,7 @@
     ]
   },
   "nfl_state": {
-    "display_week": 16,
+    "display_week": 17,
     "league_create_season": "2027",
     "league_season": "2026",
     "leg": 17,
@@ -19249,11 +19249,11 @@
         "13301",
         "13345",
         "13414",
+        "2306",
         "4034",
+        "6650",
         "7547",
-        "7694",
         "8131",
-        "9224",
         "9225",
         "9228",
         "9488",
@@ -19261,7 +19261,7 @@
         "9754",
         "9758",
         "MIN",
-        "TB"
+        "NYJ"
       ],
       "reserve": null,
       "roster_id": 1,
@@ -19280,7 +19280,7 @@
         "wins": 8
       },
       "starters": [
-        "9228",
+        "2306",
         "4034",
         "9506",
         "9488",
@@ -19288,7 +19288,7 @@
         "8131",
         "12492",
         "7547",
-        "11792",
+        "6650",
         "MIN"
       ],
       "taxi": null
@@ -19632,9 +19632,9 @@
         "11604",
         "12481",
         "12495",
-        "12520",
         "13281",
         "13287",
+        "13296",
         "13337",
         "13670",
         "6083",
@@ -19660,7 +19660,7 @@
         "ppts_decimal": 30,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 239,
+        "waiver_budget_used": 240,
         "waiver_position": 11,
         "wins": 7
       },
@@ -23748,6 +23748,124 @@
     "16": [
       {
         "adds": {
+          "13296": 1
+        },
+        "consenter_ids": [
+          1
+        ],
+        "created": 1798534493447,
+        "creator": "1399093464662073344",
+        "draft_picks": [],
+        "drops": null,
+        "leg": 16,
+        "metadata": {
+          "notes": "This player was claimed by another owner."
+        },
+        "roster_ids": [
+          1
+        ],
+        "settings": {
+          "seq": 4,
+          "waiver_bid": 0
+        },
+        "status": "failed",
+        "status_updated": 1798618010427,
+        "transaction_id": "1443561929787342848",
+        "type": "waiver",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "2306": 1
+        },
+        "consenter_ids": [
+          1
+        ],
+        "created": 1798533121721,
+        "creator": "1399093464662073344",
+        "draft_picks": [],
+        "drops": {
+          "9224": 1
+        },
+        "leg": 16,
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        },
+        "roster_ids": [
+          1
+        ],
+        "settings": {
+          "seq": 3,
+          "waiver_bid": 0
+        },
+        "status": "complete",
+        "status_updated": 1798618010427,
+        "transaction_id": "1443556176351498240",
+        "type": "waiver",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "NYJ": 1
+        },
+        "consenter_ids": [
+          1
+        ],
+        "created": 1798532896938,
+        "creator": "1399093464662073344",
+        "draft_picks": [],
+        "drops": {
+          "7694": 1
+        },
+        "leg": 16,
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        },
+        "roster_ids": [
+          1
+        ],
+        "settings": {
+          "seq": 2,
+          "waiver_bid": 0
+        },
+        "status": "complete",
+        "status_updated": 1798618010427,
+        "transaction_id": "1443555233547448320",
+        "type": "waiver",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "6650": 1
+        },
+        "consenter_ids": [
+          1
+        ],
+        "created": 1798519517315,
+        "creator": "1399093464662073344",
+        "draft_picks": [],
+        "drops": {
+          "TB": 1
+        },
+        "leg": 16,
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        },
+        "roster_ids": [
+          1
+        ],
+        "settings": {
+          "seq": 1,
+          "waiver_bid": 0
+        },
+        "status": "complete",
+        "status_updated": 1798618010427,
+        "transaction_id": "1443499115336986624",
+        "type": "waiver",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
           "11655": 8
         },
         "consenter_ids": [
@@ -23769,6 +23887,36 @@
         "status_updated": 1798430469607,
         "transaction_id": "1443125622183321600",
         "type": "free_agent",
+        "waiver_budget": []
+      },
+      {
+        "adds": {
+          "13296": 7
+        },
+        "consenter_ids": [
+          7
+        ],
+        "created": 1798414336864,
+        "creator": "1399626237600624640",
+        "draft_picks": [],
+        "drops": {
+          "12520": 7
+        },
+        "leg": 16,
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        },
+        "roster_ids": [
+          7
+        ],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 1
+        },
+        "status": "complete",
+        "status_updated": 1798618010427,
+        "transaction_id": "1443057956550606848",
+        "type": "waiver",
         "waiver_budget": []
       },
       {

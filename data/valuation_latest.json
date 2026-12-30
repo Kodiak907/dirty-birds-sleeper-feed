@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2026-12-30T06:01:55.410975+00:00",
+  "generated_at_utc": "2026-12-30T14:05:49.932208+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -37,7 +37,7 @@
     {
       "completed_trade_count": 15,
       "note": "Observed average lineup is a retrospective heuristic, NOT a projection or feasible past lineup.",
-      "observed_optimal_average": 122.02,
+      "observed_optimal_average": 117.36,
       "observed_optimal_lineup": [
         {
           "avg": 16.28,
@@ -50,8 +50,8 @@
           "position": "RB"
         },
         {
-          "avg": 9.57,
-          "name": "Chase Brown",
+          "avg": 9.35,
+          "name": "Jonah Coleman",
           "position": "RB"
         },
         {
@@ -80,14 +80,14 @@
           "position": "DEF"
         },
         {
-          "avg": 9.35,
-          "name": "Jonah Coleman",
-          "position": "RB"
-        },
-        {
           "avg": 5.89,
           "name": "Pat Bryant",
           "position": "WR"
+        },
+        {
+          "avg": 4.91,
+          "name": "Kaelon Black",
+          "position": "RB"
         }
       ],
       "players": [
@@ -232,6 +232,34 @@
           ]
         },
         {
+          "actual_points_total": 0.0,
+          "actual_points_weekly_avg": 0.0,
+          "id": "2306",
+          "n_weeks": 16,
+          "name": "Jameis Winston",
+          "nonzero_weeks": 0,
+          "on_fantasy_reserve": false,
+          "position": "QB",
+          "weekly_points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
           "actual_points_total": 298.1,
           "actual_points_weekly_avg": 18.63,
           "id": "4034",
@@ -257,6 +285,34 @@
             12.1,
             27.7,
             7.2
+          ]
+        },
+        {
+          "actual_points_total": 84.0,
+          "actual_points_weekly_avg": 5.25,
+          "id": "6650",
+          "n_weeks": 16,
+          "name": "Chase McLaughlin",
+          "nonzero_weeks": 9,
+          "on_fantasy_reserve": false,
+          "position": "K",
+          "weekly_points": [
+            0.0,
+            0.0,
+            12.0,
+            2.0,
+            7.0,
+            17.0,
+            12.0,
+            12.0,
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            10.0,
+            2.0,
+            0.0,
+            0.0
           ]
         },
         {
@@ -288,34 +344,6 @@
           ]
         },
         {
-          "actual_points_total": 13.9,
-          "actual_points_weekly_avg": 0.87,
-          "id": "7694",
-          "n_weeks": 16,
-          "name": "Tommy Tremble",
-          "nonzero_weeks": 2,
-          "on_fantasy_reserve": false,
-          "position": "TE",
-          "weekly_points": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            14.0,
-            -0.1
-          ]
-        },
-        {
           "actual_points_total": 193.9,
           "actual_points_weekly_avg": 12.12,
           "id": "8131",
@@ -341,34 +369,6 @@
             16.1,
             3.0,
             20.1
-          ]
-        },
-        {
-          "actual_points_total": 153.2,
-          "actual_points_weekly_avg": 9.57,
-          "id": "9224",
-          "n_weeks": 16,
-          "name": "Chase Brown",
-          "nonzero_weeks": 14,
-          "on_fantasy_reserve": false,
-          "position": "RB",
-          "weekly_points": [
-            16.3,
-            9.7,
-            7.9,
-            13.6,
-            5.5,
-            0.0,
-            7.8,
-            12.1,
-            9.0,
-            24.3,
-            6.1,
-            3.5,
-            8.3,
-            19.0,
-            10.1,
-            0.0
           ]
         },
         {
@@ -568,17 +568,22 @@
           ]
         },
         {
-          "actual_points_total": 26.0,
-          "actual_points_weekly_avg": 1.62,
-          "id": "TB",
+          "actual_points_total": 1.0,
+          "actual_points_weekly_avg": 0.06,
+          "id": "NYJ",
           "n_weeks": 16,
-          "name": "Tampa Bay Buccaneers",
-          "nonzero_weeks": 4,
+          "name": "New York Jets",
+          "nonzero_weeks": 1,
           "on_fantasy_reserve": false,
           "position": "DEF",
           "weekly_points": [
-            9.0,
-            2.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
             0.0,
             0.0,
             0.0,
@@ -587,12 +592,7 @@
             0.0,
             0.0,
             0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            5.0,
-            10.0
+            0.0
           ]
         }
       ],
@@ -627,17 +627,22 @@
             ]
           },
           {
-            "actual_points_total": 26.0,
-            "actual_points_weekly_avg": 1.62,
-            "id": "TB",
+            "actual_points_total": 1.0,
+            "actual_points_weekly_avg": 0.06,
+            "id": "NYJ",
             "n_weeks": 16,
-            "name": "Tampa Bay Buccaneers",
-            "nonzero_weeks": 4,
+            "name": "New York Jets",
+            "nonzero_weeks": 1,
             "on_fantasy_reserve": false,
             "position": "DEF",
             "weekly_points": [
-              9.0,
-              2.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
               0.0,
               0.0,
               0.0,
@@ -646,12 +651,7 @@
               0.0,
               0.0,
               0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              5.0,
-              10.0
+              0.0
             ]
           }
         ],
@@ -682,6 +682,34 @@
               6.0,
               7.0,
               6.0
+            ]
+          },
+          {
+            "actual_points_total": 84.0,
+            "actual_points_weekly_avg": 5.25,
+            "id": "6650",
+            "n_weeks": 16,
+            "name": "Chase McLaughlin",
+            "nonzero_weeks": 9,
+            "on_fantasy_reserve": false,
+            "position": "K",
+            "weekly_points": [
+              0.0,
+              0.0,
+              12.0,
+              2.0,
+              7.0,
+              17.0,
+              12.0,
+              12.0,
+              10.0,
+              0.0,
+              0.0,
+              0.0,
+              10.0,
+              2.0,
+              0.0,
+              0.0
             ]
           }
         ],
@@ -741,6 +769,34 @@
               8.9,
               14.06
             ]
+          },
+          {
+            "actual_points_total": 0.0,
+            "actual_points_weekly_avg": 0.0,
+            "id": "2306",
+            "n_weeks": 16,
+            "name": "Jameis Winston",
+            "nonzero_weeks": 0,
+            "on_fantasy_reserve": false,
+            "position": "QB",
+            "weekly_points": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
           }
         ],
         "RB": [
@@ -770,34 +826,6 @@
               12.1,
               27.7,
               7.2
-            ]
-          },
-          {
-            "actual_points_total": 153.2,
-            "actual_points_weekly_avg": 9.57,
-            "id": "9224",
-            "n_weeks": 16,
-            "name": "Chase Brown",
-            "nonzero_weeks": 14,
-            "on_fantasy_reserve": false,
-            "position": "RB",
-            "weekly_points": [
-              16.3,
-              9.7,
-              7.9,
-              13.6,
-              5.5,
-              0.0,
-              7.8,
-              12.1,
-              9.0,
-              24.3,
-              6.1,
-              3.5,
-              8.3,
-              19.0,
-              10.1,
-              0.0
             ]
           },
           {
@@ -940,34 +968,6 @@
               16.1,
               3.0,
               20.1
-            ]
-          },
-          {
-            "actual_points_total": 13.9,
-            "actual_points_weekly_avg": 0.87,
-            "id": "7694",
-            "n_weeks": 16,
-            "name": "Tommy Tremble",
-            "nonzero_weeks": 2,
-            "on_fantasy_reserve": false,
-            "position": "TE",
-            "weekly_points": [
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              14.0,
-              -0.1
             ]
           }
         ],
@@ -7240,34 +7240,6 @@
           ]
         },
         {
-          "actual_points_total": 5.0,
-          "actual_points_weekly_avg": 0.31,
-          "id": "12520",
-          "n_weeks": 16,
-          "name": "Xavier Restrepo",
-          "nonzero_weeks": 1,
-          "on_fantasy_reserve": false,
-          "position": "WR",
-          "weekly_points": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            5.0
-          ]
-        },
-        {
           "actual_points_total": 55.6,
           "actual_points_weekly_avg": 3.48,
           "id": "13281",
@@ -7321,6 +7293,34 @@
             0.0,
             0.0,
             12.3
+          ]
+        },
+        {
+          "actual_points_total": 58.3,
+          "actual_points_weekly_avg": 3.64,
+          "id": "13296",
+          "n_weeks": 16,
+          "name": "Caleb Douglas",
+          "nonzero_weeks": 8,
+          "on_fantasy_reserve": false,
+          "position": "WR",
+          "weekly_points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            6.3,
+            10.0,
+            8.6,
+            4.0,
+            6.4,
+            9.0,
+            10.9,
+            3.1,
+            0.0
           ]
         },
         {
@@ -8065,6 +8065,34 @@
             ]
           },
           {
+            "actual_points_total": 58.3,
+            "actual_points_weekly_avg": 3.64,
+            "id": "13296",
+            "n_weeks": 16,
+            "name": "Caleb Douglas",
+            "nonzero_weeks": 8,
+            "on_fantasy_reserve": false,
+            "position": "WR",
+            "weekly_points": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              6.3,
+              10.0,
+              8.6,
+              4.0,
+              6.4,
+              9.0,
+              10.9,
+              3.1,
+              0.0
+            ]
+          },
+          {
             "actual_points_total": 55.6,
             "actual_points_weekly_avg": 3.48,
             "id": "13281",
@@ -8118,34 +8146,6 @@
               0.0,
               0.0,
               7.0
-            ]
-          },
-          {
-            "actual_points_total": 5.0,
-            "actual_points_weekly_avg": 0.31,
-            "id": "12520",
-            "n_weeks": 16,
-            "name": "Xavier Restrepo",
-            "nonzero_weeks": 1,
-            "on_fantasy_reserve": false,
-            "position": "WR",
-            "weekly_points": [
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              5.0
             ]
           }
         ]
@@ -13519,6 +13519,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2026-12-30T06:01:50.699307+00:00",
+  "snapshot_utc": "2026-12-30T14:05:41.304914+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-16"
 }

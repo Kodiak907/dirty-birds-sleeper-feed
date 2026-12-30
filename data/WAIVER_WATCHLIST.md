@@ -1,17 +1,17 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-30T06:01:55.460038+00:00
-Sleeper snapshot: 2026-12-30T06:01:50.699307+00:00
+Generated: 2026-12-30T14:05:49.992705+00:00
+Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
-| QB | 324 |
-| RB | 621 |
+| QB | 323 |
+| RB | 622 |
 | WR | 1295 |
-| TE | 618 |
-| K | 139 |
+| TE | 619 |
+| K | 138 |
 | DEF | 12 |
 
 ## Position-specific projection rankings (screening only)
@@ -46,9 +46,9 @@ Sleeper snapshot: 2026-12-30T06:01:50.699307+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | Denzel Boston | CLE | 9.44 | 100% | 65.3% | Not flagged |
-| 2 | Caleb Douglas | MIA | 9.16 | 100% | 71.3% | Not flagged |
-| 3 | Konata Mumpfield | LAR | 8.46 | 100% | — | Not flagged |
-| 4 | Malachi Fields | NYG | 7.55 | 100% | 83.0% | Not flagged |
+| 2 | Konata Mumpfield | LAR | 8.46 | 100% | — | Not flagged |
+| 3 | Malachi Fields | NYG | 7.55 | 100% | 83.0% | Not flagged |
+| 4 | Xavier Restrepo | TEN | 6.91 | 100% | 75.3% | Not flagged |
 | 5 | Adonai Mitchell | NYJ | 6.79 | 100% | 67.0% | Not flagged |
 | 6 | Ja'Kobi Lane | BAL | 6.57 | 100% | 80.3% | Not flagged |
 | 7 | Ted Hurst III | TB | 6.37 | 100% | — | Not flagged |
@@ -62,15 +62,16 @@ Sleeper snapshot: 2026-12-30T06:01:50.699307+00:00
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Chig Okonkwo | WAS | 5.75 | 100% | 64.3% | Not flagged |
-| 2 | Gunnar Helm | TEN | 5.72 | 100% | 79.7% | Not flagged |
-| 3 | Brevyn Spann-Ford | DAL | 5.22 | 100% | 83.3% | Not flagged |
-| 4 | David Njoku | LAC | 5.01 | 100% | 48.3% | IR |
-| 5 | Colby Parkinson | LAR | 4.92 | 100% | — | Not flagged |
-| 6 | Darnell Washington | PIT | 4.92 | 100% | 62.7% | Not flagged |
-| 7 | Cade Otton | TB | 4.90 | 100% | 94.7% | Not flagged |
-| 8 | Noah Fant | NO | 3.29 | 100% | 46.3% | Not flagged |
-| 9 | Zach Ertz | PHI | 0.82 | 100% | 15.3% | Not flagged |
+| 1 | Tommy Tremble | CAR | 6.04 | 100% | 83.7% | Not flagged |
+| 2 | Chig Okonkwo | WAS | 5.75 | 100% | 64.3% | Not flagged |
+| 3 | Gunnar Helm | TEN | 5.72 | 100% | 79.7% | Not flagged |
+| 4 | Brevyn Spann-Ford | DAL | 5.22 | 100% | 83.3% | Not flagged |
+| 5 | David Njoku | LAC | 5.01 | 100% | 48.3% | IR |
+| 6 | Colby Parkinson | LAR | 4.92 | 100% | — | Not flagged |
+| 7 | Darnell Washington | PIT | 4.92 | 100% | 62.7% | Not flagged |
+| 8 | Cade Otton | TB | 4.90 | 100% | 94.7% | Not flagged |
+| 9 | Noah Fant | NO | 3.29 | 100% | 46.3% | Not flagged |
+| 10 | Zach Ertz | PHI | 0.82 | 100% | 15.3% | Not flagged |
 
 ### K
 
@@ -78,12 +79,11 @@ Sleeper snapshot: 2026-12-30T06:01:50.699307+00:00
 |---:|---|---|---:|---:|---:|---|
 | 1 | Justin Tucker | - | 7.18 | 100% | — | Not flagged |
 | 2 | Trey Smack | GB | 6.43 | 100% | — | Not flagged |
-| 3 | Chase McLaughlin | TB | 6.42 | 100% | — | Not flagged |
-| 4 | Tyler Loop | BAL | 6.28 | 100% | — | Not flagged |
-| 5 | Cameron Dicker | LAC | 6.04 | 100% | — | Not flagged |
-| 6 | Chris Boswell | PIT | 5.97 | 100% | — | Not flagged |
-| 7 | Wil Lutz | DEN | 5.78 | 100% | — | Not flagged |
-| 8 | Andre Szmyt | CLE | 5.70 | 100% | — | Not flagged |
+| 3 | Tyler Loop | BAL | 6.28 | 100% | — | Not flagged |
+| 4 | Cameron Dicker | LAC | 6.04 | 100% | — | Not flagged |
+| 5 | Chris Boswell | PIT | 5.97 | 100% | — | Not flagged |
+| 6 | Wil Lutz | DEN | 5.78 | 100% | — | Not flagged |
+| 7 | Andre Szmyt | CLE | 5.70 | 100% | — | Not flagged |
 
 ### DEF
 
@@ -91,9 +91,9 @@ Sleeper snapshot: 2026-12-30T06:01:50.699307+00:00
 |---:|---|---|---:|---:|---:|---|
 | 1 | New Orleans Saints | NO | 6.82 | 100% | — | Not flagged |
 | 2 | Green Bay Packers | GB | 6.28 | 100% | — | Not flagged |
-| 3 | New England Patriots | NE | 6.22 | 100% | — | Not flagged |
-| 4 | Baltimore Ravens | BAL | 5.99 | 100% | — | Not flagged |
-| 5 | New York Jets | NYJ | 5.83 | 100% | — | Not flagged |
+| 3 | Tampa Bay Buccaneers | TB | 6.28 | 100% | — | Not flagged |
+| 4 | New England Patriots | NE | 6.22 | 100% | — | Not flagged |
+| 5 | Baltimore Ravens | BAL | 5.99 | 100% | — | Not flagged |
 | 6 | Tennessee Titans | TEN | 5.72 | 100% | — | Not flagged |
 | 7 | Los Angeles Chargers | LAC | 5.38 | 100% | — | Not flagged |
 | 8 | New York Giants | NYG | 5.03 | 100% | — | Not flagged |
@@ -112,12 +112,13 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Jacoby Brissett | QB | ARI | 14.07 | 86.0% |
 | Denzel Boston | WR | CLE | 9.44 | 65.3% |
 | Tanner McKee | QB | PHI | 9.19 | 45.7% |
-| Caleb Douglas | WR | MIA | 9.16 | 71.3% |
 | Malachi Fields | WR | NYG | 7.55 | 83.0% |
+| Xavier Restrepo | WR | TEN | 6.91 | 75.3% |
 | Adonai Mitchell | WR | NYJ | 6.79 | 67.0% |
 | Ja'Kobi Lane | WR | BAL | 6.57 | 80.3% |
 | Raheim Sanders | RB | CLE | 6.44 | 36.0% |
 | Mack Hollins | WR | NE | 6.25 | 88.7% |
+| Tommy Tremble | TE | CAR | 6.04 | 83.7% |
 | Mike Washington Jr. | RB | LV | 5.83 | 26.0% |
 | Chig Okonkwo | TE | WAS | 5.75 | 64.3% |
 | Gunnar Helm | TE | TEN | 5.72 | 79.7% |
@@ -127,12 +128,11 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Marvin Harrison Jr. | WR | HOU | 5.20 | 67.0% |
 | Chris Bell | WR | MIA | 5.03 | 86.0% |
 | David Njoku | TE | LAC | 5.01 | 48.3% |
-| Darnell Washington | TE | PIT | 4.92 | 62.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **46**
+Candidates with independently sourced projections AND usage data: **48**
 
 ## Coverage and rules
 

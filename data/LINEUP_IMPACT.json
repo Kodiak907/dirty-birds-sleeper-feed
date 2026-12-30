@@ -1,7 +1,9 @@
 {
   "baseline_lineup": {
     "complete": true,
-    "missing_projection": [],
+    "missing_projection": [
+      "Jameis Winston"
+    ],
     "ppg": 136.105,
     "starters": [
       {
@@ -107,8 +109,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -117,8 +119,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -157,8 +159,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -212,8 +214,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -222,8 +224,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -262,8 +264,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -274,6 +276,111 @@
         "position": "DEF",
         "projection_ppg": 6.275,
         "team": "GB",
+        "warnings": [
+          "No sourced usage"
+        ]
+      },
+      {
+        "bench_depth_delta_ppg": -1.63,
+        "best_candidate_drop": {
+          "added_starters": [],
+          "after_ppg": 136.105,
+          "before_ppg": 136.105,
+          "displaced_starters": [],
+          "drop": "Antonio Williams",
+          "drop_id": "13301",
+          "drop_is_fantasy_reserve": false,
+          "projected_lineup_gain_ppg": 0.0
+        },
+        "candidate": "Tampa Bay Buccaneers",
+        "candidate_drop_options": [
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Antonio Williams",
+            "drop_id": "13301",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Kaelon Black",
+            "drop_id": "13414",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Tank Bigsby",
+            "drop_id": "9225",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Bryce Young",
+            "drop_id": "9228",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Quentin Johnston",
+            "drop_id": "9754",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          }
+        ],
+        "candidate_id": "TB",
+        "improves_projected_starters": false,
+        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
+        "position": "DEF",
+        "projection_ppg": 6.275,
+        "team": "TB",
         "warnings": [
           "No sourced usage"
         ]
@@ -317,8 +424,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -327,8 +434,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -367,8 +474,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -422,8 +529,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -432,8 +539,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -472,8 +579,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -484,111 +591,6 @@
         "position": "DEF",
         "projection_ppg": 5.985,
         "team": "BAL",
-        "warnings": [
-          "No sourced usage"
-        ]
-      },
-      {
-        "bench_depth_delta_ppg": -2.075,
-        "best_candidate_drop": {
-          "added_starters": [],
-          "after_ppg": 136.105,
-          "before_ppg": 136.105,
-          "displaced_starters": [],
-          "drop": "Antonio Williams",
-          "drop_id": "13301",
-          "drop_is_fantasy_reserve": false,
-          "projected_lineup_gain_ppg": 0.0
-        },
-        "candidate": "New York Jets",
-        "candidate_drop_options": [
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Antonio Williams",
-            "drop_id": "13301",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Kaelon Black",
-            "drop_id": "13414",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tank Bigsby",
-            "drop_id": "9225",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Bryce Young",
-            "drop_id": "9228",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Quentin Johnston",
-            "drop_id": "9754",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          }
-        ],
-        "candidate_id": "NYJ",
-        "improves_projected_starters": false,
-        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
-        "position": "DEF",
-        "projection_ppg": 5.83,
-        "team": "NYJ",
         "warnings": [
           "No sourced usage"
         ]
@@ -632,8 +634,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -642,8 +644,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -682,8 +684,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -737,8 +739,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -747,8 +749,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -787,8 +789,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -842,8 +844,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -852,8 +854,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -892,8 +894,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -947,8 +949,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -957,8 +959,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -997,8 +999,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1052,8 +1054,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1062,8 +1064,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1102,8 +1104,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1159,8 +1161,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1169,8 +1171,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1209,8 +1211,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1264,8 +1266,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1274,8 +1276,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1314,8 +1316,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1326,111 +1328,6 @@
         "position": "K",
         "projection_ppg": 6.43,
         "team": "GB",
-        "warnings": [
-          "No sourced usage"
-        ]
-      },
-      {
-        "bench_depth_delta_ppg": -1.49,
-        "best_candidate_drop": {
-          "added_starters": [],
-          "after_ppg": 136.105,
-          "before_ppg": 136.105,
-          "displaced_starters": [],
-          "drop": "Antonio Williams",
-          "drop_id": "13301",
-          "drop_is_fantasy_reserve": false,
-          "projected_lineup_gain_ppg": 0.0
-        },
-        "candidate": "Chase McLaughlin",
-        "candidate_drop_options": [
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Antonio Williams",
-            "drop_id": "13301",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Kaelon Black",
-            "drop_id": "13414",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tank Bigsby",
-            "drop_id": "9225",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Bryce Young",
-            "drop_id": "9228",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Quentin Johnston",
-            "drop_id": "9754",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          }
-        ],
-        "candidate_id": "6650",
-        "improves_projected_starters": false,
-        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
-        "position": "K",
-        "projection_ppg": 6.415,
-        "team": "TB",
         "warnings": [
           "No sourced usage"
         ]
@@ -1474,8 +1371,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1484,8 +1381,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1524,8 +1421,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1579,8 +1476,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1589,8 +1486,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1629,8 +1526,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1684,8 +1581,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1694,8 +1591,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1734,8 +1631,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1789,8 +1686,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1799,8 +1696,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1839,8 +1736,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -1894,8 +1791,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1904,8 +1801,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -1944,8 +1841,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2017,8 +1914,8 @@
             "displaced_starters": [
               "C.J. Stroud"
             ],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 1.57
           },
@@ -2031,8 +1928,8 @@
             "displaced_starters": [
               "C.J. Stroud"
             ],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 1.57
           },
@@ -2140,8 +2037,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2150,8 +2047,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2190,8 +2087,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2243,8 +2140,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2253,8 +2150,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2293,8 +2190,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2348,8 +2245,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2358,8 +2255,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2398,8 +2295,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2453,8 +2350,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2463,8 +2360,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2503,8 +2400,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2558,8 +2455,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2568,8 +2465,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2608,8 +2505,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2663,8 +2560,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2673,8 +2570,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2713,8 +2610,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2766,8 +2663,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2776,8 +2673,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2816,8 +2713,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2873,8 +2770,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2883,8 +2780,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2923,8 +2820,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -2978,8 +2875,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -2988,8 +2885,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3028,8 +2925,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3081,8 +2978,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3091,8 +2988,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3131,8 +3028,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3184,8 +3081,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3194,8 +3091,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3234,8 +3131,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3287,8 +3184,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3297,8 +3194,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3337,8 +3234,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3390,8 +3287,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3400,8 +3297,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3440,8 +3337,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3493,8 +3390,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3503,8 +3400,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3543,8 +3440,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3559,6 +3456,109 @@
       }
     ],
     "TE": [
+      {
+        "bench_depth_delta_ppg": -1.86,
+        "best_candidate_drop": {
+          "added_starters": [],
+          "after_ppg": 136.105,
+          "before_ppg": 136.105,
+          "displaced_starters": [],
+          "drop": "Antonio Williams",
+          "drop_id": "13301",
+          "drop_is_fantasy_reserve": false,
+          "projected_lineup_gain_ppg": 0.0
+        },
+        "candidate": "Tommy Tremble",
+        "candidate_drop_options": [
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Antonio Williams",
+            "drop_id": "13301",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Kaelon Black",
+            "drop_id": "13414",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Tank Bigsby",
+            "drop_id": "9225",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Bryce Young",
+            "drop_id": "9228",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Quentin Johnston",
+            "drop_id": "9754",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          }
+        ],
+        "candidate_id": "7694",
+        "improves_projected_starters": false,
+        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
+        "position": "TE",
+        "projection_ppg": 6.045,
+        "team": "CAR",
+        "warnings": []
+      },
       {
         "bench_depth_delta_ppg": -2.155,
         "best_candidate_drop": {
@@ -3598,8 +3598,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3608,8 +3608,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3648,8 +3648,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3701,8 +3701,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3711,8 +3711,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3751,8 +3751,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3804,8 +3804,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3814,8 +3814,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3854,8 +3854,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -3907,8 +3907,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3917,8 +3917,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -3957,8 +3957,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4012,8 +4012,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4022,8 +4022,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4062,8 +4062,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4118,8 +4118,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4128,8 +4128,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4168,8 +4168,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4221,8 +4221,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4231,8 +4231,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4271,8 +4271,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4324,8 +4324,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4334,8 +4334,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4374,8 +4374,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4427,8 +4427,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4437,8 +4437,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4477,8 +4477,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4532,8 +4532,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4542,8 +4542,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4582,8 +4582,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4594,109 +4594,6 @@
         "position": "WR",
         "projection_ppg": 9.44,
         "team": "CLE",
-        "warnings": []
-      },
-      {
-        "bench_depth_delta_ppg": 1.26,
-        "best_candidate_drop": {
-          "added_starters": [],
-          "after_ppg": 136.105,
-          "before_ppg": 136.105,
-          "displaced_starters": [],
-          "drop": "Antonio Williams",
-          "drop_id": "13301",
-          "drop_is_fantasy_reserve": false,
-          "projected_lineup_gain_ppg": 0.0
-        },
-        "candidate": "Caleb Douglas",
-        "candidate_drop_options": [
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Antonio Williams",
-            "drop_id": "13301",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Kaelon Black",
-            "drop_id": "13414",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tank Bigsby",
-            "drop_id": "9225",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Bryce Young",
-            "drop_id": "9228",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Quentin Johnston",
-            "drop_id": "9754",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          }
-        ],
-        "candidate_id": "13296",
-        "improves_projected_starters": false,
-        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
-        "position": "WR",
-        "projection_ppg": 9.165,
-        "team": "MIA",
         "warnings": []
       },
       {
@@ -4738,8 +4635,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4748,8 +4645,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4788,8 +4685,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4844,8 +4741,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4854,8 +4751,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4894,8 +4791,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -4906,6 +4803,109 @@
         "position": "WR",
         "projection_ppg": 7.555,
         "team": "NYG",
+        "warnings": []
+      },
+      {
+        "bench_depth_delta_ppg": -1.0,
+        "best_candidate_drop": {
+          "added_starters": [],
+          "after_ppg": 136.105,
+          "before_ppg": 136.105,
+          "displaced_starters": [],
+          "drop": "Antonio Williams",
+          "drop_id": "13301",
+          "drop_is_fantasy_reserve": false,
+          "projected_lineup_gain_ppg": 0.0
+        },
+        "candidate": "Xavier Restrepo",
+        "candidate_drop_options": [
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Antonio Williams",
+            "drop_id": "13301",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Kaelon Black",
+            "drop_id": "13414",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Tank Bigsby",
+            "drop_id": "9225",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Bryce Young",
+            "drop_id": "9228",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Quentin Johnston",
+            "drop_id": "9754",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          }
+        ],
+        "candidate_id": "12520",
+        "improves_projected_starters": false,
+        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
+        "position": "WR",
+        "projection_ppg": 6.905,
+        "team": "TEN",
         "warnings": []
       },
       {
@@ -4947,8 +4947,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4957,8 +4957,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -4997,8 +4997,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5050,8 +5050,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5060,8 +5060,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5100,8 +5100,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5153,8 +5153,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5163,8 +5163,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5203,8 +5203,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5258,8 +5258,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5268,8 +5268,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5308,8 +5308,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5363,8 +5363,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5373,8 +5373,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5413,8 +5413,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5466,8 +5466,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5476,8 +5476,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5516,8 +5516,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5569,8 +5569,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5579,8 +5579,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5619,8 +5619,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5672,8 +5672,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5682,8 +5682,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5722,8 +5722,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5775,8 +5775,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5785,8 +5785,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5825,8 +5825,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5878,8 +5878,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5888,8 +5888,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5928,8 +5928,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -5981,8 +5981,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -5991,8 +5991,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6031,8 +6031,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -6086,8 +6086,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6096,8 +6096,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6136,8 +6136,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -6189,8 +6189,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6199,8 +6199,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6239,8 +6239,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -6294,8 +6294,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6304,8 +6304,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6344,8 +6344,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -6397,8 +6397,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6407,8 +6407,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6447,8 +6447,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -6503,8 +6503,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tommy Tremble",
-            "drop_id": "7694",
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6513,8 +6513,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Chase Brown",
-            "drop_id": "9224",
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           },
@@ -6553,8 +6553,8 @@
             "after_ppg": 136.105,
             "before_ppg": 136.105,
             "displaced_starters": [],
-            "drop": "Tampa Bay Buccaneers",
-            "drop_id": "TB",
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
             "drop_is_fantasy_reserve": false,
             "projected_lineup_gain_ppg": 0.0
           }
@@ -6569,7 +6569,7 @@
       }
     ]
   },
-  "generated_at_utc": "2026-12-30T06:01:55.652198+00:00",
+  "generated_at_utc": "2026-12-30T14:05:50.231380+00:00",
   "limitations": [
     "Averages over explicitly projected weeks, not week-specific starting projections.",
     "Drop comparison is hypothetical; do not cut injured stashes or IR players on this model alone.",
@@ -6577,6 +6577,6 @@
     "Cumulative two-FLEX impact is recalculated but future schedules and injuries are not weighted."
   ],
   "model": "Exact 1QB/2RB/2WR/1TE/2FLEX/K/DEF lineup; swap one acquired candidate for one currently owned player.",
-  "sleeper_snapshot_utc": "2026-12-30T06:01:50.699307+00:00",
+  "sleeper_snapshot_utc": "2026-12-30T14:05:41.304914+00:00",
   "source_projection_date": "2026-12-29T01:00:13.564635+00:00"
 }

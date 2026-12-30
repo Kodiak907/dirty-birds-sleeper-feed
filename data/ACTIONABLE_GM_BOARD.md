@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2026-12-30T06:01:55.715083+00:00
+Generated: 2026-12-30T14:05:50.304696+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -8,7 +8,7 @@ Generated: 2026-12-30T06:01:55.715083+00:00
 
 | Player | Pos | Starter gain | Depth difference | Hypothetical replacement | Level |
 |---|---|---:|---:|---|---|
-| J.J. McCarthy | QB | +1.57 | 1.97 | Bryce Young | starting-lineup candidate |
+| J.J. McCarthy | QB | +1.57 | — | Jameis Winston | starting-lineup candidate |
 | Audric Estime | RB | +0.00 | 4.0 | Kaelon Black | depth candidate |
 
 ## Trade proposals

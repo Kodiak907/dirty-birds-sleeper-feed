@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-30T06:01:55.652198+00:00
+Generated: 2026-12-30T14:05:50.231380+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections and injury status require manual verification.
@@ -35,9 +35,9 @@ Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections an
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
 | 1 | Denzel Boston | 9.44 | Bench-depth scenario: Antonio Williams | +0.00 | +1.53 | No flagged data gap; review still required |
-| 2 | Caleb Douglas | 9.16 | Bench-depth scenario: Antonio Williams | +0.00 | +1.26 | No flagged data gap; review still required |
-| 3 | Konata Mumpfield | 8.46 | Bench-depth scenario: Antonio Williams | +0.00 | +0.56 | No sourced usage; Limited snap sample |
-| 4 | Malachi Fields | 7.55 | Bench-depth scenario: Antonio Williams | +0.00 | -0.35 | No flagged data gap; review still required |
+| 2 | Konata Mumpfield | 8.46 | Bench-depth scenario: Antonio Williams | +0.00 | +0.56 | No sourced usage; Limited snap sample |
+| 3 | Malachi Fields | 7.55 | Bench-depth scenario: Antonio Williams | +0.00 | -0.35 | No flagged data gap; review still required |
+| 4 | Xavier Restrepo | 6.91 | Bench-depth scenario: Antonio Williams | +0.00 | -1.00 | No flagged data gap; review still required |
 | 5 | Adonai Mitchell | 6.79 | Bench-depth scenario: Antonio Williams | +0.00 | -1.12 | No flagged data gap; review still required |
 | 6 | Ja'Kobi Lane | 6.57 | Bench-depth scenario: Antonio Williams | +0.00 | -1.33 | No flagged data gap; review still required |
 | 7 | Ted Hurst III | 6.37 | Bench-depth scenario: Antonio Williams | +0.00 | -1.54 | Limited snap sample |
@@ -51,15 +51,16 @@ Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections an
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Chig Okonkwo | 5.75 | Bench-depth scenario: Antonio Williams | +0.00 | -2.15 | No flagged data gap; review still required |
-| 2 | Gunnar Helm | 5.72 | Bench-depth scenario: Antonio Williams | +0.00 | -2.18 | No flagged data gap; review still required |
-| 3 | Brevyn Spann-Ford | 5.22 | Bench-depth scenario: Antonio Williams | +0.00 | -2.69 | No flagged data gap; review still required |
-| 4 | David Njoku | 5.01 | Bench-depth scenario: Antonio Williams | +0.00 | -2.90 | Availability status: ir |
-| 5 | Colby Parkinson | 4.92 | Bench-depth scenario: Antonio Williams | +0.00 | -2.98 | No sourced usage; Limited snap sample |
-| 6 | Darnell Washington | 4.92 | Bench-depth scenario: Antonio Williams | +0.00 | -2.98 | No flagged data gap; review still required |
-| 7 | Cade Otton | 4.90 | Bench-depth scenario: Antonio Williams | +0.00 | -3.00 | No flagged data gap; review still required |
-| 8 | Noah Fant | 3.29 | Bench-depth scenario: Antonio Williams | +0.00 | -4.62 | No flagged data gap; review still required |
-| 9 | Zach Ertz | 0.82 | Bench-depth scenario: Antonio Williams | +0.00 | -7.08 | No flagged data gap; review still required |
+| 1 | Tommy Tremble | 6.04 | Bench-depth scenario: Antonio Williams | +0.00 | -1.86 | No flagged data gap; review still required |
+| 2 | Chig Okonkwo | 5.75 | Bench-depth scenario: Antonio Williams | +0.00 | -2.15 | No flagged data gap; review still required |
+| 3 | Gunnar Helm | 5.72 | Bench-depth scenario: Antonio Williams | +0.00 | -2.18 | No flagged data gap; review still required |
+| 4 | Brevyn Spann-Ford | 5.22 | Bench-depth scenario: Antonio Williams | +0.00 | -2.69 | No flagged data gap; review still required |
+| 5 | David Njoku | 5.01 | Bench-depth scenario: Antonio Williams | +0.00 | -2.90 | Availability status: ir |
+| 6 | Colby Parkinson | 4.92 | Bench-depth scenario: Antonio Williams | +0.00 | -2.98 | No sourced usage; Limited snap sample |
+| 7 | Darnell Washington | 4.92 | Bench-depth scenario: Antonio Williams | +0.00 | -2.98 | No flagged data gap; review still required |
+| 8 | Cade Otton | 4.90 | Bench-depth scenario: Antonio Williams | +0.00 | -3.00 | No flagged data gap; review still required |
+| 9 | Noah Fant | 3.29 | Bench-depth scenario: Antonio Williams | +0.00 | -4.62 | No flagged data gap; review still required |
+| 10 | Zach Ertz | 0.82 | Bench-depth scenario: Antonio Williams | +0.00 | -7.08 | No flagged data gap; review still required |
 
 ## K
 
@@ -67,12 +68,11 @@ Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections an
 |---:|---|---:|---|---:|---:|---|
 | 1 | Justin Tucker | 7.18 | Bench-depth scenario: Antonio Williams | +0.00 | -0.72 | No sourced usage |
 | 2 | Trey Smack | 6.43 | Bench-depth scenario: Antonio Williams | +0.00 | -1.48 | No sourced usage |
-| 3 | Chase McLaughlin | 6.42 | Bench-depth scenario: Antonio Williams | +0.00 | -1.49 | No sourced usage |
-| 4 | Tyler Loop | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.62 | No sourced usage |
-| 5 | Cameron Dicker | 6.04 | Bench-depth scenario: Antonio Williams | +0.00 | -1.86 | No sourced usage |
-| 6 | Chris Boswell | 5.97 | Bench-depth scenario: Antonio Williams | +0.00 | -1.93 | No sourced usage |
-| 7 | Wil Lutz | 5.78 | Bench-depth scenario: Antonio Williams | +0.00 | -2.13 | No sourced usage |
-| 8 | Andre Szmyt | 5.70 | Bench-depth scenario: Antonio Williams | +0.00 | -2.21 | No sourced usage |
+| 3 | Tyler Loop | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.62 | No sourced usage |
+| 4 | Cameron Dicker | 6.04 | Bench-depth scenario: Antonio Williams | +0.00 | -1.86 | No sourced usage |
+| 5 | Chris Boswell | 5.97 | Bench-depth scenario: Antonio Williams | +0.00 | -1.93 | No sourced usage |
+| 6 | Wil Lutz | 5.78 | Bench-depth scenario: Antonio Williams | +0.00 | -2.13 | No sourced usage |
+| 7 | Andre Szmyt | 5.70 | Bench-depth scenario: Antonio Williams | +0.00 | -2.21 | No sourced usage |
 
 ## DEF
 
@@ -80,9 +80,9 @@ Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections an
 |---:|---|---:|---|---:|---:|---|
 | 1 | New Orleans Saints | 6.82 | Bench-depth scenario: Antonio Williams | +0.00 | -1.08 | No sourced usage |
 | 2 | Green Bay Packers | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.63 | No sourced usage |
-| 3 | New England Patriots | 6.22 | Bench-depth scenario: Antonio Williams | +0.00 | -1.69 | No sourced usage |
-| 4 | Baltimore Ravens | 5.99 | Bench-depth scenario: Antonio Williams | +0.00 | -1.92 | No sourced usage |
-| 5 | New York Jets | 5.83 | Bench-depth scenario: Antonio Williams | +0.00 | -2.08 | No sourced usage |
+| 3 | Tampa Bay Buccaneers | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.63 | No sourced usage |
+| 4 | New England Patriots | 6.22 | Bench-depth scenario: Antonio Williams | +0.00 | -1.69 | No sourced usage |
+| 5 | Baltimore Ravens | 5.99 | Bench-depth scenario: Antonio Williams | +0.00 | -1.92 | No sourced usage |
 | 6 | Tennessee Titans | 5.72 | Bench-depth scenario: Antonio Williams | +0.00 | -2.18 | No sourced usage |
 | 7 | Los Angeles Chargers | 5.38 | Bench-depth scenario: Antonio Williams | +0.00 | -2.52 | No sourced usage |
 | 8 | New York Giants | 5.03 | Bench-depth scenario: Antonio Williams | +0.00 | -2.88 | No sourced usage |

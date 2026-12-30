@@ -1,7 +1,7 @@
 # Dirty Birds — Phase V Trade Valuation Research
 
-Generated: 2026-12-30T06:01:55.410975+00:00
-Sleeper snapshot: 2026-12-30T06:01:50.699307+00:00
+Generated: 2026-12-30T14:05:49.932208+00:00
+Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
 
 **MODEL STATUS: historical production screening only. No automatic fair-trade verdicts or championship probabilities.**
 
@@ -19,25 +19,25 @@ The points below average actual fantasy scoring over completed Weeks 1–16, wit
 | C.J. Stroud | QB | 233.30 | 14.58 | 12/16 |
 | Amon-Ra St. Brown | WR | 231.30 | 14.46 | 15/16 |
 | Isaiah Likely | TE | 193.90 | 12.12 | 15/16 |
-| Chase Brown | RB | 153.20 | 9.57 | 14/16 |
 | Jonah Coleman | RB | 149.60 | 9.35 | 10/16 |
 | Minnesota Vikings | DEF | 123.00 | 7.69 | 12/16 |
 | Will Reichard | K | 107.00 | 6.69 | 11/16 |
 | Pat Bryant | WR | 94.30 | 5.89 | 6/16 |
+| Chase McLaughlin | K | 84.00 | 5.25 | 9/16 |
 | Kaelon Black | RB | 78.60 | 4.91 | 15/16 |
 | Antonio Williams | WR | 63.80 | 3.99 | 6/16 |
 | Quentin Johnston | WR | 43.10 | 2.69 | 6/16 |
 | Sean Tucker | RB | 41.70 | 2.61 | 2/16 |
-| Tampa Bay Buccaneers | DEF | 26.00 | 1.62 | 4/16 |
 | Tank Bigsby | RB | 23.80 | 1.49 | 3/16 |
-| Tommy Tremble | TE | 13.90 | 0.87 | 2/16 |
+| New York Jets | DEF | 1.00 | 0.06 | 1/16 |
+| Jameis Winston | QB | 0.00 | 0.00 | 0/16 |
 
 ## Opponent historical lineup signal
 Illustrative lineup using best season-to-date averages, not an achievable or recommended lineup.
 
 | Team | Record | Historical optimal average | Completed trades |
 |---|---|---:|---:|
-| Shameless Shoebills | 8-6 | 122.02 | 15 |
+| Shameless Shoebills | 8-6 | 117.36 | 15 |
 | DeeboSix0 | 11-3 | 110.52 | 1 |
 | suck my dickerson | 11-3 | 107.70 | 1 |
 | kfsn | 8-6 | 105.55 | 2 |

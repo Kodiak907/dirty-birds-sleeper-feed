@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T06:01:55.206427+00:00",
+  "generated_at_utc": "2026-12-30T14:05:49.875396+00:00",
   "note": "Research-only; counts/imbalances are not valuations, offers, or intentions.",
   "profiles": [
     {
@@ -10,17 +10,18 @@
       "positions": {
         "DEF": [
           "Minnesota Vikings",
-          "Tampa Bay Buccaneers"
+          "New York Jets"
         ],
         "K": [
+          "Chase McLaughlin",
           "Will Reichard"
         ],
         "QB": [
           "Bryce Young",
-          "C.J. Stroud"
+          "C.J. Stroud",
+          "Jameis Winston"
         ],
         "RB": [
-          "Chase Brown",
           "Christian McCaffrey",
           "Jonah Coleman",
           "Kaelon Black",
@@ -28,8 +29,7 @@
           "Tank Bigsby"
         ],
         "TE": [
-          "Isaiah Likely",
-          "Tommy Tremble"
+          "Isaiah Likely"
         ],
         "WR": [
           "Amon-Ra St. Brown",
@@ -412,7 +412,7 @@
       "trades_completed": 2
     },
     {
-      "faab_used": 239,
+      "faab_used": 240,
       "id": 7,
       "manager": "kingslayer1o4",
       "points_for": 1642.38,
@@ -441,12 +441,12 @@
           "Brock Bowers"
         ],
         "WR": [
+          "Caleb Douglas",
           "Chris Olave",
           "Harrison Wallace III",
           "Ja'Marr Chase",
           "Jordyn Tyson",
-          "Michael Wilson",
-          "Xavier Restrepo"
+          "Michael Wilson"
         ]
       },
       "record": "7-7",
@@ -478,6 +478,10 @@
         {
           "bid": 5,
           "player": "Emanuel Wilson"
+        },
+        {
+          "bid": 1,
+          "player": "Caleb Douglas"
         },
         {
           "bid": 30,
@@ -790,5 +794,5 @@
       "trades_completed": 5
     }
   ],
-  "source_snapshot_utc": "2026-12-30T06:01:50.699307+00:00"
+  "source_snapshot_utc": "2026-12-30T14:05:41.304914+00:00"
 }
