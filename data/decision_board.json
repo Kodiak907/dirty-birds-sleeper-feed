@@ -25,7 +25,7 @@
       "ppg": 7.89
     }
   },
-  "generated_at_utc": "2026-12-30T14:05:50.130111+00:00",
+  "generated_at_utc": "2026-12-30T20:44:10.943067+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -50,6 +50,28 @@
         "screen_only": true,
         "sleeper_id": "NO",
         "team": "NO"
+      },
+      {
+        "audit": {
+          "carries_per_game": null,
+          "flags": [],
+          "injury_report_observation": null,
+          "not_an_injury_probability": true,
+          "projection_coverage": 1.0,
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
+        },
+        "name": "Houston Texans",
+        "ppg": 6.4,
+        "replacement_reference": {
+          "name": "New York Jets",
+          "ppg": 5.83
+        },
+        "same_position_uplift_ppg": 0.57,
+        "screen_only": true,
+        "sleeper_id": "HOU",
+        "team": "HOU"
       },
       {
         "audit": {
@@ -434,28 +456,28 @@
       },
       {
         "audit": {
-          "carries_per_game": 4.0,
-          "flags": [],
-          "injury_report_observation": {
-            "practice_status": "Did Not Participate In Practice",
-            "week": "9"
-          },
+          "carries_per_game": null,
+          "flags": [
+            "snap_data_missing",
+            "usage_sample_missing"
+          ],
+          "injury_report_observation": null,
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": 86.0,
-          "snap_trend_3_appearances_pp": -42.0,
-          "targets_per_game": 0.0
+          "recent_snap_pct": null,
+          "snap_trend_3_appearances_pp": null,
+          "targets_per_game": null
         },
-        "name": "Jacoby Brissett",
-        "ppg": 14.07,
+        "name": "Anthony Richardson Sr.",
+        "ppg": 14.86,
         "replacement_reference": {
           "name": "Bryce Young",
           "ppg": 15.345
         },
-        "same_position_uplift_ppg": -1.28,
+        "same_position_uplift_ppg": -0.49,
         "screen_only": true,
-        "sleeper_id": "3257",
-        "team": "ARI"
+        "sleeper_id": "9229",
+        "team": "IND"
       },
       {
         "audit": {
@@ -484,28 +506,6 @@
       }
     ],
     "RB": [
-      {
-        "audit": {
-          "carries_per_game": 9.0,
-          "flags": [],
-          "injury_report_observation": null,
-          "not_an_injury_probability": true,
-          "projection_coverage": 1.0,
-          "recent_snap_pct": 30.0,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": 0.0
-        },
-        "name": "Audric Estime",
-        "ppg": 8.37,
-        "replacement_reference": {
-          "name": "Kaelon Black",
-          "ppg": 4.365
-        },
-        "same_position_uplift_ppg": 4.0,
-        "screen_only": true,
-        "sleeper_id": "11579",
-        "team": "CLE"
-      },
       {
         "audit": {
           "carries_per_game": 12.0,
@@ -1588,5 +1588,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-30T14:05:41.304914+00:00"
+  "snapshot_utc": "2026-12-30T20:44:00.320185+00:00"
 }

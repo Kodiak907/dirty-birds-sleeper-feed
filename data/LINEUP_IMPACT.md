@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2026-12-30T14:05:50.231380+00:00
+Generated: 2026-12-30T20:44:11.045607+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections and injury status require manual verification.
@@ -10,25 +10,24 @@ Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections an
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
 | 1 | J.J. McCarthy | 17.32 | Antonio Williams | +1.57 | +9.41 | No flagged data gap; review still required |
-| 2 | Jacoby Brissett | 14.07 | Bench-depth scenario: Antonio Williams | +0.00 | +6.17 | No flagged data gap; review still required |
+| 2 | Anthony Richardson Sr. | 14.86 | Bench-depth scenario: Antonio Williams | +0.00 | +6.95 | No sourced usage; Limited snap sample |
 | 3 | Tanner McKee | 9.19 | Bench-depth scenario: Antonio Williams | +0.00 | +1.28 | No flagged data gap; review still required |
 
 ## RB
 
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
-| 1 | Audric Estime | 8.37 | Bench-depth scenario: Antonio Williams | +0.00 | +0.47 | Limited snap sample |
-| 2 | Raheim Sanders | 6.44 | Bench-depth scenario: Antonio Williams | +0.00 | -1.47 | Availability status: ir |
-| 3 | Mike Washington Jr. | 5.83 | Bench-depth scenario: Antonio Williams | +0.00 | -2.08 | Availability status: questionable |
-| 4 | Seth McGowan | 5.61 | Bench-depth scenario: Antonio Williams | +0.00 | -2.29 | No flagged data gap; review still required |
-| 5 | Joe Mixon | 4.31 | Bench-depth scenario: Antonio Williams | +0.00 | -3.60 | Availability status: questionable; No sourced usage; Limited snap sample |
-| 6 | Jonathon Brooks | 3.85 | Bench-depth scenario: Antonio Williams | +0.00 | -4.06 | Availability status: ir |
-| 7 | TreVeyon Henderson | 2.86 | Bench-depth scenario: Antonio Williams | +0.00 | -5.04 | No flagged data gap; review still required |
-| 8 | Keaton Mitchell | 2.72 | Bench-depth scenario: Antonio Williams | +0.00 | -5.18 | No flagged data gap; review still required |
-| 9 | Alvin Kamara | 2.58 | Bench-depth scenario: Antonio Williams | +0.00 | -5.32 | No flagged data gap; review still required |
-| 10 | Sione Vaki | 2.54 | Bench-depth scenario: Antonio Williams | +0.00 | -5.36 | No flagged data gap; review still required |
-| 11 | Zonovan Knight | 2.51 | Bench-depth scenario: Antonio Williams | +0.00 | -5.39 | No flagged data gap; review still required |
-| 12 | Roschon Johnson | 1.03 | Bench-depth scenario: Antonio Williams | +0.00 | -6.88 | No flagged data gap; review still required |
+| 1 | Raheim Sanders | 6.44 | Bench-depth scenario: Antonio Williams | +0.00 | -1.47 | Availability status: ir |
+| 2 | Mike Washington Jr. | 5.83 | Bench-depth scenario: Antonio Williams | +0.00 | -2.08 | Availability status: questionable |
+| 3 | Seth McGowan | 5.61 | Bench-depth scenario: Antonio Williams | +0.00 | -2.29 | No flagged data gap; review still required |
+| 4 | Joe Mixon | 4.31 | Bench-depth scenario: Antonio Williams | +0.00 | -3.60 | Availability status: questionable; No sourced usage; Limited snap sample |
+| 5 | Jonathon Brooks | 3.85 | Bench-depth scenario: Antonio Williams | +0.00 | -4.06 | Availability status: ir |
+| 6 | TreVeyon Henderson | 2.86 | Bench-depth scenario: Antonio Williams | +0.00 | -5.04 | No flagged data gap; review still required |
+| 7 | Keaton Mitchell | 2.72 | Bench-depth scenario: Antonio Williams | +0.00 | -5.18 | No flagged data gap; review still required |
+| 8 | Alvin Kamara | 2.58 | Bench-depth scenario: Antonio Williams | +0.00 | -5.32 | No flagged data gap; review still required |
+| 9 | Sione Vaki | 2.54 | Bench-depth scenario: Antonio Williams | +0.00 | -5.36 | No flagged data gap; review still required |
+| 10 | Zonovan Knight | 2.51 | Bench-depth scenario: Antonio Williams | +0.00 | -5.39 | No flagged data gap; review still required |
+| 11 | Roschon Johnson | 1.03 | Bench-depth scenario: Antonio Williams | +0.00 | -6.88 | No flagged data gap; review still required |
 
 ## WR
 
@@ -79,15 +78,16 @@ Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections an
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
 | 1 | New Orleans Saints | 6.82 | Bench-depth scenario: Antonio Williams | +0.00 | -1.08 | No sourced usage |
-| 2 | Green Bay Packers | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.63 | No sourced usage |
-| 3 | Tampa Bay Buccaneers | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.63 | No sourced usage |
-| 4 | New England Patriots | 6.22 | Bench-depth scenario: Antonio Williams | +0.00 | -1.69 | No sourced usage |
-| 5 | Baltimore Ravens | 5.99 | Bench-depth scenario: Antonio Williams | +0.00 | -1.92 | No sourced usage |
-| 6 | Tennessee Titans | 5.72 | Bench-depth scenario: Antonio Williams | +0.00 | -2.18 | No sourced usage |
-| 7 | Los Angeles Chargers | 5.38 | Bench-depth scenario: Antonio Williams | +0.00 | -2.52 | No sourced usage |
-| 8 | New York Giants | 5.03 | Bench-depth scenario: Antonio Williams | +0.00 | -2.88 | No sourced usage |
-| 9 | Indianapolis Colts | 5.00 | Bench-depth scenario: Antonio Williams | +0.00 | -2.90 | No sourced usage |
-| 10 | Washington Commanders | 4.73 | Bench-depth scenario: Antonio Williams | +0.00 | -3.17 | No sourced usage |
+| 2 | Houston Texans | 6.40 | Bench-depth scenario: Antonio Williams | +0.00 | -1.50 | No sourced usage |
+| 3 | Green Bay Packers | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.63 | No sourced usage |
+| 4 | Tampa Bay Buccaneers | 6.28 | Bench-depth scenario: Antonio Williams | +0.00 | -1.63 | No sourced usage |
+| 5 | New England Patriots | 6.22 | Bench-depth scenario: Antonio Williams | +0.00 | -1.69 | No sourced usage |
+| 6 | Baltimore Ravens | 5.99 | Bench-depth scenario: Antonio Williams | +0.00 | -1.92 | No sourced usage |
+| 7 | Tennessee Titans | 5.72 | Bench-depth scenario: Antonio Williams | +0.00 | -2.18 | No sourced usage |
+| 8 | Los Angeles Chargers | 5.38 | Bench-depth scenario: Antonio Williams | +0.00 | -2.52 | No sourced usage |
+| 9 | New York Giants | 5.03 | Bench-depth scenario: Antonio Williams | +0.00 | -2.88 | No sourced usage |
+| 10 | Indianapolis Colts | 5.00 | Bench-depth scenario: Antonio Williams | +0.00 | -2.90 | No sourced usage |
+| 11 | Washington Commanders | 4.73 | Bench-depth scenario: Antonio Williams | +0.00 | -3.17 | No sourced usage |
 
 ## Before making any claim
 

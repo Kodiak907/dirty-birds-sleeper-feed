@@ -1,21 +1,20 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2026-12-30T14:05:49.839785+00:00
-Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
+Generated: 2026-12-30T20:44:10.656519+00:00
+Sleeper snapshot: 2026-12-30T20:44:00.320185+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**5 transaction changes:** 4 completed, 0 pending/processing, 1 failed.
+**2 transaction changes:** 2 completed, 0 pending/processing, 0 failed.
 
-- **NEW** · transaction `1443561929787342848` · WAIVER · FAILED · Shameless Shoebills (#1) | Added: Caleb Douglas → Shameless Shoebills (#1) | FAAB bid: $0
-- **NEW** · transaction `1443556176351498240` · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Jameis Winston → Shameless Shoebills (#1) | Dropped: Chase Brown → Shameless Shoebills (#1) | FAAB bid: $0
-- **NEW** · transaction `1443555233547448320` · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: New York Jets → Shameless Shoebills (#1) | Dropped: Tommy Tremble → Shameless Shoebills (#1) | FAAB bid: $0
-- **NEW** · transaction `1443499115336986624` · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Chase McLaughlin → Shameless Shoebills (#1) | Dropped: Tampa Bay Buccaneers → Shameless Shoebills (#1) | FAAB bid: $0
-- **NEW** · transaction `1443057956550606848` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Caleb Douglas → JA’MARRTRIX (#7) | Dropped: Xavier Restrepo → JA’MARRTRIX (#7) | FAAB bid: $1
+- **NEW** · transaction `1444081392160899072` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Jacoby Brissett → JA’MARRTRIX (#7) | Dropped: Anthony Richardson Sr. → JA’MARRTRIX (#7)
+- **NEW** · transaction `1444073777469083648` · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Audric Estime → JA’MARRTRIX (#7) | Dropped: Houston Texans → JA’MARRTRIX (#7)
 
 ## Recently detected activity (up to 25)
 
+- 2026-12-30T20:44:10.656519+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Audric Estime → JA’MARRTRIX (#7) | Dropped: Houston Texans → JA’MARRTRIX (#7)
+- 2026-12-30T20:44:10.656519+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Jacoby Brissett → JA’MARRTRIX (#7) | Dropped: Anthony Richardson Sr. → JA’MARRTRIX (#7)
 - 2026-12-30T14:05:49.839785+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Caleb Douglas → JA’MARRTRIX (#7) | Dropped: Xavier Restrepo → JA’MARRTRIX (#7) | FAAB bid: $1
 - 2026-12-30T14:05:49.839785+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: Chase McLaughlin → Shameless Shoebills (#1) | Dropped: Tampa Bay Buccaneers → Shameless Shoebills (#1) | FAAB bid: $0
 - 2026-12-30T14:05:49.839785+00:00 · new_transaction · WAIVER · COMPLETE · Shameless Shoebills (#1) | Added: New York Jets → Shameless Shoebills (#1) | Dropped: Tommy Tremble → Shameless Shoebills (#1) | FAAB bid: $0
@@ -39,8 +38,6 @@ League: 1399157532559192064
 - 2026-12-19T22:57:04.359925+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Raheim Sanders → JA’MARRTRIX (#7)
 - 2026-12-18T23:36:00.744354+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Quinn Ewers → kfsn (#6)
 - 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Marvin Harrison Jr. → Shameless Shoebills (#1)
-- 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Andre Szmyt → Shameless Shoebills (#1)
-- 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Caleb Douglas → Shameless Shoebills (#1)
 
 ## Important limits
 

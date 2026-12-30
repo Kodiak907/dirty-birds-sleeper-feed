@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2026-12-30T14:05:54.590229+00:00
-Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
-nflverse observations: 2026-12-30T14:05:49.445648+00:00; injury feed loaded: True
+Generated: 2026-12-30T20:44:15.196331+00:00
+Sleeper snapshot: 2026-12-30T20:44:00.320185+00:00
+nflverse observations: 2026-12-30T20:44:10.197057+00:00; injury feed loaded: True
 
-**New observed changes:** 12. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,18 +31,8 @@ nflverse observations: 2026-12-30T14:05:49.445648+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Brian Thomas Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
-- **Chris Rodriguez Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '17'}
-- **Cyrus Allen** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
-- **Jayden Daniels** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
-- **Joe Burrow** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
-- **Josh Cameron** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '17'}
-- **Parker Washington** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
-- **Patrick Mahomes** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
-- **Rashee Rice** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
-- **Samaje Perine** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '17'}
-- **Stefon Diggs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
-- **Xavier Worthy** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

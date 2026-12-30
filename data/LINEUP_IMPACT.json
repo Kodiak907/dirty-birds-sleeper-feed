@@ -176,6 +176,111 @@
         ]
       },
       {
+        "bench_depth_delta_ppg": -1.505,
+        "best_candidate_drop": {
+          "added_starters": [],
+          "after_ppg": 136.105,
+          "before_ppg": 136.105,
+          "displaced_starters": [],
+          "drop": "Antonio Williams",
+          "drop_id": "13301",
+          "drop_is_fantasy_reserve": false,
+          "projected_lineup_gain_ppg": 0.0
+        },
+        "candidate": "Houston Texans",
+        "candidate_drop_options": [
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Antonio Williams",
+            "drop_id": "13301",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Kaelon Black",
+            "drop_id": "13414",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Jameis Winston",
+            "drop_id": "2306",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Chase McLaughlin",
+            "drop_id": "6650",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Tank Bigsby",
+            "drop_id": "9225",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Bryce Young",
+            "drop_id": "9228",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "Quentin Johnston",
+            "drop_id": "9754",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          },
+          {
+            "added_starters": [],
+            "after_ppg": 136.105,
+            "before_ppg": 136.105,
+            "displaced_starters": [],
+            "drop": "New York Jets",
+            "drop_id": "NYJ",
+            "drop_is_fantasy_reserve": false,
+            "projected_lineup_gain_ppg": 0.0
+          }
+        ],
+        "candidate_id": "HOU",
+        "improves_projected_starters": false,
+        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
+        "position": "DEF",
+        "projection_ppg": 6.4,
+        "team": "HOU",
+        "warnings": [
+          "No sourced usage"
+        ]
+      },
+      {
         "bench_depth_delta_ppg": -1.63,
         "best_candidate_drop": {
           "added_starters": [],
@@ -1999,7 +2104,7 @@
         "warnings": []
       },
       {
-        "bench_depth_delta_ppg": 6.165,
+        "bench_depth_delta_ppg": 6.95,
         "best_candidate_drop": {
           "added_starters": [],
           "after_ppg": 136.105,
@@ -2010,7 +2115,7 @@
           "drop_is_fantasy_reserve": false,
           "projected_lineup_gain_ppg": 0.0
         },
-        "candidate": "Jacoby Brissett",
+        "candidate": "Anthony Richardson Sr.",
         "candidate_drop_options": [
           {
             "added_starters": [],
@@ -2093,13 +2198,16 @@
             "projected_lineup_gain_ppg": 0.0
           }
         ],
-        "candidate_id": "3257",
+        "candidate_id": "9229",
         "improves_projected_starters": false,
         "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
         "position": "QB",
-        "projection_ppg": 14.07,
-        "team": "ARI",
-        "warnings": []
+        "projection_ppg": 14.855,
+        "team": "IND",
+        "warnings": [
+          "No sourced usage",
+          "Limited snap sample"
+        ]
       },
       {
         "bench_depth_delta_ppg": 1.285,
@@ -2206,111 +2314,6 @@
       }
     ],
     "RB": [
-      {
-        "bench_depth_delta_ppg": 0.465,
-        "best_candidate_drop": {
-          "added_starters": [],
-          "after_ppg": 136.105,
-          "before_ppg": 136.105,
-          "displaced_starters": [],
-          "drop": "Antonio Williams",
-          "drop_id": "13301",
-          "drop_is_fantasy_reserve": false,
-          "projected_lineup_gain_ppg": 0.0
-        },
-        "candidate": "Audric Estime",
-        "candidate_drop_options": [
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Antonio Williams",
-            "drop_id": "13301",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Kaelon Black",
-            "drop_id": "13414",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Jameis Winston",
-            "drop_id": "2306",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Chase McLaughlin",
-            "drop_id": "6650",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Tank Bigsby",
-            "drop_id": "9225",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Bryce Young",
-            "drop_id": "9228",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "Quentin Johnston",
-            "drop_id": "9754",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          },
-          {
-            "added_starters": [],
-            "after_ppg": 136.105,
-            "before_ppg": 136.105,
-            "displaced_starters": [],
-            "drop": "New York Jets",
-            "drop_id": "NYJ",
-            "drop_is_fantasy_reserve": false,
-            "projected_lineup_gain_ppg": 0.0
-          }
-        ],
-        "candidate_id": "11579",
-        "improves_projected_starters": false,
-        "not_adjusted_for": "injuries, route share, matchup difficulty, roster lock, waiver status, FAAB or playoff-week volatility",
-        "position": "RB",
-        "projection_ppg": 8.37,
-        "team": "CLE",
-        "warnings": [
-          "Limited snap sample"
-        ]
-      },
       {
         "bench_depth_delta_ppg": -1.465,
         "best_candidate_drop": {
@@ -6569,7 +6572,7 @@
       }
     ]
   },
-  "generated_at_utc": "2026-12-30T14:05:50.231380+00:00",
+  "generated_at_utc": "2026-12-30T20:44:11.045607+00:00",
   "limitations": [
     "Averages over explicitly projected weeks, not week-specific starting projections.",
     "Drop comparison is hypothetical; do not cut injured stashes or IR players on this model alone.",
@@ -6577,6 +6580,6 @@
     "Cumulative two-FLEX impact is recalculated but future schedules and injuries are not weighted."
   ],
   "model": "Exact 1QB/2RB/2WR/1TE/2FLEX/K/DEF lineup; swap one acquired candidate for one currently owned player.",
-  "sleeper_snapshot_utc": "2026-12-30T14:05:41.304914+00:00",
+  "sleeper_snapshot_utc": "2026-12-30T20:44:00.320185+00:00",
   "source_projection_date": "2026-12-29T01:00:13.564635+00:00"
 }

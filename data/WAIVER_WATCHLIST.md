@@ -1,18 +1,18 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2026-12-30T14:05:49.992705+00:00
-Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
+Generated: 2026-12-30T20:44:10.805972+00:00
+Sleeper snapshot: 2026-12-30T20:44:00.320185+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
 | Position | Available candidates |
 |---|---:|
 | QB | 323 |
-| RB | 622 |
+| RB | 621 |
 | WR | 1295 |
 | TE | 619 |
 | K | 138 |
-| DEF | 12 |
+| DEF | 13 |
 
 ## Position-specific projection rankings (screening only)
 
@@ -21,25 +21,24 @@ Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | J.J. McCarthy | NYG | 17.32 | 100% | 95.7% | Not flagged |
-| 2 | Jacoby Brissett | ARI | 14.07 | 100% | 86.0% | Not flagged |
+| 2 | Anthony Richardson Sr. | IND | 14.86 | 100% | — | Not flagged |
 | 3 | Tanner McKee | PHI | 9.19 | 100% | 45.7% | Not flagged |
 
 ### RB
 
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
-| 1 | Audric Estime | CLE | 8.37 | 100% | 30.0% | Not flagged |
-| 2 | Raheim Sanders | CLE | 6.44 | 100% | 36.0% | IR |
-| 3 | Mike Washington Jr. | LV | 5.83 | 100% | 26.0% | Questionable |
-| 4 | Seth McGowan | IND | 5.61 | 100% | 22.0% | Not flagged |
-| 5 | Joe Mixon | - | 4.31 | 100% | — | Questionable |
-| 6 | Jonathon Brooks | CAR | 3.85 | 100% | 25.7% | IR |
-| 7 | TreVeyon Henderson | NE | 2.86 | 100% | 21.3% | Not flagged |
-| 8 | Keaton Mitchell | LAC | 2.72 | 100% | 13.7% | Not flagged |
-| 9 | Alvin Kamara | NO | 2.58 | 100% | 11.0% | Not flagged |
-| 10 | Sione Vaki | DET | 2.54 | 100% | 36.3% | Not flagged |
-| 11 | Zonovan Knight | ARI | 2.51 | 100% | 18.0% | Not flagged |
-| 12 | Roschon Johnson | CHI | 1.03 | 100% | 1.0% | Not flagged |
+| 1 | Raheim Sanders | CLE | 6.44 | 100% | 36.0% | IR |
+| 2 | Mike Washington Jr. | LV | 5.83 | 100% | 26.0% | Questionable |
+| 3 | Seth McGowan | IND | 5.61 | 100% | 22.0% | Not flagged |
+| 4 | Joe Mixon | - | 4.31 | 100% | — | Questionable |
+| 5 | Jonathon Brooks | CAR | 3.85 | 100% | 25.7% | IR |
+| 6 | TreVeyon Henderson | NE | 2.86 | 100% | 21.3% | Not flagged |
+| 7 | Keaton Mitchell | LAC | 2.72 | 100% | 13.7% | Not flagged |
+| 8 | Alvin Kamara | NO | 2.58 | 100% | 11.0% | Not flagged |
+| 9 | Sione Vaki | DET | 2.54 | 100% | 36.3% | Not flagged |
+| 10 | Zonovan Knight | ARI | 2.51 | 100% | 18.0% | Not flagged |
+| 11 | Roschon Johnson | CHI | 1.03 | 100% | 1.0% | Not flagged |
 
 ### WR
 
@@ -90,15 +89,16 @@ Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | New Orleans Saints | NO | 6.82 | 100% | — | Not flagged |
-| 2 | Green Bay Packers | GB | 6.28 | 100% | — | Not flagged |
-| 3 | Tampa Bay Buccaneers | TB | 6.28 | 100% | — | Not flagged |
-| 4 | New England Patriots | NE | 6.22 | 100% | — | Not flagged |
-| 5 | Baltimore Ravens | BAL | 5.99 | 100% | — | Not flagged |
-| 6 | Tennessee Titans | TEN | 5.72 | 100% | — | Not flagged |
-| 7 | Los Angeles Chargers | LAC | 5.38 | 100% | — | Not flagged |
-| 8 | New York Giants | NYG | 5.03 | 100% | — | Not flagged |
-| 9 | Indianapolis Colts | IND | 5.00 | 100% | — | Not flagged |
-| 10 | Washington Commanders | WAS | 4.73 | 100% | — | Not flagged |
+| 2 | Houston Texans | HOU | 6.40 | 100% | — | Not flagged |
+| 3 | Green Bay Packers | GB | 6.28 | 100% | — | Not flagged |
+| 4 | Tampa Bay Buccaneers | TB | 6.28 | 100% | — | Not flagged |
+| 5 | New England Patriots | NE | 6.22 | 100% | — | Not flagged |
+| 6 | Baltimore Ravens | BAL | 5.99 | 100% | — | Not flagged |
+| 7 | Tennessee Titans | TEN | 5.72 | 100% | — | Not flagged |
+| 8 | Los Angeles Chargers | LAC | 5.38 | 100% | — | Not flagged |
+| 9 | New York Giants | NYG | 5.03 | 100% | — | Not flagged |
+| 10 | Indianapolis Colts | IND | 5.00 | 100% | — | Not flagged |
+| 11 | Washington Commanders | WAS | 4.73 | 100% | — | Not flagged |
 
 **Ranking method:** within each position, published Sleeper ROS PPG with >=70% week coverage. No claim of risk-adjusted or official waiver priority; injury, byes, role, roster fit and FAAB require review.
 
@@ -109,7 +109,6 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Player | Pos | Team | ROS PPG* | Recent 3-appearance snap share |
 |---|---|---|---:|---:|
 | J.J. McCarthy | QB | NYG | 17.32 | 95.7% |
-| Jacoby Brissett | QB | ARI | 14.07 | 86.0% |
 | Denzel Boston | WR | CLE | 9.44 | 65.3% |
 | Tanner McKee | QB | PHI | 9.19 | 45.7% |
 | Malachi Fields | WR | NYG | 7.55 | 83.0% |
@@ -128,11 +127,12 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Marvin Harrison Jr. | WR | HOU | 5.20 | 67.0% |
 | Chris Bell | WR | MIA | 5.03 | 86.0% |
 | David Njoku | TE | LAC | 5.01 | 48.3% |
+| Darnell Washington | TE | PIT | 4.92 | 62.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **48**
+Candidates with independently sourced projections AND usage data: **46**
 
 ## Coverage and rules
 

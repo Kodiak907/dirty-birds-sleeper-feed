@@ -1,12 +1,11 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2026-12-30T14:05:49.875396+00:00
-Sleeper snapshot: 2026-12-30T14:05:41.304914+00:00
+Generated: 2026-12-30T20:44:10.690525+00:00
+Sleeper snapshot: 2026-12-30T20:44:00.320185+00:00
 
-Roster change entries: 2. New completed trade entries: 0.
+Roster change entries: 1. New completed trade entries: 0.
 
-- Shameless Shoebills: added Jameis Winston, Chase McLaughlin, New York Jets; dropped Tommy Tremble, Chase Brown, Tampa Bay Buccaneers
-- JA’MARRTRIX: added Caleb Douglas; dropped Xavier Restrepo
+- JA’MARRTRIX: added Audric Estime, Jacoby Brissett; dropped Anthony Richardson Sr., Houston Texans
 
 ## Limits
 
