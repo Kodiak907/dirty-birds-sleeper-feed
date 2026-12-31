@@ -18,11 +18,11 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Raheim Sanders | 6.44 | +2.08 | 36.0% | Carries 12.0 | sleeper_injury_ir |
-| 2 | Mike Washington Jr. | 5.83 | +1.46 | 26.0% | Carries 9.0 | sleeper_injury_questionable, injury_report_observation_review |
+| 2 | Mike Washington Jr. | 5.83 | +1.46 | 26.0% | Carries 9.0 | sleeper_injury_questionable |
 | 3 | Seth McGowan | 5.61 | +1.25 | 22.0% | Carries 4.0 | No modeled flags (not medically cleared) |
 | 4 | Joe Mixon | 4.31 | -0.06 | — | — | sleeper_injury_questionable, snap_data_missing, usage_sample_missing, carries_missing |
 | 5 | Jonathon Brooks | 3.85 | -0.52 | 25.7% | Carries 8.0 | sleeper_injury_ir |
-| 6 | TreVeyon Henderson | 2.86 | -1.51 | 21.3% | Carries 4.7 | injury_report_observation_review |
+| 6 | TreVeyon Henderson | 2.86 | -1.51 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
 | 7 | Keaton Mitchell | 2.72 | -1.65 | 13.7% | Carries 2.0 | No modeled flags (not medically cleared) |
 | 8 | Alvin Kamara | 2.58 | -1.78 | 11.0% | Carries 2.0 | No modeled flags (not medically cleared) |
 | 9 | Sione Vaki | 2.54 | -1.82 | 36.3% | Carries 6.3 | No modeled flags (not medically cleared) |
@@ -54,7 +54,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | 2 | Chig Okonkwo | 5.75 | -6.78 | 64.3% | Tgt 3.3 | No modeled flags (not medically cleared) |
 | 3 | Gunnar Helm | 5.72 | -6.80 | 79.7% | Tgt 7.0 | No modeled flags (not medically cleared) |
 | 4 | Brevyn Spann-Ford | 5.22 | -7.31 | 83.3% | Tgt 3.7 | No modeled flags (not medically cleared) |
-| 5 | David Njoku | 5.01 | -7.52 | 48.3% | Tgt 4.7 | sleeper_injury_ir, injury_report_observation_review |
+| 5 | David Njoku | 5.01 | -7.52 | 48.3% | Tgt 4.7 | sleeper_injury_ir |
 | 6 | Colby Parkinson | 4.92 | -7.60 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 7 | Darnell Washington | 4.92 | -7.61 | 62.7% | Tgt 2.3 | No modeled flags (not medically cleared) |
 | 8 | Cade Otton | 4.90 | -7.62 | 94.7% | Tgt 4.3 | No modeled flags (not medically cleared) |

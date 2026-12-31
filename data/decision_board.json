@@ -25,7 +25,7 @@
       "ppg": 7.89
     }
   },
-  "generated_at_utc": "2026-12-31T01:39:34.038004+00:00",
+  "generated_at_utc": "2026-12-31T09:17:17.209502+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -434,8 +434,8 @@
           "carries_per_game": 3.67,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "10"
+            "practice_status": "Did Not Participate In Practice",
+            "week": "17"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -537,15 +537,11 @@
         "audit": {
           "carries_per_game": 9.0,
           "flags": [
-            "sleeper_injury_questionable",
-            "injury_report_observation_review"
+            "sleeper_injury_questionable"
           ],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Foot",
-            "report_secondary_injury": "Back",
-            "report_status": "Questionable",
-            "week": "7"
+            "week": "17"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -646,14 +642,10 @@
       {
         "audit": {
           "carries_per_game": 4.67,
-          "flags": [
-            "injury_report_observation_review"
-          ],
+          "flags": [],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
-            "report_primary_injury": "Illness",
-            "report_status": "Out",
-            "week": "16"
+            "week": "17"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -702,8 +694,8 @@
           "carries_per_game": 2.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "15"
+            "practice_status": "Did Not Participate In Practice",
+            "week": "17"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -727,8 +719,8 @@
           "carries_per_game": 6.33,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "16"
+            "practice_status": "Did Not Participate In Practice",
+            "week": "17"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -902,14 +894,11 @@
         "audit": {
           "carries_per_game": 0.0,
           "flags": [
-            "sleeper_injury_ir",
-            "injury_report_observation_review"
+            "sleeper_injury_ir"
           ],
           "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "report_primary_injury": "Foot",
-            "report_status": "Questionable",
-            "week": "16"
+            "practice_status": "Did Not Participate In Practice",
+            "week": "17"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -959,8 +948,8 @@
           "carries_per_game": 0.0,
           "flags": [],
           "injury_report_observation": {
-            "practice_status": "Full Participation in Practice",
-            "week": "16"
+            "practice_status": "Did Not Participate In Practice",
+            "week": "17"
           },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
@@ -1588,5 +1577,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2026-12-31T01:39:25.548239+00:00"
+  "snapshot_utc": "2026-12-31T09:17:11.351693+00:00"
 }

@@ -1,6 +1,6 @@
 # Dirty Birds — Gameday Availability Decision Board
 
-Week 17 | Snapshot: 2026-12-31T01:39:25.548239+00:00
+Week 17 | Snapshot: 2026-12-31T09:17:11.351693+00:00
 
 **PROVISIONAL: reconciled historical NFL activations and Sleeper injury tags; ESPN reports are not official submissions.**
 ESPN event status: espn_no_explicit_inactive_names_available. Confirm any report with the NFL/team inactive release.
