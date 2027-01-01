@@ -33,12 +33,12 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | Denzel Boston | 9.44 | +1.55 | 65.3% | Tgt 4.3 | injury_report_observation_review |
+| 1 | Denzel Boston | 9.44 | +1.55 | 65.3% | Tgt 4.3 | No modeled flags (not medically cleared) |
 | 2 | Konata Mumpfield | 8.46 | +0.57 | — | — | snap_data_missing, usage_sample_missing, targets_missing |
 | 3 | Malachi Fields | 7.55 | -0.33 | 83.0% | Tgt 3.3 | No modeled flags (not medically cleared) |
 | 4 | Xavier Restrepo | 6.91 | -0.98 | 75.3% | Tgt 8.0 | No modeled flags (not medically cleared) |
 | 5 | Adonai Mitchell | 6.79 | -1.10 | 67.0% | Tgt 2.7 | No modeled flags (not medically cleared) |
-| 6 | Ja'Kobi Lane | 6.57 | -1.32 | 80.3% | Tgt 5.7 | injury_report_observation_review |
+| 6 | Ja'Kobi Lane | 6.57 | -1.32 | 89.7% | Tgt 5.7 | injury_report_observation_review |
 | 7 | Ted Hurst III | 6.37 | -1.52 | — | Tgt 7.7 | snap_data_missing, usage_sample_missing |
 | 8 | Mack Hollins | 6.25 | -1.64 | 88.7% | Tgt 7.0 | sleeper_injury_ir |
 | 9 | Zachariah Branch | 5.59 | -2.30 | 64.3% | Tgt 4.7 | No modeled flags (not medically cleared) |

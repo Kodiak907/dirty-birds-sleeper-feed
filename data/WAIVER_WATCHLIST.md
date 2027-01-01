@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2027-01-01T06:36:32.894585+00:00
-Sleeper snapshot: 2027-01-01T06:36:26.948026+00:00
+Generated: 2027-01-01T15:44:57.826834+00:00
+Sleeper snapshot: 2027-01-01T15:44:52.054413+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -49,7 +49,7 @@ Sleeper snapshot: 2027-01-01T06:36:26.948026+00:00
 | 3 | Malachi Fields | NYG | 7.55 | 100% | 83.0% | Not flagged |
 | 4 | Xavier Restrepo | TEN | 6.91 | 100% | 75.3% | Not flagged |
 | 5 | Adonai Mitchell | NYJ | 6.79 | 100% | 67.0% | Not flagged |
-| 6 | Ja'Kobi Lane | BAL | 6.57 | 100% | 80.3% | Not flagged |
+| 6 | Ja'Kobi Lane | BAL | 6.57 | 100% | 89.7% | Not flagged |
 | 7 | Ted Hurst III | TB | 6.37 | 100% | — | Not flagged |
 | 8 | Mack Hollins | NE | 6.25 | 100% | 88.7% | IR |
 | 9 | Zachariah Branch | ATL | 5.59 | 100% | 64.3% | Not flagged |
@@ -114,7 +114,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Malachi Fields | WR | NYG | 7.55 | 83.0% |
 | Xavier Restrepo | WR | TEN | 6.91 | 75.3% |
 | Adonai Mitchell | WR | NYJ | 6.79 | 67.0% |
-| Ja'Kobi Lane | WR | BAL | 6.57 | 80.3% |
+| Ja'Kobi Lane | WR | BAL | 6.57 | 89.7% |
 | Raheim Sanders | RB | CLE | 6.44 | 36.0% |
 | Mack Hollins | WR | NE | 6.25 | 88.7% |
 | Tommy Tremble | TE | CAR | 6.04 | 83.7% |

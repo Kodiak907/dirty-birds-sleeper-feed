@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2027-01-01T06:36:37.475361+00:00
-Sleeper snapshot: 2027-01-01T06:36:26.948026+00:00
-nflverse observations: 2027-01-01T06:36:32.320109+00:00; injury feed loaded: True
+Generated: 2027-01-01T15:45:02.390133+00:00
+Sleeper snapshot: 2027-01-01T15:44:52.054413+00:00
+nflverse observations: 2027-01-01T15:44:57.273012+00:00; injury feed loaded: True
 
-**New observed changes:** 0. Initial baseline: False.
+**New observed changes:** 23. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,8 +31,29 @@ nflverse observations: 2027-01-01T06:36:32.320109+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
-
+- **Alvin Kamara** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
+- **Brian Thomas Jr.** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Hamstring', 'report_status': 'Out', 'week': '17'}
+- **Chuba Hubbard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
+- **Dalton Kincaid** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
+- **Darius Cooper** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '17'}
+- **Darnell Washington** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
+- **David Njoku** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
+- **Denzel Boston** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '17'}
+- **Drake London** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
+- **Ja'Marr Chase** (snap_share_change): Snap share rose 15.0 percentage points between last two recorded appearances (week 17); confirm role/injury context.
+- **Jahmyr Gibbs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
+- **Josh Jacobs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
+- **Mark Andrews** (snap_share_change): Snap share fell 20.0 percentage points between last two recorded appearances (week 17); confirm role/injury context.
+- **Mike Gesicki** (snap_share_change): Snap share rose 17.0 percentage points between last two recorded appearances (week 17); confirm role/injury context.
+- **Ollie Gordon II** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
+- **Rhamondre Stevenson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
+- **Samaje Perine** (snap_share_change): Snap share fell 20.0 percentage points between last two recorded appearances (week 17); confirm role/injury context.
+- **Sione Vaki** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'week': '17'}
+- **Stefon Diggs** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Limited Participation in Practice', 'report_primary_injury': 'Illness', 'report_status': 'Questionable', 'week': '17'}
+- **Tee Higgins** (snap_share_change): Snap share rose 17.0 percentage points between last two recorded appearances (week 17); confirm role/injury context.
+- **Tony Pollard** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
+- **Woody Marks** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'week': '17'}
+- **Xavier Worthy** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Did Not Participate In Practice', 'report_primary_injury': 'Shoulder', 'report_status': 'Out', 'week': '17'}
 
 ## Guardrails
 
