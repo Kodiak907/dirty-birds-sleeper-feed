@@ -1,6 +1,6 @@
 # Dirty Birds — Negotiation Intelligence Shortlist
 
-Generated: 2026-12-31T20:56:45.184401+00:00
+Generated: 2027-01-01T21:21:46.220414+00:00
 
 **Screened trade ideas only; not market-priced, predicted to be accepted, or authorized offers.**
 

@@ -1,6 +1,6 @@
 {
   "all_reviewed": 16,
-  "generated_at_utc": "2026-12-31T20:56:45.184401+00:00",
+  "generated_at_utc": "2027-01-01T21:21:46.220414+00:00",
   "limitations": [
     "Acceptance odds unavailable. Never convert score to a probability.",
     "Position depth heuristic is a rough proxy for roster needs, not manager preference.",
@@ -10,7 +10,7 @@
   "market_truth": "No independently verified ADP, expert trade chart or league negotiation behavior has been sourced. Position-relative projected PPG is NOT fair market value.",
   "screen_formula": "1.5*our line-up gain + 0.9*min(their gain,5) + 0.35*mean valid weeks 15-17 gain - 2*percentile imbalance - 2*redundant outgoing - 1 if playoff weeks incomplete",
   "source_projections_as_of": "2026-12-29T01:00:13.564635+00:00",
-  "source_rosters_as_of": "2026-12-31T17:50:06.486449+00:00",
+  "source_rosters_as_of": "2027-01-01T15:44:52.054413+00:00",
   "top_five": [
     {
       "acceptance_probability": null,

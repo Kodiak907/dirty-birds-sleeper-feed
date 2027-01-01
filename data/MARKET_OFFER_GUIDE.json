@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T20:56:45.216536+00:00",
+  "generated_at_utc": "2027-01-01T21:21:46.252551+00:00",
   "limitations": [
     "Value ratios are not exchange rates or manager acceptance probabilities.",
     "Full-PPR market baseline differs from FFL half-PPR.",
@@ -11,7 +11,7 @@
   "market_baseline": "12-team 1QB FULL PPR redraft; FFL is HALF PPR",
   "no_automatic_trade_offers": true,
   "not_a_probability": true,
-  "priced_candidates": 6,
+  "priced_candidates": 3,
   "qualified_top_five": [
     {
       "acceptance_probability": null,
@@ -34,10 +34,10 @@
         }
       ],
       "market_quote": {
-        "paid": 5565,
-        "paid_to_received_ratio": 0.822,
+        "paid": 6339,
+        "paid_to_received_ratio": 0.936,
         "received": 6774,
-        "relative_value_difference_pct": -17.8
+        "relative_value_difference_pct": -6.4
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
@@ -86,10 +86,10 @@
         }
       ],
       "market_quote": {
-        "paid": 1681,
-        "paid_to_received_ratio": 1.017,
+        "paid": 1607,
+        "paid_to_received_ratio": 0.972,
         "received": 1653,
-        "relative_value_difference_pct": 1.7
+        "relative_value_difference_pct": -2.8
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
@@ -116,108 +116,10 @@
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 138.58,
-      "dirty_birds_before": 136.105,
-      "dirty_birds_delta_ppg": 2.48,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 15.74
-        },
-        {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "pos": "RB",
-          "projected_ppg": 8.28
-        }
-      ],
-      "market_quote": {
-        "paid": 2991,
-        "paid_to_received_ratio": 0.902,
-        "received": 3316,
-        "relative_value_difference_pct": -9.8
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 3.496,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 109.575,
-      "opponent_before": 108.12,
-      "opponent_delta_ppg": 1.45,
-      "opponent_drop_to_fit": "Bucky Irving",
-      "opponent_roster_id": 5,
-      "projected_ppg_received": 18.22,
-      "projected_ppg_sent": 24.02,
-      "receive": [
-        {
-          "id": "4046",
-          "name": "Patrick Mahomes",
-          "pos": "QB",
-          "projected_ppg": 18.22
-        }
-      ],
-      "starter_benefit": {
-        "them": 1.45,
-        "us": 2.48
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 136.865,
-      "dirty_birds_before": 136.105,
-      "dirty_birds_delta_ppg": 0.76,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 15.74
-        }
-      ],
-      "market_quote": {
-        "paid": 2048,
-        "paid_to_received_ratio": 0.886,
-        "received": 2311,
-        "relative_value_difference_pct": -11.4
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 0.654,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 121.81,
-      "opponent_before": 121.81,
-      "opponent_delta_ppg": 0.0,
-      "opponent_drop_to_fit": null,
-      "opponent_roster_id": 8,
-      "projected_ppg_received": 16.5,
-      "projected_ppg_sent": 15.74,
-      "receive": [
-        {
-          "id": "12524",
-          "name": "Shedeur Sanders",
-          "pos": "QB",
-          "projected_ppg": 16.5
-        }
-      ],
-      "starter_benefit": {
-        "them": 0.0,
-        "us": 0.76
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
     }
   ],
   "source": "Values by TheTradeCalc — https://thetradecalc.com",
-  "source_as_of": "2026-12-31T20:56:45.060810+00:00",
+  "source_as_of": "2027-01-01T21:21:46.141052+00:00",
   "unpriced_cases": 0,
   "unpriced_examples": []
 }
