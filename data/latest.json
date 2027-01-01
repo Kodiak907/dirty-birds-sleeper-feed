@@ -4744,7 +4744,7 @@
       "type": "snake"
     }
   ],
-  "fetched_at_utc": "2027-01-01T15:44:52.054413+00:00",
+  "fetched_at_utc": "2027-01-01T22:10:01.106875+00:00",
   "league": {
     "avatar": "e0e5b7b1e573ccb16828abb70bd77bd5",
     "bracket_id": 1441253773644152832,
@@ -4757,9 +4757,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1444081392324472832",
+    "last_message_id": "1444791443574001664",
     "last_message_text_map": null,
-    "last_message_time": 1798658342967,
+    "last_message_time": 1798827632377,
     "last_pinned_message_id": "1440549224990117888",
     "last_read_id": null,
     "league_id": "1399157532559192064",
@@ -12255,6 +12255,7 @@
           "7564",
           "8144",
           "8151",
+          "9229",
           "9753",
           "SEA"
         ],
@@ -12276,6 +12277,7 @@
           "7564": 42.5,
           "8144": 0.0,
           "8151": 0.0,
+          "9229": 0.0,
           "9753": 0.0,
           "SEA": 0.0
         },
@@ -19276,7 +19278,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 250,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 8
       },
       "starters": [
@@ -19638,11 +19640,11 @@
         "13296",
         "13337",
         "13670",
-        "3257",
         "6083",
         "7564",
         "8144",
         "8151",
+        "9229",
         "9753",
         "SEA"
       ],
@@ -19661,7 +19663,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 240,
-        "waiver_position": 11,
+        "waiver_position": 12,
         "wins": 7
       },
       "starters": [
@@ -24090,6 +24092,36 @@
       }
     ],
     "17": [
+      {
+        "adds": {
+          "9229": 7
+        },
+        "consenter_ids": [
+          7
+        ],
+        "created": 1798658634555,
+        "creator": "1399626237600624640",
+        "draft_picks": [],
+        "drops": {
+          "3257": 7
+        },
+        "leg": 17,
+        "metadata": {
+          "notes": "Your waiver claim was processed successfully!"
+        },
+        "roster_ids": [
+          7
+        ],
+        "settings": {
+          "seq": 0,
+          "waiver_bid": 0
+        },
+        "status": "complete",
+        "status_updated": 1798827632313,
+        "transaction_id": "1444082615337390080",
+        "type": "waiver",
+        "waiver_budget": []
+      },
       {
         "adds": {
           "3257": 7

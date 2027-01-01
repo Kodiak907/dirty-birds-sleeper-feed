@@ -1,6 +1,6 @@
 # Dirty Birds — Two-FLEX Waiver Lineup Impact
 
-Generated: 2027-01-01T15:44:58.112145+00:00
+Generated: 2027-01-01T22:10:07.681173+00:00
 **Read-only hypothetical screening; NOT add/drop instructions or verified weekly forecasts.**
 
 Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections and injury status require manual verification.
@@ -10,7 +10,7 @@ Baseline illustrative optimal PPG: **136.10**. Weeks with partial projections an
 | # | Free agent | PPG | Hypothetical depth swap | Starter gain | Bench PPG difference | Flags |
 |---:|---|---:|---|---:|---:|---|
 | 1 | J.J. McCarthy | 17.32 | Antonio Williams | +1.57 | +9.41 | No flagged data gap; review still required |
-| 2 | Anthony Richardson Sr. | 14.86 | Bench-depth scenario: Antonio Williams | +0.00 | +6.95 | No sourced usage; Limited snap sample |
+| 2 | Jacoby Brissett | 14.07 | Bench-depth scenario: Antonio Williams | +0.00 | +6.17 | No flagged data gap; review still required |
 | 3 | Tanner McKee | 9.19 | Bench-depth scenario: Antonio Williams | +0.00 | +1.28 | No flagged data gap; review still required |
 
 ## RB

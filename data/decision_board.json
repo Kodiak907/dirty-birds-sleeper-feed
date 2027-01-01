@@ -25,7 +25,7 @@
       "ppg": 7.89
     }
   },
-  "generated_at_utc": "2027-01-01T15:44:57.986177+00:00",
+  "generated_at_utc": "2027-01-01T22:10:07.570887+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -456,28 +456,28 @@
       },
       {
         "audit": {
-          "carries_per_game": null,
-          "flags": [
-            "snap_data_missing",
-            "usage_sample_missing"
-          ],
-          "injury_report_observation": null,
+          "carries_per_game": 4.0,
+          "flags": [],
+          "injury_report_observation": {
+            "practice_status": "Did Not Participate In Practice",
+            "week": "9"
+          },
           "not_an_injury_probability": true,
           "projection_coverage": 1.0,
-          "recent_snap_pct": null,
-          "snap_trend_3_appearances_pp": null,
-          "targets_per_game": null
+          "recent_snap_pct": 86.0,
+          "snap_trend_3_appearances_pp": -42.0,
+          "targets_per_game": 0.0
         },
-        "name": "Anthony Richardson Sr.",
-        "ppg": 14.86,
+        "name": "Jacoby Brissett",
+        "ppg": 14.07,
         "replacement_reference": {
           "name": "Bryce Young",
           "ppg": 15.345
         },
-        "same_position_uplift_ppg": -0.49,
+        "same_position_uplift_ppg": -1.28,
         "screen_only": true,
-        "sleeper_id": "9229",
-        "team": "IND"
+        "sleeper_id": "3257",
+        "team": "ARI"
       },
       {
         "audit": {
@@ -1572,5 +1572,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2027-01-01T15:44:52.054413+00:00"
+  "snapshot_utc": "2027-01-01T22:10:01.106875+00:00"
 }

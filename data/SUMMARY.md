@@ -1,6 +1,6 @@
 # FFL / Dirty Birds â Sleeper intelligence feed
 
-Updated: 2027-01-01T15:44:52.054413+00:00
+Updated: 2027-01-01T22:10:01.106875+00:00
 League: 1399157532559192064
 NFL week: 17
 
@@ -19,7 +19,8 @@ NFL week: 17
 - Roster 12: Cokerthestroker | 9-5 | FAAB used: 188
 
 ## Changes detected in this run
-No changes versus previous captured snapshot.
+- Roster 7: added Anthony Richardson Sr.; dropped Jacoby Brissett
+- Transaction 1444082615337390080: waiver / complete / rosters [7] / adds {'9229': 7} / drops {'3257': 7} / FAAB bid 0
 
 This is public read-only Sleeper data; transactions include statuses and must not be assumed completed until marked complete.
 Raw JSON: data/latest.json; names: data/player_names.json; accumulated changes: data/events.json.

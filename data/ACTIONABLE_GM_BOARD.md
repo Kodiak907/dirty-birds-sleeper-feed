@@ -1,6 +1,6 @@
 # Dirty Birds — GM Quality-Control Board
 
-Generated: 2027-01-01T15:44:58.198129+00:00
+Generated: 2027-01-01T22:10:07.756814+00:00
 
 **Realistic research, not automatic offers or claims.**
 
@@ -19,7 +19,6 @@ The prior two trades are suppressed because both teams' projected gains were mar
 ## Rejected old offers
 
 - Tank Bigsby, Quentin Johnston for Jared Goff: Overpays in outgoing assets for a marginal gain
-- C.J. Stroud for Shedeur Sanders: Too little projected starter benefit for roster disruption; Opponent has insufficient demonstrated benefit
 
 ## Required checks
 

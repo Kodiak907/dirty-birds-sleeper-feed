@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T15:44:58.198129+00:00",
-  "roster_snapshot_utc": "2027-01-01T15:44:52.054413+00:00",
+  "generated_at_utc": "2027-01-01T22:10:07.756814+00:00",
+  "roster_snapshot_utc": "2027-01-01T22:10:01.106875+00:00",
   "trade_qualified_for_negotiation_review": [
     {
       "acceptance_probability": null,
@@ -23,10 +23,10 @@
         }
       ],
       "market_quote": {
-        "paid": 5565,
-        "paid_to_received_ratio": 0.822,
+        "paid": 6339,
+        "paid_to_received_ratio": 0.936,
         "received": 6774,
-        "relative_value_difference_pct": -17.8
+        "relative_value_difference_pct": -6.4
       },
       "market_screen": "in_range",
       "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
@@ -53,58 +53,6 @@
       },
       "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
       "warnings": []
-    },
-    {
-      "acceptance_probability": null,
-      "dirty_birds_after": 138.58,
-      "dirty_birds_before": 136.105,
-      "dirty_birds_delta_ppg": 2.48,
-      "dirty_birds_drop_to_fit": null,
-      "give": [
-        {
-          "id": "9758",
-          "name": "C.J. Stroud",
-          "pos": "QB",
-          "projected_ppg": 15.74
-        },
-        {
-          "id": "9225",
-          "name": "Tank Bigsby",
-          "pos": "RB",
-          "projected_ppg": 8.28
-        }
-      ],
-      "market_quote": {
-        "paid": 2991,
-        "paid_to_received_ratio": 0.902,
-        "received": 3316,
-        "relative_value_difference_pct": -9.8
-      },
-      "market_screen": "in_range",
-      "maximum_price_note": "No justified maximum offer without validated market, player risk, and Coach's priorities.",
-      "mutual_benefit_screen_score": 3.496,
-      "opening_note": "Consider exploratory discussion only after current injury, workload, playoff review.",
-      "opponent_after": 109.575,
-      "opponent_before": 108.12,
-      "opponent_delta_ppg": 1.45,
-      "opponent_drop_to_fit": "Bucky Irving",
-      "opponent_roster_id": 5,
-      "projected_ppg_received": 18.22,
-      "projected_ppg_sent": 24.02,
-      "receive": [
-        {
-          "id": "4046",
-          "name": "Patrick Mahomes",
-          "pos": "QB",
-          "projected_ppg": 18.22
-        }
-      ],
-      "starter_benefit": {
-        "them": 1.45,
-        "us": 2.48
-      },
-      "trade_value_caveat": "Lineup PPG benefit is not manager willingness or market/fair value.",
-      "warnings": []
     }
   ],
   "trade_rejected": [
@@ -118,18 +66,6 @@
       ],
       "receive": [
         "Jared Goff"
-      ]
-    },
-    {
-      "give": [
-        "C.J. Stroud"
-      ],
-      "reasons": [
-        "Too little projected starter benefit for roster disruption",
-        "Opponent has insufficient demonstrated benefit"
-      ],
-      "receive": [
-        "Shedeur Sanders"
       ]
     }
   ],

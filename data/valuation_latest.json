@@ -6,7 +6,7 @@
     "No automated injuries, routes, snap shares or rest-of-season projections are provided.",
     "Do not approve trades or estimate championship odds from these numbers alone."
   ],
-  "generated_at_utc": "2027-01-01T15:44:57.756916+00:00",
+  "generated_at_utc": "2027-01-01T22:10:07.364923+00:00",
   "league": {
     "lineup": [
       "QB",
@@ -7408,34 +7408,6 @@
           ]
         },
         {
-          "actual_points_total": 42.6,
-          "actual_points_weekly_avg": 2.66,
-          "id": "3257",
-          "n_weeks": 16,
-          "name": "Jacoby Brissett",
-          "nonzero_weeks": 4,
-          "on_fantasy_reserve": false,
-          "position": "QB",
-          "weekly_points": [
-            0.0,
-            0.0,
-            0.0,
-            7.44,
-            24.78,
-            6.92,
-            0.0,
-            3.46,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        },
-        {
           "actual_points_total": 118.0,
           "actual_points_weekly_avg": 7.38,
           "id": "6083",
@@ -7545,6 +7517,34 @@
             9.0,
             24.3,
             15.6
+          ]
+        },
+        {
+          "actual_points_total": 60.32,
+          "actual_points_weekly_avg": 3.77,
+          "id": "9229",
+          "n_weeks": 16,
+          "name": "Anthony Richardson Sr.",
+          "nonzero_weeks": 3,
+          "on_fantasy_reserve": false,
+          "position": "QB",
+          "weekly_points": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            27.5,
+            16.4,
+            16.42
           ]
         },
         {
@@ -7695,23 +7695,18 @@
             ]
           },
           {
-            "actual_points_total": 42.6,
-            "actual_points_weekly_avg": 2.66,
-            "id": "3257",
+            "actual_points_total": 60.32,
+            "actual_points_weekly_avg": 3.77,
+            "id": "9229",
             "n_weeks": 16,
-            "name": "Jacoby Brissett",
-            "nonzero_weeks": 4,
+            "name": "Anthony Richardson Sr.",
+            "nonzero_weeks": 3,
             "on_fantasy_reserve": false,
             "position": "QB",
             "weekly_points": [
               0.0,
               0.0,
               0.0,
-              7.44,
-              24.78,
-              6.92,
-              0.0,
-              3.46,
               0.0,
               0.0,
               0.0,
@@ -7719,7 +7714,12 @@
               0.0,
               0.0,
               0.0,
-              0.0
+              0.0,
+              0.0,
+              0.0,
+              27.5,
+              16.4,
+              16.42
             ]
           }
         ],
@@ -13519,6 +13519,6 @@
       "team": "Cokerthestroker"
     }
   ],
-  "snapshot_utc": "2027-01-01T15:44:52.054413+00:00",
+  "snapshot_utc": "2027-01-01T22:10:01.106875+00:00",
   "source": "Sleeper historical per-player matchup points, 2026 Weeks 1-16"
 }

@@ -10,7 +10,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | J.J. McCarthy | 17.32 | +1.97 | 95.7% | — | No modeled flags (not medically cleared) |
-| 2 | Anthony Richardson Sr. | 14.86 | -0.49 | — | — | snap_data_missing, usage_sample_missing |
+| 2 | Jacoby Brissett | 14.07 | -1.28 | 86.0% | — | No modeled flags (not medically cleared) |
 | 3 | Tanner McKee | 9.19 | -6.16 | 45.7% | — | No modeled flags (not medically cleared) |
 
 ## RB — reference: Kaelon Black (4.37 PPG)

@@ -1,15 +1,18 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2027-01-01T15:44:57.637967+00:00
-Sleeper snapshot: 2027-01-01T15:44:52.054413+00:00
+Generated: 2027-01-01T22:10:07.264263+00:00
+Sleeper snapshot: 2027-01-01T22:10:01.106875+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-No newly detected transactions or transaction-status changes.
+**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
+
+- **NEW** · transaction `1444082615337390080` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Anthony Richardson Sr. → JA’MARRTRIX (#7) | Dropped: Jacoby Brissett → JA’MARRTRIX (#7) | FAAB bid: $0
 
 ## Recently detected activity (up to 25)
 
+- 2027-01-01T22:10:07.264263+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Anthony Richardson Sr. → JA’MARRTRIX (#7) | Dropped: Jacoby Brissett → JA’MARRTRIX (#7) | FAAB bid: $0
 - 2026-12-30T20:44:10.656519+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Audric Estime → JA’MARRTRIX (#7) | Dropped: Houston Texans → JA’MARRTRIX (#7)
 - 2026-12-30T20:44:10.656519+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Jacoby Brissett → JA’MARRTRIX (#7) | Dropped: Anthony Richardson Sr. → JA’MARRTRIX (#7)
 - 2026-12-30T14:05:49.839785+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Caleb Douglas → JA’MARRTRIX (#7) | Dropped: Xavier Restrepo → JA’MARRTRIX (#7) | FAAB bid: $1
@@ -34,7 +37,6 @@ No newly detected transactions or transaction-status changes.
 - 2026-12-20T07:56:25.388932+00:00 · new_transaction · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Caleb Douglas → JA’MARRTRIX (#7) | Dropped: Ted Hurst III → JA’MARRTRIX (#7) | FAAB bid: $0
 - 2026-12-19T22:57:04.359925+00:00 · new_transaction · FREE_AGENT · COMPLETE · JA’MARRTRIX (#7) | Added: Raheim Sanders → JA’MARRTRIX (#7)
 - 2026-12-18T23:36:00.744354+00:00 · new_transaction · FREE_AGENT · COMPLETE · kfsn (#6) | Added: Quinn Ewers → kfsn (#6)
-- 2026-12-18T08:03:19.882111+00:00 · new_transaction · FREE_AGENT · COMPLETE · Shameless Shoebills (#1) | Dropped: Marvin Harrison Jr. → Shameless Shoebills (#1)
 
 ## Important limits
 

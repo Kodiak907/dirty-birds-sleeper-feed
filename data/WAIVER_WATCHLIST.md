@@ -1,7 +1,7 @@
 # Dirty Birds — Waiver Intelligence Watchlist
 
-Generated: 2027-01-01T15:44:57.826834+00:00
-Sleeper snapshot: 2027-01-01T15:44:52.054413+00:00
+Generated: 2027-01-01T22:10:07.428716+00:00
+Sleeper snapshot: 2027-01-01T22:10:01.106875+00:00
 
 **Ownership verified against Sleeper. Future-value ranking withheld until sources are complete.**
 
@@ -21,7 +21,7 @@ Sleeper snapshot: 2027-01-01T15:44:52.054413+00:00
 | # | Player | Team | ROS PPG | Proj. coverage | Snap % | Injury tag |
 |---:|---|---|---:|---:|---:|---|
 | 1 | J.J. McCarthy | NYG | 17.32 | 100% | 95.7% | Not flagged |
-| 2 | Anthony Richardson Sr. | IND | 14.86 | 100% | — | Not flagged |
+| 2 | Jacoby Brissett | ARI | 14.07 | 100% | 86.0% | Not flagged |
 | 3 | Tanner McKee | PHI | 9.19 | 100% | 45.7% | Not flagged |
 
 ### RB
@@ -109,6 +109,7 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Player | Pos | Team | ROS PPG* | Recent 3-appearance snap share |
 |---|---|---|---:|---:|
 | J.J. McCarthy | QB | NYG | 17.32 | 95.7% |
+| Jacoby Brissett | QB | ARI | 14.07 | 86.0% |
 | Denzel Boston | WR | CLE | 9.44 | 65.3% |
 | Tanner McKee | QB | PHI | 9.19 | 45.7% |
 | Malachi Fields | WR | NYG | 7.55 | 83.0% |
@@ -127,12 +128,11 @@ Players with >=70% ROS forecast week coverage and >=2 recorded snap weeks, sorte
 | Marvin Harrison Jr. | WR | HOU | 5.20 | 67.0% |
 | Chris Bell | WR | MIA | 5.03 | 86.0% |
 | David Njoku | TE | LAC | 5.01 | 48.3% |
-| Darnell Washington | TE | PIT | 4.92 | 62.7% |
 
 *Projected points per week with an explicit forecast; bye/unprojected weeks excluded. Availability and injury report must be rechecked.
 
 
-Candidates with independently sourced projections AND usage data: **46**
+Candidates with independently sourced projections AND usage data: **47**
 
 ## Coverage and rules
 
