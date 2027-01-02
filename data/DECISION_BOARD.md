@@ -9,7 +9,7 @@ Same-position uplift measures only potential replacement of the lowest-projected
 
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
-| 1 | J.J. McCarthy | 17.32 | +1.97 | 95.7% | — | No modeled flags (not medically cleared) |
+| 1 | J.J. McCarthy | 17.32 | +1.97 | 95.7% | — | injury_report_observation_review |
 | 2 | Jacoby Brissett | 14.07 | -1.28 | 86.0% | — | No modeled flags (not medically cleared) |
 | 3 | Tanner McKee | 9.19 | -6.16 | 45.7% | — | No modeled flags (not medically cleared) |
 
@@ -18,14 +18,14 @@ Same-position uplift measures only potential replacement of the lowest-projected
 | # | Player | ROS PPG | Same-pos uplift | Snaps | Workload | Flags |
 |---:|---|---:|---:|---:|---|---|
 | 1 | Raheim Sanders | 6.44 | +2.08 | 36.0% | Carries 12.0 | sleeper_injury_ir |
-| 2 | Mike Washington Jr. | 5.83 | +1.46 | 26.0% | Carries 9.0 | sleeper_injury_questionable |
+| 2 | Mike Washington Jr. | 5.83 | +1.46 | 26.0% | Carries 9.0 | sleeper_injury_questionable, injury_report_observation_review |
 | 3 | Seth McGowan | 5.61 | +1.25 | 22.0% | Carries 4.0 | No modeled flags (not medically cleared) |
 | 4 | Joe Mixon | 4.31 | -0.06 | — | — | sleeper_injury_questionable, snap_data_missing, usage_sample_missing, carries_missing |
 | 5 | Jonathon Brooks | 3.85 | -0.52 | 25.7% | Carries 8.0 | sleeper_injury_ir |
-| 6 | TreVeyon Henderson | 2.86 | -1.51 | 21.3% | Carries 4.7 | No modeled flags (not medically cleared) |
+| 6 | TreVeyon Henderson | 2.86 | -1.51 | 21.3% | Carries 4.7 | injury_report_observation_review |
 | 7 | Keaton Mitchell | 2.72 | -1.65 | 13.7% | Carries 2.0 | No modeled flags (not medically cleared) |
 | 8 | Alvin Kamara | 2.58 | -1.78 | 11.0% | Carries 2.0 | No modeled flags (not medically cleared) |
-| 9 | Sione Vaki | 2.54 | -1.82 | 36.3% | Carries 6.3 | No modeled flags (not medically cleared) |
+| 9 | Sione Vaki | 2.54 | -1.82 | 36.3% | Carries 6.3 | injury_report_observation_review |
 | 10 | Zonovan Knight | 2.51 | -1.86 | 18.0% | — | carries_missing |
 | 11 | Roschon Johnson | 1.03 | -3.33 | 1.0% | Carries 0.0 | No modeled flags (not medically cleared) |
 

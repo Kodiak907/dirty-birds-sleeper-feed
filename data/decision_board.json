@@ -25,7 +25,7 @@
       "ppg": 7.89
     }
   },
-  "generated_at_utc": "2027-01-02T03:20:38.901634+00:00",
+  "generated_at_utc": "2027-01-02T11:19:37.695415+00:00",
   "method": "Same-position projection uplift vs lowest projected rostered player, with usage/injury verification gates. Not final add/drop decisions.",
   "rankings": {
     "DEF": [
@@ -432,9 +432,13 @@
       {
         "audit": {
           "carries_per_game": 3.67,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Thumb",
+            "report_status": "Out",
             "week": "17"
           },
           "not_an_injury_probability": true,
@@ -537,10 +541,13 @@
         "audit": {
           "carries_per_game": 9.0,
           "flags": [
-            "sleeper_injury_questionable"
+            "sleeper_injury_questionable",
+            "injury_report_observation_review"
           ],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Concussion",
+            "report_status": "Out",
             "week": "17"
           },
           "not_an_injury_probability": true,
@@ -642,9 +649,13 @@
       {
         "audit": {
           "carries_per_game": 4.67,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
             "practice_status": "Did Not Participate In Practice",
+            "report_primary_injury": "Illness",
+            "report_status": "Out",
             "week": "17"
           },
           "not_an_injury_probability": true,
@@ -717,9 +728,13 @@
       {
         "audit": {
           "carries_per_game": 6.33,
-          "flags": [],
+          "flags": [
+            "injury_report_observation_review"
+          ],
           "injury_report_observation": {
-            "practice_status": "Limited Participation in Practice",
+            "practice_status": "Full Participation in Practice",
+            "report_primary_injury": "Ribs",
+            "report_status": "Questionable",
             "week": "17"
           },
           "not_an_injury_probability": true,
@@ -1572,5 +1587,5 @@
     ]
   },
   "risk_policy": "Do not assign made-up injury probabilities. Publish missing data and official injury observations as flags.",
-  "snapshot_utc": "2027-01-02T03:20:30.720274+00:00"
+  "snapshot_utc": "2027-01-02T11:19:31.247828+00:00"
 }
