@@ -1,14 +1,12 @@
 # Dirty Birds — League Transaction Radar
 
-Generated: 2027-01-01T22:10:07.264263+00:00
-Sleeper snapshot: 2027-01-01T22:10:01.106875+00:00
+Generated: 2027-01-02T03:20:38.540362+00:00
+Sleeper snapshot: 2027-01-02T03:20:30.720274+00:00
 League: 1399157532559192064
 
 ## New activity since previous radar run
 
-**1 transaction changes:** 1 completed, 0 pending/processing, 0 failed.
-
-- **NEW** · transaction `1444082615337390080` · WAIVER · COMPLETE · JA’MARRTRIX (#7) | Added: Anthony Richardson Sr. → JA’MARRTRIX (#7) | Dropped: Jacoby Brissett → JA’MARRTRIX (#7) | FAAB bid: $0
+No newly detected transactions or transaction-status changes.
 
 ## Recently detected activity (up to 25)
 

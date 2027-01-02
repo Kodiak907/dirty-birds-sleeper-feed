@@ -1,10 +1,10 @@
 # Dirty Birds — Phase VII Availability and Workload Watch
 
-Generated: 2027-01-01T22:10:11.797563+00:00
-Sleeper snapshot: 2027-01-01T22:10:01.106875+00:00
-nflverse observations: 2027-01-01T22:10:06.948907+00:00; injury feed loaded: True
+Generated: 2027-01-02T03:20:43.127378+00:00
+Sleeper snapshot: 2027-01-02T03:20:30.720274+00:00
+nflverse observations: 2027-01-02T03:20:38.210945+00:00; injury feed loaded: True
 
-**New observed changes:** 2. Initial baseline: False.
+**New observed changes:** 0. Initial baseline: False.
 
 ## Dirty Birds watchlist
 
@@ -31,8 +31,8 @@ nflverse observations: 2027-01-01T22:10:06.948907+00:00; injury feed loaded: Tru
 
 ## Changes since last published snapshot
 
-- **Jaxon Smith-Njigba** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
-- **Emanuel Wilson** (injury_report_update): Published injury/practice report changed: {'practice_status': 'Full Participation in Practice', 'week': '17'}
+No verified changes detected since last stored baseline. This is not proof that no NFL news occurred.
+
 
 ## Guardrails
 

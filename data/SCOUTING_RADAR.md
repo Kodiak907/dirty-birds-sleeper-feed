@@ -1,11 +1,9 @@
 # Dirty Birds — Opponent Scouting Radar
 
-Generated: 2027-01-01T22:10:07.302782+00:00
-Sleeper snapshot: 2027-01-01T22:10:01.106875+00:00
+Generated: 2027-01-02T03:20:38.581177+00:00
+Sleeper snapshot: 2027-01-02T03:20:30.720274+00:00
 
-Roster change entries: 1. New completed trade entries: 0.
-
-- JA’MARRTRIX: added Anthony Richardson Sr.; dropped Jacoby Brissett
+No roster changes or newly completed trades detected since previous scouting run.
 
 ## Limits
 
